@@ -1,4 +1,5 @@
 import { html } from "./html";
+import { loading } from "./loading";
 import {
   type Hit,
   type Passage,
@@ -276,7 +277,7 @@ export function find(page: SearchPage, value: SearchOptions) {
           autocomplete="off"
         />
       </form>
-      <div class="search-progress" role="status">Searching…</div>
+      <div class="search-progress">${loading("Searching…")}</div>
       ${results(page)}
     </div>
   `;

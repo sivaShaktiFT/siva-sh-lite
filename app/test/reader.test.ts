@@ -79,6 +79,23 @@ test("SSR and JSON agree with the source and local files stay inaccessible", asy
     expect(html).toContain('lang="en"');
     expect(html).toContain('aria-label="Reading progress"');
     expect(html).toContain("Bookmark verse");
+    expect(html).toContain(
+      'property="og:url" content="https://lite.siva.sh/bhagavad-gita/2/47"',
+    );
+    expect(html).toContain(
+      'property="og:image" content="https://lite.siva.sh/opengraph-image.png"',
+    );
+    expect(html).not.toContain("noindex");
+    expect(await (await get("/opengraph-image.png")).bytes()).toEqual(
+      await Bun.file(
+        join(import.meta.dir, "../assets/opengraph-image.png"),
+      ).bytes(),
+    );
+    expect(
+      (await get("/sivagpt-emblem.svg?motion=reduce")).headers.get(
+        "content-type",
+      ),
+    ).toBe("image/svg+xml");
     const header = html.slice(
       html.indexOf("<header>"),
       html.indexOf("</header>"),

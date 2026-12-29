@@ -1,5 +1,5 @@
 import { html } from "./html";
-import { readerOrigin, type Page } from "../model";
+import { readerOrigin, readingPath, type Page } from "../model";
 import { brand, brandArrow, icon } from "./icons";
 
 export function findPath(page: Page) {
@@ -7,6 +7,27 @@ export function findPath(page: Page) {
   return root && !root.issue
     ? `/search?work=${encodeURIComponent(root.path.slice(1))}`
     : "/search";
+}
+
+function fullSite(page: Page) {
+  if (page.view === "library") return readerOrigin + page.path;
+  if (page.view === "search") {
+    const url = new URL("/search", readerOrigin);
+    if (page.q) url.searchParams.set("verse[query]", page.q);
+    page.selected.forEach((slug, i) =>
+      url.searchParams.set(
+        `verse[refinementList][literature_name][${i}]`,
+        slug,
+      ),
+    );
+    if (page.page > 1) url.searchParams.set("verse[page]", String(page.page));
+    return url.href;
+  }
+  const path =
+    page.view === "reader" || page.view === "contents"
+      ? readingPath(page)
+      : undefined;
+  return readerOrigin + (path ?? "/library");
 }
 
 type Route = {
@@ -93,6 +114,20 @@ export function navigation(page: Page, hash: string, dark: boolean) {
         </button>
         <nav id="siva-menu" popover="auto" aria-label="Siva menu">
           ${items.map((route) => link(route, true))}
+          <a
+            class="pulse"
+            href="${fullSite(page)}"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Open on siva.sh in a new tab"
+          >
+            <span data-slot="route-icon">${icon("globe", 20)}</span>
+            <span
+              >${brand()}${brandArrow(12, "gray")}<small lang="sa"
+                >अत्र तत्र सर्वत्र</small
+              ></span
+            >
+          </a>
         </nav>
       </div>
       <nav aria-label="Primary">${links}</nav>

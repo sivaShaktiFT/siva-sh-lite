@@ -2,6 +2,7 @@ import type { Page } from "../model";
 import { ResearchWorker } from "../research/client";
 import type { Tool } from "../research/engine";
 import { html, render } from "./html";
+import { loading } from "./loading";
 import { studies } from "./research-tools";
 import { type Reading, readings, selectedPath } from "./verse-study";
 
@@ -251,11 +252,14 @@ class VerseResearch {
     const visible = new Set(
       [...this.enabled].filter((key) => this.loaded.has(key)),
     );
-    node.innerHTML = render(html`
-      ${readings(this.state, visible)}
-      ${this.enabled.size > 0 && this.loading && html`<p role="status">Analysing…</p>`}
-      ${this.enabled.size > 0 && this.failure && html`<p role="alert">Analysis unavailable <button type="button" class="study-action" name="retry">retry analysis</button></p>`}
-    `);
+    node.innerHTML = render(
+      html`
+        ${readings(this.state, visible)}
+        ${this.enabled.size > 0 && this.loading && loading("Analysing…")}
+        ${this.enabled.size > 0 && this.failure && html`<p role="alert">Analysis unavailable <button type="button" class="study-action" name="retry">retry analysis</button></p>`}
+      `,
+      document.documentElement.dataset.base,
+    );
     if (focused) {
       const match = Array.from(
         node.querySelectorAll<Control>("button,select"),

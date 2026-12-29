@@ -1,7 +1,19 @@
 {
   "name": "siva-sh-lite",
   "private": true,
+  "description": "siva.sh Lite is a zero-dependency Sanskrit reader with English translations, offline search across Sangrah and grammatical analysis with Sarvagya.",
+  "author": "SivaShakti FutureTech Private Limited",
+  "license": "AGPL-3.0-only",
+  "homepage": "https://lite.siva.sh/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sivaShaktiFT/siva-sh-lite.git"
+  },
   "type": "module",
+  "packageManager": "bun@1.5.0",
+  "engines": {
+    "bun": ">=1.5.0"
+  },
   "scripts": {
     "start": "bun app/src/main.ts",
     "test": "bun test ./app/test",

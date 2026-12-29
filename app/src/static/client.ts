@@ -1,15 +1,11 @@
 import { start } from "../ui/client";
 import type { SearchPage } from "../model";
 import { staticReader } from "./reader";
+import { loadData } from "./load";
 
 const base = document.documentElement.dataset.base ?? "";
 const directory = new URL(base + "/", location.origin);
-const pages = () =>
-  staticReader(async (file) => {
-    const response = await fetch(new URL("data/" + file, directory));
-    if (!response.ok) throw Error("Missing reading data");
-    return response.json();
-  });
+const pages = () => staticReader((file) => loadData(directory, file));
 let page = pages();
 let worker: Worker | undefined;
 let serial = 0;
@@ -77,6 +73,10 @@ const ready = Promise.race([
 ]);
 
 start(async (url, signal, refresh) => {
+  // A downloaded copy of the site can also be opened through its file paths.
+  url.pathname = url.pathname
+    .replace(/\/index\.html$/, "/")
+    .replace(/\.html$/, "");
   if (!/^\/(?:library\/?)?$/.test(url.pathname)) await ready;
   if (refresh) {
     const sw = await navigator.serviceWorker

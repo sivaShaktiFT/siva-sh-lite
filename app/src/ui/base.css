@@ -186,6 +186,34 @@ select option {
   color: #000;
   white-space: nowrap;
 }
+.loading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.loading img {
+  display: block;
+  width: 24px;
+  height: auto;
+  color-scheme: light;
+}
+.dark .loading img,
+.loading.dark img {
+  color-scheme: dark;
+}
+.loading.screen {
+  min-height: 100dvh;
+  justify-content: center;
+  background: var(--bg, white);
+}
+.loading.screen img {
+  width: 96px;
+}
+@media (min-width: 640px) {
+  .loading.screen img {
+    width: 128px;
+  }
+}
 .brand i {
   margin-right: 2px;
 }

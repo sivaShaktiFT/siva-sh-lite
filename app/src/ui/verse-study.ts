@@ -1,6 +1,7 @@
 import type { Path, Tool, Word } from "../research/engine";
 import type { Result } from "../research/operations";
 import { html, type Html } from "./html";
+import { loading } from "./loading";
 import { studies, sarvagyaCredit } from "./research-tools";
 
 export type Reading = {
@@ -262,8 +263,7 @@ export function readings(state: Reading, enabled: ReadonlySet<Tool>) {
       aria-label="${caption}"
     >
       <div class="study-detail">
-        ${reading(state, key)}
-        ${request?.pending && html`<span role="status">Analysing…</span>`}
+        ${reading(state, key)} ${request?.pending && loading("Analysing…")}
         ${request && !request.pending && html`<p role="alert">Analysis unavailable <button type="button" class="study-action" name="retry" value="${key}">retry analysis</button></p>`}
       </div>
       <div class="study-credit">${sarvagyaCredit(caption)}</div>

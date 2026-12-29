@@ -10,13 +10,14 @@
 .study-switches p,
 .study-note,
 .study-credit,
+[data-study] > .loading,
 [data-study] > p {
   font-size: 12px;
   line-height: 1.5;
   font-weight: 400;
   color: var(--sub);
 }
-[data-study] > p {
+[data-study] > :is(.loading, p) {
   padding-block: 12px;
 }
 .study {

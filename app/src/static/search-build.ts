@@ -69,7 +69,7 @@ export async function buildSearch(library: Library, outputDir: string) {
   const write = (name: string, value: unknown) =>
     Bun.write(
       join(outputDir, "data/search", name + ".bin"),
-      Bun.gzipSync(JSON.stringify(value)),
+      Bun.gzipSync(JSON.stringify(value), { level: 9 }),
     );
   // Each column follows the same citation order as the server, including
   // gaps. Static hosts need no special headers for these gzip payloads.

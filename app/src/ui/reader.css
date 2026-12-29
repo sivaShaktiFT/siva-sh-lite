@@ -217,13 +217,14 @@ progress::-moz-progress-bar {
 }
 .card-top .heart,
 .card-top .source-link {
-  color: color-mix(in srgb, var(--sub) 32%, transparent);
   width: 40px;
   height: 36px;
 }
+.card-top .heart {
+  color: color-mix(in srgb, var(--sub) 32%, transparent);
+}
 .card-top .heart[aria-pressed="true"],
-.card-top .heart:is(:hover, :focus-visible),
-.source-link:is(:hover, :focus-visible) .brand-arrow {
+.card-top .heart:is(:hover, :focus-visible) {
   color: var(--red);
 }
 .heart[aria-pressed="true"] svg {

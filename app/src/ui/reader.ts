@@ -95,7 +95,13 @@ function verseCard(v: Verse, book: string, prefs: Preferences, marks: Mark[]) {
   const en = v.english?.trim() ? v.english : "English translation absent";
   const label = v.number ? `Verse ${v.number}` : "Unplaced reading";
   return html`
-    <article class="verse-card" data-slot="verse-card" aria-label="${label}">
+    <article
+      class="verse-card"
+      data-slot="verse-card"
+      aria-label="${label}"
+      itemscope
+      itemtype="https://schema.org/Quotation"
+    >
       <div class="card-top">
         <a class="citation pulse" href="${v.path}">
           <span class="dot accent" aria-hidden="true"></span>
@@ -137,13 +143,13 @@ function verseCard(v: Verse, book: string, prefs: Preferences, marks: Mark[]) {
               rel="noopener noreferrer"
               title="Open on siva.sh"
               aria-label="Open on siva.sh"
-              >${brandArrow(16, "gray")}</a
+              >${brandArrow(16)}</a
             >
           `
         }
       </div>
-      <a href="${v.path}" class="verse-link">
-        <p data-slot="verse-source" class="original verse" lang="sa">${sa}</p>
+      <a href="${v.path}" class="verse-link original" lang="sa">
+        <p data-slot="verse-source" class="verse" itemprop="text">${sa}</p>
       </a>
       <p class="caption source-caption">${v.language || "original"}</p>
       ${v.original?.trim() && v.language === "sanskrit" && html`<section data-study="${v.id}" aria-label="Verse research" hidden></section>`}

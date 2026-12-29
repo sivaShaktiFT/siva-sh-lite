@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 223.074 223.074" role="img" aria-labelledby="still">
+<title id="still">sivaGPT third-eye emblem</title>
+<style>#i{fill:#231f20}
+@media(prefers-color-scheme:dark){#i{fill:#fafafa}}
+@media(prefers-reduced-motion:no-preference){
+#still:not(:target)~g #i{display:none}
+#still:not(:target)~g #s{display:inline;animation:s 5s linear infinite}
+#still:not(:target)~g #r{animation:r 5s ease-in-out infinite}}
+@keyframes s{to{transform:translateX(288px)}}
+@keyframes r{50%{transform:translateY(32px)}}</style>
+<mask id="m" maskUnits="userSpaceOnUse" fill="#fff">
+<path fill="none" stroke="#fff" stroke-width="8" d="M4 203.074v-99.537a99.537 99.537 0 01199.074 0v99.537z"/>
+<rect id="z" x="33.861" y="67.04" width="139.352" height="33.179" rx="16.59"/><use href="#z" y="39.815"/>
+<path id="t" fill="#000" stroke="#fff" stroke-width="6" d="M134.052 43.817q2.288.023 4.538.208l-13.957 23.697A48 48 0 0076.866 123.53 59.98 59.98 0 01134.052 43.817Z"/>
+<use href="#t" transform="rotate(180 103.537 103.537)"/>
+<path fill="#000" d="M103.14 72.6l.43-.21a35.98 35.98 0 01.37 62.09l-.44.21a35.98 35.98 0 01-.36-62.09"/>
+<path d="M85 100.219h37v6.636H85z"/>
+<path id="e" d="M103.5 134.69a48 48 0 01-21.06 4.66 48 48 0 0120.7-66.75 35.98 35.98 0 00.36 62.09"/>
+<use href="#e" transform="rotate(180 103.537 103.537)"/></mask>
+<radialGradient id="w" cx="0" r="1">
+<stop offset=".25" stop-color="#dc002e00"/>
+<stop offset=".3" stop-color="#e3002c0a"/>
+<stop offset=".38" stop-color="#ef052f3b"/>
+<stop offset=".46" stop-color="#fa0b3285"/>
+<stop offset=".54" stop-color="#ff1034cf"/>
+<stop offset=".61" stop-color="#ff1535f7"/>
+<stop offset=".66" stop-color="#ff1735"/>
+<stop offset=".71" stop-color="#ff1534f2"/>
+<stop offset=".78" stop-color="#ff102fb8"/>
+<stop offset=".86" stop-color="#ff082d5c"/>
+<stop offset=".94" stop-color="#ff002d14"/>
+<stop offset="1" stop-color="#ff002d00"/></radialGradient>
+<g mask="url(#m)">
+<path id="i" d="M0 0h208v208H0z"/>
+<g id="s" display="none"><g id="r"><path id="b" fill="url(#w)" transform="skewX(-12)" d="M-37.393-176.46h320v528h-320z"/><use href="#b" x="-288"/></g></g></g></svg>

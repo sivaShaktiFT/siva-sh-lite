@@ -32,8 +32,10 @@ export function staticReader(read: <T>(file: string) => Promise<T>) {
   return async function page(path: string): Promise<Page> {
     library ??= await read<LibraryPage>("catalog.json");
     const { items, view: _, path: __, ...info } = library;
-    path = path.replace(/\/$/, "") || "/library";
-    if (path === "/library" || path === "/index.html") return library;
+    path = path.replace(/\/$/, "") || "/";
+    if (path === "/" || path === "/index.html")
+      return { ...library, path: "/" };
+    if (path === "/library") return library;
     // Bookmarks store the snapshot identifier. Resolve it locally, never
     // interpolate arbitrary URL input into a file name.
     let slug = path.split("/")[1];
@@ -54,7 +56,7 @@ export function staticReader(read: <T>(file: string) => Promise<T>) {
       active = {
         slug: key,
         index: indexWork(
-          await read<WorkIndex>("works/" + key + ".json"),
+          await read<WorkIndex>("works/" + key + ".bin"),
           library,
         ),
       };
@@ -64,7 +66,7 @@ export function staticReader(read: <T>(file: string) => Promise<T>) {
       const id = result.trail.at(-1)?.id;
       if (!id) throw Error("Missing reading unit");
       if (unit?.id !== id)
-        unit = { id, verses: await read<Reading[]>("read/" + id + ".json") };
+        unit = { id, verses: await read<Reading[]>("read/" + id + ".bin") };
       for (const verse of result.verses) {
         const pair = unit.verses.find(([number]) => number === verse.number);
         if (!pair) throw Error("Incomplete reading");

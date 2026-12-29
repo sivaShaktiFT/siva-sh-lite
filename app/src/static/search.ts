@@ -6,6 +6,7 @@ import {
   searchPages,
 } from "../data/search";
 import { fold } from "../data/search-text";
+import { loadData } from "./load";
 
 export type SearchManifest = {
   info: Omit<Screen, "path">;
@@ -19,18 +20,7 @@ export type SearchManifest = {
 type Column = "original" | "english" | "roman";
 
 export async function openSearch(base: string) {
-  async function data(path: string) {
-    const response = await fetch(new URL("data/" + path, base));
-    if (!response.ok) throw new Error("Unavailable search data");
-    return response;
-  }
-  async function compressed<T>(name: string): Promise<T> {
-    const file = await data("search/" + name + ".bin");
-    if (!file.body) throw new Error("Missing search data");
-    const body = file.body.pipeThrough(new DecompressionStream("gzip"));
-    return new Response(body).json();
-  }
-  const manifest = await compressed<SearchManifest>("index");
+  const manifest = await loadData<SearchManifest>(base, "search/index.bin");
   return searchPages(manifest.info, manifest.works, () => {
     const units: SearchIndex["units"] = manifest.units.map(
       ({ path, numbers, ...meta }) => ({
@@ -64,7 +54,7 @@ export async function openSearch(base: string) {
           offset += size;
           let request = requests.get(name);
           if (!request) {
-            request = compressed<string[]>(name)
+            request = loadData<string[]>(base, "search/" + name + ".bin")
               .then((values) => {
                 if (values.length !== size)
                   throw new Error("Invalid search column");
@@ -126,9 +116,7 @@ export async function openSearch(base: string) {
             const unit = item.id.slice(0, item.id.lastIndexOf("_"));
             let request = readings.get(unit);
             if (!request) {
-              request = data("read/" + unit + ".json").then((file) =>
-                file.json(),
-              );
+              request = loadData<Reading[]>(base, "read/" + unit + ".bin");
               readings.set(unit, request);
             }
             const verse = (await request).find(([n]) => n === item.number);

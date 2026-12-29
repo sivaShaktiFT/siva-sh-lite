@@ -3,8 +3,7 @@ import assert from "node:assert/strict";
 import { join } from "node:path";
 const dist = join(import.meta.dir, "../../dist");
 const html = await Bun.file(join(dist, "index.html")).text();
-const base = html.match(/data-base="([^"]*)"/)?.[1];
-assert(base !== undefined, "Missing site root. Run bun run build first.");
+const base = html.match(/data-base="([^"]*)"/)?.[1] ?? "";
 const args = process.argv.slice(2).filter((arg) => arg !== "--");
 const port = args.length ? Number(args[0]?.match(/^--port=(\d+)$/)?.[1]) : 3280;
 assert(
@@ -34,7 +33,7 @@ const server = Bun.serve({
       return new Response(null, { status: 404 });
     const path = url.pathname.slice(base.length + 1).replace(/\/$/, "");
     const index = path ? path + "/index.html" : "index.html";
-    const name = files.has(path) ? path : files.has(index) ? index : undefined;
+    const name = [path, index, path + ".html"].find((file) => files.has(file));
     const headers = {
       "Cache-Control": "no-cache",
       "X-Content-Type-Options": "nosniff",

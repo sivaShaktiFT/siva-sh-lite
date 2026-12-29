@@ -17,10 +17,6 @@ export function workTitle(page: Page, hash = "") {
   const h = page.trail.find((n) => n.kind === "book") ?? page.trail[0];
   return h ? title(h) : "Library";
 }
-export function documentTitle(page: Page, hash = "") {
-  return `${workTitle(page, hash)}${page.view === "reader" ? ` — ${page.path}` : ""} | siva.sh Lite`;
-}
-
 export type Side = "left" | "right";
 export function initialState() {
   return {

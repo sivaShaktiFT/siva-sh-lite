@@ -323,7 +323,7 @@ export function createReader(entries: readonly Entry[], source: Source) {
     });
   }
   async function page(request: string): Promise<Page> {
-    const url = request.replace(/\/$/, "") || "/library";
+    const url = request.replace(/\/$/, "") || "/";
     const base = { ...info, path: url };
     const problem = (
       reason: string,
@@ -338,7 +338,8 @@ export function createReader(entries: readonly Entry[], source: Source) {
       trail: ancestors(parent),
       items: rows.map(link),
     });
-    if (url === "/library") return { ...base, view: "library", items };
+    if (url === "/" || url === "/library")
+      return { ...base, view: "library", items };
     if (url === "/_issues")
       return problem(
         "Positions requiring an identity or number check",

@@ -225,7 +225,7 @@ footer nav a:hover {
 }
 @media (max-width: 1215px) {
   #siva-menu {
-    width: min(320px, 100% - 24px);
+    width: min(368px, 100% - 24px);
     padding: 8px;
   }
   #siva-menu:popover-open {
@@ -266,14 +266,20 @@ footer nav a:hover {
     margin: auto;
   }
 }
-@media (max-width: 359px) {
+@media (max-width: 389px) {
+  #siva-menu {
+    padding: 5px;
+  }
   #siva-menu a {
     padding-inline: 4px;
-    gap: 6px;
+    gap: 4px;
     font-size: 13px;
   }
+  #siva-menu .brand-arrow {
+    margin-left: 0;
+  }
   [data-slot="route-icon"] {
-    width: 32px;
-    height: 32px;
+    width: 28px;
+    height: 28px;
   }
 }

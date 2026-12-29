@@ -183,3 +183,14 @@ export const title = (
   h.fallback ||
   `${h.kind[0]?.toUpperCase()}${h.kind.slice(1)}${h.number != null ? ` ${h.number}` : ""}`;
 export const readerOrigin = "https://www.siva.sh";
+
+// Bookmarks may open a snapshot identifier. Share the numbered citation instead.
+export function readingPath(page: ContentsPage | ReaderPage) {
+  const unit = page.trail.at(-1);
+  if (!unit || unit.issue) return;
+  if (page.view === "reader" && page.single) {
+    const verse = page.verses[0];
+    return verse?.citation ? verse.path : undefined;
+  }
+  return page.path.startsWith("/_id/") ? unit.path : page.path;
+}

@@ -1,6 +1,8 @@
 import { html } from "./html";
 
 const paths = {
+  globe:
+    "M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M2 12h20M12 2c-6 5-6 15 0 20 6-5 6-15 0-20",
   calendar:
     "M4 7q0-2 2-2h12q2 0 2 2v12q0 2-2 2H6q-2 0-2-2zM8 3v4m8-4v4M4 11h16M12 15v3",
   stars:

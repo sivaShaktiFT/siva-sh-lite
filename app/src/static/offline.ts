@@ -36,6 +36,12 @@ self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (request.method !== "GET" || !request.url.startsWith(scope)) return;
   const path = request.url.slice(scope.length);
+  if (
+    /^(?:robots\.txt|sitemap(?:-\d+)?\.xml(?:\.gz)?|opengraph-image\.png)(?:\?|$)/.test(
+      path,
+    )
+  )
+    return;
   const navigation =
     request.mode === "navigate" &&
     !path.startsWith("data/") &&

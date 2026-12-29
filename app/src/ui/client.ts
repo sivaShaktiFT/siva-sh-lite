@@ -1,5 +1,7 @@
 import { bindMenu, findPath } from "./navigation";
-import { app, documentTitle, initialState, type Side, workTitle } from "./app";
+import { app, initialState, type Side, workTitle } from "./app";
+import { updateHead } from "./metadata";
+import { loading } from "./loading";
 import { bindResearch } from "./research";
 import { bindBrowse } from "./library";
 import { render } from "./html";
@@ -59,6 +61,11 @@ export function start(load: Load, initial?: Page) {
   state.ready = true;
   state.hash = location.hash;
   Object.assign(state, loadPreferences());
+  if (!initial)
+    root.innerHTML = render(
+      loading("Opening siva.sh Lite…", { dark: state.prefs.dark }),
+      base,
+    );
   const offsets = new Map<string, number>();
   let page: Page;
   let previousPath = base + current();
@@ -169,7 +176,7 @@ export function start(load: Load, initial?: Page) {
     }
     state.hash = location.hash;
     page = next;
-    document.title = documentTitle(page, state.hash);
+    updateHead(page, state.hash);
     if (page.view === "reader") {
       const first = page.verses[0];
       if (first)

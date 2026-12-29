@@ -33,6 +33,9 @@ export function html(parts: TemplateStringsArray, ...values: Part[]): Html {
 // Routes in state, bookmarks, and the data always remain relative to the library.
 export function render(markup: Html, base = "") {
   return base
-    ? markup.value.replace(/(\s(?:href|action)=")\/(?!\/)/g, `$1${base}/`)
+    ? markup.value.replace(
+        /(\s(?:href|action|src|srcset)=")\/(?!\/)/g,
+        `$1${base}/`,
+      )
     : markup.value;
 }

@@ -7,8 +7,11 @@ export async function buildReadings(library: Library, out: string) {
   const catalog = await library.page("/library");
   assert(catalog.view === "library" && !catalog.unplaced);
   const write = (file: string, data: unknown) =>
-    Bun.write(join(out, "data", file), JSON.stringify(data));
-  await write("catalog.json", catalog);
+    Bun.write(
+      join(out, "data", file + ".bin"),
+      Bun.gzipSync(JSON.stringify(data), { level: 9 }),
+    );
+  await Bun.write(join(out, "data/catalog.json"), JSON.stringify(catalog));
   const works = new Map<string, WorkIndex>();
   for (const entry of library.entries) {
     if (entry.kind === "verse") continue;
@@ -30,8 +33,7 @@ export async function buildReadings(library: Library, out: string) {
       return [v.number, v.original, v.english];
     });
     work.positions[id] = rows.map(([n]) => n);
-    await write("read/" + id + ".json", rows);
+    await write("read/" + id, rows);
   }
-  for (const [slug, work] of works)
-    await write("works/" + slug + ".json", work);
+  for (const [slug, work] of works) await write("works/" + slug, work);
 }

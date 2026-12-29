@@ -1,7 +1,9 @@
 import { expect, test } from "bun:test";
 import { join } from "node:path";
 import { readLibrary } from "../src/data/snapshot";
-import { app, documentTitle, initialState } from "../src/ui/app";
+import { app, initialState } from "../src/ui/app";
+import { metadata, pageHead, siteOrigin } from "../src/ui/metadata";
+import { ownerPath } from "../src/model";
 import { render } from "../src/ui/html";
 import { searchTools } from "../src/ui/search";
 
@@ -46,12 +48,68 @@ test("the menu and shortcut follow the current Library or Bookmarks view", async
     expect(
       attributes(markup, "header a[aria-current] [data-slot]", "data-slot"),
     ).toEqual(["route-icon"]);
-    expect(documentTitle(page, hash)).toBe(
-      `${hash ? "Bookmarks" : "Library"} | siva.sh Lite`,
+    expect(labels(pageHead(metadata(page, hash), siteOrigin), "title")).toEqual(
+      [`${hash ? "Bookmarks" : "Library"} · siva.sh Lite`],
     );
     expect(markup.includes('id="library-search"')).toBe(!hash);
     expect(markup.includes('data-group="tags"')).toBe(!hash);
   }
+});
+
+test("only the Lite menu ends with a link to the equivalent full-site address", async () => {
+  for (const [path, expected] of [
+    ["/", "/"],
+    ["/library", "/library"],
+    ["/bhagavad-gita", "/bhagavad-gita"],
+    ["/bhagavad-gita/2/47", "/bhagavad-gita/2/47"],
+    ["/bhagavad-gita/2/46-50", "/bhagavad-gita/2/46-50"],
+    [ownerPath("bhagavad-gita_2_47"), "/bhagavad-gita/2/47"],
+    ["/_issues", "/library"],
+    ["/missing", "/library"],
+  ] as const) {
+    const markup = render(app(await library.page(path)), "/lite");
+    const link =
+      '#siva-menu a[target="_blank"][rel~="noopener"][rel~="noreferrer"]';
+    expect(attributes(markup, link, "href").at(-1)).toBe(
+      "https://www.siva.sh" + expected,
+    );
+    expect(labels(markup, "#siva-menu a").at(-1)).toStartWith("siva.sh");
+    expect(labels(markup, "#siva-menu a .brand")).toEqual(["siva.sh"]);
+    expect(labels(markup, '#siva-menu small[lang="sa"]')).toEqual([
+      "अत्र तत्र सर्वत्र",
+    ]);
+  }
+});
+
+test("verse cards use a red arrow for the siva.sh source link", async () => {
+  const markup = render(app(await library.page("/bhagavad-gita/2/47")));
+  expect(attributes(markup, ".card-top a.source-link", "href")).toEqual([
+    "https://www.siva.sh/bhagavad-gita/2/47",
+  ]);
+  expect(attributes(markup, ".source-link .brand-arrow", "class")).toEqual([
+    "brand-arrow red",
+  ]);
+});
+
+test("the last menu link translates search and work filters into full-site parameters", async () => {
+  const page = await library.search(
+    new URLSearchParams("q=Arjuna&field=english&work=bhagavad-gita&page=2"),
+    true,
+  );
+  const markup = render(app(page), "/lite");
+  const href = attributes(markup, "#siva-menu a", "href").at(-1);
+  const url = new URL(href!.replaceAll("&amp;", "&"));
+  expect(url.origin + url.pathname).toBe("https://www.siva.sh/search");
+  expect(Object.fromEntries(url.searchParams)).toEqual({
+    "verse[query]": "Arjuna",
+    "verse[refinementList][literature_name][0]": "bhagavad-gita",
+    "verse[page]": "2",
+  });
+});
+
+test("numbered volumes keep distinct previews even when their source titles coincide", async () => {
+  const page = await library.page("/rig-veda/mandal-4/1");
+  expect(metadata(page).name).toBe("Chapter 1 · Mandal 4 · Rig Veda");
 });
 
 test("the Library sorts the records column numerically in both directions", async () => {

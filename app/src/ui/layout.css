@@ -12,6 +12,27 @@
   margin: auto;
   max-width: 1440px;
 }
+/* The static document remains readable before the interactive reader starts. */
+#app > main {
+  max-width: 44rem;
+  padding: 2rem 1rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+#app > main :is(p, nav, article) {
+  margin-top: 1rem;
+}
+#app > main [lang="sa"] {
+  font-size: 1.5rem;
+}
+#app > main a {
+  text-decoration: underline;
+}
+@media (prefers-color-scheme: dark) {
+  html:has(#app > main) {
+    color-scheme: dark;
+  }
+}
 .rail {
   min-width: 0;
   position: sticky;

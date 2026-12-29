@@ -73,7 +73,8 @@ test("static worker under a project path matches the reader and loads columns on
       await check("?q=who&page=2");
       await check("?q=Krisnha");
       await check("?q=क्ष&field=original", true);
-      const shards = requests.filter((p) => p.endsWith(".bin"));
+      expect(requests).toContain("/lite/data/read/achyutashtakam.bin");
+      const shards = requests.filter((p) => p.startsWith("/lite/data/search/"));
       expect(shards.length).toBe(4);
       expect(new Set(shards).size).toBe(4);
     } finally {

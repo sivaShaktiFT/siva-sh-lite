@@ -1,6 +1,42 @@
 import { expect, test } from "bun:test";
 import { documentHtml } from "../src/assets";
 import { html, render } from "../src/ui/html";
+import { loading } from "../src/ui/loading";
+import { pageHead } from "../src/ui/metadata";
+
+test("the wave loader scopes both sources, announces once and respects reduced motion", () => {
+  const markup = render(loading("Opening…", { dark: true }), "/lite");
+  expect(markup).toContain('class="loading screen dark"');
+  expect(markup).toContain('role="status"');
+  expect(markup).toContain('aria-busy="true"');
+  expect(markup).toContain('media="(prefers-reduced-motion: reduce)"');
+  expect(markup).toContain(
+    'srcset="/lite/sivagpt-emblem.svg?motion=reduce#still"',
+  );
+  expect(markup).toContain('src="/lite/sivagpt-emblem.svg"');
+  expect(markup.match(/Opening…/g)).toHaveLength(1);
+});
+
+test("titles and descriptions stay inert in HTML and structured data", () => {
+  const text = 'A & B "quoted" </script><script>bad()</script>';
+  const markup = pageHead(
+    {
+      name: text,
+      description: text,
+      type: "Book",
+      path: "/book/",
+      noindex: false,
+    },
+    "https://lite.siva.sh",
+  );
+  expect(markup.match(/<script/g)).toHaveLength(1);
+  expect(markup).toContain("&lt;/script&gt;");
+  const schema = JSON.parse(
+    markup.match(/application\/ld\+json">(.*?)<\/script>/)![1]!,
+  );
+  expect(schema.name).toBe(text);
+  expect(schema.description).toBe(text);
+});
 
 test("interpolated text and attributes remain data even inside nested templates", () => {
   const value = `'"&></script><a href="/x">`;

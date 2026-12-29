@@ -5,6 +5,8 @@ import { browserFiles, documentHtml } from "./assets";
 import { readLibrary } from "./data/snapshot";
 import { buildDictionary } from "./research/build";
 import { buildReadings } from "./static/data";
+import { buildPages } from "./static/pages";
+import { siteOrigin } from "./ui/metadata";
 import { buildSearch, searchWorkerPlugin } from "./static/search-build";
 
 const args = process.argv.slice(2).filter((arg) => arg !== "--");
@@ -17,12 +19,17 @@ assert(
   "Usage: bun run build --base=/siva-sh-lite/",
 );
 const root = join(import.meta.dir, "../..");
+const origin = new URL(
+  process.env.SITE_ORIGIN ||
+    (base ? "https://sivashaktift.github.io" : siteOrigin),
+);
+const site = "https://" + origin.host + base;
 const out = await mkdtemp(join(root, ".lite-build-"));
 const dist = join(root, "dist");
 try {
   const library = readLibrary(join(root, "sangrah"));
   const files = await browserFiles("static/client.ts", base);
-  const shell = documentHtml(undefined, base);
+  const shell = documentHtml(undefined, base, site);
   const worker = await Bun.build({
     entrypoints: [join(import.meta.dir, "static/search-worker.ts")],
     target: "browser",
@@ -42,19 +49,9 @@ try {
   await buildDictionary(out);
   await buildReadings(library, out);
   await buildSearch(library, out);
-  // The Pages fallback keeps pasted verse URLs usable without shipping a
-  // separate copy of the application for each possible verse and range.
-  for (const name of [
-    "index.html",
-    "404.html",
-    "library/index.html",
-    "search/index.html",
-    "search/exact/index.html",
-  ])
-    await Bun.write(join(out, name), shell);
-  for (const item of library.entries)
-    if (item.kind !== "verse" && item.sourcePath)
-      await Bun.write(join(out, item.sourcePath, "index.html"), shell);
+  await buildPages(library, out, base, site);
+  // Also let the client resolve local identifiers and custom verse ranges.
+  await Bun.write(join(out, "404.html"), shell);
   await Bun.write(join(out, ".nojekyll"), "");
   const offline = await Bun.build({
     entrypoints: [join(import.meta.dir, "static/offline.ts")],
@@ -67,8 +64,11 @@ try {
         "index.html",
         "search-worker.js",
         "data/catalog.json",
+        "sivagpt-emblem.svg?motion=reduce",
         ...Array.from(files.keys(), (key) => key.slice(1)).filter(
-          (name) => name !== "_lite/research-worker.js",
+          (name) =>
+            name !== "_lite/research-worker.js" &&
+            name !== "opengraph-image.png",
         ),
       ]),
     },
