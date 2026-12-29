@@ -1,0 +1,90 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-12",
+  "url": "https://www.siva.sh/srimad-bhagavatam/skandam-12",
+  "lite:kind": "book",
+  "position": 12,
+  "name": "Skandam 12",
+  "alternativeHeadline": "स्कंध १२",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/srimad-bhagavatam"
+  },
+  "lite:totalChapters": 13,
+  "lite:totalVerses": 567,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-12/1",
+      "lite:sha256": "fe5d7db69cde408d86a1ae568bdd37ec176880e645b1356ccf0f073c286285e3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-12/2",
+      "lite:sha256": "d02408dca1aec13ae732c4155fb8d16e48e94a74673e51600d5b6f257559a6e2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-12/3",
+      "lite:sha256": "6f8d10c071df9ce8f753e35e8c8ead0d1a4cec75496aec284da05ac8e4c994e4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-12/4",
+      "lite:sha256": "0558673a04951809f5a3d1363e252535fb61095fd8d12826a38bb9533856e728"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-12/5",
+      "lite:sha256": "c73c03d8d1c36608270806e34df1312bbbe966cb2cb7530a85a18da70fd6d4ff"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-12/6",
+      "lite:sha256": "c3aecd57e585d066f12e0614229da60975dc6bc52505b83ca8da2be4cd742ce6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-12/7",
+      "lite:sha256": "16a75f1ea8a5717bf99507f7f04eca8318694e6f315661ad836ad727262e8b9d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-12/8",
+      "lite:sha256": "b6e825d96dd5cb89bee1db5b1881d00c793407422e1f18ee5cdc102a82499b80"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-12/9",
+      "lite:sha256": "6b62ac58ace60642bbf24dca3e1ae60f39bbd8c5cdd1567818fa7f847641698e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-12/10",
+      "lite:sha256": "7e1462a229cc8919670f16d93ee03e7c8a20f547a0545e08559efcd0b636298a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-12/11",
+      "lite:sha256": "5c33afec5e0dacb637c4fca6cce95887e02943d2fbff21ba68a9fb1646685af4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-12/12",
+      "lite:sha256": "b1559586ce010f6b55d06fa0f1f8679419c38e68649e4975b9ff172090417664"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-12/13",
+      "lite:sha256": "d60ab26472dcdcf21fd2f34a1b00eda3e3aa5bbdae2b5cdf4d000eb9bce29f88"
+    }
+  ]
+}

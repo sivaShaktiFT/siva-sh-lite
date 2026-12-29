@@ -1,0 +1,785 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/shiva-sutra/3",
+  "url": "https://www.siva.sh/shiva-sutra/3",
+  "lite:kind": "chapter",
+  "position": 3,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/shiva-sutra"
+  },
+  "lite:totalVerses": 45,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/1",
+      "url": "https://www.siva.sh/shiva-sutra/3/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "आत्मा चित्तम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The individual Self is mind (constituted by buddhi, aham, and manas)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/2",
+      "url": "https://www.siva.sh/shiva-sutra/3/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "ज्ञानं बन्धः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Knowledge is bondage."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/3",
+      "url": "https://www.siva.sh/shiva-sutra/3/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "कलादीनां तत्त्वानाम् अविवेको माया",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Māyā is the ignorance of the taṭṭvas, Kalā, etc."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/4",
+      "url": "https://www.siva.sh/shiva-sutra/3/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "शरीरे संहारः कलानाम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dissolution of the various parts of the tattvas in the body (gross, subtle, and causal) should be practised by bhavana."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/5",
+      "url": "https://www.siva.sh/shiva-sutra/3/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "नाडीसंहारभूतजयभूतकैवल्यभूतपृथक्त्वानि",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The stoppage of the Nādis, the conquest of the elements, the separation from the elements, and the independence of the elements, have to be meditated on by the Yogīs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/6",
+      "url": "https://www.siva.sh/shiva-sutra/3/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "मोहावरणात् सिद्धिः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Siḍḍhi (is) from being surrounded by illusion (moha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/7",
+      "url": "https://www.siva.sh/shiva-sutra/3/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "मोहजयाद् अनन्ताभोगात् सहजविद्याजयः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By an all pervasive conquest of delusive Maya is there mastery of the natural, inherent knowledge of Reality."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/8",
+      "url": "https://www.siva.sh/shiva-sutra/3/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "जाग्रद् द्वितीयकरः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(He is) one who is always awake i.e. who is always at-one-ment with unmana and in whom the world appears as his effulgence of light."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/9",
+      "url": "https://www.siva.sh/shiva-sutra/3/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "नर्तक आत्मा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Ātma is an Actor"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/10",
+      "url": "https://www.siva.sh/shiva-sutra/3/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "रङ्गो ऽन्तरात्मा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Stage is the Ātmā Within"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/11",
+      "url": "https://www.siva.sh/shiva-sutra/3/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "प्रेक्षकाणीन्द्रियाणि",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Organs of Sense are the Audience"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/12",
+      "url": "https://www.siva.sh/shiva-sutra/3/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "धीवशात् सत्त्वसिद्धिः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Through the higher spiritual intelligence, there is the realization of the Light of the Self."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/13",
+      "url": "https://www.siva.sh/shiva-sutra/3/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "सिद्धः स्वतन्त्रभावः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Freedom is achieved"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/14",
+      "url": "https://www.siva.sh/shiva-sutra/3/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "यथा तत्र तथान्यत्र",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As he (the Yogi) can manifest Freedom in his own body, so can he elsewhere."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/15",
+      "url": "https://www.siva.sh/shiva-sutra/3/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "बीजावधानम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He should give full attention to the active Light of consciousness, the source of the world."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/16",
+      "url": "https://www.siva.sh/shiva-sutra/3/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "आसनस्थः सुखं ह्रदे निमज्जति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Established in the highest power of divine Sakti, he is, with ease, steeped in the ocean of immortality."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/17",
+      "url": "https://www.siva.sh/shiva-sutra/3/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "स्वमात्रानिर्माणम् आपादयति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He can bring about forms in accordance with that measure or aspect of consciousness which is creative and in which he is established."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/18",
+      "url": "https://www.siva.sh/shiva-sutra/3/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "विद्याऽविनाशे जन्मविनाशः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "So long as Suddha vidya does not disappear, the possibility of another birth for him vanishes completely."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/19",
+      "url": "https://www.siva.sh/shiva-sutra/3/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "कवर्गादिषु माहेश्वर्याद्याः पशुमातरः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mahesvari and others who have their field of operation in 'ka' group and other groups of letters and are the mothers of limited beings (become their governing deities)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/20",
+      "url": "https://www.siva.sh/shiva-sutra/3/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "त्रिषु चतुर्थं तैलवद् आसेच्यम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The fourth state of Atmic consciousness should be poured like (uninterrupted flow of) oil in the three states (of waking, dreaming and deep sleep)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/21",
+      "url": "https://www.siva.sh/shiva-sutra/3/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "मग्नः स्वचित्तेन प्रविशेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should enter it by being plunged into it with an, awareness of the inner I without a thought-construct."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/22",
+      "url": "https://www.siva.sh/shiva-sutra/3/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "प्राणसमाचारे समदर्शनम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the prana of the Yogi properly and slowly spreads out (then) he has an awareness of all being the same i.e. he has unity-consciousness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/23",
+      "url": "https://www.siva.sh/shiva-sutra/3/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "मध्ये ऽवरप्रसवः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the intervening stage, there arise inferior states of mind."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/24",
+      "url": "https://www.siva.sh/shiva-sutra/3/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "मात्रास्वप्रत्ययसंधाने नष्टस्य पुनरुत्थानम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the real I-consciousness is joined to the objects, the transcendental state of consciousness which had disappeared appears again."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/25",
+      "url": "https://www.siva.sh/shiva-sutra/3/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "शिवतुल्यो जायते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Such a Yogi) becomes like Siva."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/26",
+      "url": "https://www.siva.sh/shiva-sutra/3/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "शरीरवृत्तिर् व्रतम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Remaining in the body is all his observance of a pious act (vratam)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/27",
+      "url": "https://www.siva.sh/shiva-sutra/3/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "कथा जपः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "His Talk is Japa"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/28",
+      "url": "https://www.siva.sh/shiva-sutra/3/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "दानम् आत्मज्ञानम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Knowledge of Self is the gift that he disseminates (all round)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/29",
+      "url": "https://www.siva.sh/shiva-sutra/3/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "यो ऽविपस्थो ज्ञाहेतुश् च",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who is established in the group of saktis (who has acquired mastery over the saktis) serves, indeed, as an agency of wisdom."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/30",
+      "url": "https://www.siva.sh/shiva-sutra/3/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "स्वशक्तिप्रचयो विश्वम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The universe is the unfoldment of his power."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/31",
+      "url": "https://www.siva.sh/shiva-sutra/3/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "स्थितिलयौ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Maintenance of the manifested state and its reabsorption are also an unfoldment of his power."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/32",
+      "url": "https://www.siva.sh/shiva-sutra/3/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "तत्प्रवृत्तावप्यनिरासः संवेतृभावात्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In spite of the maintenance and dissolution of the world occurring one after another, there cannot be break in the awareness of the Yogi, because of his being the knower or Subject."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/33",
+      "url": "https://www.siva.sh/shiva-sutra/3/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "सुखासुखयोर् बहिर् मननम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pleasure and pain is outwards thinking."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/34",
+      "url": "https://www.siva.sh/shiva-sutra/3/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "तद्विमुक्तस् तु केवली",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Being completely free from the influence of pleasure and pain, he is rather Alone - fully established in his real Self as sheer consciousness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/35",
+      "url": "https://www.siva.sh/shiva-sutra/3/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "मोहप्रतिसंहतस् तु कर्मात्मा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But one who has become a compact mass of delusion is involved in good and evil deeds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/36",
+      "url": "https://www.siva.sh/shiva-sutra/3/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "भेदतिरस्कारे सर्गान्तरकर्मत्वम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On the disappearance of difference, there accrues (to the yogi) the capacity to create a different kingdom of Nature and variety of life."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/37",
+      "url": "https://www.siva.sh/shiva-sutra/3/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "करणशक्तिः स्वतो ऽनुभवात्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One can realize the capacity of creativity from one's own experience."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/38",
+      "url": "https://www.siva.sh/shiva-sutra/3/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "त्रिपदाद्यनुप्राणनम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of the three states, there should be enlivening by the main one (which is svatantrya sakti full of creative bliss)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/39",
+      "url": "https://www.siva.sh/shiva-sutra/3/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "चित्तस्थितिवच् छरीरकरणबाह्येषु",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As in the case of the states of the mind, so also in the case of the body, organs of sense, and external things, there should be vitalization with the bliss of the transcendental consciousness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/40",
+      "url": "https://www.siva.sh/shiva-sutra/3/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "अभिलाषाद्बहिर्गतिः संवाह्यस्य",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He Goes Out on Account of the Desire of the Samvāhya (Jīva)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/41",
+      "url": "https://www.siva.sh/shiva-sutra/3/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "तदारूढप्रमितेस् तत्क्षयाज् जीवसंक्षयः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of the Yogi whose awareness is firmly established in the fourth state (turya or transcendental state), there is the ending of the state of the empirical individual with the ending of desire."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/42",
+      "url": "https://www.siva.sh/shiva-sutra/3/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "भूतकञ्चुकी तदा विमुक्तो भूयः पतिसमः परः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then i.e. on the ending of desire, he uses the body of gross elements merely as covering and being liberated is pre-eminently like Siva, the perfect reality."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/43",
+      "url": "https://www.siva.sh/shiva-sutra/3/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "नैसर्गिकः प्राणसम्बन्धः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The link of the universal Life force (with the body) is natural."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/44",
+      "url": "https://www.siva.sh/shiva-sutra/3/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "नासिकान्तर्मध्यसंयमात् किम् अत्र सव्यापसव्यसौषुम्नेषु",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In all the channels left (ida), right (pingala) and susumna - the middle one, there is prana sakti. By the constant practice of the awareness of Reality that is in the centre of the inner state of prana sakti, there abides the awareness of that central Reality viz., the supreme I-consciousness under all circumstances, and in all conditions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/3/45",
+      "url": "https://www.siva.sh/shiva-sutra/3/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "भूयः स्यात् प्रतिमीलनम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of this yogi there is over and over again the awareness of the Divine both inwardly and outwardly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1722 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13",
+  "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13",
+  "lite:kind": "chapter",
+  "position": 13,
+  "name": "Snehadhyaya (Oleation therapies)",
+  "alternativeHeadline": "स्नेहाध्यायः ",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 100,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/1",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः स्नेहाध्यायं व्याख्यास्यामः ||१|| ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter \"Sneha\" (Oleation therapies). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/2",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इति ह स्माह भगवानात्रेयः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Atreya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/3",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "साङ्ख्यैः सङ्ख्यातसङ्ख्येयैः सहासीनं पुनर्वसुम्| जगद्धितार्थं पप्रच्छ वह्निवेशः स्वसंशयम् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Questions asked by Agnivesha] Noticing Punarvasu sitting among learned sages, Agnivesha shared his doubts for the wellbeing of world by asking the following questions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/4",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "किंयोनयः कति स्नेहाः के च स्नेहगुणाः पृथक्| कालानुपाने के कस्य कति काश्च विचारणाः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " -What are the sources of sneha (fats)? -How many kinds are there? -What are the qualities of each sneha? -At what time should it be ingested? -What are the anupana (food articles to consume after ingesting sneha)?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/5",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "कति मात्राः कथम्मानाः का च केषूपदिश्यते| कश्च केभ्यो हितः स्नेहः प्रकर्षः स्नेहने च कः ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " -How many and which preparations or alternative methods are for administration of sneha? -What are the acceptable forms of consumption of sneha? -What dose is recommended of sneha? -Which are the manam (measurement) of sneha in preparations?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/6",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "स्नेह्याः के के न च स्निग्धास्निग्धातिस्निग्धलक्षणम्| किं पानात् प्रथमं पीते जीर्णे किञ्च हिताहितम् ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " -Which sneha is better for whom? -What is the end point of oleation therapy? -Who are suitable for oleation? -What is the prakarsha (duration) of therapy?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/7",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "के मृदुक्रूरकोष्ठाः का व्यापदः सिद्धयश्च काः| अच्छे संशोधने चैव स्नेहे का वृत्तिरिष्यते ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "-In whom is oleation contraindicated? -What are the visible signs of proper, inadequate and excessive oleation? -What is the regimen to be followed prior to, during and after oleation therapy? -What kind of people have mridu (soft) or krura (rough and/or hard) koshtha (bowel habit)? -What are the complications of oleation therapy?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/8",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "विचारणाः केषु योज्या विधिना केन तत् प्रभो!| स्नेहस्यामितविज्ञान ज्ञानमिच्छामि वेदितुम् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "-What are the courses of treatment, if complications arise? -What measures should be followed after acchapana (drinking fats), for samshodhana (purification) purposes or otherwise? -To whom should vicharana (alternative forms or recipes of sneha) be given and in what manner? ___Through these questions, I want to know all details of snehana (oleation therapy), revered Sir."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/9",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "अथ तत्संशयच्छेत्ता प्रत्युवाच पुनर्वसुः| स्नेहानां द्विविधा सौम्य योनिः स्थावरजङ्गमा ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "To remove all doubts (of Agnivesha), Punarvasu replied, “Dear (Agnivesha) snehayoni (sources of fats) are of two types: Sthavara (Vegetable origin) and Jangama (Animal origin).  Among sthavara (plant fats),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/10",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "तिलः प्रियालाभिषुकौ बिभीतकश्चित्राभयैरण्डमधूकसर्षपाः| कुसुम्भबिल्वारुकमूलकातसीनिकोचकाक्षोडकरञ्जशिग्रुकाः ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "tila (sesame), priyala (Buchanania lanzan), abhishuka (pistacia vera Linn), vibhitaka (belliric myrobalan), chitra (Baliospermum montanum, or red physic nut), abhaya (chebulic myrobalan), eranda (Ricinus communis), madhuka (madhuka indica), sarshapa (mustard), kusumbha (Brassica nigra Koch), bilva (Aegle marmelos Corr, or bael fruit), aruka (Prunus persica Linn), mulaka (Raphanus sativas Linn, or radish), atasi- Linseed (Linum usitatissimum Linn), nikochaka(pistachio), akshoda (Aleurites moluccana, or wild walnut), karanja (Indian beech-Pongamia pinnata Merr), shigruka (Moringa oleifera Lam, or drumstick) contains fat suitable for consumption."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/11",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "स्नेहाशयाः स्थावरसञ्ज्ञितास्तथा स्युर्जङ्गमा मत्स्यमृगाः सपक्षिणः| तेषां दधिक्षीरघृतामिषं वसा स्नेहेषु मज्जा च तथोपदिश्यते ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among jangama (animal fats), matsya (fish), mriga (antelopes) and pakshi (birds), curd, milk, ghee, meat, muscle fat and bone marrow are the animal sources of fat. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/12",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "सर्वेषां तैलजातानां तिलतैलं विशिष्यते| बलार्थे स्नेहने चाग्र्यमैरण्डं तु विरेचने ||१२|| (कटूष्णं तैलमैरण्डं वातश्लेष्महरं गुरु | कषायस्वादुतिक्तैश्च योजितं पित्तहन्त्रपि ||१||)",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Oils] Among all varieties of oils, sesame oil is considered the best and is ideal for giving strength and unctuousness. Castor oil is the best for virechana (purgation). It is pungent, ushna virya (hot potency), alleviates vitiated vata and kapha, guru (dense, viscous or heavy) in nature and when used with astringent, sweet, bitter drugs it also helps mitigate aggravated pitta. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/13",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "सर्पिस्तैलं वसा मज्जा सर्वस्नेहोत्तमा मताः| एषु चैवोत्तमं सर्पिः संस्कारस्यानुवर्तनात् ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Four major lipids] Ghrita (clarified butter), oil (of sesame), vasa (muscle fat) and majja (bone marrow) are considered the best sneha. Among these, ghrita is superior as it possesses the qualities of samskara i.e. blending with other substances having different properties without losing its own properties. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/14",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "घृतं पित्तानिलहरं रसशुक्रौजसां हितम्| निर्वापणं मृदुकरं स्वरवर्णप्रसादनम् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Benefits of lipids] Ghrita alleviates pitta and vata, and is beneficial for rasa, shukra and ojas. Provides relief from burning sensation, softens the tissues, improves voice and complexion. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/15",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "मारुतघ्नं न च श्लेष्मवर्धनं बलवर्धनम्| त्वच्यमुष्णं स्थिरकरं तैलं योनिविशोधनम् ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sesame oil alleviates vitiated vata, does not aggravate kapha (rather, it improves strength). It is very beneficial for the skin, ushna virya, increases stability, and purifies or cleanses the vagina/ uterus."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/16",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "विद्धभग्नाहतभ्रष्टयोनिकर्णशिरोरुजि| पौरुषोपचये स्नेहे व्यायामे चेष्यते वसा ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vasa (muscle fat) is useful in healing punctured wounds, fractures, accidental trauma, prolapsed vagina, pain in ear and head, enhancing virility, oleation and for those doing physical exertion. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/17",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "बलशुक्ररसश्लेष्ममेदोमज्जविवर्धनः| मज्जा विशेषतोऽस्थ्नां च बलकृत् स्नेहने हितः ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Majja (bone marrow) improves strength, semen, rasa, kapha, meda and majja. It especially strengthens bones and useful for oleation. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/18",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "सर्पिः शरदि पातव्यं वसा मज्जा च माधवे| तैलं प्रावृषि नात्युष्णशीते स्नेहं पिबेन्नरः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Time of administration] Ghrita (ghee) should be consumed in sharada (autumn) season, while vasa (muscle fat) and majja (bone marrow) in madhava (spring) season, and taila (oil) during pravrita (early monsoon). Sneha should be consumed at a time when it is neither very hot nor cold. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/19",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "वातपित्ताधिको रात्रावुष्णे चापि पिबेन्नरः| श्लेष्माधिको दिवा शीते पिबेच्चामलभास्करे ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In case of aggravation of vata - pitta dosha, and in hot (summer) season, sneha should be consumed at night (evening time). In aggravation of kapha and in cold season, it should be consumed at day time."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/20",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "अत्युष्णे वा दिवा पीतो वातपित्ताधिकेन वा| मूर्च्छां पिपासामुन्मादं कामलां वा समीरयेत् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sneha consumed at day time during hot season or by person who has great aggravation of vata-pitta, can lead to diseases such as fainting, severe thirst, insanity and jaundice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/21",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "शीते रात्रौ पिबन् स्नेहं नरः श्लेष्माधिकोऽपि वा| आनाहमरुचिं शूलं पाण्डुतां वा समृच्छति ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sneha consumed at night during cold season or by person who has great aggravation of kapha, can causes diseases such as flatulence, loss of taste, pain in abdomen, or anemia."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/22",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "जलमुष्णं घृते पेयं यूषस्तैलेऽनु शस्यते| वसामज्ज्ञोस्तु मण्डः स्यात् सर्वेषूष्णमथाम्बु वा ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Vehicle for lipids] After consuming ghrita, hot water should be taken as anupana (after drink), and after oil yusha (pulses soup), and after consuming vasa and majja, consumption of manda (scum of gruel) is advised."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/23",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "ओदनश्च वि लेपी च रसो मांसं पयो दधि| यवागूः सूपशाकौ च यूषः काम्बलिकः खडः ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Various recipes of lipids] Odana (boiled rice), vilepi (thick gruel), mamsa rasa (meat soup), paya (milk), dadhi (curd), yavagu (thick gruel), soup shaka (soup of green leafy vegetables), yusha (pulses soup), kambalika (Preparation of sesame with curd, oil, salt etc.), khada (cooked buttermilk),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/24",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "सक्तवस्तिलपिष्टं च मद्यं लेहास्तथैव च| भक्ष्यमभ्यञ्जनं बस्तिस्तथा चोत्तरबस्तयः ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "saktu (roasted flour of barli, horse gram etc.), madya (wine), leha (confections), bhakshya (snacks), abhyanjana (oil massage), basti (enema), Uttara basti (urethral and vaginal enema),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/25",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "गण्डूषः कर्णतैलं च नस्तःकर्णाक्षितर्पणम्| चतुर्विंशतिरित्येताः स्नेहस्य प्रविचारणाः ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "gandusha (gargles), karnataila (filling ear with oil), nastakarma (nasal drops), akshitarpana (filling eye with sneha) are twenty four types of pravicharana (mode of administration of sneha). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/26",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "अच्छपेयस्तु यः स्नेहो न तामाहुर्विचारणाम्| स्नेहस्य स भिषग्दृष्टः कल्पः प्राथमकल्पिकः ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Preferred form of lipid] Acchapeya(drinking sneha alone) is not considered as vicharana (alternate form or recipe of administration of sneha), since physicians recommend it as the first preferred method of snehana therapy. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/27",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "रसैश्चोपहितः स्नेहः समासव्यासयोगिभिः| षड्भिस्त्रिषष्टिधा सङ्ख्यां प्राप्नोत्येकश्च केवलः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sneha though is only one, depending upon permutations and combinations based on six tastes, could be of sixty three types. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/28",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "एवमेताश्चतुःषष्टिः स्नेहानां प्रविचारणा | ओकर्तुव्याधिपुरुषान् प्रयोज्या जानता भवेत् ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Thus, vicharana could be of sixty four kinds. These should be administered according to the habits, season, diseases and the constitution of the person. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/29",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "अहोरात्रमहः कृत्स्नमर्धाहं च प्रतीक्षते| प्रधाना मध्यमा ह्रस्वा स्नेहमात्रा जरां प्रति ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Doses of lipids and their indications] Dose of sneha: Dose is divided into maximum, moderate and minimum based upon the time taken for it to get digested as follows: -Pradhana (maximum): Dose that digests in one day and night (24 hours). -Madhyama (moderate): Dose that digests in one day (12 hours). -Hrasva (minimum): Dose that digests in half day (6 hours)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/30",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "इति तिस्रः समुद्दिष्टा मात्राः स्नेहस्य मानतः| तासां प्रयोगान् वक्ष्यामि पुरुषं पुरुषं प्रति ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, these three doses of sneha are administered by size (or quantity) of the dose, keeping in mind their ability to get digested. Further I will explain to you their usage depending upon individual patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/31",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "प्रभूतस्नेहनित्या ये क्षुत्पिपासासहा नराः| पावकश्चोत्तमबलो येषां ये चोत्तमा बले ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Persons suitable for maximum dose and its benefits]  Those persons who consumes large quantity of sneha daily, those who can tolerate hunger and thirst, whose digestive and bodily strength is strong,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/32",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "गुल्मिनः सर्पदष्टाश्च विसर्पोपहताश्च ये| उन्मत्ताः कृच्छ्रमूत्राश्च गाढवर्चस एव च ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "who suffer from gulma (inflammation in digestive tract), snakebite cases, patients of visarpa (erysipelas), unmada (insanity), mutrakrichchra (dysuria) and constipation are advised to consume maximum dose of sneha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/33",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "पिबेयुरुत्तमां मात्रां तस्याः पाने गुणाञ्छृणु| विकाराञ्छमयत्येषां शीघ्रं सम्यक्प्रयोजिता ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Maximum dose when used correctly quickly cures diseases. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/34",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "दोषानुकर्षिणी मात्रा सर्वमार्गानुसारिणी| बल्या पुनर्नवकरी शरीरेन्द्रियचेतसाम् ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It removes excess of vitiated dosha out of the body, reaches all body channels, improves strength and rejuvenates the body, sense organs, and the mind. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/35",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "अरुष्कस्फोटपिडकाकण्डूपामाभिरर्दिताः| कुष्ठिनश्च प्रमीढाश्च वातशोणितिकाश्च ये ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Persons suitable for moderate dose and its benefits]  Patients of arushka (eruptions on scalp), sphota (vesicles), pidaka (big eruptions), itching, pama (scabies), kushtha (skin disorders), prameha (diabetics), vatashonita (gout),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/36",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "नातिबह्वाशिनश्चैव मृदुकोष्ठास्तथैव च| पिबेयुर्मध्यमां मात्रां मध्यमाश्चापि ये बले ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " those who never consume large quantities of food, those with mridukoshtha (soft bowel habit) ,and those having moderate strength are advised to consume moderate dose of sneha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/37",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "मात्रैषा मन्दविभ्रंशा न चातिबलहारिणी| सुखेन च स्नेहयति शोधनार्थे च युज्यते ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A moderate dose never causes any serious complication. It never reduces strength, provides oleation with ease, and can be used for shodhana (body purification). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/38",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "ये तु वृद्धाश्च बालाश्च सुकुमाराः सुखोचिताः| रिक्तकोष्ठत्वमहितं येषां मन्दाग्नयश्च ये ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Persons suitable for lowest dose and its benefits]  Those who are old, young (children), those with tender physique, living luxurious life, those who cannot tolerate hunger or have difficulty with empty stomach, those suffering from poor digestion,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/39",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "ज्वरातीसारकासाश्च येषां चिरसमुत्थिताः| स्नेहमात्रां पिबेयुस्ते ह्रस्वां ये चावरा बले ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "patients suffering from fever, diarrhea and cough, those having poor body strength are advised to consume the smallest dose of sneha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/40",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "परिहारे सुखा चैषा मात्रा स्नेहनबृंहणी| वृष्या बल्या निराबाधा चिरं चाप्यनुवर्तते ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The lowest dose of sneha has minimal restrictions for its consumption. It does oleation and produces stoutness in the body, acts as an aphrodisiac, gives strength to the body, never causes any complication and can be used for longer duration. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/41",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "वातपित्तप्रकृत यो वातपित्तविकारिणः| चक्षुःकामाः क्षताः क्षीणा वृद्धा बालास्तथाऽबलाः ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Persons suitable for consumption of ghee] Persons having vata-pitta prakriti, those suffering from vata- pitta disorders, those desiring good eyesight, those who are wounded, emaciated,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/42",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "आयुःप्रकर्षकामाश्च बलवर्णस्वरार्थिनः| पुष्टिकामाः प्रजाकामाः सौकुमार्यार्थिनश्च ये ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "old and infirm, children and women, those willing to live long, those willing to have good strength, complexion, voice, nourishment, healthy progeny, luxurious lifestyle, good vitality,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/43",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "दीप्त्योजःस्मृतिमेधाग्निबुद्धीन्द्रियबलार्थिनः| पिबेयुः सर्पिरार्ताश्च दाहशस्त्रविषाग्निभिः ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "memory, intelligence, digestive strength, strength of sense organs, and those suffering from burning sensation, injury by weapon, poison and fire should drink ghrita."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/44",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "प्रवृद्धश्लेष्ममेदस्काश्चलस्थूलगलोदराः| वातव्याधिभिराविष्टा वातप्रकृतयश्च ये ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Persons suitable for consuming oil]  Those having aggravated kapha dosha, excess meda dhatu (fat tissue), those having thick neck and abdomen (excess flabbiness with deposition of fat in the neck and abdominal region), those suffering from vata disorders, individuals with vata prakriti (predisposition), "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/45",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "बलं तनुत्वं लघुतां दृढतां स्थिरगात्रताम् | स्निग्धश्लक्ष्णतनुत्वक्तां ये च काङ्क्षन्ति देहिनः ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "those who desire strength, slim and lean physique, dexterity and agility, sturdiness and stability of body, unctuous, smooth and silky skin,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/46",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "कृमिकोष्ठाः क्रूरकोष्ठास्तथा नाडीभिरर्दिताः| पिबेयुः शीतले काले तैलं तैलोचिताश्च ये ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " those who have worms in their abdomen, have hard bowel, those suffering sinus ulcers, and those used to consuming oils, should drink oils especially during cold season. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/47",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "वातातपसहा ये च रूक्षा भाराध्वकर्शिताः| संशुष्करेतोरुधिरा निष्पीतकफमेदसः ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Persons suitable for consumption of muscle fat] Those who can tolerate breeze and sunlight, who have dryness in body, those who are emaciated due to excessive weightlifting and walking, those who have depleted semen and blood, decreased levels of kapha and meda, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/48",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "अस्थिसन्धिसिरास्नायुमर्मकोष्ठमहारुजः| बलवान्मारुतो येषां खानि चावृत्य तिष्ठति ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " those who suffer from severe pain in bones, joints, veins, ligaments, vital spots and alimentary tract,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/49",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "महच्चाग्निबलं येषां वसासात्म्याश्च ये नराः| तेषां स्नेहयितव्यानां वसापानं विधीयते ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " those in whom highly aggravated vata remains covered in blocked channels of the body, those who have strong digestive power and are used to drinking or consuming muscle fat should drink vasa (muscle fat). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/50",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "यःदीप्ताग्न क्लेशसहा घस्मराः स्नेहसेविनः| वातार्ताः क्रूरकोष्ठाश्च स्नेह्या मज्जानमाप्नुयुः ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those having strong digestive power, are capable of tolerating excessive physical exertion, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/51",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "येभ्यो येभ्यो हितो यो यः स्नेहः स परिकीर्तितः| स्नेहनस्य प्रकर्षौ तु सप्तरात्रत्रिरात्रकौ ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "who eat large quantities of food often, who consume sneha often, those suffering from vata disorders, and those suffering from hard bowel movement are advised to consume bone marrow. [Duration of oleation]  The recommended maximum duration for snehapana is either seven nights or three nights. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/52",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "स्वेद्याः शोधयितव्याश्च रूक्षा वातविकारिणः| व्यायाममद्यस्त्रीनित्याः स्नेह्याः स्युर्ये च चिन्तकाः ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Persons suitable for snehana (oleation)]  Those who are scheduled for sudation or purification therapies, those having dryness in body, those suffering for vata disorders, those doing exercise regularly, those drinking alcohol often, those indulged in sexual activities often and those suffering from mental stress are advised to undergo oleation therapy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/53",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "संशोधनादृते येषां रूक्षणं सम्प्रवक्ष्यते| न तेषां स्नेहनं शस्तमुत्सन्नकफमेदसाम् ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Contraindications of oleation] Those advised for therapy without undergoing body purifications and those having excessively increased kapha and meda are not advised to undergo oleation. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/54",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "अभिष्यण्णाननगुदा नित्यमन्दाग्नयश्च ये| तृष्णामूर्च्छापरीताश्च गर्भिण्यस्तालुशोषिणः||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those having excessive secretions from their mouth and rectum, suffering from frequent bouts of indigestion, those suffering from thirst and fainting, pregnant women, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/55",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "अन्नद्विषश्छर्दयन्तो जठरामगरार्दिताः| दुर्बलाश्च प्रतान्ताश्च स्नेहग्लाना मदातुराः ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "those having dryness of throat, who have aversion to food, who are sick or suffer from vomiting sensation, accumulation of ama in jathara (stomach), those who have been exposed to artificial poisons, those who are weak, those in whom body tissues have depleted, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/56",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "न स्नेह्या वर्तमानेषु न नस्तो बस्तिकर्मसु| स्नेहपानात् प्रजायन्ते तेषां रोगाः सुदारुणाः ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "hose who are exhausted by the use of sneha, those having alcohol intoxication, those undergoing nasya therapy (nasal administration of drugs) or basti (medicated enema) should not consume sneha. Oleation in such patients may cause serious ailments. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/57",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "पुरीषं ग्रथितं रूक्षं वायुरप्रगुणो मृदुः| पक्ता खरत्वं रौक्ष्यं च गात्रस्यास्निग्धलक्षणम् ||५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Signs of inadequate, proper and excess oleation] Dose of sneha: Dose is divided into maximum, moderate and minimum based upon the time taken for it to get digested as follows:  1. Indication oleation: Hard faeces\t;\tProper oleation: Proper movement of vata downwards;\tExcess oleation: Pallor; \t 2. Indication oleation: Dry faeces;\tProper oleation: Increased digestive power; \tExcess oleation: \t\tHeaviness in body;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/58",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "वातानुलोम्यं दीप्तोऽग्निर्वर्चः स्निग्धमसंहतम्| मार्दवं स्निग्धता चाङ्गे स्निग्धानामुपजायते ||५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3. Indication oleation: Flatus not moving easily and softly;\tProper oleation: Lubricated faeces which are soft and not well formed;\tExcess oleation: Lassitude;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/59",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "पाण्डुता गौरवं जाड्यं पुरीषस्याविपक्वता| तन्द्रीररुचिरुत्केशः स्यादतिस्निग्धलक्षणम् ||५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " 4. Indication oleation: Reduced digestive power;\tProper oleation: Softness and oleation of body;\tExcess oleation: Improperly formed faeces; \t \t\t\t  5. Indication oleation: Roughness and dryness in the body;\tProper oleation: ----\tExcess oleation: Stupor, Tastelessness, Nausea;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/60",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "द्रवोष्णमनभिष्यन्दि भोज्यमन्नं प्रमाणतः| नातिस्निग्धमसङ्कीर्णं श्वः स्नेहं पातुमिच्छता ||६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Regimen before sneha consumption]  On the day before administration of sneha, one should take warm, liquid diet in proper quantity. The food should not increase secretions, possess unctuousness or material with opposing properties."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/61",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "पिबेत् संशमनं स्नेहमन्नकाले प्रकाङ्क्षितः| शुद्ध्यर्थं पुनराहारे नैशे जीर्णे पिबेन्नरः ||६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If sneha is for the purpose of samshamana (pacification of dosha internally), it should be taken at the time of meals and if meant for shuddhi (purification) it should be given when food consumed in the previous night has been digested."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/62",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "उष्णोदकोपचारी स्याद्ब्रह्मचारी क्षपाशयः | शकृन्मूत्रानिलोद्गारानुदीर्णांश्च न धारयेत् ||६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Regimen during sneha consumption] Do’s and don’ts after sneha consumption: 1- Use warm water for all purposes.\t\t 2- Do not suppress the urge to pass feces, urine, flatus and belching. 3- Do not engage in physical exercises and rein in emotions, talking loudly, getting angry, or becoming upset, etc..."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/63",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "व्यायाममुच्चैर्वचनं क्रोधशोकौ हिमातपौ| वर्जयेदप्रवातं च सेवेत शयनासनम् ||६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "4- Observe abstinence. 5- Sleep only at night. 6- Do not get sleep or sit while exposed to snow, sunlight and breeze."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/64",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "स्नेहं पीत्वा नरः स्नेहं प्रतिभुञ्जान एव च| स्नेहमिथ्योपचाराद्धि जायन्ते दारुणा गदाः ||६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who after consuming sneha takes oily food and does not follow the aforementioned guidelines gets affected by severe diseases. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/65",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "मृदुकोष्ठस्त्रिरात्रेण स्निह्यत्यच्छोपसेवया| स्निह्यति क्रूरक्रोष्ठस्तु सप्तरात्रेण मानवः ||६५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Features according to bowel habits]  Individuals with soft bowel movement require a maximum dose of three days of acchapana (sneha alone) while those suffering from krura koshtha (hard bowel) require the seven-day long (maximum) dose regimen."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/66",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "गुडमिक्षुरसं मस्तु क्षीरमुल्लोडितं दधि| पायसं कृशरां सर्पिः काश्मर्यत्रिफलारसम् ||६६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Individuals with soft bowel movement require the following as purgatives: jaggery, sugarcane juice, whey of curd, milk, water of curd, milk pudding, krishara (rice cooked with black gram), ghee, juice (decoction) of kashmari (Gmelina arborea),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/67",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "द्राक्षारसं पीलुरसं जलमुष्णमथापि वा| मद्यं वा तरुणं पीत्वा मृदुकोष्ठो विरिच्यते ||६७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " triphala (combination of Terminalia chebula, Terminalia bellirica and Emblica officinalis), pilu (Salvadora persica Linn.), draksha (Vitis vinifera Linn), warm water or fresh wine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/68",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "विरेचयन्ति नैतानि क्रूरकोष्ठं कदाचन| भवति क्रूरकोष्ठस्य ग्रहण्यत्युल्बणानिला ||६८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These do not help an individual suffering from hard bowel movement because of the prominence of vata in their grahani (duodenum)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/69",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "उदीर्णपित्ताऽल्पकफा ग्रहणी मन्दमारुता| मृदुकोष्ठस्य तस्मात् स सुविरेच्यो नरः स्मृतः ||६९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Soft bowel individuals” have predominance of pitta and less kapha and vata in their duodenum, and hence gets purgation easily."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/70",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "उदीर्णपित्ता ग्रहणी यस्य चाग्निबलं महत्| भस्मीभवति तस्याशु स्नेहः पीतोऽग्नितेजसा ||७०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Complications of improper sneha consumption and its treatment]  Individuals with highly aggravated pitta in duodenum have excessive digestive strength, and therefore are able to digest or metabolize fat easily."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/71",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/71",
+      "position": 71,
+      "inLanguage": "sa",
+      "text": "स जग्ध्वा स्नेहमात्रां तामोजः प्रक्षारयन् बली| स्नेहाग्निरुत्तमां तृष्णां सोपसर्गामुदीरयेत् ||७१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Since their ojas gets displaced and their digestive power produces thirst, even great quantities of solid food consumption does not quench the fire stimulated by drinking fat, and therefore they do not find relief even with cold water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/72",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/72",
+      "position": 72,
+      "inLanguage": "sa",
+      "text": "नालं स्नेहसमृद्धस्य शमायान्नं सुगुर्वपि| स चेत् सुशीतं सलिलं नासादयति दह्यते| यथैवाशीविषः कक्षमध्यगः स्वविषाग्निना ||७२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " They suffer from the burning sensation of agni in them as if they have ingested snake venom."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/73",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/73",
+      "position": 73,
+      "inLanguage": "sa",
+      "text": "अजीर्णे यदि तु स्नेहे तृष्णा स्याच्छर्दयेद्भिषक्| शीतोदकं पुनः पीत्वा भुक्त्वा रूक्षान्नमुल्लिखेत् ||७३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the sneha consumed does not undergo digestion and there is thirst then the physician should get it out through emesis, make the patient drink copious amounts of cold water, eat dry food items, and then make him vomit again."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/74",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/74",
+      "position": 74,
+      "inLanguage": "sa",
+      "text": "न सर्पिः केवलं पित्ते पेयं सामे विशेषतः| सर्वं ह्यनुरजेद्देहं [१] हत्वा सञ्ज्ञां च मारयेत् ||७४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ghrita should not be taken when only pitta is increased and especially when there is ama in the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/75",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/75",
+      "position": 75,
+      "inLanguage": "sa",
+      "text": "तन्द्रा [२] सोत्क्लेश आनाहो ज्वरः स्तम्भो विसञ्ज्ञता| कुष्ठानि कण्डूः पाण्डुत्वं शोफार्शांस्यरुचिस्तृषा ||७५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Consuming ghrita in such cases could change the physical complexion of the person to that of pitta, lead to loss of consciousness or even death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/76",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/76",
+      "position": 76,
+      "inLanguage": "sa",
+      "text": "जठरं ग्रहणीदोषाः स्तैमित्यं वाक्यनिग्रहः| शूलमामप्रदोषाश्च जायन्ते स्नेहविभ्रमात् ||७६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Stupor, nausea, flatulence, fever, rigidity of the body, skin diseases, itching, pallor, edema, hemorrhoids, tastelessness, diseases of stomach and duodenum, feeling of numbness, loss of speech, abdominal pain, and various diseases related with ama could be caused by improper administration of sneha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/77",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/77",
+      "position": 77,
+      "inLanguage": "sa",
+      "text": "तत्राप्युल्लेखनं शस्तं स्वेदः कालप्रतीक्षणम्| प्रति प्रति व्याधिबलं बुद्ध्वा स्रंसनमेव च ||७७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " In these conditions, oleates should be ejected out of one’s system using emesis or sudation. The physician should then give mild purgation, after an interval of time, and also factoring in the severity of the disease and the condition and predisposition of the patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/78",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/78",
+      "position": 78,
+      "inLanguage": "sa",
+      "text": "तक्रारिष्टप्रयोगश्च रूक्षपानान्नसेवनम्| मूत्राणां त्रिफलायाश्च स्नेहव्यापत्तिभेषजम् ||७८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Administering takrarishta, using dry food items, drinking cow urine and consuming triphala are some of the medicines recommended for cure of complications caused by the consumption of sneha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/79",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/79",
+      "position": 79,
+      "inLanguage": "sa",
+      "text": "अकाले चाहितश्चैव मात्रया न च योजितः| स्नेहो मिथ्योपचाराच्च व्यापद्येतातिसेवितः ||७९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sneha given at improper time, to those it does not suit, without considering proper dose, not following guidelines, and for extended duration causes complications. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/80",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/80",
+      "position": 80,
+      "inLanguage": "sa",
+      "text": "स्नेहात् प्रस्कन्दनं जन्तुस्त्रिरात्रोपरतः पिबेत्| स्नेहवद्द्रवमुष्णं च त्र्यहं भुक्त्वा रसौदनम् ||८०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Prescription for therapeutic purgation and emesis after oleation]  Therapeutic purgatives should be given three days after sneha consumption and during these three days warm and creamy (unctuous) mamsa rasa (mutton soup) and rice should be consumed. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/81",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/81",
+      "position": 81,
+      "inLanguage": "sa",
+      "text": "एकाहोपरतस्तद्वद्भुक्त्वा प्रच्छर्दनं पिबेत्| स्यात्त्वसंशोधनार्थीये वृत्तिः स्नेहे विरिक्तवत् ||८१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therapeutic emesis should be administered a day after stopping sneha , and guidelines for purgation should be followed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/82",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/82",
+      "position": 82,
+      "inLanguage": "sa",
+      "text": "स्नेहद्विषः स्नेहनित्या मृदुकोष्ठाश्च ये नराः| क्लेशासहा मद्यनित्यास्तेषामिष्टा विचारणा ||८२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Alternative recipes for persons averse to lipids]  Persons who dislike sneha, use fats daily, have soft bowel, can withstand strain, and who consume alcohol often are suitable for vicharana (therapy involving administration of fats mixed with other food items or preparations)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/83",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/83",
+      "position": 83,
+      "inLanguage": "sa",
+      "text": "लावतैत्तिरमायूरहांसवाराहकौक्कुटाः| गव्याजौरभ्रमात्स्याश्च रसाः स्युः स्नेहने हिताः ||८३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Soup of meat of lava (common quail), taittira (black partridge), peacock, swan, boar, fowl, cow, goat, urabhra (wild sheep) and fish help in oleation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/84",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/84",
+      "position": 84,
+      "inLanguage": "sa",
+      "text": "यवकोलकुलत्थाश्च स्नेहाः सगुडशर्कराः| दाडिमं दधि सव्योषं रससंयोगसङ्ग्रहः ||८४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person with excessive dryness in body should consume the following: yava (barley), kola (Bengal gram), kulattha (two flowered dolichos) mixed with fats, jaggery and sugar, juice of dadima (pomegranate), curd added with vyosha ( combination of black pepper, ginger and long pepper),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/85",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/85",
+      "position": 85,
+      "inLanguage": "sa",
+      "text": "स्नेहयन्ति तिलाः पूर्वं जग्धाः सस्नेहफाणिताः| कृशराश्च बहुस्नेहास्तिलकाम्बलिकास्तथा ||८५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " sesame consumed before food, phanita (molasses) added with fats, krishara (rice cooked along with sesame, mutton etc.)  added with more fats, tila kambalika (buttermilk cooked with more of tila),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/86",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/86",
+      "position": 86,
+      "inLanguage": "sa",
+      "text": "फाणितं शृङ्गवेरं च तैलं च सुरया सह| पिबेद्रूक्षो भृतैर्मांसैर्जीर्णेऽश्नीयाच्च भोजनम् ||८६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " phanita (molasses) and sringavera (ginger) or oil of sesame added to sura (beer), roasted meat of animals . He should take meals after this is digested."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/87",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/87",
+      "position": 87,
+      "inLanguage": "sa",
+      "text": "तैलं सुराया मण्डेन वसां मज्जानमेव वा| पिबन् सफाणितं क्षीरं नरः स्निह्यति वातिकः ||८७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sesame oil mixed with scum of sura (beer) or muscle fat or bone marrow or milk added with phanita (molasses) brings about oleation of the persons of vata prakriti."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/88",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/88",
+      "position": 88,
+      "inLanguage": "sa",
+      "text": "धारोष्णं स्नेहसंयुक्तं पीत्वा सशर्करं पयः| नरः स्निह्यति पीत्वा वा सरं दध्नः सफाणितम् ||८८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Warm milk directly from the udder of the cow added with fat, or milk added with sugar, or dadhisara (precipitate of curd) mixed with phanita (molasses),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/89",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/89",
+      "position": 89,
+      "inLanguage": "sa",
+      "text": "पाञ्चप्रसृतिकी पेया पायसो माषमिश्रकः| क्षीरसिद्धो बहुस्नेहः स्नेहयेदचिरान्नरम् ||८९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or panchaprasrita peya, or payasa (milk pudding) mixed with powders of masha (black gram) or many fats cooked with milk acts as an effective preparation for oleation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/90",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/90",
+      "position": 90,
+      "inLanguage": "sa",
+      "text": "सर्पिस्तैलवसामज्जातण्डुलप्रसृतैः शृ(कृ)ता| पाञ्चप्रसृतिकी पेया पेया स्नेहनमिच्छता||९०||  (शौकरो वा रसः स्निग्धः सर्पिर्लवणसंयुतः | पीतो द्विर्वासरे यत्नात् स्नेहयेदचिरान्नरम् ||१||)",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Peya (gruel) prepared with one prasrita (96 gram) each of ghrita, oil, muscle fat, bone marrow and rice is known as panchaprasritiki peya. This peya, or drink, may be consumed by the person desirous of oleation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/91",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/91",
+      "position": 91,
+      "inLanguage": "sa",
+      "text": "ग्राम्यानूपौदकं मांसं गुडं दधि पयस्तिलान्| कुष्ठी शोथी प्रमेही च स्नेहने न प्रयोजयेत् ||९१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Special precautions in skin disease, urinary diseases and swellings] For oleation of patients suffering from skin diseases, edema and diabetes, one should not use meat of animals either domesticated, or of marshy regions or those living in water. Jaggery, curd, milk and sesame seeds are also to be avoided."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/92",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/92",
+      "position": 92,
+      "inLanguage": "sa",
+      "text": "स्नेहैर्यथार्हं तान् सिद्धैः स्नेहयेदविकारिभिः| पिप्पलीभिर्हरीतक्या सिद्धैस्त्रिफलयाऽपि वा ||९२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "They should be oleated as indicated, with oleation preparation made of articles preventive of all complications, as for instance, preparations made with long pepper, chebulic myrobalan or the three myrobalans."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/93",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/93",
+      "position": 93,
+      "inLanguage": "sa",
+      "text": "द्राक्षामलकयूषाभ्यां दध्ना चाम्लेन साधयेत्| व्योषगर्भं भिषक् स्नेहं पीत्वा स्निह्यति तं नरः ||९३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should prepare the oleation (sneha) with the decoction of grapes and emblic myrobalan mixed with sour curds and the pulp of the three spices; by taking this potion, a man gets oleated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/94",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/94",
+      "position": 94,
+      "inLanguage": "sa",
+      "text": "यवकोलकुलत्थानां रसाः क्षारः सुरा दधि| क्षीरसर्पिश्च तत् सिद्धं स्नेहनीयं घृतोत्तमम् ||९४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ghee extracted direct from milk and prepared with the soup of barley, indian jujube and horse-gram, alkali, Sura wine and curds is the best of all ghees to be used in oleation (sneha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/95",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/95",
+      "position": 95,
+      "inLanguage": "sa",
+      "text": " तैलमज्जवसासर्पिर्बदरत्रिफलारसैः| योनिशुक्रप्रदोषेषु साधयित्वा प्रयोजयेत् ||९५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Oil, marrow, animal fat and ghee prepared with the decoction of jujube and the three myrobalans should be prescribed in gynecic and seminal disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/96",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/96",
+      "position": 96,
+      "inLanguage": "sa",
+      "text": " गृह्णात्यम्बु [१] यथा वस्त्रं प्रस्रवत्यधिकं यथा| यथाग्नि जीर्यति स्नेहस्तथा स्रवति चाधिकः ||९६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Just as water saturates the cloth to its capacity and then drains off, so does the unctuous dose get digested according to the strength of the gastric fire and drain off when in excess."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/97",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/97",
+      "position": 97,
+      "inLanguage": "sa",
+      "text": "यथा वाऽऽक्लेद्य मृत्पिण्डमासिक्तं त्वरया जलम्| स्रवति स्रंसते स्नेहस्तथा त्वरितसेवितः ||९७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Or, just as the water hurriedly poured over the lump of clay flows away without saturating it, so also does the hurriedly taken unctuous potion pass out without fully oleating the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/98",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/98",
+      "position": 98,
+      "inLanguage": "sa",
+      "text": "लवणोपहिताः स्नेहाः स्नेहयन्त्यचिरान्नरम्| तद्ध्यभिष्यन्द्यरूक्षं च सूक्ष्ममुष्णं व्यवायि च ||९८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[The Virtues of Adding Salt] The unctuous substance mixed with salt hastens the process of oleation (sneha) , as salt has liquefacient, non-dry, subtle, hot and diffusive properties."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/99",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/99",
+      "position": 99,
+      "inLanguage": "sa",
+      "text": " स्नेहमग्रे प्रयुञ्जीत ततः स्वेदमनन्तरम्| स्नेहस्वेदोपपन्नस्य संशोधनमथेतरत् [१]  ||९९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Oleation (sneha) should be done first; then sudation should be given, and when oleation (sneha) and sudation have been accomplished, the purificatory procedure or the sedative procedure should be given."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/100",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/13/100",
+      "position": 100,
+      "inLanguage": "sa",
+      "text": " तत्र श्लोकः- स्नेहाः स्नेहविधिः कृत्स्नव्यापत्सिद्धिः सभेषजा| यथाप्रश्नं [१] भगवता व्याहृतं चान्द्रभागिना ||१००||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Summary] Here is a recapitulatory verse—  Unctuous articles, the full procedure of oleation (sneha), the likely complications and their remedies together with drugs required—all these, have been described by the worshipful son of Candrabhaga, in accordance with the questions asked."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13"
+      }
+    }
+  ]
+}

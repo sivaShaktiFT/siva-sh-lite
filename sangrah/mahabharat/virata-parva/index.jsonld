@@ -1,0 +1,358 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/mahabharat/virata-parva",
+  "url": "https://www.siva.sh/mahabharat/virata-parva",
+  "lite:kind": "book",
+  "position": 4,
+  "name": "The Book of Virata",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/mahabharat"
+  },
+  "lite:totalChapters": 67,
+  "lite:chapterLabel": "उप-पर्व",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/1",
+      "lite:sha256": "f1303e7ee0537ed61ee5a1969d04df8e3a83da0893c29c38993561c7dbe6de8a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/2",
+      "lite:sha256": "3a1f75f2e90c8511ac87be70719e75d686a477f0706c6308d55e2cdf1f976519"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/3",
+      "lite:sha256": "053345788266eded8cd5a2e7ea78efccdd52c848e742bb97eacac7096b002c91"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/4",
+      "lite:sha256": "8a0bcd784c4de4ad0598c2c68d97d582621555c038ec97c0da22bab01a9fada7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/5",
+      "lite:sha256": "240bb4d008f0807e276203b636df63519e2f0bb79fbb34707bee56a508659c4e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/6",
+      "lite:sha256": "4c4deff4a4affc2f574d3daf0a6dc500ac51e1540c57cecf1a014daa2157e18b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/7",
+      "lite:sha256": "fd68acc6acbd87cc25a2a7539720214e02136194efd809e508ce279162ec041a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/8",
+      "lite:sha256": "7c5779e5b538c1b2608b51be9ef2136860f034e00127a51213f3508f1081261e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/9",
+      "lite:sha256": "1f777e911e6ed161d0ce07b847ab3e61dba2a1acd40fbb86f5e83a44e9317f9f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/10",
+      "lite:sha256": "2a441a9e0bde3380714fa4d0c37763d48bc82f4878fa14f3ccb70e7e04547a73"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/11",
+      "lite:sha256": "1216903349c6f8b5fa44b6ea930f297eb32c332a787c8586c5754a0b55be559f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/12",
+      "lite:sha256": "6ab02c59c8c972213313fdd54f0815263bf4aff472e537f3ccb200c0c346ebee"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/13",
+      "lite:sha256": "d6b30c3e31de55f23580e50f91f32e20cc64a6ae4a538ff1dc12f02139f90a8d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/14",
+      "lite:sha256": "e0df8ee7157f2fa6c06f4c493379989030880f28efa3eddc70ea04653a537220"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/15",
+      "lite:sha256": "46a286298ec28f1dbc40b363da26d900ab598c66e4177023661b421961be2996"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/16",
+      "lite:sha256": "54415ea2131583b9e9e25b046abd62c2f213bb6b6347aed804586b9a6f82b329"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/17",
+      "lite:sha256": "9f910fc35d324e0876a8cc80cdb6daebc7abe0eab08d236546a6e12543e9d2fe"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/18",
+      "lite:sha256": "35f9fab8de9d7d547284870b96668c303f6315d9b16692d8e11715d253c51726"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/19",
+      "lite:sha256": "bf226fc9cb226ffbfda0f2cbe792c493e087ed7ed2073f3a4dce6ab63e2b4b93"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/20",
+      "lite:sha256": "00c0504a7861f644ce3a0e9e1b6b2a4aa1ab54a100637bef88f021d271193059"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/21",
+      "lite:sha256": "9a172937ecb6d083ac4dd3ee4998217921ed28dca4dfab225891cac9918f9859"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/22",
+      "lite:sha256": "7b6b01efdf1a7d2e7782fe9f7ff23c5450dabcaa201ed27dd63f0ba4ce12d587"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/23",
+      "lite:sha256": "8d5f5b10cc96bad5cecd7d7f52921f5c68a5c2f752d18aab6b2981f4bd914490"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/24",
+      "lite:sha256": "f8e99dbbd3d3c8620354251f9202b751e2d38773df847a664c4d16936b7a12a8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/25",
+      "lite:sha256": "721f9f43715c47a9e4056cf7157c54d4b847fa3a8844b00cb37ecbf9a09698e4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/26",
+      "lite:sha256": "97fe367fc27d18075f418bd64d7d98a3ca1b867462448a67ecc0442a4d37ce78"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/27",
+      "lite:sha256": "bab327b03e2c519029bbe20ef82f5e575255cacb7d3f4e4e822ef3d4f550b0aa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/28",
+      "lite:sha256": "e9d924b0436b0de267291fcf5e6b7a52645fa8096de9a92bea76a472b7a5e511"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/29",
+      "lite:sha256": "7a16641176d6a5ff5645c945b83c3b0b8fa242e401e7bd617c76b88c2e67071e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/30",
+      "lite:sha256": "0162ae2df0b243b752cffbf7dfc156afaf7672b644c74c823d2b1b42cee9cf62"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/31",
+      "lite:sha256": "848b55a4ea11ecd0a8e693d30720c55102ea9b5d96e7d511df3c848d4d667aec"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/32",
+      "lite:sha256": "001b13a0d46046953e67627f2ef80a4c9b522b2c19e133bdecbd4b1dc1646437"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/33",
+      "lite:sha256": "b1fc95ce2eec4b46345439ae1008f2bc11e95ac62bd4d1c1016da80cc4060809"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/34",
+      "lite:sha256": "950483389263b1725fdcf93340535eadad8688769ce73ebded9d9faf5fca4361"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/35",
+      "lite:sha256": "afeb50ccaaed59f6ffdc83efa983cc965e23b57ba30889053d63e51d87219b33"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/36",
+      "lite:sha256": "a093f393c5dbcff8e92a0f47b7764a97facab0724e1396fdb61e4b87c421ff4a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/37",
+      "lite:sha256": "57436629c15f52cfd835d4b55a7bc09d945a657dbc003630329d5d9a72e71cb2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/38",
+      "lite:sha256": "c42c0506c89e0f6f2ef8da112d5a3fe408ca7ffa32d0702ab37547832beee182"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/39",
+      "lite:sha256": "f03845a40aabc1ca51f882eb36e635d588763a8d02681e54ef51e19db8aed10f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/40",
+      "lite:sha256": "77b0ebd99bc4ec34a5f78a27f284b1e9a3715b52e789f9a378a12e9fd7b948e7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/41",
+      "lite:sha256": "6b94dba9dbaaad609286ca7dfae975d4952e781e003049c3aff66cd08c8be78c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/42",
+      "lite:sha256": "6e5ab87f01ecac21c44d8a9de5e5f995976bf5e58c8aecffc0b88a1ad4fe7a79"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/43",
+      "lite:sha256": "e3668b9487b07d6a2aa833f37fc3aa7984204ebcf3d40762d277724fa8635b7d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/44",
+      "lite:sha256": "7279bf0ccf345db9b3cd19d6aee5bbe8b9ded0ae6c554b439e612a229898684c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/45",
+      "lite:sha256": "575adb53ff18b72e03612159f13a275ef1e78159eef7f8e13cf76baf35bd4110"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/46",
+      "lite:sha256": "b52c05303b45b6c1c4aff5484ce3fac169a64a05ac3c4e26259a735930ead8c7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/47",
+      "lite:sha256": "55405f64dc486c311d52a10f6a7e19539ff06e3383598d5ab6ed13ef4710b983"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/48",
+      "lite:sha256": "6b0fddd677af91a4c1c485e15e4f29fbcd45f139260259d28aae5adaf5328c65"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/49",
+      "lite:sha256": "d9cbdae0f4dbf5589909d126f9021528e03d91e07466b62e58c963917023d5ea"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/50",
+      "lite:sha256": "1819580159125e06aef6a369368c16c1c53d2136a9c0e24c267b97cf6f28039c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/51",
+      "lite:sha256": "f2799ba591f71b8b1bd035bd22e8d8aa60cbbf53a9a80010b02022178680d741"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/52",
+      "lite:sha256": "4c0ce1d07a75ff3c16866b5c5187cff01f47bd13e7eaa1eb7063efcf955512b9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/53",
+      "lite:sha256": "4e2b70a593d81325e1169b09558bacff3e3424e08a8d53d7fa1049357f05f8a7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/54",
+      "lite:sha256": "46c36ed9885c218fac7cd0ec8bc16b4af9e0a10a4e673eb7c43f26cae36a51e2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/55",
+      "lite:sha256": "70075a827592267ede0185eb6f5f883315f1e2e1d8d903bc5c7d32938ed56593"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/56",
+      "lite:sha256": "e3e501ba3dfdb21d11ae501391d7e52d19463b8ef599a09c9ef3d9c6c6fdcb6f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/57",
+      "lite:sha256": "d949b3c73c6b7438fcd47da02ea5fef551e08b2b37954430075919974bb7be08"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/58",
+      "lite:sha256": "160f2d7962efa97e8a38911ee0ef3ca38cc13f83163de4cd43ff43f8247b1fd4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/59",
+      "lite:sha256": "1b14703964ad95eb5137359e66a34c8eddcd2b39c7684bf7dba9922e9cd34993"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/60",
+      "lite:sha256": "a31bb668c637857f99fb32801b34dee669e307b517bbd164ab00b6ae33da4e1b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/61",
+      "lite:sha256": "04b21dad98bf59ec1d935944ec4a892072921d00d4ff3d1d714d91396bbf637b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/62",
+      "lite:sha256": "5c53e651b6bdac613c245516b1ee305805cedb6da76c6f9f330b67bd2ba85b43"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/63",
+      "lite:sha256": "b822b2987498f3223e4ce7094f9f04c53b39abc9316e60bd9be1d6412f993499"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/64",
+      "lite:sha256": "ef92f17cf704c0b6484f3986b2ef09cff4cdc309261a55b4f8c1fbc9bb2427c9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/65",
+      "lite:sha256": "f74b27ff97a70ab38004e790ce3f72cd537119082f5a317f0b741c7e629a2ed6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/66",
+      "lite:sha256": "d1ca31519eca89d5f336453266e841fa0f179d2bdd3ba689731fbe0c5badd429"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva/67",
+      "lite:sha256": "29e2c37fdecb7c177989d5fd6872c8f09c10dd3dbee371b7d53e27e53e5af3f8"
+    }
+  ]
+}

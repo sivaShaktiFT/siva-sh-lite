@@ -1,0 +1,85 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/caraka-samhita/indriya-sthana",
+  "url": "https://www.siva.sh/caraka-samhita/indriya-sthana",
+  "lite:kind": "book",
+  "position": 5,
+  "name": "Section on sensorial prognosis (Indriya Sthana)",
+  "alternativeHeadline": "इन्द्रियस्थानम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/caraka-samhita"
+  },
+  "lite:totalChapters": 12,
+  "lite:totalVerses": 378,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/indriya-sthana/1",
+      "lite:sha256": "5f5c0c00fdcf2167ce1086f31cc2ebf86aeb304c25d4a00cbfe2f208130dc336"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/indriya-sthana/2",
+      "lite:sha256": "4451dab5451adc9c50e1f5191bc23f9ae32eca4ea466705cea65d9586595a5ff"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/indriya-sthana/3",
+      "lite:sha256": "f4cc789c3eaa12165e9e39aa5bb3932c8c0c88087f26e95c5c869b3c15cd6d89"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/indriya-sthana/4",
+      "lite:sha256": "063bd8a2a5cfb355843543ab8eeef8365572ce81b4b7aac696ee83d2d6c820cf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/indriya-sthana/5",
+      "lite:sha256": "8e5d6d4d30f6e95a8ffd85da59ef3229f7305a20d22d010cf2cc37b41f32de2a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/indriya-sthana/6",
+      "lite:sha256": "156c97857b3a585b9595e777bff258f866253e95d2f3bb40a7cb16c8a4400e72"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/indriya-sthana/7",
+      "lite:sha256": "9f27d23371de8cb9d67c809240ff27c78ba0bae89f05d6e82265ea2bae510413"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/indriya-sthana/8",
+      "lite:sha256": "3c66309107f9e46899bb5050ac661106ff8422589542f118538e7bc48bfeb0a6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/indriya-sthana/9",
+      "lite:sha256": "368d83433b464186aaf49935d2aede2fe9559854fde19cbda99915036a8ba7dd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/indriya-sthana/10",
+      "lite:sha256": "8bfd5682bfb3a5c25f68139fbc1428dc29115f136532e1fcbb77cf5e5916da5e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/indriya-sthana/11",
+      "lite:sha256": "ab92b8607641066dc4687e132efd16b43910b2c11be9890c6ad3fbfdf90e3385"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/indriya-sthana/12",
+      "lite:sha256": "eecfd908867004e4ea45ee0f36971794770498e6ed42dced0a4d60552cc3a01f"
+    }
+  ]
+}

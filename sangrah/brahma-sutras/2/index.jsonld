@@ -1,0 +1,44 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/brahma-sutras/2",
+  "url": "https://www.siva.sh/brahma-sutras/2",
+  "lite:kind": "chapter",
+  "position": 2,
+  "name": "Chapter 2 - Avirodha",
+  "alternativeHeadline": "अध्याय २ - अविरोध",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/brahma-sutras"
+  },
+  "lite:totalSections": 4,
+  "lite:totalVerses": 157,
+  "lite:chapterType": "sectioned",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/brahma-sutras/2/1",
+      "lite:sha256": "d5c08b1ec1337f099f5c826db75c50a0593cc0652ff5744e7f31f8302567b8a3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/brahma-sutras/2/2",
+      "lite:sha256": "492e7c632c82835a38b5d5ad635d4e884bcef8669cb02606ce446ed19a7374b8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/brahma-sutras/2/3",
+      "lite:sha256": "7f0fdfb4d8cdec3cacaf47c28892338b3f8bc2c6dce5aa40e4019ba18686d9b1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/brahma-sutras/2/4",
+      "lite:sha256": "4127250cf0a1db8c81d2ec6e5633b03a61301e65b8dde12c020ee4104b32ceaf"
+    }
+  ]
+}

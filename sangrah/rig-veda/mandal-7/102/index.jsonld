@@ -1,0 +1,71 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-7/102",
+  "url": "https://www.siva.sh/rig-veda/mandal-7/102",
+  "lite:kind": "chapter",
+  "position": 102,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-7"
+  },
+  "lite:totalVerses": 3,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-7/102/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-7/102/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "प॒र्जन्या॑य॒ प्र गा॑यत दि॒वस्पु॒त्राय॑ मी॒ळ्हुषे॑ । स नो॒ यव॑समिच्छतु ॥ पर्जन्याय प्र गायत दिवस्पुत्राय मीळ्हुषे । स नो यवसमिच्छतु ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sing aloud to the son of heaven, Parjanya, the sender of rain; may he be plural ased (to grant) us food."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-7/102"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-7/102/2",
+      "url": "https://www.siva.sh/rig-veda/mandal-7/102/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यो गर्भ॒मोष॑धीनां॒ गवां॑ कृ॒णोत्यर्व॑ताम् । प॒र्जन्य॑: पुरु॒षीणा॑म् ॥ यो गर्भमोषधीनां गवां कृणोत्यर्वताम् । पर्जन्यः पुरुषीणाम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who is the cause of impregnation of plants, of cows, of mares, of women."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-7/102"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-7/102/3",
+      "url": "https://www.siva.sh/rig-veda/mandal-7/102/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "तस्मा॒ इदा॒स्ये॑ ह॒विर्जु॒होता॒ मधु॑मत्तमम् । इळां॑ नः सं॒यतं॑ करत् ॥ तस्मा इदास्ये हविर्जुहोता मधुमत्तमम् । इळां नः संयतं करत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Offer verily to him by the mouth (of the gods, Agni), the most savoury oblation, so that he may yield us food unfailingly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-7/102"
+      }
+    }
+  ]
+}

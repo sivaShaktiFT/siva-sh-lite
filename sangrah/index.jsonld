@@ -1,0 +1,624 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Collection",
+  "@id": "https://www.siva.sh/library",
+  "name": "siva.sh",
+  "inLanguage": [
+    "sa",
+    "en"
+  ],
+  "lite:version": 1,
+  "lite:pairs": 165728,
+  "hasPart": [
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/aatma-panchakam",
+      "lite:sha256": "ed6e5fb1abb414d1fc56144182b48f9b0f5169a3733190217bb5673ad1e7f728"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/abhirami-stotram",
+      "lite:sha256": "8930e87d362d44d7306799c27f854318b85abb2a3489648f09c29ececc151073"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/achyutashtakam",
+      "lite:sha256": "13d16f8ef401f0402c247cf442ccb9de700de495ced3ae40f8a3b9d6db9e5c5a"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/acintyastava",
+      "lite:sha256": "ed0b68cce59b6f7b0b6bdc17518bc180419523743e517e143f7300c7e43ae490"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/aditya-hrudayam",
+      "lite:sha256": "f03f2bef890b535375dde66c24404ed460167145838800a62e49e711c16bdd48"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/agni-suktam",
+      "lite:sha256": "26189624ad93bcdb19be8eacc5be58237754e40ef33e23982848427c1a5f1d41"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/aitareya-upanishad",
+      "lite:sha256": "7a0105a1ddc0f638ec6f902184dbd03b1aac225883e7505de173eab53bea494a"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/amaru-shataka",
+      "lite:sha256": "e69455e8d47b63f5c6e60650bd90668e4910032a5b12ca4a8fb3cec83e749800"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/amritabindu-upanishad",
+      "lite:sha256": "af95a13a4f1eabe4ff28860fb5989da41ef2e2015fa530b53f90b43c92063cf1"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/amritanada-upanishad",
+      "lite:sha256": "a6e4d009f7edbb581f0ed79f13bf638fc1de9931168f98709f5d288b922714b4"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/annapoorna-stotram",
+      "lite:sha256": "171c4b441c365f39714b26079c4ff76f7163ebc1c3bc88d51f2e7c153e000430"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/ardha-narishwara-stotram",
+      "lite:sha256": "967418a8165b32be15f3736739c6ad11135e6595be6d6cd2992eb31be705c23a"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/argala-stotram",
+      "lite:sha256": "5f524f24392865a4196d823068912ea546612c1fa44ed8e0f87c0ad744dd62e0"
+    },
+    {
+      "@type": "BookSeries",
+      "@id": "https://www.siva.sh/arthashastra",
+      "lite:sha256": "810b163b1bc1b0f0ffaf4f06d8a01ee9f943dceadda7249a7fcf269e233b98f2"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/ashtavakra-gita",
+      "lite:sha256": "956eb7749a352e55077146c140896a94e2005c2c96a96216f6363fe791e0f816"
+    },
+    {
+      "@type": "BookSeries",
+      "@id": "https://www.siva.sh/astanga-hrudaya",
+      "lite:sha256": "15104810114cd86b5ac6f50d2d4de9b6c69aa08bb1abd281b84a7d1a3afddd30"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/atharvashiras-upanishad",
+      "lite:sha256": "d4ff527c82e4ea0f8a26565397e37f656f81912ca23c207ea511103297b90cf2"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/avadhuta-gita",
+      "lite:sha256": "c4231a180166011b9cb3d3a4d910513c5281cb48c31933f81a963611df4d1c2e"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/bala-mukundashtakam",
+      "lite:sha256": "3b5c45f6bc546181becbd7b09825565f2f725aac0c4ee13e76613e483844a1ea"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/bhagavad-gita",
+      "lite:sha256": "b6e830cf50748b431b28f592d4f275e928af1f0fb29e3f8e201ce3509166649e"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/bhairavastava",
+      "lite:sha256": "bf71254a9f5ea6cc52c67cebbd0cf8b2961c352947102af09b4f60f78f8569fa"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/bhallata-shataka",
+      "lite:sha256": "60bad51d44fcda3614da668fa44c43dffed4d8afe2c2033b6cf92f30af757b05"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/bhavani-ashtakam",
+      "lite:sha256": "efde1d0da03df77bd51cf775fe775a5d9da477cc5a37bf2946a333f7fcef20ae"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/bhavani-bhujangam",
+      "lite:sha256": "6d8c5ffb600996eff2cb8ff87d1ad435f5f4db4a466b31eb7b656bc8b95c77e5"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/bhumi-suktam",
+      "lite:sha256": "e2fbfd9ebf4f1e7b75372f7b2d3b77b0068d6944a0d03dd43577d4164482a6b1"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/brahma-jnanavali-mala",
+      "lite:sha256": "59af4c4fcda62c09ca179b5caad045e333e0e5f5ae98d3e38d79bcd4dc8ffce0"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/brahma-sutras",
+      "lite:sha256": "1d7b4bc887974e524b09994ab466445ae3322b4b5f34277ae811b5f4948842eb"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/brhaspati-stotra",
+      "lite:sha256": "7fa702f3098fcff98ca9d64b475bd2de96d3120cfd6f756bf4c1a75cc2b12fe7"
+    },
+    {
+      "@type": "BookSeries",
+      "@id": "https://www.siva.sh/caraka-samhita",
+      "lite:sha256": "2465af695cf97d4886634835df7f99ffffbab6436594f26cbac4c921082ef25f"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/chanakya-neeti",
+      "lite:sha256": "1009428952b0a18c0dbae266afdde7b331ba808fb4a1f46208cf0f96a811f51d"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/chandrashekhara-ashtakam",
+      "lite:sha256": "4fb32ae780e5bd00394b8868400ece7511aad59c055588f5cf01b9934e7a328d"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/chaura-panchashika",
+      "lite:sha256": "c1003377204d268ae1113cdbebef973ba71d87e2f31a07b003013ba96b9cc62c"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/dakshinamurthy-stotram",
+      "lite:sha256": "ae32d9de57618da3a7c1e04649553438821640ffad9ad7f24eb2e82b1ebe0753"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/dasa-shloki",
+      "lite:sha256": "0f98a412fa0a6edb675d487012bc82cc9ceabef00a1fff0b0658e7b381c2b4ff"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/devi-aparadha-kshamapana-stotram",
+      "lite:sha256": "3ba43571a0dedb1074a3f56bb631a9c2fb530106fecfa9e42a93cf3c10d15f0e"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/devi-suktam",
+      "lite:sha256": "a23d980c34b8a122b1bd334f551a2df136468afac05a9c3f97d3fb0e9497210e"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/devikalottaragama",
+      "lite:sha256": "45e59a8a4507db9a01f92f9c79a2c540ac1d8dd3c98849eddf052e22ff357c73"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/durga-dvatrishannamamala",
+      "lite:sha256": "d1fc23c5b31f748285cbb859f994bd4de6808c7ae14702a6afa3d52c72d94b42"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/durga-kavach",
+      "lite:sha256": "46b7aa22a40c0d4191ada35a0ceaad1e80b2b15174733f2624b5403c9014ef77"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/durga-suktam",
+      "lite:sha256": "4e6a93189a33dbb1fc3feb8545a2d3b95963f5182e6837c411db9cc6710c6caf"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/durgashtottar-shatnam-stotra",
+      "lite:sha256": "4471cc442b4e2b5391a65bfe8cdc8f146ccf6d6db31cb14194006c8894e87755"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/ekadanta-sharanagati-stotram",
+      "lite:sha256": "1eba81661544399bb2432feecba2c26f63f5060e178893dbf643be8541ab10ce"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/ganakarika",
+      "lite:sha256": "970780bc2d2aa3a94d4cf231b23cb7f93cfbbfba2962eacd2dd14db58c81076d"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/ganga-ashtakam",
+      "lite:sha256": "8fc5e161d54f0a6e5fdf67810d60907f52b0d5bc33f0d3875280493a0413ce51"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/ganga-dhyanam",
+      "lite:sha256": "f7b2ccddff5b0117bd5afc83a301b6a90fa45ba325603637e2da647c31ec38c3"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/garbha-upanishad",
+      "lite:sha256": "37ce76ff6a87667b236615a38c7d88233b68ea57a3527182dd7b8ac39bc0eb5a"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/gherand-samhita",
+      "lite:sha256": "af21f83cc2569373eec10b17e6f5344fa512f7e192a6b26ff3ac7cb80764e4bd"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/goraksha-shataka",
+      "lite:sha256": "b475826408357da5e51127a58167d45fc11e64b5d71ce4927389acebfa2ac37d"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/guru-stotram",
+      "lite:sha256": "e4584a9fab9a3805bcfa4c8e9d81dbf113b85f96ce812caef5b5dd38bebd09b4"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/hamsa-sandesha",
+      "lite:sha256": "415a487935c5c623645ff24f85dc4cba30958322c04d084ec189b2bf0d65ea22"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/hamsaduta",
+      "lite:sha256": "a3f3c7ec9fbf2db399003f4924a3f093fcd2a3f506ccdbfefb7421d3d19ad93e"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/hatharatnavali",
+      "lite:sha256": "70b54bae1ab8c15889121d76e9acbd9d6590dfe0b2422a37a091ee8784ba9d4d"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/ishavasya-upanishad",
+      "lite:sha256": "3f9ddb477a1b3bf895e2809f5e576abdcb13e335cd080abb060f1cd98979ca33"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/kaal-bhairav-ashtakam",
+      "lite:sha256": "d53269a49ed844a3d27abc0862a3ee4090d729f6fd01e186c5758a93ab6050f8"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/kalika-ashtakam",
+      "lite:sha256": "30c7eb1b751ca3cbec6ec477268f40b46856f8dfa8b68141802678c4fe8fa203"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/kamakshi-stotram",
+      "lite:sha256": "58f606465ac1f54bb4bcb2044ea9828b8e710be8c1b4dae7890c6b5162f799d1"
+    },
+    {
+      "@type": "BookSeries",
+      "@id": "https://www.siva.sh/kamasutra",
+      "lite:sha256": "a80ed52d8ecc895e79a1fdbbfd853ab92f1749928fa273be5dc99ffddacdec00"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/kapila-gita",
+      "lite:sha256": "9159411d9a4b61c136101d2614656bba741b5655b02b398f6ca505db2036e65f"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/katha-upanishad",
+      "lite:sha256": "8292ec633606c48608bf4e440bc5109d2cf5db161c6134a554b9d75ee1022a50"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/kaushitaki-upanishad",
+      "lite:sha256": "fad18f8efd935d25852d4f161b7f7328661e7858209550fd37c349234114902a"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/kena-upanishad",
+      "lite:sha256": "72846f7077761f402e2d44728a4783b447f7074789cbdfe0f3976ba78c83d045"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/kokilasandesha",
+      "lite:sha256": "79ee52e2d0ba8f83db6fb5e9a87ac803fd6c7369c07f5b0ce606baeaec58dbd6"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/lingashtakam",
+      "lite:sha256": "598847ca804ce82ddbc3cf8e7ece365312e406a311750bf3469e41c82ed3c4a7"
+    },
+    {
+      "@type": "BookSeries",
+      "@id": "https://www.siva.sh/mahabharat",
+      "lite:sha256": "b22ae8bb3c56871374dd1e4456094fd2282f4599a3374a5a473045041aeb5552"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/mahalakshmi-ashtakam",
+      "lite:sha256": "d3f54c7c2b2208a326e4e840b1ccc854385af8fc0e49d6c547a1085d1630b3ec"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/mahamaya-ashtakam",
+      "lite:sha256": "6dc21028542791c0dcf3275d89030268854d60149f7c8c75abfedd52c1da460c"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/mahishasura-mardini-stotram",
+      "lite:sha256": "ec90ca59594f8810757ac40f7da0c81bf254b271b4b784ed4995739ef94a2d15"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/mandukya-upanishad",
+      "lite:sha256": "fc898aec4b7e0c109e030953fe6ad3f6e74bdc88d036ac754d2291f1fc24bb5a"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/manikarnika-ashtakam",
+      "lite:sha256": "f275464a7d0c4e988acdb8c3f71542326eb3781889b8185d90fd5d19fa72e9d9"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/manusmriti",
+      "lite:sha256": "d258ca1998445fccb4a32672317021b50ef977f3234894917ba3fbe4c8e5fa3f"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/meghaduta",
+      "lite:sha256": "100b2cfbe65333fe5ef869a1cead0dd4f689ac4cd59cb47a39372b36cedd3cb3"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/mukundamala",
+      "lite:sha256": "11a2ab8306f3f98943e272213076e0594bfb27e80d628b5541a9756da62ecc28"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/mundaka-upanishad",
+      "lite:sha256": "eaaeaa7154f42d551c567d243d0ba5245224a17f56cfd82e3067deab4a94c658"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/nadabindu-upanishad",
+      "lite:sha256": "06c5e93c1d80e56007a97ea7b1351ca1e7bad4debcffafe174b605fb1443a30f"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/narayana-suktam",
+      "lite:sha256": "b5799b94f987b385980232649effaf4878917bbd31de6d53ee7e4888de915d54"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/natyashastra",
+      "lite:sha256": "1da4a89ce6da11d8eca2f7bf977175b237e5158fba60997d21326b9f1d2fbcb9"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/nirvana-manjari",
+      "lite:sha256": "c2db7158b8201a778c0d575ce724189efb430c35b3e6cc392955a5418411ef62"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/nyayabindu",
+      "lite:sha256": "8737d4ef6ce9048cc85f7bb36840cbf069917f9cc7f78a57437fcc6cf43c56dc"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/pashupata-sutra",
+      "lite:sha256": "58c03d6d0b094e8658e235917ccab1ae38df3d466d5825e33228a4a6989600eb"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/patanjali-yoga-sutra",
+      "lite:sha256": "31b882c46c35d5881a304d374b41244f94a477bc18f3ae02e47ca0da9bb85078"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/poornabrahma-stotram",
+      "lite:sha256": "bdae239dacf5c467324f787be2a5a7cd32a5622b4978f9434d05acfcb62a82a9"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/purusa-sukta",
+      "lite:sha256": "435b52b00d7e0ec27420db1e2a4fa5951eaf4a9263e1351a22c033cb47e6a8af"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/radhashtakam",
+      "lite:sha256": "decf866eb390ab86ddb1caafc3c5f73be785a3fe3aa39fc4b77a55365386d758"
+    },
+    {
+      "@type": "BookSeries",
+      "@id": "https://www.siva.sh/ramayana",
+      "lite:sha256": "d0a6724205474218d4398eea8cb1e0c3875774fb3d6e37ede86e4813a2d45ce9"
+    },
+    {
+      "@type": "BookSeries",
+      "@id": "https://www.siva.sh/rig-veda",
+      "lite:sha256": "c223c90be05751ad3a72234c52333cec03ea9f4e5c86570b4aa601de80ff6a04"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/ritusamhara",
+      "lite:sha256": "2b645e48716a1401c9563fcffee3621a8948bfaeea60a918db4b06b44bded83b"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/rudrashtakam",
+      "lite:sha256": "369624f367502b68aa63913ba6eb4bb6b90e4d1b622b188950f67e110a92c9d6"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/sankhya-karika",
+      "lite:sha256": "184c5f7f672a30ddcc2e6574572435b7be41dcaa02c41195daa1960251074b6b"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/saptashloki-durga-stotram",
+      "lite:sha256": "99fe518dd2d6d89c67371316466e5963c7e5ed0f7d84776b635348c4a31dfa97"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/saptasloki-gita",
+      "lite:sha256": "05c2bd622e154e802869c26b6376712467d868c1597c3959144c85081dca9955"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/saraswati-vandana",
+      "lite:sha256": "2b1781f3e6e80003baea8d5703fc1077d44e44f5f9136468d932766f83fc3162"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/shiv-shadakshar-stotra",
+      "lite:sha256": "755322d0015900b0e7404ac469e814dea03116a00c98642f8cab52d40957887b"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/shiva-aparadha-kshamapana-stotram",
+      "lite:sha256": "e3ff5d19d6e531377878775601584bc9ba4e751e7a5334600f8788f655ed88d8"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/shiva-panchakshara-stotra",
+      "lite:sha256": "b8234518e9e4019c1d626581d736d26e6f98080c4bc2fd05f6754bd5e21fdb85"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/shiva-sutra",
+      "lite:sha256": "a009a1f6fb9cff44a1cf9a5ce7fb7e0cf79f090e554678a80d8fea7dfb03ff72"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/shri-gauri-dashakam",
+      "lite:sha256": "f6819ef31952b439f479976d962c788691b51a1fbb53c5047ef4aa7bc12ffced"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/shri-hari-stotram",
+      "lite:sha256": "58a2f477b75d296c0c1fa585f6669ab093f28a8ce47cc3c10aa51f1d95b76d70"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti",
+      "lite:sha256": "71e92fde4b279151f3a9ef84e7318e03e93056ba49f5eb0b33eb84ccb3cfd7f0"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/shri-lalita-sahasranama-stotra",
+      "lite:sha256": "312a517440f60f3ae11cfb5a16e0f7645cbdb2776b77e5ffad4fd63f50d01f9c"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/shri-rama-gita",
+      "lite:sha256": "3f105563f0d57bdd24cdcdbfae7663271420f92efd5b75dd52a1f98a8d4ebe63"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/shri-shiva-bilvashtakam",
+      "lite:sha256": "e3f290fd4494ebbd94bf1483ab624eb33c54010faaa01097190959faab07d91d"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/shri-shivashtakam",
+      "lite:sha256": "c2883e0dc4a69b229e6078e9c2b832759a37e7793079ccddf91131200bc9278d"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/shrigovindashtakam",
+      "lite:sha256": "13605abc7a041c4f21ab23b3d2e80cb9332612286d90fd4f6d9289add3099506"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/shvetashvatara-upanishad",
+      "lite:sha256": "469eb97193d8f000e4e4d9692d0ec0de075a98e67dd8cfe2b322104585c40b2f"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/sidha-kunjika-stotram",
+      "lite:sha256": "69f148bd5c37cae791bb558923e2a609b0d2e00c3a01e1f4c72fa2c9c940821f"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/sikshasamuccaya-karika",
+      "lite:sha256": "04eed4ee44641b4f69d660b9ebcbf7b10bb2acb1efe337259d854b089164b883"
+    },
+    {
+      "@type": "BookSeries",
+      "@id": "https://www.siva.sh/siva-purana",
+      "lite:sha256": "b68c8f7bdedaffea5e393799e5495927139df6e4e8946baaa68993db0bcd50f7"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/siva-tandava-stotram",
+      "lite:sha256": "93a39edfdc40c873246ae14c36bc551a0a19ffd38306b52afdfe0127f1270250"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/spanda-karika",
+      "lite:sha256": "f0a5c38e809ee66626d16bfe6ca93442b2f0e36e3b46b8b798cc2c39637b79fe"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/sri-radha-kripa-kataksha-stotram",
+      "lite:sha256": "a67ebc076da80e08420894988f982c88cc010ba6c060f4141687144197c313c3"
+    },
+    {
+      "@type": "BookSeries",
+      "@id": "https://www.siva.sh/sri-skanda-mahapuranam",
+      "lite:sha256": "6f733baea372bf2d50cc81ed5d8e1929c4109cc6dbcf9e892fa1f2fa44fdfe4b"
+    },
+    {
+      "@type": "BookSeries",
+      "@id": "https://www.siva.sh/srimad-bhagavatam",
+      "lite:sha256": "5db4691055e703fde86267f5fca426c0b84090e0b660c8bffa3e8cee6f20bc2a"
+    },
+    {
+      "@type": "BookSeries",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam",
+      "lite:sha256": "0dccc76b4d12569b2cde07b9803c876fa7903aa84cca6f9a7bf779e852614d1a"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/surya-shataka",
+      "lite:sha256": "635bde2b8f74e99659656db00d120bf583ab93df2d08627d2790b81fd84024e9"
+    },
+    {
+      "@type": "BookSeries",
+      "@id": "https://www.siva.sh/sushruta-samhita",
+      "lite:sha256": "d88a2fb71a26f246b6b19669f37ec8738ec2789524e67bd120e02c5beeef58c2"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/taittiriya-upanishad",
+      "lite:sha256": "256f8cf04a85278eb56323fe9d44cf21bcc95ea6a187d57f93231eceaec432f4"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/tarka-sangraha",
+      "lite:sha256": "88acd8665a2c9524df39f8036babc7b092aa536b3c1d32ab9109e5a11408985f"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/vatulanatha-sutra",
+      "lite:sha256": "8af490f450332c7fe670a9dee6002e305bfe2900f26979dee6520b6cbc7d7b4b"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/vijnana-bhairava-tantra",
+      "lite:sha256": "a6915fd3eb96edc4b2b32c0c016d3259ee52184d7b20c1375de7fe29fd446f43"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/vimshika",
+      "lite:sha256": "bd9de9dc97e2ca93bbb47b8fce8a5cbd83e77b9f1a4722138d496a22de1c7762"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/vishnu-sahasranama-stotram",
+      "lite:sha256": "f57a9fe94c97299ef7efb8c986992b3c1fcd6e922b0e1a7cb59681084609d0c7"
+    }
+  ]
+}

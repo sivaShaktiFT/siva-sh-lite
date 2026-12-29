@@ -1,0 +1,37 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/hatharatnavali",
+  "url": "https://www.siva.sh/hatharatnavali",
+  "lite:kind": "book",
+  "name": "Hatharatnavali",
+  "alternativeHeadline": "हठरत्नावली",
+  "lite:totalChapters": 4,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/hatharatnavali/1",
+      "lite:sha256": "1d4166aa4248842bc84198320822e6539b27fc9a8a27beee5841b306ba00dc4d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/hatharatnavali/2",
+      "lite:sha256": "2d41438e0e48743d87931cd02c030155f7c8abd541cb630d3ffccb31a18162f3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/hatharatnavali/3",
+      "lite:sha256": "65e05bb6e76e0fa8b4f14725a30475a718a2973663ddff7f519a218158565e93"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/hatharatnavali/4",
+      "lite:sha256": "eaeddcbaff25d7d00002d1e584ca18926d6438cab060f292432318e7c1985a2e"
+    }
+  ]
+}

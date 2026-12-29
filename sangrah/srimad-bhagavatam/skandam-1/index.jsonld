@@ -1,0 +1,120 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1",
+  "url": "https://www.siva.sh/srimad-bhagavatam/skandam-1",
+  "lite:kind": "book",
+  "position": 1,
+  "name": "Skandam 1",
+  "alternativeHeadline": "स्कंध १",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/srimad-bhagavatam"
+  },
+  "lite:totalChapters": 19,
+  "lite:totalVerses": 809,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/1",
+      "lite:sha256": "cf35976eac5ce15146d10ddf5399ba7c0e46efacbe763e417b0efbcbd986f606"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/2",
+      "lite:sha256": "9979a8ec3396921666137a73942f20621715b94ad158bde53c36b52eb3818227"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/3",
+      "lite:sha256": "77e34fc02ebdb016106ac0de05bf5d3e5c3ac162a2290015a106c27ce8f8d4a8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/4",
+      "lite:sha256": "6eecb0a2200ecf8028827d312013efc3788205bc5b8e7297852a1f5dbfe746c1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/5",
+      "lite:sha256": "ca202f66b1c6b28221cec4a902bd61440bc195eea83cc4a507183bf6746ba860"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/6",
+      "lite:sha256": "4de1567bd0b95e70176a7d62f48e23bc2611e434d1150ca9fe14c2fb978d6ce1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/7",
+      "lite:sha256": "f7dc937339fa608a78deef51cbdf7fd25c634335086a57c82453b02aacfce9a9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/8",
+      "lite:sha256": "3078e62ed9840440aeedf32937be23f9a19d5634a064711cc3c95024c865786f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/9",
+      "lite:sha256": "9d9351916098472fac10bf6dba4da961f98ac602e828ce5d596e0e2455926594"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/10",
+      "lite:sha256": "c29ddb3dfb600aac41cb4990323e82a38d0da64c36f642d7fb2cdc46e806cca2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/11",
+      "lite:sha256": "30a94893ec0cb5271c85a63e1247aeb7fc8b9f3fb72997b9dfd3ef066b78aedf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/12",
+      "lite:sha256": "c50e66ce0c5a101b4a2af6e1360b34a8a5de87746a508a1fe77b1a5e27f44e44"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/13",
+      "lite:sha256": "d9f7e07f2ce50400154d0cdcb9749e55d34155578f078e57bf3e7307cf23f1a2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/14",
+      "lite:sha256": "f3eb0a438e7c48f4d700fc421844a774b734d8902e4f291b550ece9511d2cc06"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/15",
+      "lite:sha256": "3a26acfcad703f656a4a24d4612e27dbba17b506de2a3ab85ff0cd4e074fe12d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/16",
+      "lite:sha256": "dd04d660efc90beb59c642b308cc44a84215e5bdb4e9bc77760bb697d2309725"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/17",
+      "lite:sha256": "723dc9389b703154156d275da30c49eb5a6707d3428652803913e9e39c3532c0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/18",
+      "lite:sha256": "79c86e6f833a9ddfeb24b4c81247e403eed791dc170f59e8d0ea742c9b758e96"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1/19",
+      "lite:sha256": "07215d8a126e9223e82c13cba65e0e2f8e721ef34a36b8c65e274a2d9c0841aa"
+    }
+  ]
+}

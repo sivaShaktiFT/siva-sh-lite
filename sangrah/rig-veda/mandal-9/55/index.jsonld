@@ -1,0 +1,88 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-9/55",
+  "url": "https://www.siva.sh/rig-veda/mandal-9/55",
+  "lite:kind": "chapter",
+  "position": 55,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-9"
+  },
+  "lite:totalVerses": 4,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-9/55/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-9/55/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "  यवं॑यवं नो॒ अन्ध॑सा पु॒ष्टम्पु॑ष्टं॒ परि॑ स्रव । सोम॒ विश्वा॑ च॒ सौभ॑गा ॥ यवंयवं नो अन्धसा पुष्टम्पुष्टं परि स्रव । सोम विश्वा च सौभगा ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Soma, pour forth (in a stream of) food, abundant soft-collected (juice), and all good things."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-9/55"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-9/55/2",
+      "url": "https://www.siva.sh/rig-veda/mandal-9/55/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इन्दो॒ यथा॒ तव॒ स्तवो॒ यथा॑ ते जा॒तमन्ध॑सः । नि ब॒र्हिषि॑ प्रि॒ये स॑दः ॥ इन्दो यथा तव स्तवो यथा ते जातमन्धसः । नि बर्हिषि प्रिये सदः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Indu, since the praise of you as food, since your birth (has appeared), sit down upon the grass that plural ases (you)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-9/55"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-9/55/3",
+      "url": "https://www.siva.sh/rig-veda/mandal-9/55/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "उ॒त नो॑ गो॒विद॑श्व॒वित्पव॑स्व सो॒मान्ध॑सा । म॒क्षूत॑मेभि॒रह॑भिः ॥ उत नो गोविदश्ववित्पवस्व सोमान्धसा । मक्षूतमेभिरहभिः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And Soma, do you who are the giver of cattle, the giver of horses, flow to us in (a stream of) food as the days quickly pass."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-9/55"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-9/55/4",
+      "url": "https://www.siva.sh/rig-veda/mandal-9/55/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "यो जि॒नाति॒ न जीय॑ते॒ हन्ति॒ शत्रु॑म॒भीत्य॑ । स प॑वस्व सहस्रजित् ॥ यो जिनाति न जीयते हन्ति शत्रुमभीत्य । स पवस्व सहस्रजित् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Flow forth, O conqueror of thousands, who conquers and is not conquered, and attacking slays his foe."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-9/55"
+      }
+    }
+  ]
+}

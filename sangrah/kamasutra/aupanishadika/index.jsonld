@@ -1,0 +1,32 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/kamasutra/aupanishadika",
+  "url": "https://www.siva.sh/kamasutra/aupanishadika",
+  "lite:kind": "book",
+  "position": 7,
+  "name": "Occult Practices",
+  "alternativeHeadline": "औपानिषदिकम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/kamasutra"
+  },
+  "lite:totalChapters": 2,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/aupanishadika/1",
+      "lite:sha256": "88a7eb66fe9431cfce7a7ae95b6896938efa64e45382c42160f98fe057e0f816"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/aupanishadika/2",
+      "lite:sha256": "4ff408abd4c557c6d38cef719edfaa5bd6115e25089a591b142d7a6fd5a697a8"
+    }
+  ]
+}

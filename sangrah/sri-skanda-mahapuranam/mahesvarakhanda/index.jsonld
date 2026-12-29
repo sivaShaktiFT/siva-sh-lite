@@ -1,0 +1,28 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/sri-skanda-mahapuranam/mahesvarakhanda",
+  "url": "https://www.siva.sh/sri-skanda-mahapuranam/mahesvarakhanda",
+  "lite:kind": "book",
+  "position": 1,
+  "name": "Māheśvarakhaṇḍa",
+  "alternativeHeadline": "माहेश्वर खण्ड",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/sri-skanda-mahapuranam"
+  },
+  "lite:totalChapters": 35,
+  "lite:chapterLabel": "अध्यायः",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sri-skanda-mahapuranam/mahesvarakhanda/1",
+      "lite:sha256": "dce3ce55c37d7d39ad097e0eac96072d520cc6d4ffb6479872f844fa3a8f772a"
+    }
+  ]
+}

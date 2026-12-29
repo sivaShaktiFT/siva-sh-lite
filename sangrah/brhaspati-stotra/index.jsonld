@@ -1,0 +1,119 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/brhaspati-stotra",
+  "url": "https://www.siva.sh/brhaspati-stotra",
+  "lite:kind": "hymn",
+  "name": "Brihaspati Stotra",
+  "alternativeHeadline": "बृहस्पति स्तोत्रम ",
+  "lite:totalVerses": 6,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brhaspati-stotra/1",
+      "url": "https://www.siva.sh/brhaspati-stotra/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "गुरुर्बुधस्पतिर्जीवः सुराचार्यो विदांवरः। वागीशो धिषणो दीर्घश्मश्रुः पीताम्बरो युवा ॥ १ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Dev Guru Brihaspati, you are the teacher of the gods, you have Vagish and Dhishna, you have long hair, you look young in yellow clothes. Please accept my salutations."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/brhaspati-stotra"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brhaspati-stotra/2",
+      "url": "https://www.siva.sh/brhaspati-stotra/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "सुधादृष्टिः ग्रहाधीशो ग्रहपीडापहारकः। दयाकरः सौम्य मूर्तिः सुराज़: कुङ्कमद्युतिः॥ २ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Dev Guru Brihaspati, you are the most senior of the planets, you are the one who removes the sufferings of the planets. Your kind, gentle form is as precious as gold and shines like the sun."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/brhaspati-stotra"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brhaspati-stotra/3",
+      "url": "https://www.siva.sh/brhaspati-stotra/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "लोकपूज्यो लोकगुरुर्नीतिज्ञो नीतिकारकः। तारापतिश्चअङ्गिरसो वेद वैद्य पितामहः ॥ ३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Dev Guru Brihaspati, you are revered in all the three worlds. You are the Guru of the world and knower of policies. You are said to be the reason for policies. You are the husband of Maa Tara and the son of Angira. You are the knower of Vedas, a physician and a grandfather. I salute you."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/brhaspati-stotra"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brhaspati-stotra/4",
+      "url": "https://www.siva.sh/brhaspati-stotra/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "भक्तया वृहस्पतिस्मृत्वा नामानि एतानि यः पठेत्। आरोगी बलवान् श्रीमान् पुत्रवान् स भवेन्नरः॥ ४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Dev Guru Brihaspati, whoever remembers you with devotion and recites all your names, becomes healthy, strong and has a son."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/brhaspati-stotra"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brhaspati-stotra/5",
+      "url": "https://www.siva.sh/brhaspati-stotra/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "जीवेद् वर्षशतं मर्त्यः पापं नश्यति तत्क्षणात्। यः पूजयेद् गुरु दिने पीतगन्धा अक्षताम्बरैः॥ ५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person who worships Lord Jupiter during the day lives for a hundred years and his sins are destroyed instantly."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/brhaspati-stotra"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brhaspati-stotra/6",
+      "url": "https://www.siva.sh/brhaspati-stotra/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "पुष्पदीपोपहारैश्च पूजयित्वा बृहस्पतिम्। ब्राह्मणान् भोजयित्वा च पीडा शान्ति:भवेद्गुरोः॥ ६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dev Guru Brihaspati Ji should be worshipped with flowers, lamps, gifts and after that food should be offered to Brahmins, this brings peace from pain by the grace of Guru."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/brhaspati-stotra"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1008 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/mahabharat/udyoga-parva",
+  "url": "https://www.siva.sh/mahabharat/udyoga-parva",
+  "lite:kind": "book",
+  "position": 5,
+  "name": "Book of Effort",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/mahabharat"
+  },
+  "lite:totalChapters": 197,
+  "lite:chapterLabel": "उप-पर्व",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/1",
+      "lite:sha256": "5ce49a33e9b945594d0f7c91ec67936ba282aa7f13faa1d1cf57b9c2f8aaa6b6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/2",
+      "lite:sha256": "674faa417a660719c81ab3b53d843a0c39c48542c5a89cca406100887816be43"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/3",
+      "lite:sha256": "173e2497c5980ade2f3606ae18928990691f093d40b55f3195ac0a5b704c9da9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/4",
+      "lite:sha256": "b0752b0da56a7ef3a240935a0380d247a0acc1a795a2ca62fe1eaa85d57693da"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/5",
+      "lite:sha256": "54b703bb7f9970d8ebc761bb36e5b7235d2d404e7e12d0aabc6e7193049fb61c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/6",
+      "lite:sha256": "f546c7a5a6026945dcf0b632e2d93fa7111d91fe63aa2a6dbeb79fc78aca5755"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/7",
+      "lite:sha256": "dfad38ea9126f2fbafedb64dc1eb014e7cdc687d624218b91bf268f164da957b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/8",
+      "lite:sha256": "3d8791c3179c6fd5749adcfdb43ebb9ad7d114034e50ba5d99546881664fe133"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/9",
+      "lite:sha256": "5e6b94564d526f7e88f2b37c1b83bcc450b93c7b68088b24e0dab3d183b67345"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/10",
+      "lite:sha256": "ec67d2d7d64bca7936a4a2bd2d33898a60d0d9409f497965586e94586dd6aa25"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/11",
+      "lite:sha256": "566d9ffea43e300f288cd1ce3ec93ef4d666716afac61e06cf13ad3fb2fe623b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/12",
+      "lite:sha256": "bd245492571011ca482295277a9f3f5d3e0d28017b0e34867d079d4a08d7603e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/13",
+      "lite:sha256": "9af93bf9d00b690de10a68dd4d0b8a81bddbc00a5c6c83ad1649022c8f2b21a2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/14",
+      "lite:sha256": "4bc99580957b5cf8d621de54192e0fdbfd23870018d4bcaa34fd1887f8ccf03a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/15",
+      "lite:sha256": "9827da5cfc43400feb28020ec202a298111285ca16b68b907c691f33562bc20d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/16",
+      "lite:sha256": "381083f503fb7089ca5ee92e2bbacee4b2ae5a37c99a5bed8e78106e438b0295"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/17",
+      "lite:sha256": "abd5c03daf980ea2b8a5ed9a5efa3298ef0ce4f1f97c0a8ae14d2fce2dfdf299"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/18",
+      "lite:sha256": "1663129cb5a8ac131468d43255a80922f7fb9a6979a070fb4afe86fad5d7ff51"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/19",
+      "lite:sha256": "0e388446ec826202babb4d5a37637eb59bd447c54eeb49112ba942f79c1a0d7a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/20",
+      "lite:sha256": "d1f541409ff988e93af5ea98081b803fb19bc3de5369617bd448c506908cc008"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/21",
+      "lite:sha256": "6aee0ab76c54050b16ac6f542aa43c99950b17cc45d4c93fa3a989030bc244f2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/22",
+      "lite:sha256": "9dce1beb12c163e106fed3bb42b1a33bd33694bcf2b0ada9a3481cea4360a86e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/23",
+      "lite:sha256": "5a6fd7d84dfbf2ef6b210b66bb37a7fa41e246cb78d742c8d5915bce027539a6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/24",
+      "lite:sha256": "c06cd2a8f4df45d425831d8ca31832018795ccf3ce8d7dcf278894ff5922deba"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/25",
+      "lite:sha256": "bc7adb44b38a9e54a0b787a4488ee1fcef38cc97d50b00c3e523408fb07cd5ed"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/26",
+      "lite:sha256": "3a7ff6c528cca65c654a1e1affec085b33fd486b49d03e175e6105658fb1b1c0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/27",
+      "lite:sha256": "9a653b5bef2da07666f7d5d816806b0a4be9acd65ff08fd68994fc02a2baeb2c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/28",
+      "lite:sha256": "b0ef274da39466ed6ec8ff0de928382cbf1a207abbca50482cb8976c4d942733"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29",
+      "lite:sha256": "57fa0995dc40e6269e29730b86eab4ae6d86dfa7bbc3616e65929305afcfaa34"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/30",
+      "lite:sha256": "f2edee2ab35fa37fc73d41231b6e048df5755e3a549d66b7ca41d883b7554742"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/31",
+      "lite:sha256": "e6f79da88c40468eea03b62320785fe40aa5a231848d6f5379210434d6b0185c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/32",
+      "lite:sha256": "cf7b1d57e5cc7f90a292f64b48607fd02fc6fc51e326e956b4e79beb4a435325"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/33",
+      "lite:sha256": "4d81e6141193089770e0704ac3aa954ac85ab2298d2dc5faf145a45e87cc6dc5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/34",
+      "lite:sha256": "9ee33d6648b9ff095b49ad8dc6b72dc12f16ba3b2914857cab83fdccc1cdefe5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/35",
+      "lite:sha256": "63580f6430c88de0bf80166a14b7cb47306750d90ac31c01619e9662d3f6cb42"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/36",
+      "lite:sha256": "6f24527bc806df82fc5f66ad1dbc6e826a99252516d94b83e2ec4ab5d8809a1a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/37",
+      "lite:sha256": "3a4274e20ffa55b14bde2a4dad9cd0d966efc8584e4a46a41b6bdf4994da5da3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/38",
+      "lite:sha256": "23464d9cdf46b08b6ab928517f9670453a3d11ca35ebdf5a7e9a5154fbeec022"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/39",
+      "lite:sha256": "9133062166635917bbe43eb487ab7e182037adccccdc1835437a68f350970c9e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/40",
+      "lite:sha256": "6872f2603fe51008554642946e9eb70640a6208292b0b8f5f3a07244b627a9c3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/41",
+      "lite:sha256": "6ce2d96eab35ad717532e9428a6a113e9de52167926b57d240571baf8ac71ce1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42",
+      "lite:sha256": "42f628e0e99fe1ba9ad99ab549277cc54f05fe5a00cadf22ed037bca61593526"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/43",
+      "lite:sha256": "0038a4ca39db33b1e412e474812db99a108087aff6de0d62e7c33047136c1ad9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44",
+      "lite:sha256": "2fc5d2d8d80ac7cfeeee3dfa605fca51c00803a787a3f33b349d3780c9826357"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/45",
+      "lite:sha256": "502965a9d82359a15dd6e86bf7cc04987676f3a9243c5de21671d733f9d8ea29"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/46",
+      "lite:sha256": "2413dd0f3e97bc0b39e8bb022e9f504a1f51349b0540ccef1b78dcdb7998a1c5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/47",
+      "lite:sha256": "d1a4f99584d579d0f3efb23da21f110121598cd77259262cd9fb9b3c5838e3e1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/48",
+      "lite:sha256": "fb48a5f1c2e3fd4481d239501ddee865e482cb1e3340633487a5a41d495828da"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/49",
+      "lite:sha256": "5c45e3d3bbfd5f4f6ecbb42975cf8811214a9b767c94679605176a68b0d3d4ab"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/50",
+      "lite:sha256": "3114001049fa93a2c5b78f10d79290e37ea6768bdb2819f1da49c7740d9ea32e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/51",
+      "lite:sha256": "b2f4ebdf368f7f6d64ff5c92b32adf979b07e30802052daa7aa53f5f81c34bae"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/52",
+      "lite:sha256": "f769ca35972239a5cc0ced5d6ab9095dd53839789063cf36ef762cf704ba7e12"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/53",
+      "lite:sha256": "27d4527c018916331e2c976bbc7f801837b6d24ec65df1d48c67296ccf587c79"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/54",
+      "lite:sha256": "2cf85ba08a1485feaf7df827fd527fb1d6d1450cc8671ea14b451d0f2a83538d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/55",
+      "lite:sha256": "95dcb0a3351b8f1334b41d2581e2cd199fc5c876c21b34e2b1d9eafb0c318080"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/56",
+      "lite:sha256": "ae318e80dd6006a7283cd8029405de4d599c6f4e819b56833f227f4c46dbc9c6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/57",
+      "lite:sha256": "528dd8de3f6f109d5d1ebbb3eaeffccf4f577b2cc92311d701b9b094165dcb27"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/58",
+      "lite:sha256": "df8264f71740474190db0f871f819254252936f47fd7abcd1e50f62a49a1cee3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/59",
+      "lite:sha256": "82eebadd9cec66ec435b1a15d96589d6aef99fad81498027ced2c55ca57e5c95"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/60",
+      "lite:sha256": "aaa7a00ed7eb1ee8c610217c9d89f302362902097e7ea2c091e08debc31a4d68"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/61",
+      "lite:sha256": "df0eb4f557bdd8b034910866487dc6c5c5054bdab0ee271833276f377cd498a9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/62",
+      "lite:sha256": "6122b44e4ff977ca7b80b5ff0604265bb57d6f9957a1355474663fce1e28ceab"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/63",
+      "lite:sha256": "562e9a2041cb0fb308de2ddc16ec16402c103a76839171cf2b71a82808873605"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/64",
+      "lite:sha256": "a865a9445279d5111f2434ff1c5f731ea849c59ead8d581fec090d28997cab07"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/65",
+      "lite:sha256": "2fc9e1a58cbb5b21f447534e779400c938d5b786230c29495ed217e107d8ae1b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/66",
+      "lite:sha256": "54744e869cf500f0b4c8cef9c8df95c0d829acc606f79865d17480cdfda1fef2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/67",
+      "lite:sha256": "f91603cb7a4cd29d22ca1d1f67fb1062c8f731df3cc0ab5386be00db41c88f2f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/68",
+      "lite:sha256": "c7d76308bd6224548f8125d8a2db8dad6a4c163f2b0cbbfba6f47b65bbc055ac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/69",
+      "lite:sha256": "3eda288b8618ec84693614b6733e0f7d94c59b0da61bffd4428a079bc54a4acc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/70",
+      "lite:sha256": "5b0ac6b73061685fd60b2c03b2cd0c675fa7d4389cc901ab62f035deb8a207b4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/71",
+      "lite:sha256": "e59c8d9cfefbd93f2690d6a3895fb059be0702f819ee0425e01f04d1df8df40c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/72",
+      "lite:sha256": "0d3812ceb890fe2f567708c8d3010fe9a658c8779c816fa00edf7bba06669127"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/73",
+      "lite:sha256": "f6dfda5313e6db32216e24efb181e031dfd24a37bd6b3344fcc1c0208c6cfd2b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/74",
+      "lite:sha256": "a07e62af0f108a6745f825fc15e9aa0e803ae470f567fdf082bd0ff2a6a1cec7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/75",
+      "lite:sha256": "b2fa4289f2d71ced102ec709791d2d4dacdf3b38856c99b0d469b90be802a8e9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/76",
+      "lite:sha256": "f825622d73feb572e32fcb592b3f90dc2931393862cf839f629c51b0117a0735"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/77",
+      "lite:sha256": "ddbabecf8268892494dd0038f01c9dec5c3c354e635b48c7bd7947243b6014f2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/78",
+      "lite:sha256": "d1a643c3b2066c7fc4e03e9e51d8b3cdd8283a7d5dc1c86eaa6ad5d3a3584954"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/79",
+      "lite:sha256": "73d30515dee997137871d6fceab784b46739e48ee8a6aab13cbc75adb02fc758"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/80",
+      "lite:sha256": "b83075d933d6f891cee608642938a1fe487cecf95fb409cb14fb78ccfb655d80"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/81",
+      "lite:sha256": "3140fbb55d975d705f3f3e21a07a91ea65160d15b1a5146d7b834d00eb6926d5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/82",
+      "lite:sha256": "c8921eb2745dd018fa2467d84ca6c029d3e1b48955fd06660871e84db67c49b6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/83",
+      "lite:sha256": "7265655da7706bd2a9f463a9e68f4cf5f75f723ebc56b85f8a68674473b99f6a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/84",
+      "lite:sha256": "fbdbd4d378ec9821c3c493a5526e9ed1f734a9aefff390088b9cbfdea1b80a5a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/85",
+      "lite:sha256": "93b3b0e1a23e8ff03ee2850a42e87381212db2daa1a972560d85821a93924a82"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/86",
+      "lite:sha256": "865b0a2c80f0e0225805b694152dd89d12817ec814032494baf596aa3b237472"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/87",
+      "lite:sha256": "f04835ffea2aed023e8cdcb5a2f03987fc95d0197edada65684a64d0936fb8a5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/88",
+      "lite:sha256": "99811ffb44cc9c71ce7a41ebf83b7d0cfe72101a108b44b3962af48bae4faeb8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/89",
+      "lite:sha256": "af266006efd7f15252f3e2349aefddfdc68a3d24bbee5df831e23f970403a770"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/90",
+      "lite:sha256": "166bd0ede97d2bb72ab741f41ae2f7e6f23a5f9d948a52461e249d2747832274"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/91",
+      "lite:sha256": "b3d8b8e2c7085e6afafb93964ebb92631b9d1fd285b45e387bd72d4a9a391630"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/92",
+      "lite:sha256": "fe054dee5d56259c1923e1323a1571a4a8b4c56d11cba40828e3b393f4d3f419"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/93",
+      "lite:sha256": "acabcf83bc28ad6827caea509d7359196394074b89d3844e5fa5b70762c5ac64"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/94",
+      "lite:sha256": "911901d4d4097a56fa3f54d9fc3cd317d61521e9e66adaffef9f7772524e9efa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/95",
+      "lite:sha256": "1f19eee4828edb4f9b58098509468ad3639cbb4d3b0ab6c5dd6479b84c887242"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/96",
+      "lite:sha256": "6aeb400e746097a12c06cf277c7b5fb6137b130c429fe283339224e6453c1b9f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/97",
+      "lite:sha256": "d1023e0485e84f0dbfe7a9b552f1893b6d8cb8a678053e7c9eebcdf52f491152"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/98",
+      "lite:sha256": "8d65a276d0f6d14695872b3e026ddaeb86fbbc5404cfb93253b4a8ad8311f2fb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/99",
+      "lite:sha256": "c1c5b52fcf78f419f1c9cab8c3efc83a7c62fd765d97c27627bd776d15b7dc6b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/100",
+      "lite:sha256": "225644a7c87c30fa74e84069295153d37ff09768b53c018ed68d13a3307c2ff5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101",
+      "lite:sha256": "fd95aa0c29b703cef74853f326898f2198cac1dcd30a11902e681509aeb8cb3d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/102",
+      "lite:sha256": "31966c3d75883deeb8e0375ad280e51ff98690379d979e83bc7351eb8ab6c717"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/103",
+      "lite:sha256": "9f9f3dae67e2c348a7b8722aa519a84d0020ae40bb8061cff81fda6a0699d828"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/104",
+      "lite:sha256": "584ee9f0f260b754438c5d06e613fdcc7968d473910295c46c5085c65731977f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/105",
+      "lite:sha256": "0517de1387215382063c52df4e92b428a27efa4a2d0017a2ad67dc3cebe1f5ca"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/106",
+      "lite:sha256": "d2b59e6283642caa7c19d2837bcb1bfa5f80f1c839120f2c0d07fa03b7558c78"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/107",
+      "lite:sha256": "0423222ea5dbac3f470b6139597a27ac19b0a79522b05b9b929f8a22b12fe189"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/108",
+      "lite:sha256": "e4975495c1671d78b024eb05eae37aec39af1d2d0bcb812009c4fd1521ed06aa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/109",
+      "lite:sha256": "2254a7cf55c91661cd68a7afab5fcfc86e83cd4215c422e49da530939cf0adfd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/110",
+      "lite:sha256": "2b887061c821a384ab3551e0c862dae5430a88fb4f4cba41fae39169ddce73f6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/111",
+      "lite:sha256": "66ddc91758a618f7c4f0108eec845837cfdc308a20ae5abb43f7d64452b80d79"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/112",
+      "lite:sha256": "903e134ed36eac80a2021c34ccd2ef51199a36abedf94e70ca6aef5f7244e28c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/113",
+      "lite:sha256": "6b5bf4a6fb1e0a48fb4a61a1498fcf3445e2e57cbda55ca9ca7ca3b9d5ecaec0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/114",
+      "lite:sha256": "6fca99bfb8a6eec4786b5f296c9263ea0381614f6d9d093b29b0eaef6a86ebb4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/115",
+      "lite:sha256": "e4c6212eb0e18dbc7f3ea5ece126ed43a0569e9626fa503ff07ccb0666ae7980"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/116",
+      "lite:sha256": "41c6d1c7084dc4da7d33cf3d1e1d66d4718700b1fbebea7bd4fc75a72d79ea76"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/117",
+      "lite:sha256": "e34331a81ae9f63ae62a90be0da6d7079add57fd7af8e388f7a9b193a3676de7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/118",
+      "lite:sha256": "ca06e932686f410798c910ee9b66a98562743b047b04f51fbbfaa82f3f7f96de"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/119",
+      "lite:sha256": "32fdd30217f6cec11133de7ba00322d77400feb156275a57d512e5a025373e3c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/120",
+      "lite:sha256": "5e65efb82bc2838025332c22efa32a8a023023dae28bf2b647c40e95ea2f1498"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/121",
+      "lite:sha256": "5833599eba2aa3a5b21787cd423d20fedaa83b32c5d9f81dd2a405c734667358"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/122",
+      "lite:sha256": "ea175675add899070616648dd7da86ed0a8144765a8db18fc7fc795933b3b6d6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123",
+      "lite:sha256": "2f6e19424966385cfe62428a892de315df0f1c4c50dfe74cbeea5d3cb2e5afc9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/124",
+      "lite:sha256": "46d0a0b36a2efa66c79735b83355c4ceb87e3eafe0c5dadfd54d1c59c838f70f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/125",
+      "lite:sha256": "76b8cdd4b0b9baa8a77e5ae6ee22a351e6621a3aa90ffb2a407fb49108ef0920"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/126",
+      "lite:sha256": "df3bab9bbd567cb7f5253e540c69e691d1448efea85dfd9f609a62e3d4313b05"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/127",
+      "lite:sha256": "ec468045ad939860ccceaa33749006abb9578ce7e689e4294bfbfd85de71cc94"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/128",
+      "lite:sha256": "ef70ee460ea29bcca198f6407629b23e5cfda6fd3f9dd9d7ac5a4d6628d18afa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/129",
+      "lite:sha256": "b36dbd6ca499e0c33dc4c7af65554a0a9587bd1090ed9b5505920b07eb32f86a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/130",
+      "lite:sha256": "5e5c2b1e4a01c27e79100db61dea10ee731133a44e937a37ae9344214433559e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/131",
+      "lite:sha256": "db60e1631ed6ea9e0fabe05cd55c5aa43283b184756c06d2948881a9e5010876"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/132",
+      "lite:sha256": "27f2683047c1a140b72e4bddd478124bc8225c19e732716055bc522120ec0ec0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/133",
+      "lite:sha256": "3b87f0bbaf6c962040295f1fec5a23cd41a8131a022c614cd277a785bc5fadff"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/134",
+      "lite:sha256": "604f7e5754a46dd6b9685b4db8b4fed9915bb1e6fde8ef208c76adf92a1666fc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/135",
+      "lite:sha256": "a43ae773c9e9d396d1891a87559f1de4df34d69930cf9cf32d162782ae1da046"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/136",
+      "lite:sha256": "1ab54b33f7428c2c7e6e2e8c26fad20a5b4dedb073880f56800c957e666b2958"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/137",
+      "lite:sha256": "80b4a9010899ba8364c1615a40f09d32e1af7683dca1b0e821583493c02ca3c0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/138",
+      "lite:sha256": "0976c8d0cef87b132606aedb6ca1b1ce52ad9070ef04131d9c0e785646140464"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/139",
+      "lite:sha256": "7bccc2b1fc99a4d00436d333d6a6833788053af80cb326bfcac367f4e2b6edeb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/140",
+      "lite:sha256": "460421d538506511d8efc07cccad7d8cc58ac45072adb390c3f447ed9e6871ab"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/141",
+      "lite:sha256": "56c65981dc5cff16772aa9feddfe169b69ec2c078b48cfe1ce9662b35156e6a2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/142",
+      "lite:sha256": "853cbc1cd4d33feec6a1ff657737c73774d42616a51835708d65f5ffc17d0c9f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/143",
+      "lite:sha256": "e882c0e54c7c8372c89cb017cdeda24155b62db4974da6ffabf556bdf740cd91"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/144",
+      "lite:sha256": "2e630786c62e6c67efce7236aa19140866212902d7b7c8d9059598c58a09ec15"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/145",
+      "lite:sha256": "106b41d1d1787fa09cafd4d4dc538a183a36ff27cc9176600c1835e2a21ca32c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/146",
+      "lite:sha256": "e361f4c49157ae0aad2fd0e9817d45cdc3f049530fadcc126485d7828c1b381a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/147",
+      "lite:sha256": "33ff5b81cc4bfdb4dd9b69c35a99b788140ac737fe5b72635b66ff5a3b194d4a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/148",
+      "lite:sha256": "f738b1a005ac1a0284ecee310ef1aeac46fa8614ec58c840293fa61b52f0b5b6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/149",
+      "lite:sha256": "efd9814b3af7751dd1deee8697cbfba08e9ed8463ee0d4da9b5ad94e54103df9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/150",
+      "lite:sha256": "d744e07668339934e72d1996c4a175b1771127ba3a7152bd9b451983a7cc30d5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/151",
+      "lite:sha256": "8f28e8a57cc708cf885e5e4320fac3ea9d053e1e940ecc01f2522f3feaaa67f5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/152",
+      "lite:sha256": "e374d496252b43003ad76d5ef5a520c631fabbb766592d1c277e552fcd0ea031"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/153",
+      "lite:sha256": "4df5daf855d48bae3fb47a89028515567c7c7358f3e242af22c2800ea3247910"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/154",
+      "lite:sha256": "4085658ced7b3e11c58b9f0f1f1d64b83129f9fb91620629cf44ec1ed0c4fcde"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/155",
+      "lite:sha256": "52d2c41cffdc1aed8efe7417c1e9e68bd100f0dfd2dca4da5fb73eb1ab0e691d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/156",
+      "lite:sha256": "1a4957d9221f232e29db5004c63399187d83bd9d79dc55c9fcacfdca4fc73b5c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/157",
+      "lite:sha256": "b6ad5f33089085b62f72fd3fd0af11826bd050ce6e4de8cd0a270ec45f25f9dc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/158",
+      "lite:sha256": "c8070aef30791816bcd608607d924c97f87b67bb4204fc96f672b5e1f42d3d7a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/159",
+      "lite:sha256": "e8c8810ea2a5dc6a0096951484ff005ba2834bd37b0ac9fd430d26e49358badc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/160",
+      "lite:sha256": "309bd4ae7ba2ab025b983319c2b42527ae595bfd37b4c5b45bfd02ade4de602c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/161",
+      "lite:sha256": "47b6e3435dea7dc7142799aa09cd0aa6e1bdcb2b5ed57f303cee1b56dfcb76bc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/162",
+      "lite:sha256": "6ead333fb7ab0435cf8878c8966863163e75e01b5e28a93300ff5b09353d3748"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/163",
+      "lite:sha256": "3d05bd202fd0790c138b2a2ab546a490c5b691b91a42ae298932c6b1159ad624"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/164",
+      "lite:sha256": "3af6eec5cebbe0de55c3d5c186ca1444669f65b7804c286726942ecdf0f1baba"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/165",
+      "lite:sha256": "8100c362a02d0c2cb0141ddffb8323516fb17311358a0a965e2d02c5026f895b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/166",
+      "lite:sha256": "986766799907c3a723081b24601754b3e1e85d0146dfc5fa10e539f4fa766b2b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/167",
+      "lite:sha256": "ea154c27b1c760ea388b591a1dd15467bfe689a1527daa51c48a746fa90000c4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/168",
+      "lite:sha256": "65b81cb40c45a951a7baf939c00cf61cc9fbbe3cdd4b48934f302fbc0e7d71ff"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/169",
+      "lite:sha256": "33d6388bb14a3383da8f23678753efc188d6bfbf227ed3595096baf9a8cb905e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/170",
+      "lite:sha256": "8aceec7aee55cf1513ae12a1fee32e7ffb7b5c0c8ffda2f5aaba8188bc73d9a4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/171",
+      "lite:sha256": "0b8972a54a18a5cfe6ee6b614be27086d0f01f3f1900494d3a6f8a92e5b765f6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/172",
+      "lite:sha256": "a404bb26b1b5711bfc203aaa3f5cbefd6b8a483835fec366994af04809b91231"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/173",
+      "lite:sha256": "b6493cf3f3d0532b3d7af11c127f346bbfa8747e7b1f8ae07b1452e0f366c515"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/174",
+      "lite:sha256": "4aa79c79dfcf9a2f4dbbd850bfd76cf81426ba618dfef45c83d2862797cabbc3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/175",
+      "lite:sha256": "52edd7ee266de415aeb619c3bc6fbbb4fe53487f510071ba79e391f889a2c66b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/176",
+      "lite:sha256": "155fa1f1bb4ed072e3baaf9a0f9f9271de53bc02ea38773e9a61e9530ac59fac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/177",
+      "lite:sha256": "08684ee1b9b2136f1e65d182b642794923ea758dbad8709f2222fb30a5e8caef"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/178",
+      "lite:sha256": "f61fe202c4c2b70de61994ce7b3fb6ab9c0fadcadbea972553388d0a14d662af"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/179",
+      "lite:sha256": "9ae80a25c9d80eada3cca3ad3edecf1b51daf435e1479f6614ca92ab12df27b5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/180",
+      "lite:sha256": "4b70757111f7407b73fe880b9f4d095549fc8647da70a9ef97377647175bf7f4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/181",
+      "lite:sha256": "c3ef8d521417dd22fdbc33dae75b98e8fb4ce4ff6e573a7f737072463dad7617"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/182",
+      "lite:sha256": "c58ef2a30947cdb100bde9b2e3068f3fb9cfcbe4695a0c925a039c1d4c60bec4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/183",
+      "lite:sha256": "119654658bb4fe421428df0d291a5218ea5d80192ae3720608ef6d2a47b43979"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/184",
+      "lite:sha256": "59c36d151901a3aaa2f699d3224ef835eb0d6ade27be1aa54836cfd2ebdfdc50"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/185",
+      "lite:sha256": "bda1b3ab56c7ef90f9fa653289452606ad13dce6e3db04790e4d93ca39328545"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/186",
+      "lite:sha256": "3db5c7923b5d34f4d82c31f624f975f2af0bc53c1ed62d921f8ab7731445b2ef"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/187",
+      "lite:sha256": "c2f701b4ef2ea59536e900cade5fb1d7529c4ff096a8c17bfada0709ecc1501a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/188",
+      "lite:sha256": "38cffec108aa5ca8872ee316e62df284610003ee639e87e91250532a354c0686"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/189",
+      "lite:sha256": "5aa36297259d6c924e2be0711024675c25f91445bd66966c4949ddefd678c717"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/190",
+      "lite:sha256": "ee73104b8a333e3269fd7fa1b26b9281e4b1c809f9a2ce2291bafcaf856e367a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/191",
+      "lite:sha256": "1d49569cd9b962996acbcd98c63ee28d315f829cbe62902e9b464c74a1c54611"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/192",
+      "lite:sha256": "bd137e06f2d65e2f662e932bae8c653d6028d1842fce887da1d7c5a17de9c066"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/193",
+      "lite:sha256": "16b48e646013b3eab8416c48f2eb44d7bd7c4870c5b5da1d33037ccfc28ca61f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/194",
+      "lite:sha256": "52c95afadfb597bc3279ae9d0c88a48e8db3f1c0508e92f9b856009d9c79a4ba"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/195",
+      "lite:sha256": "6b6d4222e9618babb913b281900486ed4df6b27356f8540e71a40c7e99b7cd15"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/196",
+      "lite:sha256": "3cb28118a062b4bbe1f2bb6d070ac03ccdd9b12425a5301e185eb952c7b37dce"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/197",
+      "lite:sha256": "4b1f6aa6e890cf96d3665ccc4665d037b5426694734f4de845866180bd94ac35"
+    }
+  ]
+}

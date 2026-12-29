@@ -1,0 +1,53 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/astanga-hrudaya/kalpa-siddhi-sthana",
+  "url": "https://www.siva.sh/astanga-hrudaya/kalpa-siddhi-sthana",
+  "lite:kind": "book",
+  "position": 5,
+  "name": "Kalpa Siddhi Sthana",
+  "alternativeHeadline": "कल्पसिद्धिस्थानम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/astanga-hrudaya"
+  },
+  "lite:totalChapters": 6,
+  "lite:totalVerses": 275,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/kalpa-siddhi-sthana/1",
+      "lite:sha256": "62bb37dc587038cac80ff9c2d72f829d1cc9f503e9db4fa046c67d0f231944e6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/kalpa-siddhi-sthana/2",
+      "lite:sha256": "cd8769fdab39749d85e72dd8cdca4f1ba35744a5481d6c4268aa4caa08ded97e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/kalpa-siddhi-sthana/3",
+      "lite:sha256": "8293f43435e9e4b7181f620eb7e9229ed8a7f11e75c46f3e0c2c92d96922414e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/kalpa-siddhi-sthana/4",
+      "lite:sha256": "2329666b56956eb97e6e8ba5550a6f92f1712e3e28fc47edbc72ec6d052164cf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/kalpa-siddhi-sthana/5",
+      "lite:sha256": "c2c44e2c9019b4f6a9167e0cc23f4a2f0ee166d9360fa7a05b88d55a3608cfa3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/kalpa-siddhi-sthana/6",
+      "lite:sha256": "b2bcc31b5355841cd656ebb73869582fd8a1da67fd440d020e809206af6873d3"
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/bhagavad-gita/8",
+  "url": "https://www.siva.sh/bhagavad-gita/8",
+  "lite:kind": "chapter",
+  "position": 8,
+  "name": "The Yoga of Eternity",
+  "alternativeHeadline": "अक्षरब्रह्मयोगः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/bhagavad-gita"
+  },
+  "lite:totalVerses": 28,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/1",
+      "url": "https://www.siva.sh/bhagavad-gita/8/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": " अर्जुन उवाच ।  किं तद् ब्रह्म किमध्यात्मं किं कर्म पुरुषोत्तम । अधिभूतं च किं प्रोक्तमधिदैवं किमुच्यते ॥ ८-१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Arjuna said O best among men, What is that Brahman? What is Adhyatma? What is action ? What is declared to be Adhibhuta? And, what is Adhidaiva said to be?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/2",
+      "url": "https://www.siva.sh/bhagavad-gita/8/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "अधियज्ञः कथं कोऽत्र देहेऽस्मिन्मधुसूदन । प्रयाणकाले च कथं ज्ञेयोऽसि नियतात्मभिः ॥ ८-२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Madhusudana (destroyer of Madhu) Who and how is Adhiyajna here in this body,  And at the time of death, how are You to be known by people of concentrated minds?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/3",
+      "url": "https://www.siva.sh/bhagavad-gita/8/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "श्रीभगवानुवाच ।  अक्षरं ब्रह्म परमं स्वभावोऽध्यात्ममुच्यते । भूतभावोद्भवकरो विसर्गः कर्मसंज्ञितः ॥ ८-३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shri Bhagvan said Bramh is the Imperishable, the Supreme; Its essential nature (Svabhava) is called Self-knowledge ( Adhyatma) ; the offering (to the gods) which causes existence and manifestation of beings and which also sustains them is called action (Karma)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/4",
+      "url": "https://www.siva.sh/bhagavad-gita/8/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अधिभूतं क्षरो भावः पुरुषश्चाधिदैवतम् । अधियज्ञोऽहमेवात्र देहे देहभृतां वर ॥ ८-४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " O best among the embodied (men), Adhibhuta (knowledge of the elements) pertains to My perishable Nature and the Purusha or the Soul is the Adhidaiva; I alone am the Adhiyagya here in this body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/5",
+      "url": "https://www.siva.sh/bhagavad-gita/8/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम् । यः प्रयाति स मद्भावं याति नास्त्यत्र संशयः ॥ ८-५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " And at the time of death, anyone who departs by giving up the body while thinking of Me alone, he attains My state. There is no doubt about this."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/6",
+      "url": "https://www.siva.sh/bhagavad-gita/8/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम् । तं तमेवैति कौन्तेय सदा तद्भावभावितः ॥ ८-६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O son of Kunti (Arjuna), whosoever at the end leaves the body, thinking of any being, to that being only does he go because of his constant thought of that being."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/7",
+      "url": "https://www.siva.sh/bhagavad-gita/8/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "तस्मात्सर्वेषु कालेषु मामनुस्मर युध्य च । मय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयम् ॥ ८-७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore, think of Me at all times and fight. There is no doubt that by dedicating your mind and intellect to Me, you will attain Me alone."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/8",
+      "url": "https://www.siva.sh/bhagavad-gita/8/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "अभ्यासयोगयुक्तेन चेतसा नान्यगामिना । परमं पुरुषं दिव्यं याति पार्थानुचिन्तयन् ॥ ८-८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " O Partha,  by meditating with a mind which is engaged in the yoga of practice and which does not stray away to anything else, one reaches the supreme Person (Param Purush)  the Resplendent."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/9",
+      "url": "https://www.siva.sh/bhagavad-gita/8/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "कविं पुराणमनुशासितार-         मणोरणीयंसमनुस्मरेद्यः । सर्वस्य धातारमचिन्त्यरूप-         मादित्यवर्णं तमसः परस्तात् ॥ ८-९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who meditates on the Omniscient, the Anceint, the Ruler, subtler than the subtle, the Ordainer of everything, of inconceivable form, effulgent like the sun, and beyond darkness of ignorance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/10",
+      "url": "https://www.siva.sh/bhagavad-gita/8/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "प्रयाणकाले मनसाऽचलेन         भक्त्या युक्तो योगबलेन चैव । भ्रुवोर्मध्ये प्राणमावेश्य सम्यक्         स तं परं पुरुषमुपैति दिव्यम् ॥ ८-१०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "At the time of death, with unshaken mind, endowed with devotion, by the power of Yoga, fixing the whole life-breath (pran) in the middle of the two eyebrows, he reaches that resplendent Supreme Person (Param Purush)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/11",
+      "url": "https://www.siva.sh/bhagavad-gita/8/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "यदक्षरं वेदविदो वदन्ति         विशन्ति यद्यतयो वीतरागाः । यदिच्छन्तो ब्रह्मचर्यं चरन्ति         तत्ते पदं सङ्ग्रहेण प्रवक्ष्ये ॥ ८-११॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " That which is declared Imperishable by those who know the Vedas, that which the self-controlled (ascetics or Sannyasi) and passion-free enter, that desiring which celibacy is practiced that goal I will declare to thee in brief."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/12",
+      "url": "https://www.siva.sh/bhagavad-gita/8/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च । मूर्ध्न्याधायात्मनः प्राणमास्थितो योगधारणाम् ॥ ८-१२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having controlled all the passages (senses), having confined the mind in the heart, and having fixed his own vital force in the head, (and then) continuing in the firmness in yoga;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/13",
+      "url": "https://www.siva.sh/bhagavad-gita/8/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "ओमित्येकाक्षरं ब्रह्म व्याहरन्मामनुस्मरन् । यः प्रयाति त्यजन्देहं स याति परमां गतिम् ॥ ८-१३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Uttering the one-syllabled Om the Bramh and remembering Me, he who departs, leaving the body, attains to the Supreme Goal (eternal state)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/14",
+      "url": "https://www.siva.sh/bhagavad-gita/8/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "अनन्यचेताः सततं यो मां स्मरति नित्यशः । तस्याहं सुलभः पार्थ नित्ययुक्तस्य योगिनः ॥ ८-१४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Partha , to that yogi of constant concentration and single-minded attention, who remembers Me uninterruptedly and for long, I am easy of attainment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/15",
+      "url": "https://www.siva.sh/bhagavad-gita/8/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् । नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः ॥ ८-१५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having attained Me these great souls do not again take birth (here) which is the place of pain and is non-eternal: they have reached the highest perfection (liberation)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/16",
+      "url": "https://www.siva.sh/bhagavad-gita/8/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "आब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन । मामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते ॥ ८-१६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Arjuna, all the worlds together with the world of Brahma are subject to return. But, O kauntey, there is no rebirth after reaching Me."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/17",
+      "url": "https://www.siva.sh/bhagavad-gita/8/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "सहस्रयुगपर्यन्तमहर्यद् ब्रह्मणो विदुः । रात्रिं युगसहस्रान्तां तेऽहोरात्रविदो जनाः ॥ ८-१७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Those people who know the day of Bramha which is of a duration of a thousand Yugas (ages) and the night which is also of a thousand Yugas duration, they know day and night."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/18",
+      "url": "https://www.siva.sh/bhagavad-gita/8/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "अव्यक्ताद् व्यक्तयः सर्वाः प्रभवन्त्यहरागमे । रात्र्यागमे प्रलीयन्ते तत्रैवाव्यक्तसंज्ञके ॥ ८-१८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With the coming of day all manifested things emerge from the Unmanifest and when night comes they merge in that itself which is called the Unmanifested."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/19",
+      "url": "https://www.siva.sh/bhagavad-gita/8/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "भूतग्रामः स एवायं भूत्वा भूत्वा प्रलीयते । रात्र्यागमेऽवशः पार्थ प्रभवत्यहरागमे ॥ ८-१९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This same multitude of beings, being born again and again, is dissolved, helplessly, O Partha (into the Unmanifested) at the coming of the night and comes forth at the coming of the day."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/20",
+      "url": "https://www.siva.sh/bhagavad-gita/8/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "परस्तस्मात्तु भावोऽन्योऽव्यक्तोऽव्यक्तात्सनातनः । यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ॥ ८-२०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But verily there exists, higher than this Unmanifested , another unmanifested Eternal, which is not destroyed when all beings are destroyed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/21",
+      "url": "https://www.siva.sh/bhagavad-gita/8/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "अव्यक्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम् । यं प्राप्य न निवर्तन्ते तद्धाम परमं मम ॥ ८-२१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "What is called the Unmanifested and the Imperishable, That they say is the highest goal (Param-gati). They who reach It do not return (to this Sansar). That is My highest abode (eternal place or state)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/22",
+      "url": "https://www.siva.sh/bhagavad-gita/8/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "पुरुषः स परः पार्थ भक्त्या लभ्यस्त्वनन्यया । यस्यान्तःस्थानि भूतानि येन सर्वमिदं ततम् ॥ ८-२२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That highest Purusha (parmatma), O Partha, is attainable by unswerving devotion to Him alone within Whom all beings dwell and by Whom all this is pervaded."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/23",
+      "url": "https://www.siva.sh/bhagavad-gita/8/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "यत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः । प्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभ ॥ ८-२३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O best of the Bharata dynasty, I shall now speak of that time by departing at which the yogis attain the State of Non-return, and also (of the time by departing at which they attain) the State of Return."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/24",
+      "url": "https://www.siva.sh/bhagavad-gita/8/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "अग्निर्ज्योतिरहः शुक्लः षण्मासा उत्तरायणम् । तत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाः ॥ ८-२४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Fire, light, daytime, the birght forrnight (Shukla Paksh ), the six months of the Northern solstice (uttarayan) -by following this Path, persons who are knowers of Bramh attain Bramh when they die."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/25",
+      "url": "https://www.siva.sh/bhagavad-gita/8/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "धूमो रात्रिस्तथा कृष्णः षण्मासा दक्षिणायनम् । तत्र चान्द्रमसं ज्योतिर्योगी प्राप्य निवर्तते ॥ ८-२५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Smoke, night, as also the dark fortnight (Krishna paksh) and the six months of the Southern solstice (dakshidayan) -following this Path the yogi having reached the lunar light, returns."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/26",
+      "url": "https://www.siva.sh/bhagavad-gita/8/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "शुक्लकृष्णे गती ह्येते जगतः शाश्वते मते । एकया यात्यनावृत्तिमन्ययावर्तते पुनः ॥ ८-२६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bright and the dark paths of the world are verily thought to be eternal; by the one (the bright path) a man goes not to return and by the other (the dark path) he returns."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/27",
+      "url": "https://www.siva.sh/bhagavad-gita/8/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "नैते सृती पार्थ जानन्योगी मुह्यति कश्चन । तस्मात्सर्वेषु कालेषु योगयुक्तो भवार्जुन ॥ ८-२७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Partha,  no yogi [One steadfast in meditation.) whosoever has known these two courses becomes deluded. Therefore, O Arjuna, be you steadfast in yoga at all times."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/8/28",
+      "url": "https://www.siva.sh/bhagavad-gita/8/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "वेदेषु यज्ञेषु तपःसु चैव         दानेषु यत्पुण्यफलं प्रदिष्टम् । अत्येति तत्सर्वमिदं विदित्वा         योगी परं स्थानमुपैति चाद्यम् ॥ ८-२८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whatever fruit of merit is declared (in the scriptures) to accrue from (the study of) the Vedas, (the performance of) sacrifices, (the practice of) austerities, and charities beyond all this goes the Yogi, having known this; and he attains to the Supreme Primeval (first or ancient) Abode (Param-gati)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/8"
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/ashtavakra-gita/8",
+  "url": "https://www.siva.sh/ashtavakra-gita/8",
+  "lite:kind": "chapter",
+  "position": 8,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/ashtavakra-gita"
+  },
+  "lite:totalVerses": 4,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/8/1",
+      "url": "https://www.siva.sh/ashtavakra-gita/8/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अष्टावक्र उवाच।  तदा बन्धो यदा चित्तं किञ्चिद्वाञ्छति शोचति।  किञ्चिन्मुञ्चति गृह्णाति किञ्चिद्धृष्यति कुप्यति॥८-१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sri Ashtavakra says: There is bondage, as long as mind desires something, grieves about something, sacrifices something, accepts something, is pleased about something or is angry about something."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/8/2",
+      "url": "https://www.siva.sh/ashtavakra-gita/8/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "तदा मुक्तिर्यदा चित्तं न वांछति न शोचति। न मुंचति न गृण्हाति न हृष्यति न कुप्यति॥८- २॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Liberation is when mind does not desire, does not grieve,  does not sacrifice, does not accept, is not pleased or get angry."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/8/3",
+      "url": "https://www.siva.sh/ashtavakra-gita/8/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "तदा बन्धो यदा चित्तं सक्तं काश्वपि दृष्टिषु। तदा मोक्षो यदा चित्तम- सक्तं सर्वदृष्टिषु॥८- ३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There is bondage when mind is attracted towards any of the visible things and liberation is when mind is not attracted to anything visible."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/8/4",
+      "url": "https://www.siva.sh/ashtavakra-gita/8/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "यदा नाहं तदा मोक्षो यदाहं बन्धनं तदा। मत्वेति हेलया किंचिन्- मा गृहाण विमुंच मा॥८- ४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There is bondage, as long as there is feeling of 'I' and 'my' and  liberation is when there is no feeling of 'I' and 'my'. Knowing this stay playful neither accepting nor sacrificing anything."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/8"
+      }
+    }
+  ]
+}

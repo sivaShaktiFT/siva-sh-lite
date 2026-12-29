@@ -1,0 +1,124 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/arthashastra/dharmasthiyam",
+  "url": "https://www.siva.sh/arthashastra/dharmasthiyam",
+  "lite:kind": "book",
+  "position": 3,
+  "name": "Concerning Law",
+  "alternativeHeadline": "धर्मस्थीयम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/arthashastra"
+  },
+  "lite:totalChapters": 20,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/1",
+      "lite:sha256": "9f3957f682a1419e0c233059ec9d76d970c9cfedb8caf42a63f70712eb3b8f4d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/2",
+      "lite:sha256": "65dc583a0afb778609400563006c7def1f2e64f39995a99f46b66c71fac1158a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3",
+      "lite:sha256": "fa247ca7b17ef6f27ceae36917738396f1cc556edfc9bba6ac04fcec377f9bda"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4",
+      "lite:sha256": "3bbbb1782e3e63c00d6919db71e4ac6fed34f4fb6581a621932eab82484cdf40"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5",
+      "lite:sha256": "355801327bf63a946a9f960b58402fd315c312b3a037c4578d1782ce8a2753e1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/6",
+      "lite:sha256": "8cfc6a1b84a49800e0efa28220cdaf160f4a853286fabb2e394eefc4fa2c299f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/7",
+      "lite:sha256": "08d9a83cbc7b74c6fce7a712b126585eb4e338df1c4e8a683f4ebbaf407eb715"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/8",
+      "lite:sha256": "ca28c4d0327fca4c3cf9e0c3d0da7c5e384785768bd9e48a9750c2a46e2f3c03"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/9",
+      "lite:sha256": "d95c5126cea34e4171a335d810839a9ef25806b466843a2c5bf3b34111a476f6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/10",
+      "lite:sha256": "296e12d32b6eeb6fcaa333875ae67f89031e1f093c3cbb0fca1d7235d2eeea56"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/11",
+      "lite:sha256": "628e1594275ecb7e38546154c2e09abe627865780ffd57fa4eefaa1aa4ce94b3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/12",
+      "lite:sha256": "c46d2c7869b9fb91429047055017e51c63c089d3e5a8e18b26e671d16e83f2ac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/13",
+      "lite:sha256": "62862e4103281000e256032fa7d952b838747a939c252258309e3674fb247a81"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14",
+      "lite:sha256": "6a87fc529867f9a7828aa90797fddbb09859cf2c0f15f16accdb0db925df213b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/15",
+      "lite:sha256": "045e1bf50a21ebd26c1612317b0a6f60c68ce06606a16b16e8ee572c10478bcf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/16",
+      "lite:sha256": "8c8d9e849ce28dd13b24d971acd9aca0b22496523061feaf563136d8fccce1c4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/17",
+      "lite:sha256": "898a19dc5282978fe2ad6d2263f72a6de91fb4868ed08f153d4f33b99a534034"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/18",
+      "lite:sha256": "350468c84e662bf8ccc02960d51f0a6899c675aaa852674bc5e82de2362eba75"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/19",
+      "lite:sha256": "4977e02aa8180e701553b9012f32803ce402283222c913de8e3ccf32eb163afb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/20",
+      "lite:sha256": "26ed2ebab5581f840a8402ddcfe8b611f35099e45d8e413de643f91894d41d9a"
+    }
+  ]
+}

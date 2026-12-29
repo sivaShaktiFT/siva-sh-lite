@@ -1,0 +1,481 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59",
+  "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59",
+  "lite:kind": "chapter",
+  "position": 59,
+  "name": "Symptoms and Treatment of the defects of Urine (Mutra-dosha)",
+  "alternativeHeadline": "मूत्रकृच्छ्रप्रतिषेधाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra"
+  },
+  "lite:totalVerses": 27,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/1",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो मूत्रकृच्छ्रप्रतिषेधमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the chapter which deals with the (symptoms and) medical treatment of the defects of urine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/2",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/3",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": " वातेन पित्तेन कफेन सर्वैस्तथाऽभिघातैः शकृदश्मरीभ्याम् | तथाऽपरः शर्करया सुकष्टो मूत्रोपघातः कथितोऽष्टमस्तु ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When affected by Vata, Pitta, Kapha, and all types of injuries, as well as by the presence of stones, the condition caused by the obstruction of urine is described as extremely painful. This is referred to as the eighth condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/4",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अल्पमल्पं समुत्पीड्य मुष्कमेहनबस्तिभिः | फलद्भिरिव कृच्छ्रेण वाताघातेन मेहति ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When a small amount of urine is repeatedly squeezed out with force, similar to the painful difficulty of passing urine due to the obstruction caused by Vata, it leads to difficulty in urination, akin to the pain of passing urine with stones."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/5",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "हारिद्रमुष्णं रक्तं वा मुष्कमेहनबस्तिभिः | अग्निना दह्यामानाभैः पित्तघातेन मेहति ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the urine is hot, yellow, or red, and is obstructed by the force of Vata, it indicates that the person is suffering from the burning sensation caused by the excessive action of Pitta, leading to difficulty in urination due to the Pitta imbalance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/6",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "स्निग्धं शुक्लमनुष्णं च मुष्कमेहनबस्तिभिः | संहृष्टरोमा गुरुभिः श्लेष्माघातेन मेहति ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the urine is thick, white, and warm, and is obstructed by the force of Vata, it indicates that the person is suffering from a condition where the body is affected by an excess of Kapha, causing a blockage in the urinary tract and resulting in difficulty in urination due to the imbalance of Kapha. The person may also experience a sense of heaviness and rough skin."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/7",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": " दाहशीतरुजाविष्टो नानावर्णं महुर्मुहुः | ताम्यमानस्तु कृच्छ्रेण सान्निपातेन मेहति ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person suffering from this condition experiences burning or cold sensations, along with intense and frequent pain. The urine appears to have various colors and is passed with great difficulty. This condition is caused by the disturbance of the three doshas (Vata, Pitta, and Kapha) and is accompanied by fever, indicating a manifestation of a complicated or aggravated disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/8",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "मूत्रवाहिषु शल्येन क्षतेष्वभिहतेषु च | स्रोतःसु मूत्राघातस्तु जायते भृशवेदनः  ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the urinary passages are injured or harmed by a wound or any other kind of trauma, there arises a severe obstruction in the channels, leading to a painful condition of the urinary system. The person experiences intense pain due to the blockage in the urinary passages."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/9",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "वातबस्तेस्तु तुल्यानि तस्य लिङ्गानि लक्षयेत् | शकृतस्तु प्रतीघाताद्वायुर्विगुणतां गतः ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The signs of a wind-induced obstruction in the bladder are similar to those caused by the presence of a stone. However, when there is a recurrent impact or injury, the wind (Vayu) loses its normal function and leads to a deterioration in its usual state."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/10",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "आध्मानं च सशूलं च मूत्रसङ्गं करोति हि |  अश्मरीहेतुकः पूर्वं मूत्राघात उदाहृतः ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It causes bloating and pain, along with urinary retention. The previous cause of urinary obstruction has been identified as the presence of a stone."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/11",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "अश्मरी शर्करा चैव तुल्ये  सम्भवलक्षणैः | शर्कराया विशेषं तु शृणु कीर्तयतो मम ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The stone and sugar, having similar characteristics, are both mentioned together. However, listen as I explain the specific qualities of sugar."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/12",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "पच्यमानस्य पित्तेन भिद्यमानस्य वायुना | श्लेषमणोऽवयवा भिन्नाः शर्करा इति सञ्ज्ञिताः ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The sugar, when digested by Pitta and broken down by Vayu, and the components of mucus are considered to be distinct. These are referred to as \"Sharkara\" in this context."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/13",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "हृत्पीडा वेपथुः शूलं कुक्षौ  वह्निः सुदुर्बलः | ताभिर्भवति मूर्च्छा च मूत्राघातश्च दारुणः ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The heartache, trembling, and pain, along with a weak digestive fire in the abdomen, cause fainting and severe urinary obstruction."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/14",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "मूत्रवेगनिरस्तासु तासु शाम्यति वेदना | यावदन्या  पुनर्नैति गुडिका स्रोतसो मुखम् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the urinary urge is relieved, the pain subsides, but as soon as another obstruction arises, the pain returns, blocking the mouth of the channels."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/15",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "शर्करासम्भवस्यैतन्मूत्राघातस्य लक्षणम् |  चिकित्सितमथैतेषामष्टानामपि वक्ष्यते ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is the characteristic of urinary obstruction due to the formation of sugar (sharkara). The treatment for this condition, along with the eight types of it, will be described."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/16",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "अश्मरीं च समाश्रित्य यदुक्तं प्रसमीक्ष्य तत् | यथादोषं प्रयुञ्जीत स्नेहादिमपि च क्रमम् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment for urinary obstruction (ashmari) should be considered by examining the previously mentioned characteristics. According to the dosha involved, one should use appropriate treatments, starting with oils or other substances in a sequence."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/17",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "श्वदंष्ट्राश्मभिदौ कुम्भीं हपुषां कण्टकारिकाम् | बलां शतावरीं रास्नां वरुणं गिरिकर्णिकाम् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The verse lists various medicinal plants and substances for treating conditions such as urinary obstruction. It mentions Shvadanshtra (a type of medicinal plant), Ashmabhid (likely referring to plants that help with stone-related ailments), Kumbhi (a medicinal herb), Hapusha (another plant), Kantakari (a medicinal herb), Bala (a well-known herb for strength), Shatavari (a popular herb for vitality), Rasa (possibly referring to the juice or essence of a plant), Varuna (a plant often used in Ayurvedic treatments for urinary issues), and Girikarnika (a medicinal plant known for its therapeutic properties)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/18",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "तथा विदारिगन्धादिं संहृत्य त्रैवृतं पचेत् | तैलं घृतं वा तत् पेयं तेन वाऽप्यनुवासनम् ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The verse suggests that a mixture of Vidarigandha, Trivrita, and other ingredients should be prepared. This preparation can be consumed along with either oil or ghee. Additionally, it can be used for anointing the body as a form of treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/19",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "दद्यादुत्तरबस्तिं च वातकृच्छ्रोपशान्तये |  श्वदंष्ट्रास्वरसे तैलं सगुडक्षीरनागरम् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The verse advises giving an upper enema (uttara basti) for the alleviation of wind-related disturbances. Additionally, it suggests using oil made from the juice of dog-tooth (shvadamstra), mixed with sugar, milk, and nagara (ginger), for therapeutic purposes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/20",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "पक्त्वा तत् पूर्ववद्योज्यं तत्रानिलरुजापहम् |  तृणोत्पलादिकाकोलीन्यग्रोधादिगणैः कृ(शृ)तम् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The verse suggests preparing a medicinal preparation by boiling the ingredients as before and applying it to treat wind-related pains. It also mentions using plants like grass, water lilies, and others, including neem and similar herbs, in the formulation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/21",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "पीतं घृतं पित्तकृच्छ्रं नाशयेत क्षीरमेव वा |  दद्यादुत्तरबस्तिं च पित्तकृच्छ्रोपशान्तये ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The verse suggests that ghee or milk should be consumed to alleviate the discomfort caused by Pitta-related disturbances. Additionally, an enema (Uttaravasti) should be administered to help relieve the symptoms of Pitta-related issues."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/22",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "एभिरेव कृतः स्नेहस्त्रिविधेष्वपि बस्तिषु | हितं विरेचनं चेक्षुक्षीरद्राक्षारसैर्युतम् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The verse suggests that the application of oil, in three different forms, in enemas is beneficial. The appropriate use of these oils, combined with purgation (Virechana) using substances like sugarcane juice, milk, or grape juice, is advised for optimal therapeutic effect."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/23",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "सुरसोषकमुस्तादौ वरुणादौ च यत्  कृतम् | तैलं तथा यवाग्वादि कफाघाते  प्रशस्यते ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The verse indicates that oils prepared with substances like Surasoshaka, Musta, Varuna, and other similar ingredients, as well as oils made from barley or similar grains, are highly effective in treating conditions caused by an imbalance in Kapha. These oils are beneficial when used in the treatment of Kapha-related disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/24",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "यथादोषोच्छ्र्यं कुर्यादेतानेव च सर्वजे |  फल्गुवृश्चीरदर्भाश्मसारचूर्णं च वारिणा ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The verse describes how, depending on the specific Dosha imbalance, a treatment should be prepared. It suggests using a combination of various medicinal powders, including Phalgva, Vrishchira, Darbha, Ashmasara, and others, which should be mixed with water for effective treatment. This mixture is beneficial for addressing all types of ailments arising from Dosha imbalances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/25",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "सुरेक्षुरसदर्भाम्बुपीतं कृच्छ्ररुजापहम् |  तथाऽभिघातजे कुर्यात् सद्योव्रणचिकित्सितम् ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The verse suggests that a medicinal preparation made from Surékṣura (a medicinal plant), Darbha (a type of grass), and water, when consumed, alleviates difficulties caused by various types of pain, including those from injuries. This mixture is considered an immediate remedy for treating wounds effectively."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/26",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": " मूत्रकृच्छ्रे शकृज्जाते कार्या वातहरी क्रिया | स्वेदावगाहावभ्यङ्गबस्तिचूर्णक्रियास्तथा ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When urinary difficulty (mūtrakṛcchra) arises, treatments that alleviate Vāta are recommended. These include sweating therapies (swedāvagāha), oil massage (abhyanga), enema (vasti), and the use of medicinal powders (cūrṇakriyā) as effective remedies."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/27",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": " ये त्वन्ये तु तथा कृच्छ्रे तयो प्रोक्तः क्रियाविधिः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For those who experience other types of difficulty (kṛcchra), the treatment procedures (kriyāvidhi) are as previously mentioned."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59"
+      }
+    }
+  ]
+}

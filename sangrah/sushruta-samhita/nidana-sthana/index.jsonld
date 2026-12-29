@@ -1,0 +1,102 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana",
+  "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana",
+  "lite:kind": "book",
+  "position": 2,
+  "name": "Nidana Sthana",
+  "alternativeHeadline": "निदानस्थानम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/sushruta-samhita"
+  },
+  "lite:totalChapters": 16,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/1",
+      "lite:sha256": "ab0db358455509266e4722a72ca85b65df9bbe3b8e8d58315dc1cee8c6f33bc5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2",
+      "lite:sha256": "6f16b190dd6ca834f44106c157763edb2556db0372670528065a3241bd4fe6aa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/3",
+      "lite:sha256": "1f5d518771d2cac68e4dfe630e4ba28aa3dbe372d5a2ca3b397576f364d1fc2d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/4",
+      "lite:sha256": "88ca323e2ad4bd6e8a2fbad43c63016f60241fc0e48a59884725dfce29199136"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/5",
+      "lite:sha256": "654e6a3c2256033b3012fb834d933de5a9fbf53138f44c0fac2fd9a75232f33a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/6",
+      "lite:sha256": "01083dda9bd4fd7dbcfd87927fb5e6aceb89502c5fe66154119d27c8c4eb7aac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/7",
+      "lite:sha256": "5fa2d0ab7021290024297b2397ba2d996aa4bc4cb0eb22d192503338e842f9b2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8",
+      "lite:sha256": "b782b768ff5da1cc52d7a4e28bd8b933f001d54a6696384e467f0292155e6b3a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9",
+      "lite:sha256": "9d8b4260a52ff492739fd0a9cb8cdaca078e2c41518a559f1bed440de1bfc716"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/10",
+      "lite:sha256": "2cec7f5beeb4c4bf1b02305bafd857f142982bb3c94d0116c2657cdcb9c96993"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/11",
+      "lite:sha256": "9362c4b56ff46f99b9d4c7360d2774a85587745f4db32c337b47cdb04c3ae59c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/12",
+      "lite:sha256": "42aa044a57c299048af1b9fd836cdb9a1db9016f46ec9b3e6e5b41efa73c6ee0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/13",
+      "lite:sha256": "61fa7ea4f8199fd001eadf421cece4a2aabdf3813bf5d5ce2e93a3b71d7db343"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/14",
+      "lite:sha256": "c20d7b907e80d0d6599b959aee660986865ddee956be90c38c35adde57822b7e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/15",
+      "lite:sha256": "c02c850aa52e6812f25bbb0b853feeaefcfaaf1d6e86f0de6af0e9e7e7f009eb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/16",
+      "lite:sha256": "bec5cf5f932b1625c3759c2b04a0b2c3831978f5a6231808112a55f7fcacc5f7"
+    }
+  ]
+}

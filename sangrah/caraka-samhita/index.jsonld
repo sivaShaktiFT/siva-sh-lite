@@ -1,0 +1,57 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "BookSeries",
+  "@id": "https://www.siva.sh/caraka-samhita",
+  "url": "https://www.siva.sh/caraka-samhita",
+  "lite:kind": "epic",
+  "name": "Charak Samhita",
+  "alternativeHeadline": "चरकसंहिता",
+  "lite:totalBooks": 8,
+  "hasPart": [
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana",
+      "lite:sha256": "befda3a7424960979f9fc7a27677e107f12a49fad6f5d3d8be9d4eda550546d4"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana",
+      "lite:sha256": "cad2b7dd4c56208cd993b86dc4544d9bfe35b73ff6a121390f41048716902e19"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/caraka-samhita/vimana-sthana",
+      "lite:sha256": "f4733ade1152e134f0ebb9906db523a0d5eb4c28b06e724cc46467f90fac0af9"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/caraka-samhita/sharira-sthana",
+      "lite:sha256": "b4f6e0aa352c99c53ad62ecb19e8ad6aa78588a044a2f65ab48f0bca93252961"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/caraka-samhita/indriya-sthana",
+      "lite:sha256": "4f1e6d2432419fdd7d81ce292431576cc833b0f07f04b6d975a6bf3996fd584b"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana",
+      "lite:sha256": "9b5d8eb5534569a78de3d015c769f603f87035f73ddc913759e66a175242f213"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana",
+      "lite:sha256": "b018aa12fd28582e3c267ec0dc98f94db5f29a806dcbbaf62d7f6c187199d79b"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana",
+      "lite:sha256": "c5bf754b1ce10fbe6980b9ee710fdcc03bdc14940b66940f77b9ecba4d6a1eca"
+    }
+  ]
+}

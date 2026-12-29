@@ -1,0 +1,400 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/ramayana/aranya-kanda",
+  "url": "https://www.siva.sh/ramayana/aranya-kanda",
+  "lite:kind": "book",
+  "position": 3,
+  "name": "Aranya Kanda",
+  "alternativeHeadline": "अरण्यकाण्ड",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/ramayana"
+  },
+  "lite:totalChapters": 75,
+  "lite:totalVerses": 2447,
+  "lite:chapterLabel": "सर्ग",
+  "lite:verseLabel": "श्लोक ",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/1",
+      "lite:sha256": "0db3b1e9dc23948fdc9819a6849f6372b1ad5f765d728f22f48940d4d50fac1c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/2",
+      "lite:sha256": "db8cae7a808feca695af126633c4c4e7b8d4d65c86826e491c32411458489205"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/3",
+      "lite:sha256": "41cc9578da19d1de8db5df78825bc6d47108befd4a1d1e0639f8cd0726ed9d33"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/4",
+      "lite:sha256": "454a356a34d7e6c78ee452d7274d9ba30d8ab042b9892587397ed29d1d8e5a2a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/5",
+      "lite:sha256": "b5be977b27286239dbaaa930055cdd49d9d10a394e51669df9aaf1b62ac7855e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/6",
+      "lite:sha256": "f4ecee86f298f5e75bb4c91b85438640bb555919fa3f10eec572ac670a796d7e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/7",
+      "lite:sha256": "b4afba21671719e5e130fa2184de0ce3a33723396f938ee8891af44ab31ba6a1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/8",
+      "lite:sha256": "22b8f5751867d6e07e1703eba3dc3e18cb38f662ae604725e26cfcf9402b97ba"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/9",
+      "lite:sha256": "e0e73d313b3235f56be8fbe8ba9567142d5212c39b1e07631f710a874b34bba5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/10",
+      "lite:sha256": "e56c97edd33d1e8836c39c5d6322aaeb6caa6d7d0950126282aec385eea7fe79"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/11",
+      "lite:sha256": "74ce8d45ecdc6f9abc047227d7fd9250924d0f930d65fc093a8d698b5af52e75"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/12",
+      "lite:sha256": "cf7b0bd875be4bd0eba58d2ba3bcc12fdabf54287c682cc93f94ff1b701e3da5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/13",
+      "lite:sha256": "78aa9e0c791c3496d634404f989260846e5499d540a65f92d967d6eb3c9b9383"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/14",
+      "lite:sha256": "c88a09dab01d13db7f6a4faa84caa72c94462bb617559a0683bc02f058ee1101"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/15",
+      "lite:sha256": "a70f1425048b8ba0f73b8b26021dcc14a0dd1e4b546075647566cf9b9d7fbba5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/16",
+      "lite:sha256": "22b0973b6c0b32d43e282a642480b5606f392176b7a056caafdd4a3b3e580369"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/17",
+      "lite:sha256": "2d93ac72dfcbc9e7694d02823c922296862785765e084fad8a038847f49dfe6d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/18",
+      "lite:sha256": "f3b8e5dc6f00c38b458d7a177b478529913be4794abd765e7c556d9501d93201"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/19",
+      "lite:sha256": "58b550aa05ed5f51b2a9bd7b7b10185b67531c663e1dd29e0ba540b8b01dfd69"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/20",
+      "lite:sha256": "3a06aca7536ffbc6091862464fd279693504c89d3ab9414432b09b84053fd718"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/21",
+      "lite:sha256": "4dcc03797efc382da915790688c19352b3a04b6640afac0cf57fbd001d7c234f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/22",
+      "lite:sha256": "813f2349918739c74d79d732109007a15bfa48300462974c892b855e4168e616"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/23",
+      "lite:sha256": "df6a75ff560edb9b0112d5ec8dce67bddbafecb26983d66dafe2135e56a8e28b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/24",
+      "lite:sha256": "9b97f0aefd3de8b813f6104db22521cfeb36878e07dbee06a705b0d7ed8a6c3f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/25",
+      "lite:sha256": "b8f4f27d3b8850076c7671583bb1e70321e28197a776e735086e5de5d7ebf9ac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/26",
+      "lite:sha256": "93d0cb6a7f1dd68f9a5f5a509c9f359777d01840cb6aac76827acbd69aedf072"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/27",
+      "lite:sha256": "5ae3f33dcd2762d445a7fb33d8e93451c740e930844609aa2d0e8f638149955f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/28",
+      "lite:sha256": "bf422fa97cca3b4570fa7f1456da1f7ffe37c4407248117df298566af2d01b76"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/29",
+      "lite:sha256": "919db6371336090a042b2c3935dedc2d57d16936d1d4882e0e7b3bf511fea81a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/30",
+      "lite:sha256": "701b6110f54f2583f9a5f7808c7bedc2cf2bfa8439c71726a92bb3346cff2d54"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/31",
+      "lite:sha256": "5d170415abc01d501481088080bde8edde7fd785a146bba350bb168e549e239e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/32",
+      "lite:sha256": "a5b3f24382e69782387cb83aa25f0f407b0a7cd544ce7ffcfdff2627f608679a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/33",
+      "lite:sha256": "8f82c17ce3751eceed4e2e27b71ea746cfd667a994d498db646a701677bfc2fc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/34",
+      "lite:sha256": "e7c0778ca41235fb9a35b6aee7d6488c526ba5c728ccc38f252216cc98df0faa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/35",
+      "lite:sha256": "e346d618e14726b454e3312596bd87194a5de9104551dba041b5325e7c6c8e9b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/36",
+      "lite:sha256": "6f65b6465ce97f2b5c18a7debe317d106a66f2dda0abf32565e516879ac1295f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/37",
+      "lite:sha256": "e9680b8529fd9b27a35be8ec9da8216a6b9ab7b792692126a48da4153816eb44"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/38",
+      "lite:sha256": "8a1c3cf85d968417d133cceee8c9e1a81867f544f6f6c02a5e2e16ca9d284463"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/39",
+      "lite:sha256": "afc0050d77b0dca6550c13e0204a8fe591d97b83ad92ad3bbf5ad4fc665b14e2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/40",
+      "lite:sha256": "6713ce958fdbb5b0d0209cdbc2bea49abcd7365650cd7720b486c1c2d647b84f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/41",
+      "lite:sha256": "3af4fa7190a7f45104d76489cf78a0c1b6e50ea91103e5ff1e21e61a12e138fa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/42",
+      "lite:sha256": "9769aec37a70747247a7b41eafd98aae447cfd83443c876996d87304dc5b6960"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/43",
+      "lite:sha256": "70862fce48e3d50929c0e45b7d31fb474d7f5c28a4a68752cbd5130251b67194"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/44",
+      "lite:sha256": "09763b72b33646e5d523491ff963063b4000d6b07d8374e8b7112a00dcb06615"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/45",
+      "lite:sha256": "cb110420211cc821a5f54cc4b7ae8e483b7291942466d54727c5ec47d2393172"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/46",
+      "lite:sha256": "9484386548bce38141bbace9bad4fd0253bf2848ee8cf4ffa961acdfdf5d81b6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/47",
+      "lite:sha256": "860e96c26d155f31fbe478064b6b6c8406a7fd0b2c2ec85c26e4da3dcf72ce0e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/48",
+      "lite:sha256": "e9f8019a3dfd2b85c61708cf9580e9f769fa09e66fae473ca28f19c3cd14d62e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/49",
+      "lite:sha256": "279aceda325a06e1e6098b8802afa70f5126bcfd4c8612a7f7dceaf563caa526"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/50",
+      "lite:sha256": "e369c78924560c7533de37f7d7f6269853d320bc485e72e053b03bbb6a0fc078"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/51",
+      "lite:sha256": "40485ba9fa22a6982db7f253344031c982bcfc73d8c367545c49e1acdf2e3df1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/52",
+      "lite:sha256": "c51940287e1d76f2a0258586d2e2d79b4bf74b4ba3b8a37342883a9943bf02ff"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/53",
+      "lite:sha256": "043bbbdb8f0511f1718c3c91ec7b084f18d90a3325dc82c31d80c329df6912c3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/54",
+      "lite:sha256": "5b4900870600fd21b1c2a60b275adb9772ebd90ed0cc04bd30f392b86a2e1568"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/55",
+      "lite:sha256": "91cd5969f82cfa2f37428d207d25a20438888fb543cf4f167e8dfbd1e4f81706"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/56",
+      "lite:sha256": "3b8692e563d3ab88a0d4c099d104f58d4173bfd6c519e0cdedffc5c0fe640213"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/57",
+      "lite:sha256": "e65b63ee17cd2572a73751730000bdabdcc432765f9e96d72e434f0310a9b2f6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/58",
+      "lite:sha256": "63f4de66062827d0602d1344750be9c6e6a4993e8aa5005070abe30612e883d9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/59",
+      "lite:sha256": "eb0362df39fce4f5961cf4c69d58c7e632b2b6aef011a1b4beae2633f1cd6733"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/60",
+      "lite:sha256": "b2baf1e098145165720fd6525188e669f60762e1796d3a78dd17615aeae754fe"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/61",
+      "lite:sha256": "eedc1cb31671b746ecaa8e191e8c9054d8154704d7e87721c5ba22318f6bc2f3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/62",
+      "lite:sha256": "e7f79c03c5084f8627671d22b52ba5b7e54cccd52047727bf4647fe50eb40cd5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/63",
+      "lite:sha256": "ed207eb06553610fc9d76e4f731f263578eabcd721e8ff3521280a2ca18ad6ee"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/64",
+      "lite:sha256": "0f2319d3d822a6d2bb8d01cc5592f3f919ffb98ab2eedbbef7583e360b9230b3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/65",
+      "lite:sha256": "d0a01670b23b973bd54f8281801efccadf7d2d752d25c1996585cecb73ccf3fc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/66",
+      "lite:sha256": "8acfcab9e4386f17600ea87e2d9db2f5569bc7798b1bbef09fbce30718bbdc61"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/67",
+      "lite:sha256": "3ebd480f53ee459fc37b78f48fa8bac9e65a62a88474de39cb15c6e21595e4a4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/68",
+      "lite:sha256": "f97119b15b1af1de61e9df0b1b247426bffcf10318758360cc440dcd84106443"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/69",
+      "lite:sha256": "bc2b393d09912f1bd3a46d4803d67786d37dc01545f966c5ae904bab2eb99257"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/70",
+      "lite:sha256": "ee98ad3290c4abd69868dd33e5927095ff673db88897dbb412bc3b45a50da7e5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/71",
+      "lite:sha256": "c77083a37ed742b98358b4a56a6102274454dae25a5e6a9bdd563f1a544a2e16"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/72",
+      "lite:sha256": "9d38db351f40124b44ff336b8024d405cb806032e12de41cdcc84c4b076d8a62"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/73",
+      "lite:sha256": "d391d469b8d29c65cd537e55b21ca1b7bbb003b79e92712900a43c050bc96050"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/74",
+      "lite:sha256": "788cf5e24f846b70e81b8fa46e6c378d2d9cfcd2d34ec47a0536522ed6f9c0ac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda/75",
+      "lite:sha256": "39a5753767d8e83624f45eeb697960cfef6817508521460d1ca60d7eb30c1c1c"
+    }
+  ]
+}

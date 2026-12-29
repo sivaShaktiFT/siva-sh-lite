@@ -1,0 +1,663 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/amritanada-upanishad",
+  "url": "https://www.siva.sh/amritanada-upanishad",
+  "lite:kind": "hymn",
+  "name": "Amṛtanāda Upaniṣad",
+  "alternativeHeadline": "अमृतनादोपनिषत्",
+  "lite:totalVerses": 38,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/1",
+      "url": "https://www.siva.sh/amritanada-upanishad/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "शास्त्राण्यधीत्य मेधावी अभ्यस्य च पुनः पुनः\nपरमं ब्रह्म विज्ञाय उल्कावत्तान्यथोत्सृजेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The wise man, having studied the Śāstras, meditated again and again on their import and realized the transcendent Brahman, should then give them up, as (he would) a fire-brand."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/2",
+      "url": "https://www.siva.sh/amritanada-upanishad/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "ओंकाररथमारुह्य विष्णुं कृत्वाऽथ सारथिम्\nब्रह्मलोकपदान्वेषी रुद्राराधनतत्परः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mounting on the chariot of ‘Om’, then making Viṣṇu the charioteer, one seeking a place in the Brahma-loka, absorbed in the worship of Rudra, should drive in the chariot as long as he is on the track of the chariot and halting at (the end) of the track, he proceeds onward, giving up the chariot."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/3",
+      "url": "https://www.siva.sh/amritanada-upanishad/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "तावद्रथेन गन्तव्यं यावद्रथपथि स्थितः\nस्थात्वा रथपथिस्थानं रथमुत्सृज्य गच्छति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mounting on the chariot of ‘Om’, then making Viṣṇu the charioteer, one seeking a place in the Brahma-loka, absorbed in the worship of Rudra, should drive in the chariot as long as he is on the track of the chariot and halting at (the end) of the track, he proceeds onward, giving up the chariot."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/4",
+      "url": "https://www.siva.sh/amritanada-upanishad/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "मात्रालिङ्गपदं त्यक्त्वा शब्दव्यञ्जनवर्जितम्\nअस्वरेण मकारेण पदं सूक्ष्मं हि गच्छति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Then) abandoning the stages of syllables and signs, devoid of vowels and consonants, he reaches the subtle stage (of the Brahman) by means of the letter ‘M’ devoid of vowel."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/5",
+      "url": "https://www.siva.sh/amritanada-upanishad/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "शब्दादिविषयान् पञ्च मनश्चैवातिचञ्चलम्\nचिन्तयेदात्मनो रश्मीन् प्रत्याहारः स उच्यते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That is known as Pratyāhāra (wherein) one thinks of the five objects of the senses, such as sound and the like, as also the very unsteady mind, as the reins of his Ātman."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/6",
+      "url": "https://www.siva.sh/amritanada-upanishad/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "प्रत्याहारस्तथा ध्यानं प्राणायामोऽथ धारणा\nतर्कश्चैव समाधिश्च षडङ्गो योग उच्यते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That is known as Yoga, which has six components, Pratyāhāra, Dhyāna, Prāṇāyāma, Dhāraṇā, Tarka and Samādhi."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/7",
+      "url": "https://www.siva.sh/amritanada-upanishad/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "यथा पर्वतधातूनां दह्यन्ते धमता मलाः\nतथेन्द्रियकृता दोषा दह्यन्ते प्राणधारणात्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even as the impurities of the mountain-ores are burnt away by the blower, so also, the results of misdeeds committed by the organs of sense are consumed by the holding of the breath (vital airs)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/8",
+      "url": "https://www.siva.sh/amritanada-upanishad/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "प्राणायामैर्दहेद्दोषान् धारणाभिश्च किल्बिषम्\nकिल्बिषं हि क्षयं नीत्वा रुचिरं चैव चिन्तयेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should burn misdeeds by Prāṇāyāmas (drawing the breath) and sin by Dhāraṇās (holding the breath). Having brought about the destruction of sin, one should think only of Rucira (Kumbhaka)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/9",
+      "url": "https://www.siva.sh/amritanada-upanishad/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "रुचिरं रेचकं चैव वायोराकर्षणं तथा\nप्राणायामास्त्रयः प्रोक्ता रेचपूरककुम्भकाः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Cessation (Rucira), Expiration (Recaka) and Inspiration of air, (these) three are termed as Prāṇāyāmas, the acts of Recaka, Pūraka and Kumbhaka (Expiration, Inspiration and Cessation of breath)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/10",
+      "url": "https://www.siva.sh/amritanada-upanishad/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "सव्याहृतिं सप्रणवां गायत्रीं शिरसा सह\nत्रिः पठेदायतप्राणः प्राणायामः स उच्यते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That is called Prāṇāyāma, should one with elongated breath, thrice recite the Gāyattrī with the Vyāhṛtis and with the Praṇava (prefixed), along with the Śiras (thereafter)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/11",
+      "url": "https://www.siva.sh/amritanada-upanishad/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "उत्क्षिप्य वायुमाकाशे शून्यं कृत्वा निरात्मकम्\nशून्यभावे नियुञ्जीयाद्रेचकस्येति लक्षणम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sending up (gently) the breath (outward), emptying the space (in the region of the heart) of the Nir-ātmaka (air not forming part of one’s own body) and keeping to a state of void, such is the description of Recaka."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/12",
+      "url": "https://www.siva.sh/amritanada-upanishad/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "वक्त्रेणोत्पलनाळेन तोयमाकर्षयेन्नरः\nएवं वायुर्ग्रहीतव्यः पूरकस्येति लक्षणम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even as a man sucks in water through the stalk of a lotus, even so should breath be drawn in: such is the description of Pūraka."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/13",
+      "url": "https://www.siva.sh/amritanada-upanishad/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "नोच्छ्वसेन्न च निश्वसेत् नैव गात्राणि चालयेत्\nएवं भावं नियुञ्जीयात्कुम्भकस्येति लक्षणम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Neither should one breathe out nor breathe in, nor by any means shake his limbs; he should keep to the same state: such is the description of Kumbhaka."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/14",
+      "url": "https://www.siva.sh/amritanada-upanishad/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "अन्धवत्पश्य रूपाणि शब्दं बधिरवच्छृणु\nकाष्ठवत्पश्य वै देहं प्रशान्तस्येति लक्षणम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "See forms like a blind man. Hear sound like a deaf man. Look upon (thy) body as on a piece of wood. Such is the description of a Praśānta (Yogin with his senses tranquillized)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/15",
+      "url": "https://www.siva.sh/amritanada-upanishad/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "मनः संकल्पकं ध्यात्वा संक्षिप्यात्मनि बुद्धिमान्\nधारयित्वा तथाऽऽत्मानं धारणा परिकीर्तिता",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Regarding his mind as full of Saṃkalpa (desires), when a wise man merges (it) into his Ātman (own Self) and is absorbed in the contemplation of the Supreme Self, that is known as Dhāraṇā."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/16",
+      "url": "https://www.siva.sh/amritanada-upanishad/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "आगमस्याविरोधेन ऊहनं तर्क उच्यते\nसमं मन्येत यं लब्ध्वा स समाधिः प्रकीर्तितः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Inference in conformity with the Scripture is called Tarka. After having attained it (the Supreme Self), when one looks upon himself as the same (as that), that state is known as Samādhi."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/17",
+      "url": "https://www.siva.sh/amritanada-upanishad/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "भूमौ दर्भासने रम्ये सर्वदोषविवर्जिते\nकृत्वा मनोमयीं रक्षां जप्त्वा वै रथमण्डले",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Seated on the ground, on a mat made of Darbha-grass, comfortable and free from all flaws, having provided (against all evil influences) mentally, muttering the Ratha and Maṇḍala (the syllables of Om and the Vyāhṛtis), rightly assuming the Yoga posture of Padmaka, the Svastika or the Bhadra, facing towards the north, closing the nasal chamber with one finger (of the hand), he should, by drawing in the breath, maintain the Agni (in the triangle of the plexus of Mūlādhāra) and think only of the sound (Om)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/18",
+      "url": "https://www.siva.sh/amritanada-upanishad/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "पद्मकं स्वस्तिकं वाऽपि भद्रासनमथापि वा\nबद्ध्वा योगासनं सम्यगुत्तराभिमुखः स्थितः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Seated on the ground, on a mat made of Darbha-grass, comfortable and free from all flaws, having provided (against all evil influences) mentally, muttering the Ratha and Maṇḍala (the syllables of Om and the Vyāhṛtis), rightly assuming the Yoga posture of Padmaka, the Svastika or the Bhadra, facing towards the north, closing the nasal chamber with one finger (of the hand), he should, by drawing in the breath, maintain the Agni (in the triangle of the plexus of Mūlādhāra) and think only of the sound (Om)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/19",
+      "url": "https://www.siva.sh/amritanada-upanishad/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "नासिकापुटमङ्गुल्या पिधायैकेन मारुतम्\nआकृष्य धारयेदग्निं शब्दमेव विचिन्तयेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Seated on the ground, on a mat made of Darbha-grass, comfortable and free from all flaws, having provided (against all evil influences) mentally, muttering the Ratha and Maṇḍala (the syllables of Om and the Vyāhṛtis), rightly assuming the Yoga posture of Padmaka, the Svastika or the Bhadra, facing towards the north, closing the nasal chamber with one finger (of the hand), he should, by drawing in the breath, maintain the Agni (in the triangle of the plexus of Mūlādhāra) and think only of the sound (Om)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/20",
+      "url": "https://www.siva.sh/amritanada-upanishad/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "ओमित्येकाक्षरं ब्रह्म ओमित्येतन्न रेचयेत्\nदिव्यमन्त्रेण बहुधा कुर्यान्मलविमुक्तये",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Om is the Brahman in one syllable. This, viz., (the meditation of) Om, one should not discontinue. With this divine Mantra (Om) one should meditate many times for ridding one’s own impurities."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/21",
+      "url": "https://www.siva.sh/amritanada-upanishad/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "पश्चात् ध्यायीत पूर्वोक्तक्रमशो मन्त्रविद्बुधः\nस्थूलादिस्थूलसूक्ष्मं च नाभेरूर्ध्वमुपक्रमः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then should the wise man who knows (the efficacy of) the Mantras meditate as explained previously, first through the gross state, traversing the gross and subtle states, beginning from the navel upward."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/22",
+      "url": "https://www.siva.sh/amritanada-upanishad/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "तिर्यगूर्ध्वमधोदृष्टिं विहाय च महामतिः\nस्थिरस्थायी विनिष्कम्पः सदा योगं समभ्यसेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The man of great intellect, giving up seeing crosswise, up or down, with a firm foot-hold and without tremor, should always practise Yoga."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/23",
+      "url": "https://www.siva.sh/amritanada-upanishad/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "तालमात्राविनिष्कम्पो धारणायोजनं तथा\nद्वादशमात्रो योगस्तु कालतो नियमः स्मृतः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The duration of Dhāraṇā is (eight or seven) Mātrās without tremor, while Yoga is reckoned as of twelve Mātrās in point of time."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/24",
+      "url": "https://www.siva.sh/amritanada-upanishad/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "अघोषमव्यञ्जनमस्वरं च अतालुकण्ठोष्ठमनासिकं च यत्\nअरेफजातमुभयोष्मवर्जितं यदक्षरं न क्षरते कथंचित्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That is the Akṣara (Om), which by no means decays; which has neither soft consonant, nor consonant, nor vowel, nor palatal, nor guttural, nor labial, nor nasal, nor the semi-vowels, nor the sibilants."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/25",
+      "url": "https://www.siva.sh/amritanada-upanishad/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "येनासौ पश्यते मार्गं प्राणस्तेनाभिगच्छति\nअतस्तमभ्यसेन्नित्यं यन्मार्गगमनाय वै",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In which (Yoga) this (Yogin) sees his path to lie; along the same do the vital airs follow. Hence should he ever practice it with a view to traverse it as his path."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/26",
+      "url": "https://www.siva.sh/amritanada-upanishad/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "हृद्द्वारं वायुद्वारं च मूर्धद्वारमथापरम्\nमोक्षद्वारं बिलं चैव सुषिरं मण्डलं विदुः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(The enlightened) know the door of the heart (leading to Virāj), the door of Vāyu (leading to Sūtra), the door of the head (leading to Bīja) and the door of Mokṣa (leading to the non-differentiated Brahman), Bila (leading to Turya-virāj), Suṣira (leading to Turya-sūtra) and Maṇḍala (leading to Turya-bīja)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/27",
+      "url": "https://www.siva.sh/amritanada-upanishad/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "भयं क्रोधमथालस्यमतिस्वप्नातिजागरम्\nअत्याहारमनाहारं नित्यं योगी विवर्जयेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Yogin should always avoid fear, anger, sloth, too much slumber, too much vigil, too much food and fasting."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/28",
+      "url": "https://www.siva.sh/amritanada-upanishad/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "अनेन विधिना सम्यङ्नित्यमभ्यस्यते क्रमात्\nस्वयमुत्पद्यते ज्ञानं त्रिभिर्मासैर्न संशयः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Should he gradually and well adopt this rule in daily practice, undoubtedly shall Wisdom dawn (on him), of its own accord, in the course of three months. In the course of four months he sees the Devas; in the course of five months he sees (the Virāj, etc.) in their order; in the sixth month he attains the Kaivalya of his desire. (There is) no doubt about this."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/29",
+      "url": "https://www.siva.sh/amritanada-upanishad/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "चतुर्भिः पश्यते देवान्पञ्चभिर्विततः क्रमः\nइच्छयाऽऽप्नोति कैवल्यं षष्ठे मासि न संशयः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Should he gradually and well adopt this rule in daily practice, undoubtedly shall Wisdom dawn (on him), of its own accord, in the course of three months. In the course of four months he sees the Devas; in the course of five months he sees (the Virāj, etc.) in their order; in the sixth month he attains the Kaivalya of his desire. (There is) no doubt about this."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/30",
+      "url": "https://www.siva.sh/amritanada-upanishad/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "पार्थिवः पञ्चमात्रस्तु चतुर्मात्रस्तु वारुणः\nआग्नेयस्तु त्रिमात्रोऽसौ वायव्यस्तु द्विमात्रकः\nएकमात्रस्तथाऽऽकाशो ह्यमात्रं तु विचिन्तयेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "What is Earthy is of five Mātrās. What is of Water is of four Mātrās; what is Fiery is of three Mātrās, what is Aerial is of two Mātrās; while Ether is of one Mātrā; what is of no Mātrā should be meditated upon by the Yogin."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/31",
+      "url": "https://www.siva.sh/amritanada-upanishad/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "संधिं कृत्वा तु मनसा चिन्तयेदात्मनाऽऽत्मनि",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having made the conjunction with the mind, one should meditate on the Atman, through his own Ātman. Prāṇa is Thirty and a half digit-lengths in its range (in the etherial space of the heart), where it is merged with the Prāṇa-s. This, which is within the range of the external Prāṇa, is known as the Prāṇa."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/32",
+      "url": "https://www.siva.sh/amritanada-upanishad/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "त्रिंशत्सार्धाङ्गुलः प्राणो यत्र प्राणैः प्रतिष्ठितः\nएष प्राण इति ख्यातो बाह्यप्राणस्य गोचरः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having made the conjunction with the mind, one should meditate on the Atman, through his own Ātman. Prāṇa is Thirty and a half digit-lengths in its range (in the etherial space of the heart), where it is merged with the Prāṇa-s. This, which is within the range of the external Prāṇa, is known as the Prāṇa."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/33",
+      "url": "https://www.siva.sh/amritanada-upanishad/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "अशीतिश्च शतं चैव सहस्राणि त्रयोदश\nलक्षश्चैको विनिश्वास अहोरात्रप्रमाणतः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The breaths as reckoned for a day and night are eighty and a hundred and thirteen thousands and one lakh."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/34",
+      "url": "https://www.siva.sh/amritanada-upanishad/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "प्राण आद्यो हृदि स्थाने अपानस्तु पुनर्गुदे\nसमानो नाभिदेशे तु उदानः कण्ठमाश्रितः\nव्यानः सर्वेषु चाङ्गेषु व्याप्य तिष्ठति सर्वदा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The first Prāṇa dwells in the region of the heart; Apāna again in the anus; Samāna, in the region of the navel; Udāna in the throat; Vyāna always stands pervading all parts of the body."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/35",
+      "url": "https://www.siva.sh/amritanada-upanishad/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "अथ वर्णांस्तु पञ्चानां प्राणादीनामनुक्रमात्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then the colours of the five Prāṇas in order: Prāṇa-vāyu is reputed to be of the colour of a blood-red gem; Apāna, which is in the middle of it (the body), is of the colour of the Indra-kopa insect; Samāna, midway between the (former) two, is of a milk-white colour and shining, Udāna is pale-white and Vyāna is bright like flame (of fire)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/36",
+      "url": "https://www.siva.sh/amritanada-upanishad/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "रक्तवर्णो मणिप्रख्यः प्राणवायुः प्रकीर्तितः\nअपानस्तस्य मध्ये तु इन्द्रगोपसमप्रभः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then the colours of the five Prāṇas in order: Prāṇa-vāyu is reputed to be of the colour of a blood-red gem; Apāna, which is in the middle of it (the body), is of the colour of the Indra-kopa insect; Samāna, midway between the (former) two, is of a milk-white colour and shining, Udāna is pale-white and Vyāna is bright like flame (of fire)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/37",
+      "url": "https://www.siva.sh/amritanada-upanishad/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "समानस्तु द्वयोर्मध्ये गोक्षीरधवलप्रभः\nआपाण्डुर उदानश्च व्यानो ह्यर्चिसमप्रभः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then the colours of the five Prāṇas in order: Prāṇa-vāyu is reputed to be of the colour of a blood-red gem; Apāna, which is in the middle of it (the body), is of the colour of the Indra-kopa insect; Samāna, midway between the (former) two, is of a milk-white colour and shining, Udāna is pale-white and Vyāna is bright like flame (of fire)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritanada-upanishad/38",
+      "url": "https://www.siva.sh/amritanada-upanishad/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "यस्येदं मण्डलं भित्त्वा मारुतो याति मूर्धनि\nयत्र यत्र म्रियेद्वापि न स भूयोऽभिजायते\nन स भूयोऽभिजायत इत्युपनिषत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having broken through the regions (of the heart, etc.), of whichever Yogin the Prāṇas reach the head, such person, wheresoever he may die, is not born again, he is not born again—Thus the Upaniṣad."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritanada-upanishad"
+      }
+    }
+  ]
+}

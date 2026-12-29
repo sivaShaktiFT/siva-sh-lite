@@ -1,0 +1,34 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/kapila-gita",
+  "url": "https://www.siva.sh/kapila-gita",
+  "lite:kind": "book",
+  "name": "Kapila Gita",
+  "alternativeHeadline": "कपिल गीता",
+  "lite:totalChapters": 3,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kapila-gita/1",
+      "lite:sha256": "16201d08307eba09299e067d3545803d6ca30e860fed4845828928f758367566"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kapila-gita/2",
+      "lite:sha256": "7a4887cbf062fbc6541ae37347bf4002add24eefcf2f87d6e593c5b9221d9af3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kapila-gita/3",
+      "lite:sha256": "f7d943fb789e3c9122941d0cb65a9d3f7eb6b553dd0c17fcc9e404f6f922b930"
+    }
+  ]
+}

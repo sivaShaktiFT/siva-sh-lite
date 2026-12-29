@@ -1,0 +1,1229 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14",
+  "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14",
+  "lite:kind": "chapter",
+  "position": 14,
+  "name": "Swedadhyaya (Udation Therapies)",
+  "alternativeHeadline": "स्वेदाध्यायः ",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 71,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/1",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः स्वेदाध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter \"Sweda\"(sudation). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/2",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इति ह स्माह भगवानात्रेयः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Thus said Lord Atreya. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/3",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अतः स्वेदाः प्रवक्ष्यन्ते यैर्यथावत्प्रयोजितैः| स्वेदसाध्याः प्रशाम्यन्ति गदा वातकफात्मकाः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Importance of swedana] Now the various techniques of sudation will be explained. A well administered sudation cures various disorders of vata and kapha origin,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/4",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "स्नेहपूर्वं प्रयुक्तेन स्वेदेनावजितेऽनिले| पुरीषमूत्ररेतांसि न सज्जन्ति कथञ्चन ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "provided they have been identified among a set of diseases that are curable by inducing sweat. Administering sudation, especially after oleation, controls vata and prevents clogging of feces, urine as well as semen."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/5",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "शुष्काण्यपि हि काष्ठानि स्नेहस्वेदोपपादनैः| नमयन्ति यथान्यायं किं पुनर्जीवतो नरान् ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If oleation and sudation could soften dried out timber, then why not a human being?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/6",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "रोगर्तुव्याधितापेक्षो नात्युष्णोऽतिमृदुर्न च| द्रव्यवान् कल्पितो देशे स्वेदः कार्यकरो मतः ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Scope of Swedana] Sudation that is neither too hot (and unbearable) nor too mild (and insufficient), administered with suitable drugs and applied as per the disease condition, season and the diseased person in specific, at the affected and the indicated body part, is indeed effective."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/7",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "व्याधौ शीते शरीरे च महान् स्वेदो महाबले| दुर्बले दुर्बलः स्वेदो मध्यमे मध्यमो हितः ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Strong fomentation is indicated in a physically strong patient with severe illness in an extreme cold climate. In a weak person, mild fomentation and in a moderately strong patient, moderate fomentation is preferred. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/8",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "वातश्लेष्मणि वाते वा कफे वा स्वेद इष्यते| स्निग्धरूक्षस्तथा स्निग्धो रूक्षश्चाप्युपकल्पितः ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In vatakapha, vata or kapha-dominant, sudation technique is to be applied with the help of unctuous and dry agents, only unctuous agents or only dry agents respectively."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/9",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "आमाशयगते वाते कफे पक्वाशयाश्रिते| रूक्षपूर्वो हितः स्वेदः स्नेहपूर्वस्तथैव च ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Mode of swedana as per site of dosha] When vata is located at the site of ama (amashaya or stomach), sudation is administered with dry agents and when kapha is located in the site of pakva (pakwashaya,or colon) , sudation is initiated with unctuous agents."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/10",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "वृषणौ हृदयं दृष्टी स्वेदयेन्मृदु नैव वा| मध्यमं वङ्क्षणौ शेषमङ्गावयवमिष्टतः ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Sensitive body parts for swedana]  In the sensitive areas of testicles, precordium and eyes, sudation is not done or done very gently. Moderate sudation may be applied in the area of groins. In other parts of the body, sudation is done as desired."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/11",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "सुशुद्धैर्नक्तकैः पिण्ड्या गोधूमानामथापि वा| पद्मोत्पलपलाशैर्वा स्वेद्यः संवृत्य चक्षुषी ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Pre-sudation care] Before starting sudation, eyes should be closed and covered with very clean cloth or bolus of wet wheat powder or petals of lotus (Nelumbo nucifera) or white lotus (Nymphaea alba)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/12",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "मुक्तावलीभिः शीताभिः शीतलैर्भाजनैरपि| जलार्द्रैर्जलजैर्हस्तैः स्विद्यतो हृदयं स्पृशेत् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Care during sudation therapy] While sudation is being administered, the precordial region should be frequently touched with a string of cool pearls or cold vessels or wet lotuses or even with wet hands."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/13",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "शीतशूलव्युपरमे स्तम्भगौरवनिग्रहे| सञ्जाते मार्दवे स्वेदे स्वेदनाद्विरतिर्मता ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Indications for stopping sudation]  It is indicated that sudation procedure should be stopped when the patient is relieved from feeling cold, pain, stiffness, heaviness and feels softness in the body. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/14",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "पित्तप्रकोपो मूर्च्छा च शरीरसदनं तृषा| दाहः स्वराङ्गदौर्बल्यमतिस्विन्नस्य लक्षणम् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Signs of over-sudation and its treatment]  The symptoms of oversudation include aggravation of pitta, fainting, generalized fatigue, thirst, burning sensation, low or weak voice, and weakness of limbs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/15",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "उक्तस्तस्याशितीये यो ग्रैष्मिकः सर्वशो विधिः| सोऽतिस्विन्नस्य कर्तव्यो मधुरः स्निग्धशीतलः ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In oversudation the entire regimen explained for summer season in Tasyashiteeya chapter, and consuming food articles that are sweet, unctuous and cool is to be followed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/16",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "कषायमद्यनित्यानां गर्भिण्या रक्तपित्तिनाम्| पित्तिनां सातिसाराणां रूक्षाणां मधुमेहिनाम् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Contra-indications of swedana] The physician should be aware that sudation is contraindicated in those who regularly consume astringents and alcohol, in pregnant women, persons with bleeding disorders, individuals with pitta predominance, those who are suffering from diarrhoea and sicca, patients with diabetes mellitus,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/17",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "विदग्धभ्रष्टब्रध्नानां विषमद्यविकारिणाम्| श्रान्तानां नष्टसञ्ज्ञानां स्थूलानां पित्तमेहिनाम् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Inflamed colon, prolapsed rectum, in toxic conditions, fatigued, unconscious, obese, pitta-predominant diabetics,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/18",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "तृष्यतां क्षुधितानां च क्रुद्धानां शोचतामपि| कामल्युदरिणां चैव क्षतानामाढ्यरोगिणाम् ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " individuals having thirst, hunger, anger, depression, jaundice, ascitis, injured, rheumatoid diseases,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/19",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "दुर्बलातिविशुष्काणामुपक्षीणौजसां तथा| भिषक् तैमिरिकाणां च न स्वेदमवतारयेत् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "weakness, extremely emaciated, highly immune compromised and those who often suffer from blackouts. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/20",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "प्रतिश्याये च कासे च हिक्काश्वासेष्वलाघवे| कर्णमन्याशिरःशूले स्वरभेदे गलग्रहे ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Indications of swedana] It is said that swedana is useful in rhinitis, cough, hiccups, breathing difficulties, heaviness of body, earache, headache, cervical pain, hoarseness of voice, choking sensation of throat,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/21",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "अर्दितैकाङ्गसर्वाङ्गपक्षाघाते विनामके| कोष्ठानाहविबन्धेषु मूत्राघाते विजृम्भके ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "facial palsy, monoplegia, quadriplegia, hemiplegia, prostrated postures, abdominal flatulence, constipation, urinary retention,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/22",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "पार्श्वपृष्ठकटीकुक्षिसङ्ग्रहे गृध्रसीषु च| मूत्रकृच्छ्रे महत्त्वे च मुष्कयोरङ्गमर्दके ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "excessive yawning, stiffness of flanks, dorsum, lumbar and abdomen, sciatica, dysuria, scrotal enlargement, body ache, pain and stiffness of dorsum of foot, knee, thigh and calf, edema,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/23",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "पादजानूरुजङ्घार्तिसङ्ग्रहे श्वयथावपि| खल्लीष्वामेषु शीते च वेपथौ वातकण्टके ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "severely painful radiculopathy, indigestion, chills and shivering, subluxation of ankle, contractures, convulsions,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/24",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "सङ्कोचायामशूलेषु स्तम्भगौरवसुप्तिषु | सर्वाङ्गेषु विकारेषु स्वेदनं हितमुच्यते ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " colicky pains, stiffness, heaviness and numbness, and such disorders anywhere in the body. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/25",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "तिलमाषकुलत्थाम्लघृततैलामिषौदनैः| पायसैः कृशरैर्मांसैः पिण्डस्वेदं प्रयोजयेत् ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " [Swedana dravya (material for sudation)] Fomentation bolus prepared with tila (Sesamum indicum Linn.), masha (Phaseolus radiates Linn.), kulatha (Dolichos biflorus Linn.), sour preparations, ghee, oil, meat, boiled rice (odana), sweet porridge (payasa), boiled mixture of cereals and legumes (krishara) and flesh, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/26",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "गोखरोष्ट्रवराहाश्वशकृद्भिः सतुषैर्यवैः| सिकतापांशुपाषाणकरीषायसपूटकैः ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "feces of cow, ass, camel, pig and horse along with barley grains with chaff, sand, dust, stone, dried cow dung and iron powder is effective for fomentation in the cases of kapha and vata related diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/27",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "श्लैष्मिकान् स्वेदयेत् पूर्वैर्वातिकान् समुपाचरेत्| द्रव्याण्येतानि शस्यन्ते यथास्वं प्रस्तरेष्वपि ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These articles may also be used for fomentation using a hot stone (prastara sweda)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/28",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "भूगृहेषु च जेन्ताकेषूष्णगर्भगृहेषु च| विधूमाङ्गारतप्तेषु स्वभ्यक्तः स्विद्यते सुखम् ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Preparation for comfortable sudation]  To get a comfortable sudation experience, the patient should have oil applied to his body and then exposed to some heat in an underground cellar (jentaka) type room, or a warm enclosed room that is heated with firebrands and is devoid of smoke. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/29",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "ग्राम्यानूपौदकं मांसं पयो बस्तशिरस्तथा| वराहमध्यपित्तासृक् स्नेहवत्तिलतण्डुलाः ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Decoctions for nadi sweda (tubular fomentation)]  Proper decoctions may be prepared out of flesh of domesticated, marshy or aquatic animals, milk, head of goat, blood, bile and flesh of pig, unctuous substances like sesame seeds and cereals, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/30",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "इत्येतानि समुत्क्वाथ्य नाडीस्वेदं प्रयोजयेत्| देशकालविभागज्ञो युक्त्यपेक्षो भिषक्तमः ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and tubular fomentation may be applied appropriately by an expert physician, considering variations in geography and season."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/31",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "वारुणामृतकैरण्डशिग्रुमूलकसर्षपैः| वासावंशकरञ्जार्कपत्रैरश्मन्तकस्य च ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Tubular fomentation can also be done with decoctions of leaves of varuna (Crataeva religiosa Forst.), amritaka (Tinospora cordifolia), eranda (Ricinus communis), shigru (Moringa oleifera), mulaka (Raphanus sativus), sarshapa (Brassica nigra), vasa (Adathoda vasica), vamsha (Bambusa arundinacea), karanja (Pongamia pinnata), arka (Calotropis gigantea), ashmantaka (Bauhinia racemosa), "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/32",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "शोभाञ्जनकसैरेयमालतीसुरसार्जकैः | पत्रैरुत्क्वाथ्य सलिलं नाडीस्वेदं प्रयोजयेत् ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "sobhanjana (variety of shigru), saireya (Barleria prionitis), malati (Jasminum grandiflorum), surasa (Ocimum sanctum), and arjaka (Ocimum gratissimum)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/33",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "भूतीकपञ्चमूलाभ्यां सुरया दधिमस्तुना| मूत्रैरम्लैश्च सस्नेहैर्नाडीस्वेदं प्रयोजयेत् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Apply the pulse sweat with wine, curd, mustard seed, urine and acids with the five roots of Bhutika."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/34",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "एत एव च निर्यूहाः प्रयोज्या जलकोष्ठके| स्वेदनार्थं घृतक्षीरतैलकोष्ठांश्च कारयेत् ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Material for avagaha sweda (tub fomentation)]  These same decoctions can be used in a water tub for fomentation. In a similar manner, ghee, milk, and sesame oil may also be used in tub fomentation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/35",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "गोधूमशकलैश्चूर्णैर्यवानामम्लसंयुतैः| सस्नेहकिण्वलवणैरुपनाहः प्रशस्यते ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Material for upanaha sweda (poultice fomentation)] Poultice for fomentation can be prepared with wheat powder and/or barley flour mixed with sour preparations, oily substances, yeast, and salt."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/36",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "गन्धैः सुरायाः किण्वेन जीवन्त्या शतपुष्पया| उमया कुष्ठतैलाभ्यां युक्तया चोपनाहयेत् ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Poultice can also be logically prepared with aromatic drugs, jivanti (Leptandenia reticulata), shatapushpa (Foeniculum vulgare), uma (Linum usitatissimum), and kushta (Saussurea lappa) mixed with oil."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/37",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "चर्मभिश्चोपनद्धव्यः सलोमभिरपूतिभिः| उष्णवीर्यैरलाभे तु कौशेयाविकशाटकैः ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Non-putrefied hairy leather of hot potency animals should be used as a bandage when using poultice. In case of non availability, silk or woolen blanket can also be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/38",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "रात्रौ बद्धं दिवा मुञ्चेन्मुञ्चेद्रात्रौ दिवा कृतम्| विदाहपरिहारार्थं, स्यात् प्रकर्षस्तु शीतले ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "To prevent burning sensations, the bandage applied at night should be removed in the morning and the one applied during the day should be removed at night. The duration of bandage application may be prolonged in cold weather. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/39",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "सङ्करः प्रस्तरो नाडी परिषेकोऽवगाहनम्| जेन्ताकोऽश्मघनः कर्षूः कुटी भूः कुम्भिकैव च ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Thirteen types of sweda] Thirteen varieties of fomentation are sankara, prastara, nadi, parisheka, avagahana, jentaka, ashmaghna, karshu, kuti, bhu, kumbhika,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/40",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "कूपो होलाक इत्येते स्वेदयन्ति त्रयोदश| तान् यथावत् प्रवक्ष्यामि सर्वानेवानुपूर्वशः ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " kupa, and holaka. They are further detailed accordingly in the same sequence."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/41",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "तत्र वस्त्रान्तरितैरवस्त्रान्तरितैर्वा पिण्डैर्यथोक्तैरुपस्वेदनं सङ्करस्वेद इति विद्यात् ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Sankara sweda (bolus fomentation)]  Fomentation by means of bolus containing prescribed drugs with or without being wrapped with clothes is termed as sankarasweda."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/42",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "शूकशमीधान्यपुलाकानां वेशवारपायसकृशरोत्कारिकादीनां वा प्रस्तरे कौशेयाविकोत्तरप्रच्छदेपञ्चाङ्गुलोरुबूकार्कपत्रप्रच्छदे वास्वभ्यक्तसर्वगात्रस्य शयानस्योपस्वेदनं प्रस्तरस्वेद इति विद्यात् ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Prastara sweda (lying on a medicinal mattress)]  The fomentation technique involving an individual with oil properly applied all over his/her body, lying down on a mattress prepared with corn, pulse and pulaka (type of grain), or steamed boneless meat (vesavara), sweet porridge, boiled mixture of pulses and cereals (krishara), and pudding cake (utkarika), covered with silk, woolen pieces or leaves of panchangula (Ricinus communis), urubuka (variety of the same plant) and arka (Calotropis gigantean, is termed as prastara sweda. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/43",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "स्वेदनद्रव्याणां पुनर्मूलफलपत्रशुङ्गादीनां मृगशकुनपिशितशिरस्पदादीनामुष्णस्वभावानां वायथार्हमम्ललवणस्नेहोपसंहितानां मूत्रक्षीरादीनां वा कुम्भ्यां बाष्पमनुद्वमन्त्यामुत्क्वथितानां नाड्याशरेषीकावंशदलकरञ्जार्कपत्रान्यतमकृतया गजाग्रहस्तसंस्थानया व्यामदीर्घया व्यामार्धदीर्घया वाव्यामचतुर्भागाष्टभागमूलाग्रपरिणाहस्रोतसा सर्वतो वातहरपत्रसंवृतच्छिद्रया द्विस्त्रिर्वा विनामितयावातहरसिद्धस्नेहाभ्यक्तगात्रो बाष्पमुपहरेत्; बाष्पो ह्यनृजुगामी विहतचण्डवेगस्त्वचमविदहन् सुखं स्वेदयतीतिनाडीस्वेदः ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Nadi sweda (tubular steam sudation)] Drugs for fomentation like plant-based articles (roots, fruits, leaves, buds etc.) or animal-based articles (flesh and heads of animals and birds) are mixed up with sour, salt or unctuous substances and urine, milk, etc. and decocted in a pitcher in such a way that the vapor does not leak out. Then, a pipe made up of leaves of vamsha (Bambusa arundinacea Retz.), karanja (Pongamia pinnata Merr.) or arka (Calotropis gigantea) with its fore part having the shape of the trunk of an elephant is inserted into the pitcher. The pipe required should be of one vyama (91.44cm) or half a vyama (45.72 cm) length, with its circumference being one-fourth of a vyama (22.86 cm) in its proximal end, one-eighth of a vyama in the distal end, and curved twice or thrice. All the clefts in the pipe should be well covered with leaves that alleviate vata. The well-massaged patient should then get this steam through the curved pipe. Curvatures of the pipe help in lessening the intensity of steam and thus help in providing a comfortable fomentation experience. This fomentation technique is called nadi sweda."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/44",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "वातिकोत्तरवातिकानां पुनर्मूलादीनामुत्क्वाथैः सुखोष्णैः कुम्भीर्वर्षणिकाः प्रनाडीर्वा पूरयित्वा यथार्हसिद्धस्नेहाभ्यक्तगात्रंवस्त्रावच्छन्नं परिषेचयेदिति परिषेकः ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Parisheka sweda (shower technique for fomentation)]  A fomentation technique that involves taking shower, using pitchers or vessels with holes at the bottom (varshanika) or pipes, filled with lukewarm decoctions of roots of drugs that alleviate isolated vata or vata-predominant disorders, after suitable application of oil over body parts covered with cloth, is termed as parisheka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/45",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "वातहरोत्क्वाथक्षीरतैलघृतपिशितरसोष्णसलिलकोष्ठकावगाहस्तु यथोक्त एवावगाहः ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Avagaha sweda (tub fomentation)]  Fomentation by immersion in a tub filled up with vata alleviating decoctions, milk, oil, ghee, meat juices or hot water is termed as avagaha. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/46",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "अथ जेन्ताकं चिकीर्षुर्भूमिं परीक्षेत- तत्र पूर्वस्यां दिश्युत्तरस्यां वा गुणवति प्रशस्ते भूमिभागे कृष्णमधुरमृत्तिके सुवर्णमृत्तिकेवा परीवापपुष्करिण्यादीनां जलाशयानामन्यतमस्य कूले दक्षिणे पश्चिमे वा सूपतीर्थे समसुविभक्तभूमिभागे सप्ताष्टौवाऽरत्नीरुपक्रम्योदकात् प्राङ्मुखमुदङ्मुखं वाऽभिमुखतीर्थं कूटागारं कारयेत्, उत्सेधविस्तारतः परमरत्नीः षोडश, समन्तात्सुवृत्तं मृत्कर्मसम्पन्नमनेकवातायनम्; अस्य कूटागारस्यान्तः समन्ततो भित्तिमरत्निविस्तारोत्सेधां पिण्डिकांकारयेदाकपाटात्, मध्ये चास्य कूटागारस्य चतुष्किष्कुमात्रं पुरुषप्रमाणं मृन्मयं कन्दुसंस्थानंबहुसूक्ष्मच्छिद्रमङ्गारकोष्ठकस्तम्भं सपिधानं कारयेत्; तं च खादिराणामाश्वकर्णादीनां वा काष्ठानां पूरयित्वा प्रदीपयेत्; सयदा जानीयात् साधु दग्धानि काष्ठानि गतधूमान्यवतप्तं च केवलमग्निना तदग्निगृहं स्वेदयोग्येन चोष्मणा युक्तमिति,तत्रैनं पुरुषं वातहराभ्यक्तगात्रं वस्त्रावच्छन्नं प्रवेशयेत्, प्रवेशयंश्चैनमनुशिष्यात्- सौम्य! प्रविश कल्याणायारोग्याय चेति,प्रविश्य चैनां पिण्डिकामधिरुह्य पार्श्वापरपार्श्वाभ्यां यथासुखं शयीथाः, न च त्वया स्वेदमूर्च्छापरीतेनापि सता पिण्डिकैषाविमोक्तव्याऽऽप्राणोच्छ्वासात्, भ्रश्यमानो ह्यतः पिण्डिवकावकाशाद्द्वारमनधिगच्छन् स्वेदमूर्च्छापरीततया सद्यःप्राणाञ्जह्याः, तस्मात् पिण्डिकामेनां न कथञ्चन मुञ्चेथाः; त्वं यदा जानीयाः- विगताभिष्यन्दमात्मानंसम्यक्प्रस्रुतस्वेदपिच्छं सर्वस्रोतोविमुक्तं लघूभूतमपगतविबन्धस्तम्भसुप्तिवेदनागौरवमिति, ततस्तां पिण्डिकामनुसरन्द्वारं प्रपद्येथाः, निष्क्रम्य च न सहसा चक्षुषोः परिपालनार्थं शीतोदकमुपस्पृशेथाः, अपगतसन्तापक्लमस्तु मुहूर्तात् सुखोष्णेनवारिणा यथान्यायं परिषिक्तोऽश्नीयाः; इति जेन्ताकस्वेदः ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Jentaka sweda (sudation therapy in room)]  Examine the land thoroughly before resorting to the jentaka type of fomentation. Construct a circular building facing east or north, with a pond in front and ensuring that the site is in the eastern or northern side of the village. The building should be situated at a distance of 7- 8 aratnis (320-365 cm) from the pond. The land should be fertile, plain, and black or golden in colour. The height and diameter of the building should be 16 aratni each. (731 cm) and should be circular (as mentioned earlier), well plastered with mud and with many windows. A bench having 1 aratni (approximately 45 cm) width and height should be prepared all around the wall up to the door. An oven of clay, with a lid and with many holes, of four hasta diameter, and of height equal to that of the individual should be prepared in the center of the room. This oven should be filled up with fuel of khadira (acacia catechu) and aswakarna (dipterocarpus alatus) and ignited. As the wooden fuel is properly burned and the room is wellheated with fire alone (i.e., devoid of any smoke), it should be understood as fit for sudation with heat. Then you request the patient,who is well massaged with oil prepared with vata alleviating drugs and covered with a cloth, to enter the room by saying “Oh gentleman! Enter the room for the sake of your auspicious health. Go to the bench and lie down thereon, alternately changing sides comfortably, you should not leave the bench even if you feel fainting by severe sweating until you feel suffocated, otherwise on leaving you may not be able to reach the door and it may be fatal, do not leave the bench. As you feel yourself free from all clogging, with sticky sweat drained and all channels open, light and devoid of obstructions, stiffness, numbness, pain, and heaviness, you should then leave the bench and exit through the door. After coming out of that room, do not immediately apply cold water for the sake of your eyes. After one muhurta, as the heat and exertion subsides, you should bathe in lukewarm water and then eat a meal”. This is jentaka sweda. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/47",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "शयानस्य प्रमाणेन घनामश्ममयीं शिलाम्| तापयित्वा मारुतघ्नैर्दारुभिः सम्प्रदीपितैः ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Ashmaghana sweda (sudation on heated slab of stone)]  A compact slab of stone, of the length of an average human body, is heated with vata alleviating wooden fuel."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/48",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "व्यपोज्झ्य सर्वानङ्गारान् प्रोक्ष्य चैवोष्णवारिणा| तां शिलामथ कुर्वीत कौषेयाविकसंस्तराम् ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then all the firebrands are removed and the slab sprinkled with hot water and covered with silk or woolen sheets. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/49",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "तस्यां स्वभ्यक्तसर्वाङ्गः स्वपन् स्विद्यति ना सुखम्| कौरवाजिनकौषेयप्रावाराद्यैः सुसंवृतः ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person, well massaged with oil all over his body and covered with garments is made to lie down on the slab for sudation. This fomentation technique is called ashmaghna sweda. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/50",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": " इत्यक्तोऽश्मघनस्वेदः कर्षूस्वेदः प्रवक्ष्यते| खानयेच्छयनस्याधः कर्षूं स्थानविभागवित् ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Karshu sweda (sudation by using heat in a trench under bed)]  A physician well versed in location should get dug a flask-shaped trench right below the bed-stead (this technique assumes earthen/mud-thatched houses), "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/51",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "दीप्तैरधूमैरङ्गारैस्तां कर्षूं पूरयेत्ततः| तस्यामुपरि शय्यायां स्वपन् स्विद्यति ना सुखम् ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "fill it up with smokeless firebrands and lay the patient on the bed over this. This fomentation technique is termed as karshu sweda."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/52",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "अनत्युत्सेधविस्तारां वृत्ताकारामलोचनाम्| घनभित्तिं कुटीं कृत्वा कुष्ठाद्यैः सम्प्रलेपयेत् ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Kuti sweda (sudation in a cottage) and bhu sweda (sudation on floor)]  A thick – walled, round cottage that is neither too high, nor too wide, and without any windows should be constructed with its inner walls plastered with drugs like kushtha (Saussurea lappa)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/53",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "कुटीमध्ये भिषक् शय्यां स्वास्तीर्णामुपकल्पयेत्| प्रावाराजिनकौशेयकुथकम्बलगोलकैः ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There should be a bed at the center of this cottage covered with sheets prepared from cotton, silk, animal skin, a variety of grass (kuttha), woolen blanket, or a variety of woolen cloth / wooden ball (golaka). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/54",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "हसन्तिकाभिरङ्गारपूर्णाभिस्तां च सर्वशः| परिवार्यान्तरारोहेदभ्यक्तः स्विद्यते सुखम् ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person, with oil applied all over his body, would lie on this bed for fomentation. This fomentation technique is termed as kuti sweda."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/55",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "य एवाश्मघनस्वेदविधिर्भूमौ स एव तु| प्रशस्तायां निवातायां समायामुपदिश्यते ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bhusweda is done on floor with the same methods as asmaghna sweda and is administered in well chosen, leveled sites free from excessive wind. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/56",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "कुम्भीं वातहरक्वाथपूर्णां भूमौ निखानयेत्| अर्धभागं त्रिभागं वा शयनं तत्र चोपरि ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Kumbhi sweda (sudation with a pitcher)]  A pitcher, filled up with decoction of vata alleviating drugs should be buried in earth upto one-fourth or one-fourth of it and a bed covered with a thin sheet kept over it."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/57",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "स्थापयेदासनं वाऽपि नातिसान्द्रपरिच्छदम्| अथ कुम्भ्यां सुसन्तप्तान् प्रक्षिपेदयसो गुडान् ||५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient, well massaged with oil alleviating vata and covered with a cloth, should either lie down or sit on the bed. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/58",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "पाषाणान् वोष्मणा तेन तत्स्थः स्विद्यति ना सुखम्| सुसंवृताङ्गः स्वभ्यक्तः स्नेहैरनिलनाशनैः ||५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thereafter hot iron balls or stones should be put into the pitcher. The heat coming out of the pitcher helps in fomentation and this is termed as kumbhisweda. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/59",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "कूपं शयनविस्तारं द्विगुणं चापि वेधतः| देशे निवाते शस्ते च कुर्यादन्तःसुमार्जितम् ||५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Kupa sweda (sudation in a pit)] In a location free from excessive wind, a pit of the width of a bed and twice as deep as wide should be dug. Its inner portion should be well cleaned and filled with dried dung of elephant, horse, cows, ass, or camel and then ignited. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/60",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "हस्त्यश्वगोखरोष्ट्राणां करीषैर्दग्धपूरिते| स्ववच्छन्नः सुसंस्तीर्णेऽभ्यक्तः स्विद्यति ना सुखम् ||६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A bed or sheet covered with a thin sheet should be kept over it. The patient, well massaged with oil and covered with cloth, should either lie down or sit over the bed till proper fomentation. This technique is called as kupasweda. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/61",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "धीतीकां तु करीषाणां यथोक्तानां प्रदीपयेत्| शयनान्तःप्रमाणेन शय्यामुपरि तत्र च ||६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Holaka sweda (sudation using a heap of dung)]  A heap of dung (of similar description as above) of the size of a bed is ignited. After it is completely burnt and becomes smokeless, a bed covered with a thin sheet is kept over it. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/62",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "सुदग्धायां विधूमायां यथोक्तामुपकल्पयेत्| स्ववच्छन्नः स्वपंस्तत्राभ्यक्तः स्विद्यति ना सुखम् ||६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient, well massaged with oil and covered with cloth, is made to lie down over the bed for comfortable fomentation. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/63",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "होलाकस्वेद इत्येष सुखः प्रोक्तो महर्षिणा| इति त्रयोदशविधः स्वेदोऽग्निगुणसंश्रयः ||६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is called holaka sweda and is considered healthy by sages.  Thus ends the description of the thirteen types of fire-induced sudation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/64",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "व्यायाम उष्णसदनं गुरुप्रावरणं क्षुधा| बहुपानं भयक्रोधावुपनाहाहवातपाः ||६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Ten sudation methods without using fire]  Ten methods of sudation without fire include exercises, residing in a warm chamber, wearing heavy clothing, restraining hunger, consuming excess liquid (specially alcoholic beverages) , fear, anger, poultice, wrestling and exposure to sunlight. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/65",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "स्वेदयन्ति दशैतानि नरमग्निगुणादृते| इत्युक्तो द्विविधः स्वेदः संयुक्तोऽग्निगुणैर्न च ||६५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As described earlier, fomentation can be categorized into two types- using fire and not using fire. Again, there could be two types of fomentation based on whether the whole body is exposed or only parts of it. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/66",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "एकाङ्गसर्वाङ्गगतः स्निग्धो रूक्षस्तथैव च| इत्येतत्त्रिविधं द्वन्द्वं स्वेदमुद्दिश्य कीर्तितम् ||६६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Another categorization is based on whether it is wet or dry fomentation. These three pairs of fomentation types are well known forms of sudation. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/67",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "स्निग्धः स्वेदैरुपक्रम्यः स्विन्नः पथ्याशनो भवेत्| तदहः स्विन्नगात्रस्तु व्यायामं वर्जयेन्नरः ||६७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A well oleated person should be subjected to sudation and on proper sweating, should take a wholesome diet. After fomentation, the patient should abstain from exercise that day."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/68",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "तत्र श्लोकाः-  स्वेदो यथा कार्यकरो हितो येभ्यश्च यद्विधः| यत्र देशे यथा योग्यो देशो रक्ष्यश्च यो यथा ||६८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Summary] In summary, the mode of action of sudation, safety, types, suitability to various body parts, recommended protection measures for specific regions of the body,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/69",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "स्विन्नातिस्विन्नरूपाणि तथाऽतिस्विन्नभेषजम्| अस्वेद्याः स्वेदयोग्याश्च स्वेदद्रव्याणि कल्पना ||६९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "symptoms of optimum and oversudation, medicaments for oversudation, contraindications and indications of sudation, materials used for sudation, preparations, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/70",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "त्रयोदशविधः स्वेदो विना दशविधोऽग्निना| सङ्ग्रहेण च षट् स्वेदाः स्वेदाध्याये निदर्शिताः ||७०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "thirteen types of fire-induced fomentation, ten types of fomentation without fire, and six concise types of sudation have been explained in this chapter on sudation. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/71",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/14/71",
+      "position": 71,
+      "inLanguage": "sa",
+      "text": "स्वेदाधिकारे यद्वाच्यमुक्तमेतन्महर्षिणा | शिष्यैस्तु प्रतिपत्तव्यमुपदेष्टा पुनर्वसुः ||७१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is what the Maharshi has said in the Swedadhikara The disciples, however, were instructed by Punarvasu to respond."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14"
+      }
+    }
+  ]
+}

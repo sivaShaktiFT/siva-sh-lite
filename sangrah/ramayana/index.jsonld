@@ -1,0 +1,54 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "BookSeries",
+  "@id": "https://www.siva.sh/ramayana",
+  "url": "https://www.siva.sh/ramayana",
+  "lite:kind": "epic",
+  "name": "Ramayana",
+  "alternativeHeadline": "रामायणम्",
+  "lite:totalBooks": 7,
+  "lite:totalChapters": 648,
+  "lite:totalVerses": 23504,
+  "hasPart": [
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda",
+      "lite:sha256": "8cd7976f8651c88f923c6be0fdd901d3b043b1542be7418ec5a11423121b6e23"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda",
+      "lite:sha256": "e26113ec03b14584ca8739da5ed54136544231fbf7293d82fc4bcb3ea9852ded"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/ramayana/aranya-kanda",
+      "lite:sha256": "740df222ab6d7ec8d57a2156c36faa2b058b4f802bd7cf541237cd4410e2e380"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda",
+      "lite:sha256": "5794178b44156a18e6cb0e97784091f52b2efcff14a5ca722b5fd8280c1d7546"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda",
+      "lite:sha256": "fda60103ea80a8c878fcf1110036c5f09171f22b6fb415b21a4acba08c59f344"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/ramayana/yuddha-kanda",
+      "lite:sha256": "3b79b9f253d5365cf30bcc57257dd16f1a1fd21a33f42ab4d0bd38bf6aa12622"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda",
+      "lite:sha256": "f7d4d1506ed2578421cecd1ba0fe865815ebd1b5544d7755765e0b6209abf8d4"
+    }
+  ]
+}

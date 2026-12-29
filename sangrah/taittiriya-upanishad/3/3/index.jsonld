@@ -1,0 +1,107 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/taittiriya-upanishad/3/3",
+  "url": "https://www.siva.sh/taittiriya-upanishad/3/3",
+  "lite:kind": "section",
+  "position": 3,
+  "name": "Anuvāka 3",
+  "alternativeHeadline": "अनुवाक ३",
+  "isPartOf": {
+    "@type": "Chapter",
+    "@id": "https://www.siva.sh/taittiriya-upanishad/3"
+  },
+  "lite:totalVerses": 5,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/3/1",
+      "url": "https://www.siva.sh/taittiriya-upanishad/3/3/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "प्राणो ब्रह्मेति व्यजानात् । प्राणाद्ध्येव खल्विमानि भूतानि जायन्ते । प्राणेन जातानि जीवन्ति । प्राणं प्रयन्त्यभिसंविशन्तीति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That life was Brahman, he concluded. From life indeed are these beings verily born; by life, when born, do they live; into life do they, when departing, enter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/3/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/3/2",
+      "url": "https://www.siva.sh/taittiriya-upanishad/3/3/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "तद्विज्ञाय । पुनरेव वरुणं पितरमुपससार । अधीहि भगवो ब्रह्मेति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That having known, again, verily, did he approach Varuna, the father, saying \"Sir, teach me Brahman.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/3/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/3/3",
+      "url": "https://www.siva.sh/taittiriya-upanishad/3/3/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "तं होवाच । तपसा ब्रह्म विजिज्ञासस्व । तपो ब्रह्मेति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "To him said (Varuna): By devotion, Brahman seek thou to know. Devotion is Brahman."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/3/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/3/4",
+      "url": "https://www.siva.sh/taittiriya-upanishad/3/3/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "स तपोऽतप्यत",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He resorted to devotion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/3/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/3/5",
+      "url": "https://www.siva.sh/taittiriya-upanishad/3/3/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "स तपस्तप्त्वा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having practised devotion,—"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/3/3"
+      }
+    }
+  ]
+}

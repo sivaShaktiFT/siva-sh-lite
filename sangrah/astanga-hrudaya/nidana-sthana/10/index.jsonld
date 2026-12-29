@@ -1,0 +1,719 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10",
+  "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10",
+  "lite:kind": "chapter",
+  "position": 10,
+  "name": "Prameha Nidanam Adhyaya (Diagnosis of diabetes, polyuria)",
+  "alternativeHeadline": "प्रमेहनिदानाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana"
+  },
+  "lite:totalVerses": 41,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/1",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "प्रमेहा विंशतिस्तत्र श्लेष्मतो दश पित्ततः ।\nषट् चत्वारोऽनिलात्तेषां मेदोमूत्रकफावहम् ॥ १ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Prameha Sankhya (kinds of diabetes)\n\n:\nPrameha (polyuria, diabetes) are twenty, out of which ten are born from Slesma (Kapha), six types are due to Pitta and four from Anila (Vata). Nidana (causes): Foods, drinks and activities which generally produce increase of Medas (fat), Mutra(urine) and Kapha are the chief causes, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/2",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "अन्नपानक्रियाजातं यत्प्रायस्तत्प्रवर्तकम् ।\nस्वाद्वम्ललवणस्निग्धगुरुपिच्छिलशीतलम् ॥ २ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "such as, foods which are sweet, sour, salt, unctuous difficult to digest, sticky and cold; "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/3",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "नवधान्यसुरानूपमांसेक्षुगुडगोरसम् ।\nएकस्थानासनरतिः शयनं विधिवर्जितम् ॥ ३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "fresh grains, wine, meat of animals of marshy regions, sugarcane juice, molasses and milk; (habit of) always sitting at a place sleeping without adopting its proper procedure."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/4",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "बस्तिमाश्रित्य कुरुते प्रमेहान् दूषितः कफः ।\nदूषयित्वा वपुःक्लेदस्वेदमेदोरसामिषम् ॥ ४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kaphaja Prameha Samprapti (pathogenesis)\n\n:\nVitiated Kapha gets localized in urinary bladder vitiates the water element in the body (vitiates) sweat, fat, plasma and muscle to produce Kaphaja Prameha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/5",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "पित्तं रक्तमपि क्षीणे कफादौ मूत्रसंश्रयम् ।\nधातून् बस्तिमुपानीय तत्क्षयेऽपि च मारुतः ॥ ५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pittaja and Vataja Prameha Samprapti (pathogenesis)\n:\nKapha and its related Dhatus are decreased Imbalanced Pitta vitiates Rakta Dhatu and Kleda (moisture part) of the body, sweat, fat, plasma and musclegets lodged in residence of urine (urinary bladder) to cause Prameha of Pitta origin. Even Vata also causes Prameha,even Vata also causes Prameha, by dragging the Dhatus (watery tissues) into the bladder when they are depleted."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/6",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "साध्ययाप्यपरित्याज्या मेहास्तेनैव तद्भवाः ।\nसमासमक्रियतया महात्ययतयाऽपि च ॥ ६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sadhya Asadhyata (prognosis)\n\n:\nPrameha is classified as curable, controllable and rejectable, on the basis of their root cause of origin – Doshas. Based on identical therapy (Sama Kriya) for both Kapha Dosha and Prameha, in case of Kaphaja Prameha, unidentical, opposite therapies for Pitta and Prameha, in case of Pittaja Prameha and greater danger involved due to excessively aggravated Vata Dosha, in case of Vataja Prameha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/7",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "सामान्यं लक्षणं तेषां प्रभूताविलमूत्रता । दोषदूष्याविशेषेऽपि तत्संयोगविशेषतः ॥ ७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Rupa (clinical features)\n\nSamanya Lakshana (common symptoms)\n:\nThe common symptoms in all of them areincreased quantity and Turbidity of the urine. Reasons for many manifestations of prameha\n\n:Though the doshas and Dusyas are similar, due to the peculiarities of their combination,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/8",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "मूत्रवर्णादिभेदेन भेदो मेहेषु कल्प्यते । अच्छं बहु सितं शीतं निर्गन्धमुदकोपमम् ॥ ८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "there occurs differences in Prameha types, in color etc. (other properties) of urine in prameha, the types of Prameha are described further. Kaphaja Meha (diabetes caused by Kapha)\n1. Udaka Meha: In Udaka Meha the person passes urine which is,clear (not turbid) "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/9",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "मेहत्युदकमेहेन किञ्चिच्चाविलपिच्छिलम् । इक्षो रसमिवात्यर्थं मधुरं चेक्षुमेहतः ॥ ९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "clear (not turbid) large in quantity, white, cold,odorless, resembling water,sometimes with slight turbidity and sliminess.\n2. Ikshu Meha: In Iksumeha, the urine is like the juice of sugarcane and very sweet."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/10",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "सान्द्रीभवेत्पर्युषितं सान्द्रमेहेन मेहति । सुरामेही सुरातुल्यमुपर्यच्छमधो घनम् ॥ १० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3. Sandra Meha\n:\nIn Sandra Meha urine becomes thick, when kept over-night.\n4. Sura Meha\n:\nIn Sura Meha the urine resembles Sura (alcohol) with clear liquid in the top portion and thick and dense bottom portion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/11",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "संहृष्टरोमा पिष्टेन पिष्टवद्बहलं सितम् । शुक्राभं शुक्रमिश्रं वा शुक्रमेही प्रमेहति ॥ ११ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "5. Pishta Meha\n\n:\nIn Pista Meha, the person has horripilations, voids urine which is thick like a solution of corn flour and is white in colour.\n6. Shukra Meha\n:\nIn Sukra Meha the urine is, like semen or mixed with semen."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/12",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "मूर्ताणून् सिकतामेही सिकतारूपिणो मलान् । शीतमेही सुबहुशो मधुरं भृशशीतलम् ॥ १२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "7. Sikata Meha\n\n:\nPatient of Sikata meha passes urine containing dirty particles resembling sand.\n8. Sheetameha\n\n:\nPatient of Sheetameha passes large quantities of urine, which is sweet and very cold."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/13",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "शनैः शनैः शनैर्मेही मन्दं मन्दं प्रमेहति ।\n\nलालातन्तुयुतं मूत्रं लालामेहेन पिच्छिलम् ॥ १३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "9. Shanairmeha:\n\nThe patient of Shanairmeha passes excessive quantity of urine, very frequently, very slowly.\n10. Lala Meha:\n\n\nDue to Lalameha, the urine appears threaded, like saliva and is slimy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/14",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "गन्धवर्णरसस्पर्शैः क्षारेण क्षारतोयवत् ।\n\nनीलमेहेन नीलाभं कालमेही मषीनिभम् ॥ १४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pittaja Meha (Urinary disorders caused by Pitta)\n1. Kshara Meha\n\n:\nIn Ksara Meha –the urine resembles solution of Alkali has smell, colour, taste and touch of alkali water.\n2, 3 – Neela Meha, Kala Meha\n:\n\nIn Nila Meha it (urine) is blue. In Kala Meha, urine resembles ink (black)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/15",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "हारिद्रमेही कटुकं हरिद्रासन्निभं दहत् ।\n\n\nविस्रं माञ्जिष्ठमेहेन मञ्जिष्ठासलिलोपमम् ॥ १५ ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "4. Haridra Meha :\nThe patient of Haridra Meha passes urine which is Pungent, resembles turmeric (yellow in color), associated with burning sensation.\n5. Manjishta Meha\n:\nDue to Manjishta Meha, urine is foul smelling, resembles solution of Manjista (slight red in color)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/16",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "\nविस्रमुष्णं सलवणं रक्ताभं रक्तमेहतः ।\n\nवसामेही वसामिश्रं वसां वा मूत्रयेन्मुहुः ॥ १६ ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "6. Rakta Meha\n\n:\nDue to Raktameha, urine is foul smelling, hot slight salty and resembles blood (red in color).\nVataja Meha (diabetes caused by Vata)\n1. Vasameha\n:\n\nIn Vasameha the urine is mixed with muscle fat. The patient urinates only the fat or urine mixed with fat, repeatedly"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/17",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "\n\nमज्जानं मज्जमिश्रं वा मज्जमेही मुहुर्मुहुः ।\n\n\nहस्ती मत्त इवाजस्रं मूत्रं वेगविवर्जितम् ॥ १७ ॥\n\n\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "2. Majjameha\n\n:\nIn Majja Meha – the person passes only marrow or urine mixed marrow frequently.\n3. Hastimeha\n:\nIn Hasti Meha, the person passes urine in large quantities, urination happens like an elephant in rut, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/18",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "सलसीकं विबद्धं च हस्तिमेही प्रमेहति । मधुमेही मधुसमं जायते स किल द्विधा ॥ १८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "continuously without force, mixed Lasika (lymph) and with obstruction (difficulty). 4. Madhumeha\n\n:\nIn Madhumeha the person passes urine resembling honey (in taste).\n\nTwo types of Madhumeha – Dhatukshayajanya and Avaranajanya Meha (diabetes caused due to destruction of tissues and due to obstruction of passages) Two types of Madhumeha\n:\nThis (Madhumeha) arises in two ways,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/19",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "क्रुद्धे धातुक्षयाद्वायौ दोषावृतपथेऽथवा । आवृतो दोषलिङ्गानि सोऽनिमित्तं प्रदर्शयेत् ॥ १९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "by the aggravation of Vata caused by a Dhatuksaya- depletion/loss of tissues or by obstruction of Vata’s path by the Doshas covering it. Severity of Dosha Avruta type of Madhumeha:  In the obstructed kind, it (Vata) exhibits the symptoms of the Dosha covering it,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/20",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "क्षीणः क्षणात्क्षणात् पूर्णो भजते कृच्छ्रसाध्यताम् । कालेनोपेक्षिताः सर्वे यद्यान्ति मधुमेहताम् ॥ २० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "without any other reason. Hence the bladder is found sometimes empty and sometimes full, and the disease becomes difficult to cure.\nAll Types of Prameha turn Madhumeha over time: All varieties (of Prameha) if neglected will, over a period of time,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/21",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "मधुरं यच्च सर्वेषु प्रायो मध्विव मेहति ।\nसर्वेऽपि मधुमेहाख्या माधुर्याच्च तनोरतः ॥ २१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Become Madhumeha. All those in which the urine is sweet resembling honey and the body also becomes sweet, hence all chronic Pramehas are called Madhumeha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/22",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "अविपाकोऽरुचिश्छर्दिर्निद्रा कासः सपीनसः ।\nउपद्रवाः प्रजायन्ते मेहानां कफजन्मनाम् ॥ २२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Prameha Upadrava (complications / secondary diseases)\n1. Upadravas of Kaphaja Pramehas – Poor digestion, anorexia, vomiting, excessive sleep, cough and nasal catarrh are the complications / secondary diseases of Prameha arising from Kapha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/23",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "बस्तिमेहनयोस्तोदो मुष्कावदरणं ज्वरः ।\nदाहस्तृष्णाम्लको मूर्छा विड्भेदः पित्तजन्मनाम् ॥ २३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "2. Upadravas of Pittaja prameha\n:\nPain in the bladder and penis, exudations from the scrotum, fever, burning sensation, excessive thirst, sourness (increased acidity), fainting loose bowels are the Upadrava of Prameha arising from Pitta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/24",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "वातिकानामुदावर्तकम्पहृद्ग्रहलोलताः ।\nशूलमुन्निद्रता शोषः कासः श्वासश्च जायते ॥ २४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3. Complications of Vataja Prameha\n\n:\nBloating of abdomen (upward movement of Vata), tremors, catching pain in the region of the heart, excess desire for foods and drinks, pain in the abdomen, loss of sleep, dryness (of the mouth, throat etc); cough and dyspnoea. These compilications arise due to Vataja Pramehas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/25",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "शराविका कच्छपिका जालिनी विनतालजी ।\nमसूरिका सर्षपिका पुत्रिणी सविदारिका ॥ २५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Prameha Pitaka (diabetes ulcer / carbuncles):  Saravika, Kacchapika, Jalini, Vinata, Alaji, Masurika, Sarasapika, Putrini, Vidrarika and Vidhradhi – are the ten eruptions / "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/26",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "विद्रधिश्चेति पिटिकाः प्रमेहोपेक्षया दश ।\nसन्धिमर्मसु जायन्ते मांसलेषु च धामसु ॥ २६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "/ ulcers caused due to negligence of prameha appearing on the joints, vital spots and muscular parts during the course of diabetes"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/27",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "अन्तोन्नता मध्यनिम्ना श्यावा क्लेदरुजान्विता ।\nशरावमानसंस्थाना पिटिका स्याच्छराविका ॥ २७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Prameha Pitaka (diabetes ulcer / carbuncles)\n1. Sharavika Prameha Pidaka\n\n:\nSaravika is Pitaka (carbuncles /ulcers), having elevated edges and depressed center, black in color, associated with exudation and pain, resembling a saucer in size and shape."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/28",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "अवगाढार्तिनिस्तोदा महावस्तुपरिग्रहा ।\nश्लक्ष्णा कच्छपपृष्ठाभा पिटिका कच्छपी मता ॥ २८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "2. Kacchapika Prameha Pidaka\n\n:\nKacchapika is Pitaka having severe (deep) pain, pricking pain, continuous or intermittent, extends over a large area, smooth and resembles the shell of a tortoise."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/29",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "स्तब्धा सिराजालवती स्निग्धस्रावा महाशया ।\nरुजानिस्तोदबहुला सूक्ष्मच्छिद्रा च जालिनी ॥ २९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3. Jalini Prameha Pidaka\n:\nJalini is stable, stiff, has venous network, greasy (unctuous) exudates, has big cavity inside, with severe pain, severe pricking pain, has minute openings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/30",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "अवगाढरुजाक्लेदा पृष्ठे वा जठरेऽपि वा ।\nमहती पिटिका नीला विनता विनता स्मृता ॥ ३० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "4. Vinata Prameha Pidaka\n\n:\nVinata is big sized eruption, developing either on the back or on the abdomen, blue in color having severe (deep) pain exudation and pointed downwards."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/31",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "दहति त्वचमुत्थाने भृशं कष्टा विसर्पिणी ।\nरक्तकृष्णातितृट्स्फोटदाहमोहज्वरालजी ॥ ३१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "5. Alaji Prameha Pidaka\n:\nAlaji has burning sensation with elevation of the skin, very difficult to bear, spreads to other places, reddish-black in color accompanied with severe thirst, boils (appearing in different places of the body), and burning sensation all over the body, delusion and fever."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/32",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "मानसंस्थानयोस्तुल्या मसूरेण मसूरिका ।\n\nसर्षपामानसंस्थाना क्षिप्रपाका महारुजा ॥ ३२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "6. Masurika Prameha Pidaka\n\n\nMasurika resembles Masura (lentil) in size and shape.\n7. Sarshapi Prameha Pidaka\n\n\nSarsapika is like Sarsapa (mustard seed) in size and shape, ulcerates soon, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/33",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "सर्षपी सर्षपातुल्यपिटिकापरिवारिता । पुत्रिणी महती भूरिसुसूक्ष्मपिटिकाचिता ॥ ३३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "severe pain surrounded by eruptions, resembling mustard seeds.\n8. Putrini, Vidarika Prameha Pidaka\n:\nPutrini is a big eruption, surrounded by many small eruptions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/34",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "विदारीकन्दवद्वृत्ता कठिना च विदारिका । विद्रधिर्वक्ष्यतेऽन्यत्र तत्राद्यं पिटिकात्रयम् ॥ ३४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vidarika is round like the tuber of Vidani and hard. Vidhradhi (abscess) will be described elsewhere (in the next chapter). Out of these, the first three eruptions (Saravika, Kacchapika, and Jalini), along with"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/35",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "पुत्रिणी च विदारी च दुःसहा बहुमेदसः ।\nसह्याः पित्तोल्बणास्त्वन्याः सम्भवन्त्यल्पमेदसः ॥ ३५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Putrini and Vidarika, are difficult to bear (and also to treat); these arise from a predominance of fat tissue (bahu-medas). The remaining eruptions, which have a predominance of Pitta and arise from less fat tissue (alpa-medas), are bearable (and easy to treat)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/36",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "तासु मेहवशाच्च स्याद्दोषोद्रेको यथायथम् |\nप्रमेहेण विनाप्येता जायन्ते दुष्टमेदसः |\nतावच्च नोपलक्ष्यन्ते यावद्वस्तुपरिग्रहः ॥ ३६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In these eruptions, the recognition of the aggravation of Doshas is similar to that of the various kinds of diabetes (prameha). These eruptions can occur even without the presence of Prameha, simply due to the vitiation of fat tissue; however, they are often not taken note of (or treated) until they manifest a distinct shape and get localized permanently at one place."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/37",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "हारिद्रवर्णं रक्तं वा मेहप्राग्रूपवर्जितम् ।\nयो मूत्रयेन्न तं मेहं रक्तपित्तं तु तद्विदुः ॥ ३७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sapekshya Nidana (differential diagnosis)\n:\nIf a person passes urine having the color either or turmeric, deep yellow) or of blood (red) without the appearance of premonitory symptoms of diabetes, he should not be understood as having Prameha (diabetes) but be taken as having Raktapitta (bleeding diseases)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/38",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "स्वेदोऽङ्गगन्धः शिथिलत्वमङ्गे शय्यासनस्वप्नसुखाभिषङ्गः ।\nहृन्नेत्रजिह्वाश्रवणोपदेहो घनाङ्गता केशनखातिवृद्धिः ॥ ३८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Prameha Purvarupa (premonitory symptoms of diabetes)\n:\nExcessive sweating, bad smell of the body, looseness / flaccidity of the body parts, desire for the comfort of the bed, seat and sleep: thickening of the heart, eyes, tongue and ears; "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/39",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "शीतप्रियत्वं गलतालुशोषो माधुर्यमास्ये करपाददाहः ।\nभविष्यतो मेहगणस्य रूपं मूत्रेऽभिधावन्ति पिपीलिकाश्च ॥ ३९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "stoutness of body, greater increase of (growth rate) hairs and nails, desire for cold, dryness of the throat and palate, sweet taste in the mouth burning sensation of the palms and soles; swarming of ants towards his urine are the premonitory symptoms of the groups of diabetes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/40",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "दृष्ट्वा प्रमेहं मधुरं सपिच्छं मधूपमं स्याद्विविधो विचारः ।\nसम्पूरणाद्वा कफसम्भवः स्यात् क्षीणेषु दोषेष्वनिलात्मको वा ॥ ४० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Prameha Sadhyasadhyata (prognosis of diabetes)\n:\nFinding diabetes, which urine being sweet, sticky, and resembling honey, the physician gets doubt on two points; whether it is born from Kapha caused by over nutrition or whether it is born from Anila (Vata) caused by decrease of the Doshas(under-nutrition)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/41",
+      "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "सपूर्वरूपाः कफपित्तमेहाः क्रमेण ये वातकृताश्च मेहाः ।\nसाध्या न ते पित्तकृतास्तु याप्याः साध्यास्तु मेदो यदि नातिदुष्टम् ॥ ४१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Prameha Sadhya asadhyata (prognosis of diabetes)\n:\nPrameha caused by Kapha and Pitta (all varieties),having all the premonitory symptomsand those caused by Vata,are not curable after long timethose caused by pitta are controllable;and in which the fat tissue is not greatly vitiated (increased) are curable."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10"
+      }
+    }
+  ]
+}

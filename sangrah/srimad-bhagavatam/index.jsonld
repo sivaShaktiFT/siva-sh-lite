@@ -1,0 +1,79 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "BookSeries",
+  "@id": "https://www.siva.sh/srimad-bhagavatam",
+  "url": "https://www.siva.sh/srimad-bhagavatam",
+  "lite:kind": "epic",
+  "name": "Srimad Bhagavatam",
+  "alternativeHeadline": "श्रीमद्भागवतम्",
+  "lite:totalBooks": 12,
+  "lite:totalChapters": 335,
+  "lite:totalVerses": 14101,
+  "hasPart": [
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-1",
+      "lite:sha256": "9f6bbcaaee3608aa1096a2bad38e27684330b147d20cbd5f12e46361c0275e21"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-2",
+      "lite:sha256": "c5aeced91a8b58f8157eb310aa2152690956d538dde89d08a22139d28d34d15b"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-3",
+      "lite:sha256": "5a0ef7f1008dc02c963eb9ae19237c11417b9ec12961fe8c2e69a99005fde1a3"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4",
+      "lite:sha256": "6c2d2952caf9b2282a4047868663026d28113820d9d9e9c373e5a6272a68c4ea"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-5",
+      "lite:sha256": "124a8d89da7e02fb1bfe0381fa0c698fe75d0a82c7cb24b1df0e72d812eb8171"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-6",
+      "lite:sha256": "8d263df9907674604bb16df01a80bcc1f08596df433081d388013992bf4cd1d2"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-7",
+      "lite:sha256": "bff93fe05c391e8c6cb9a84406748b9bf78cb656099e6c68fbf772b45fa50f23"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-8",
+      "lite:sha256": "59f10c966e92216542906b3edc6210b3c3736580b952376136540c73847ff02e"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-9",
+      "lite:sha256": "3fb1078c709c8780b831c69eba88bfa98dfd47cbab90c091b1b42075c134e1c3"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-10",
+      "lite:sha256": "03f04a3e330b84ec3218e5fcc37965f827df7fa0037d91a0158d3ddb8cf24ec5"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-11",
+      "lite:sha256": "9161554631d43184cb143d4fccd5244b9f2cd3dc072665ab88e0e547bde32325"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-12",
+      "lite:sha256": "bbd233b7621a80ddaab652146df2549f3f6fc7100a9800dbd51f560998c2683c"
+    }
+  ]
+}

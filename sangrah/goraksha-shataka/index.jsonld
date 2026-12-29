@@ -1,0 +1,1734 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/goraksha-shataka",
+  "url": "https://www.siva.sh/goraksha-shataka",
+  "lite:kind": "hymn",
+  "name": "Gorakṣaśataka",
+  "alternativeHeadline": "गोरक्षशतकम्",
+  "lite:totalVerses": 101,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/1",
+      "url": "https://www.siva.sh/goraksha-shataka/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "श्रीगुरुं परमानन्दं वन्दे स्वानन्दविग्रहम् ।\nयस्य सांनिध्यमात्रेण चिदानन्दायते तनुः ॥ १ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I bow down to the venerable guru (who is) supreme bliss, embodiment of his own bliss; simply by means of proximity to whom the body becomes nothing but knowledge and bliss."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/2",
+      "url": "https://www.siva.sh/goraksha-shataka/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "अन्तर्निश्चलितात्मदीपकलिकास्व् आधारबन्धादिभिः यो योगी युगकल्पकालकलनातत्त्वं च जेगीयते ।\nज्ञानामोदमहोदधिः समभवद् यत्रादिनाथः स्वयं व्यक्ताव्यक्तगुणाधिकं तम् अनिशं श्रीमीननाथं भजे ॥ २ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Who (= That Yogī) by reason of (his practice of) ādhārbandha and the other (postures), in the rays of the inner steady light of his soul is highly praised as a Yogī and as the essence of the reckoning of time (manifested) in the yugas and kalpas (or, as reality on account of his making time consisting of yugas and kalpas), in whom (= who) the primeval Lord himself, the ocean of the bliss of knowledge took form, who (= who above) is superior to qualities both manifest and unmanifest (i.e., matter), him (= who, that guru) Śrī Mīnanāth, I revere continually."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/3",
+      "url": "https://www.siva.sh/goraksha-shataka/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "नमस्कृत्य गुरुं भक्त्या गोरक्षो ज्ञानम् उत्तमम् ।\nअभीष्टं योगिनां ब्रूते परमानन्दकारकम् ॥ ३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having saluted his guru with devotion, Gorakṣa describes the supreme knowledge, desired by Yogīs, bringing about supreme bliss."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/4",
+      "url": "https://www.siva.sh/goraksha-shataka/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "गोरक्षः शतकं वक्ति योगिनां हितकाम्यया ।\nध्रुवं यस्यावबोधेन जायते परमं पदम् ॥ ४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With desire for the benefit of Yogīs, Gorakṣa proclaims (the) One Hundred (verses) by the knowledge of which is surely brought about the highest state."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/5",
+      "url": "https://www.siva.sh/goraksha-shataka/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "एतद् विमुक्तिसोपानम् एतत् कालस्य वञ्चनम् ।\nयद् व्यावृत्तं मनो भोगाद् आसक्तं परमात्मनि ॥ ५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This (by which) the mind is turned away from (sensual) enjoyments, and (is) attached to the supreme spirit, (is) a ladder to final release; this (is) a cheating of death."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/6",
+      "url": "https://www.siva.sh/goraksha-shataka/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "द्विजसेवितशाखस्य श्रुतिकल्पतरोः फलम् ।\nशमनं भवतापस्य योगं भजत सत्तमाः ॥ ६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O excellent men! Practice Yoga, the fruit of the tree-of-wishes, the sacred word whose branches (punning ‘schools’) are frequented by birds (punningly called Brāhmans, dvija), (which) brings to an end the misery of the world."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/7",
+      "url": "https://www.siva.sh/goraksha-shataka/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "आसनं प्राणसम्रोधः प्रत्याहारश् च धारणा ।\nध्यानं समाधिर् एतानि योगाङ्गानि वदन्ति षट् ॥ ७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Postures, control of the breath, withdrawal of the senses from their external objects, fixing of the mind upon a single object, abstract meditation and identification of the self with the object of meditation, these they say, are the six stages of the Yoga."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/8",
+      "url": "https://www.siva.sh/goraksha-shataka/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "आसनानि च तावन्ति यावत्यो जीवजातयः ।\nएतेषाम् अखिलान् भेदान् विजानाति महेश्वरः ॥ ८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(There are) as many postures as (there are) species of living beings. The distinctions between them all Śiva (alone) fully understands."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/9",
+      "url": "https://www.siva.sh/goraksha-shataka/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "चतुराशीतिलक्षाणाम् एकैकं समुदाहृतम् ।\nततः शिवेन पीठानां षोडशोनं शतं कृतम् ॥ ९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Every single one of the 84,00,000 (of postures) has been described (by Śiva). From them eighty-four postures have been selected by Śiva."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/10",
+      "url": "https://www.siva.sh/goraksha-shataka/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "आसनेभ्यः समस्तेभ्यो द्वयम् एतद् उदाहृतम् ।\nएकं सिद्धासनं तत्र द्वितीयं कमलासनम् ॥ १० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From amongst all these (eighty-four) postures these two have been selected: the first, ‘the perfect posture’ (siddhāsana); the second ‘the lotus posture’ (kamalāsana)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/11",
+      "url": "https://www.siva.sh/goraksha-shataka/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "योनिस्थानकम् अङ्घ्रिमूलघटितं कृत्वा दृढं विन्यसेत् मेढ्रे पादम् अथैकम् एव नियतं कृत्वा समं विग्रहम् ।\nस्थाणुः संयमितेन्द्रियोऽचलदृशा पश्यन् भ्रुवोर् अन्तरम् एतन् मोक्षकपाटभेदजनकं सिद्धासनं प्रोच्यते ॥ ११ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Yogī should press firmly the heel of the (left) foot against the perineum and the right foot just above the male organ, keeping the body fixedly erect, immovable; the senses under control; and with motionless gaze should look at the spot between the eyebrows. This (posture), which is the opener of the door of release, is called the perfect posture (siddhāsana)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/12",
+      "url": "https://www.siva.sh/goraksha-shataka/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "वामोरूपरि दक्षिणं च चरणं संस्थाप्य वामं तथा दक्षोरूपरि पश्चिमेन विधिना धृत्वा कराभ्यां दृढम् ।\nअङ्गुष्ठौ हृदये निधाय चिबुकं नासाग्रम् आलोकयेद् एतद् व्याधिविकारनाशनकरम् पद्मासनं प्रोच्यते ॥ १२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And having placed the right foot upon the left thigh, and likewise the left (foot) upon the right thigh, and having grasped firmly the great toes with the hands crossed from behind (and) fixing the chin on the chest, (the Yogī) should gaze at the tip of the nose. This (posture), the destroyer of diseases and mental and physical disturbances is called the lotus posture (padmāsana)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/13",
+      "url": "https://www.siva.sh/goraksha-shataka/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "षट्चक्रं षोडशाधारं त्रिलक्षं व्योमपञ्चकम् ।\nस्वदेहे ये न जानन्ति कथं सिध्यन्ति योगिनः ॥ १३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "How can Yogīs, who do not know the six centres (cakra), the sixteen props (ādhāra), the 3,00,000 (‘channels,’ nāḍī) (and) the five sheathes (vyoma) in their (own) body, attain perfection (in Yoga)?"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/14",
+      "url": "https://www.siva.sh/goraksha-shataka/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "एकस्तम्भं नवद्वारं गृहं पञ्चाधिदैवतम् ।\nस्वदेहं ये न जानन्ति कथं सिध्यन्ति योगिनः ॥ १४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "How can those Yogīs who do not know their own body (as) a house of one column (with) nine doors, and (as presided over by) five tutelary divinities, attain perfection (in Yoga)?"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/15",
+      "url": "https://www.siva.sh/goraksha-shataka/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "चतुर्दलं स्याद् आधारः स्वाधिष्ठानं च षड्दलम् ।\nनाभौ दशदलं पद्मं सूर्यसंख्यदलं हृदि ॥ १५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The four-leaved (lotus) should be the ādhāra, and the six-leaved the svādhiṣṭhāna. In the navel (is) the ten-leaved (lotus) and in the heart the twelve-leaved (lotus)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/16",
+      "url": "https://www.siva.sh/goraksha-shataka/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "कण्ठे स्यात् षोडशदलं भ्रूमध्ये द्विदलं तथा ।\nसहस्रदलम् आख्यातं ब्रह्मरन्ध्रे महापथे ॥ १६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The sixteen-leaved (lotus) should be in the throat; similarly the two-leaved (lotus) between the eyebrows; in the hole-in-the-skull, in the great path, the one-thousand-leaved (lotus)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/17",
+      "url": "https://www.siva.sh/goraksha-shataka/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "आधारः प्रथमं चक्रं स्वाधिष्ठानं द्वितीयकम् ।\nयोनिस्थानं द्वयोर् मध्ये कामरूपं निगद्यते ॥ १७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ādhāra is the first cakra; svādhiṣṭhāna the second; yonisthāna, between these two, is named kāmarūpa."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/18",
+      "url": "https://www.siva.sh/goraksha-shataka/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "आधाराख्यं गुदस्थानं पङ्कजं च चतुर्दलम् ।\nतन्मध्ये प्रोच्यते योनिः कामाक्षा सिद्धवन्दिता ॥ १८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And the gudasthāna (is) the four-leaved lotus called ādhāra. In the midst of it is said to be the yoni, the ‘eye of love,’ praised by adepts."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/19",
+      "url": "https://www.siva.sh/goraksha-shataka/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "योनिमध्ये महालिङ्गं पश्चिमाभिमुखं स्थितम् ।\nमस्तके मणिवद् बिम्बं यो जानाति स योगवित् ॥ १९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the midst of the yoni, with its face towards the back, there stands the great liṅga: Who knows the disk of light, like a luminous jewel, in its head, (is) an adept."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/20",
+      "url": "https://www.siva.sh/goraksha-shataka/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "तप्तचामीकराभासं तडिल्लेखेव विस्फुरत् ।\nत्रिकोणं तत्पुरं वह्नेर् अधो मेढ्रात् प्रतिष्ठितम् ॥ २० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Flashing even like forks of lightning, looking like molten gold, the triangular place (yonisthāna) of fire (is) situated below the membrum virile."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/21",
+      "url": "https://www.siva.sh/goraksha-shataka/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "यत् समाधौ परं ज्योतिर् अनन्तं विश्वतोमुखम् ।\nतस्मिन् दृष्टे महायोगे यातायातं न विद्यते ॥ २१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having seen that, the supreme light unending, shining in all directions, in samādhi, the adept does not experience (any more) transient existence."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/22",
+      "url": "https://www.siva.sh/goraksha-shataka/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "स्वशब्देन भवेत् प्राणः स्वाधिष्ठानं तदाश्रयः ।\nस्वाधिष्ठानात् पदाद् अस्मान् मेढ्रम् एवाभिधीयते ॥ २२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By means of the word sva, prāṇa arises; the resting place of that prāṇa (is) svādhiṣṭhāna. For it is from this very place, the svādhiṣṭhāna (that) the meḍhra is named."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/23",
+      "url": "https://www.siva.sh/goraksha-shataka/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "तन्तुना मणिवत् प्रोतो यत्र कन्दः सुषुम्णया ।\nतन्नाभिमण्डलं चक्रं प्रोच्यते मणिपूरकम् ॥ २३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Where the kanda (uterus?) is strung on the suṣumṇā, like a jewel on a thread, that region of the navel is called maṇipūrakam."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/24",
+      "url": "https://www.siva.sh/goraksha-shataka/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "द्वादशारे महाचक्रे पुण्यपापविवर्जिते ।\nतावज् जीवो भ्रमत्य् एव यावत् तत्त्वं न विन्दति ॥ २४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The soul wanders only so long as it does not find the Real in the great twelve-spoked cakra (where there is) freedom from (the fruits of) merit and demerit."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/25",
+      "url": "https://www.siva.sh/goraksha-shataka/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "ऊर्ध्वं मेढ्राद् अधो नाभेः कन्दयोनिः खगाण्डवत् ।\nतत्र नाड्यः समुत्पन्नाः सहस्राणां द्विसप्ततिः ॥ २५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Below the navel and above the male organ (is) the kandayoni, shaped like the egg of a bird. There (are) the origins of the seventy-two thousand nāḍis."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/26",
+      "url": "https://www.siva.sh/goraksha-shataka/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "तेषु नाडिसहस्रेषु द्विसप्ततिर् उदाहृताः ।\nप्रधानं प्राणवाहिन्यो भूयस् तासु दश स्मृताः ॥ २६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among these thousands of nāḍis seventy-two have been specially noted. Again, among these ten carriers of the prāṇa are designated as the most important."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/27",
+      "url": "https://www.siva.sh/goraksha-shataka/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "इडा च पिङ्गला चैव सुषुम्णा च तृतीयका ।\nगान्धारी हस्तिजिह्वा च पूषा चैव यशस्विनी ॥ २७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Iḍā and piṅgalā and also the third, suṣumṇā, gāndhārī, hastijihvā, pūṣā and also yaśasvinī."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/28",
+      "url": "https://www.siva.sh/goraksha-shataka/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "अलम्बुषा कुहूश् चैव शङ्खिनी दशमी स्मृता ।\nएतन् नाडिमयं चक्रं ज्ञातव्यं योगिभिः सदा ॥ २८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Alambuṣā, kuhūs, and also śaṅkhinī the tenth are taught (authoritatively as the ten chief nāḍis). The centres containing these nāḍis should be known always by Yogīs."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/29",
+      "url": "https://www.siva.sh/goraksha-shataka/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "इडा वामे स्थिता भागे पिङ्गला दक्षिणे स्थिता ।\nसुषुम्णा मध्यदेशे तु गान्धारी वामचक्षुषि ॥ २९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Iḍā (is) situated on the left side, piṅgalā on the right, and suṣumṇā in the mid region (e.g., between them); and gāndhārī in the left eye;"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/30",
+      "url": "https://www.siva.sh/goraksha-shataka/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "दक्षिणे हस्तिजिह्वा च पूषा कर्णे च दक्षिणे ।\nयशस्विनी वामकर्णे ह्य् आनने चाप्य् अलम्बुषा ॥ ३० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And the hastijihvā in the right (eye) and pūṣā in the right ear, yaśasvinī in the left ear, and likewise the alambuṣā in the mouth:"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/31",
+      "url": "https://www.siva.sh/goraksha-shataka/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "कुहूश् च लिङ्गदेशे तु मूलस्थाने च शङ्खिनी ।\nएवं द्वारम् समाश्रित्य तिष्ठन्ति दशनाडिकाः ॥ ३१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And Kuhūś in the region of the liṅga and in the mūlādhāra the śaṅkhinī. Thus are the ten nāḍis (each) attached to a door (of the body)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/32",
+      "url": "https://www.siva.sh/goraksha-shataka/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "इडा पिङ्गलासुषुम्णाः प्राणमार्गे समाश्रिताः ।\nसततं प्राणवाहिन्यः सोमसूर्याग्निदेवताः ॥ ३२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Iḍā, piṅgalā and suṣumṇā in the path of the prāṇa are connected. (They are) always the conductors of the prāṇa. (Their) presiding deities are the moon, the sun and fire."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/33",
+      "url": "https://www.siva.sh/goraksha-shataka/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "प्राणोऽपानः समानश् चोदानो व्यानौ च वायवः ।\nनागः कूर्मोऽथ कृकरो देवदत्तो धनंजयः ॥ ३३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(The breaths are) prāṇa (air of breathing), apāna (air of the rectum), samāna (digestive air), udāna (air in the throat), vyānā (air circulating through the body), nāga (air of eructation), kūrma (air of blinking), similarly kṛkara (air of sneezing), devadatta (air of yawning) (and) dhanañjaya."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/34",
+      "url": "https://www.siva.sh/goraksha-shataka/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "हृदि प्राणो वसेन् नित्यम् अपानो गुदमण्डले ।\nसमानो नाभिदेशे स्याद् उदानः कण्ठमध्यगः ॥ ३४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Prāṇa always lies in the chest (heart), apāna in the region of the rectum, samāna is in the region of the navel; udāna moves in the midst of the throat."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/35",
+      "url": "https://www.siva.sh/goraksha-shataka/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "व्यानो व्यापी शरीरे तु प्रधानं पञ्च वायवः ।\nप्राणाद्याश् चात्र विख्याता नागाद्याः पञ्चवायवः ॥ ३५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But the vyānā pervades the (whole) body. The five airs beginning with prāṇa are said to be chief; the other five airs are nāga, etc."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/36",
+      "url": "https://www.siva.sh/goraksha-shataka/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "उद्गारे नागाख्यातः कूर्म उन्मीलने स्मृतः ।\nकृकरः क्षुतकृज् ज्ञेयो देवदत्तो विजृम्भणे ॥ ३६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Nāga is said to be the air (that functions in) eructation; kūrma in winking; kṛkara (is) known as causing sneezing, (and) devadatta in yawning."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/37",
+      "url": "https://www.siva.sh/goraksha-shataka/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "न जहाति मृतं चापि सर्वव्यापि धनंजयः ।\nएते सर्वासु नाडीषु भ्रमन्ते जीवरूपिणः ॥ ३७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dhanañjaya, pervading the whole (body) does not quit even the dead (body). These (prāṇas), vital functions, wander through all the nāḍis."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/38",
+      "url": "https://www.siva.sh/goraksha-shataka/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "आक्षिप्तो भुजदण्डेन यथोच्चलति कन्दुकः ।\nप्राणापानसमाक्षिप्तस् तथा जीवो न तिष्ठति ॥ ३८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As a (wooden) ball struck by the hand-club flies up, so the jīva struck (in turn) by prāṇa and apāna, does not rest (is kept moving)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/39",
+      "url": "https://www.siva.sh/goraksha-shataka/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "प्राणापानवशो जीवो ह्य् अधश् चोर्ध्वं च धावति ।\nवामदक्षिणमार्गेण चञ्चलत्वान् न दृश्यते ॥ ३९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Because the soul is under the control of prāṇa and apāna, it moves up and down through the left and right paths (Iḍā and Piṅgalā). Because of restlessness it is not perceived (clearly)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/40",
+      "url": "https://www.siva.sh/goraksha-shataka/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "रज्जुबद्धो यथा श्येनो गतोऽप्य् आकृष्यते पुनः ।\nगुणबद्धस् तथा जीवः प्राणापानेन कृष्यते ॥ ४० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As a hawk tied with a string, even though it flies (away) is drawn back; so the jīva, bound by the guṇas, is controlled by prāṇa and upāna."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/41",
+      "url": "https://www.siva.sh/goraksha-shataka/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "अपानः कर्षति प्राणं प्राणोऽपानं च कर्षति ।\nऊर्ध्वाधः संस्थिताव् एतौ संयोजयति योगवित् ॥ ४१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Apāna pulls prāṇa and prāṇa pulls apāna (alternately); an adept in Yoga causes the union of these two, lower and upper (airs)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/42",
+      "url": "https://www.siva.sh/goraksha-shataka/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "हकारेण बहिर् याति सकारेण विशेत् पुनः ।\nहंस हंसेत्य् अमुं मन्त्रं जीवो जपति सर्वदा ॥ ४२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With the sound of ‘ha’ jīva (in the form of prāṇa) goes out; with the sound of ‘sa’ (in the form of apāna) it enters (the body) again. The jīva repeats continually that mantra ‘haṃsa, haṃsa.’"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/43",
+      "url": "https://www.siva.sh/goraksha-shataka/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "षट्शतानि त्व् अहोरात्रे सहस्राण्य् एकविंशतिः ।\nएतत् संख्यान्वितं मन्त्रं जीवो जपति सर्वदा ॥ ४३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The jīva recites continually this mantra, twenty-one thousand six-hundred times in a day and a night."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/44",
+      "url": "https://www.siva.sh/goraksha-shataka/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "अजपा नाम गायत्री योगिनां मोक्षदायिनी ।\nअस्याः संकल्पमात्रेण सर्वपापैः प्रमुच्यते ॥ ४४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The gāyatrī called ajapā (is) the giver of liberation to Yogīs; simply with the desire to recite this (gāyatrī) is he freed from all demerit."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/45",
+      "url": "https://www.siva.sh/goraksha-shataka/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "अनया सदृशी विद्या अनया सदृशो जपः ।\nअनया सदृशं ज्ञानं न भूतं न भविष्यति ॥ ४५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Knowledge like this, repetition like this, insight like this neither was nor shall be."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/46",
+      "url": "https://www.siva.sh/goraksha-shataka/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "कुण्डलिन्याः समुद्भूता गायत्री प्राणधारिणी ।\nप्राणविद्या महाविद्या यस् तां वेत्ति स योगवित् ॥ ४६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The gāyatrī is sprung from Kuṇḍalinī and supports the prāṇa. Knowledge of the prāṇa is the great knowledge. Who knows this is an adept."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/47",
+      "url": "https://www.siva.sh/goraksha-shataka/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "कन्दोर्ध्वं कुण्डली शक्तिर् अष्टधा कुण्डलाकृति ।\nब्रह्मद्वारमुखं नित्यं मुखेनाच्छाद्य तिष्ठति ॥ ४७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Above the kanda Kuṇḍali-śakti forms an eight-fold coil. She remains there constantly with her mouth (face) covering the ‘door of Brahmā.’"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/48",
+      "url": "https://www.siva.sh/goraksha-shataka/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "येन द्वारेण गन्तव्यं ब्रह्मस्थानम् अनामयम् ।\nमुखेनाच्छाद्य तद् द्वारं प्रसुप्ता परमेश्वरी ॥ ४८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having covered with her face that door by which (the soul), free from disease, should go to the seat of Brahmā, the goddess (Kuṇḍalinī) lies asleep."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/49",
+      "url": "https://www.siva.sh/goraksha-shataka/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "प्रबुद्धा वह्नियोगेन मनसा मरुता सह ।\nसूचीवद् गुणम् आदाय व्रजत्य् ऊर्ध्वं सुषुम्णया ॥ ४९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By the mind aroused through the union of fire (buddhi) and prāṇa (Kuṇḍalinī) is drawn upward through the suṣumṇā as a needle draws a thread."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/50",
+      "url": "https://www.siva.sh/goraksha-shataka/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "प्रस्फुरद्भुजगाकारा पद्मतन्तुनिभा शुभा ।\nप्रबुद्धा वह्नियोगेन व्रजत्य् ऊर्ध्वं सुषुम्णया ॥ ५० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Through the suṣumṇā (she), aroused through union with fire, goes upwards, like a serpent, auspicious, gleaming like a filament of a lotus."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/51",
+      "url": "https://www.siva.sh/goraksha-shataka/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "उद्घटयेत् कपाटं तु यथा कुञ्चिकया हठात् ।\nकुण्डलिन्या तथा योगी मोक्षद्वारं प्रभेदयेत् ॥ ५१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As one might open a door by force with a key, so the Yogī may break open the door of release by means of Kuṇḍalinī."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/52",
+      "url": "https://www.siva.sh/goraksha-shataka/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "कृत्वा संपुटितौ करौ दृढतरं बद्ध्वा तु पद्मासनं गाढं वक्षसि संनिधाय चिबुकं ध्यात्वा च तत् प्रेक्षितम् ।\nवारं वारम् अपानम् ऊर्ध्वम् अनिलं प्रोच्चारयेत् पूरितं मुञ्चन् प्राणम् उपैति बोधम् अतुलं शक्तिप्रबोधान् नरः ॥ ५२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having closed the two hands firmly, having taken the lotus posture, having pressed down the chin on the chest, (and) it (Kuṇḍalinī) having been looked at; he should expel again and again the apāna breath after he (has filled) it in; he attains at the time of expelling the prāṇa unequalled knowledge through the awakening of Śakti."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/53",
+      "url": "https://www.siva.sh/goraksha-shataka/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "अङ्गानां मर्दनं कुर्याच् छ्रमजातेन वारिणा ।\nकट्वम्ललवणत्यागी क्षीरभोजनम् आचरेत् ॥ ५३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should rub his limbs with the perspiration that results from (the above) effort. Let him drink milk and abstain from bitter, acid and salty (food)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/54",
+      "url": "https://www.siva.sh/goraksha-shataka/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "ब्रह्मचारी मिताहारी त्यागी योगपरायणः ।\nअब्दाद् ऊर्ध्वं भवेत् सिद्धो नात्र कार्या विचारणा ॥ ५४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(He should be) chaste, one who eats little, an abstainer from worldly pleasures, a practiser of Yoga. After a year he will have perfected this skill. One must have no doubt concerning this."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/55",
+      "url": "https://www.siva.sh/goraksha-shataka/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "सुस्निग्धं मधुराहारं चतुर्थांशविवर्जितम् ।\nभुज्यते सुरसम्प्रीत्यै मिताहारः स उच्यते ॥ ५५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One (by whom) very soft, sweet, good-tasting (food), leaving one fourth of it, is taken with enjoyment, is called mitāhāra."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/56",
+      "url": "https://www.siva.sh/goraksha-shataka/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "कन्दोर्ध्वं कुण्डली शक्तिर् अष्टधा कुण्डलाकृतिः ।\nबन्धनाय च मूढानां योगिनां मोक्षदा स्मृता ॥ ५६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kuṇḍalinī-śakti, coiled eight times above the kanda (is) said to be the giver of release to Yogīs and of bondage to the uninitiated."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/57",
+      "url": "https://www.siva.sh/goraksha-shataka/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "महामुद्रां नभोमुद्राम् उड्डीयानं जलंधरम् ।\nमूलबन्धं च यो वेत्ति स योगी मुक्तिभाजनम् ॥ ५७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That Yogī is ready for release who knows mahāmudrā, nabhomudrā, uḍḍīyāna, jalandhara and mūlabandha."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/58",
+      "url": "https://www.siva.sh/goraksha-shataka/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "शोधनं नाडिजालस्य चालनं चन्द्रसूर्ययोः ।\nरसानां शोषणं चैव महामुद्राभिधीयते ॥ ५८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The purification of the collection of the nāḍīs, the moving of both the moon and the sun, and also the drying up of the liquids of the body, is called mahāmudrā."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/59",
+      "url": "https://www.siva.sh/goraksha-shataka/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "वक्षोन्यस्तहनुः प्रपीड्य सुचिरं योनिं च वामाङ्घ्रिणा हस्ताभ्याम् अनुधारयन् प्रसरितं पादं तथा दक्षिणम् ।\nआपूर्य श्वसनेन कुक्षियुगलं बद्ध्वा शनै रेचयेद् एषा व्याधिविनाशिनी सुमहती मुद्रा नॄणां कथ्यते ॥ ५९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having rested the chin on the chest, and pressing for a long time the yoni with the left great toe, with the two hands grasping the extended right foot, having filled with breath both sides of the abdomen and having held it, one should expel it slowly. This is said to be the very great mudrā, the destroyer of the diseases of men."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/60",
+      "url": "https://www.siva.sh/goraksha-shataka/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "चन्द्राङ्गेन समभ्यस्य सूर्याङ्गेनाभ्यसेत् पुनः ।\nयावत् तुल्या भवेत् संख्या ततो मुद्रां विसर्जयेत् ॥ ६० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having practiced it first with the iḍā and then with the piṅgalā an equal number of times, he should discontinue the mudrā."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/61",
+      "url": "https://www.siva.sh/goraksha-shataka/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "न हि पथ्यम् अपथ्यं वा रसाः सर्वेऽपि नीरसाः ।\nअपि मुक्तं विषं घोरं पीयूषम् इव जीर्यते ॥ ६१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(There is) neither wholesome nor unwholesome (food). All tastes (are) indeed tasteless. Even deadly poison (food) (when) eaten is digested as if it were nectar."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/62",
+      "url": "https://www.siva.sh/goraksha-shataka/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "क्षयकुष्ठगुदावर्तगुल्माजीर्णपुरोगमाः ।\nरोगास् तस्य क्षयं यान्ति महामुद्रां च योऽभ्यसेत् ॥ ६२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "His diseases, consumption, leprosy, constipation, enlargement of the spleen, decrepitude go to destruction who practices mahāmudrā."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/63",
+      "url": "https://www.siva.sh/goraksha-shataka/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "कथितेयं महामुद्रा सर्वसिद्धिकरी नॄणाम् ।\nगोपनीया प्रयत्नेन न देया यस्य कस्यचित् ॥ ६३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This mahāmudrā has been described, which secures all kinds of success for men. It should be kept secret by all means. It (is) not to be revealed to all sorts of people (literally, ‘any one’)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/64",
+      "url": "https://www.siva.sh/goraksha-shataka/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "कपालकुहरे जिह्वा प्रविष्टा विपरीतगा ।\nभ्रुवोर् अन्तर्गता दृष्टिर् मुद्रा भवति खेचरी ॥ ६४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By turning the tongue over backwards into the hollow above the throat and by fixing the sight between the eyebrows the khecarīmudrā is performed."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/65",
+      "url": "https://www.siva.sh/goraksha-shataka/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "न रोगो मरणं तस्य न निद्रा न क्षुधा तृषा ।\nन च मूर्छा भवेत् तस्य यो मुद्रां वेत्ति खेचरीम् ॥ ६५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Neither disease nor death nor sleep nor hunger nor fainting is there for him who knows the khecarīmudrā."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/66",
+      "url": "https://www.siva.sh/goraksha-shataka/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "पीड्यते न स शोकेन लिप्यते न स कर्मणा ।\nबाध्यते न स कालेन यो मुद्रां वेत्ति खेचरीम् ॥ ६६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He is not troubled by affliction; he is not besmeared (bound) by the fruits of deeds, he is not troubled by death who knows the khecarīmudrā."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/67",
+      "url": "https://www.siva.sh/goraksha-shataka/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "चित्तं चरति खे यस्माज् जिह्वा चरति खे गता ।\nतेनैव खेचरीमुद्रा सर्वसिद्धैर् नमस्कृता ॥ ६७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The citta wanders in space (khe) because the tongue having entered khe (the hollow above the throat) moves about. For that very reason the khecarīmudrā is highly valued by all adepts."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/68",
+      "url": "https://www.siva.sh/goraksha-shataka/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "बिन्दुमूलं शरीरं तु शिरास् तत्र प्रतिष्ठिताः ।\nभावयन्ति शरीरं या आपादतलमस्तकम् ॥ ६८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But the bindu is the cause of the body. In it (tatra) arise all the channels which together constitute the body, from head to foot."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/69",
+      "url": "https://www.siva.sh/goraksha-shataka/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "खेचर्या मुद्रितं येन विवरं लम्बिकोर्ध्वतः ।\nन तस्य क्षरते बिन्दुः कामिन्यालिङ्गितस्य च ॥ ६९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By whom the hollow in the top of the throat is sealed by khecarī, his bindu, even (though he be) embraced by a woman, does not fall."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/70",
+      "url": "https://www.siva.sh/goraksha-shataka/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "यावद् बिन्दुः स्थितो देहे तावन् मृत्युभयं कुतः ।\nयावद् बद्धा नभोमुद्रा तावद् बिन्दुर् न गच्छति ॥ ७० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "While the bindu remains in the body, there is no fear of death. As long as the khecarīmudrā is continued, so long the bindu does not go down."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/71",
+      "url": "https://www.siva.sh/goraksha-shataka/71",
+      "position": 71,
+      "inLanguage": "sa",
+      "text": "चलितोऽपि यदा बिन्दुः सम्प्राप्तश् च हुताशनम् ।\nव्रजत्य् ऊर्ध्वं हृतः शक्त्या निरुद्धो योनिमुद्रया ॥ ७१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even if the bindu has reached the fire (yonisthānam), it straightway returns (goes up) arrested by Śakti, by the yonimudrā."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/72",
+      "url": "https://www.siva.sh/goraksha-shataka/72",
+      "position": 72,
+      "inLanguage": "sa",
+      "text": "स पुनर् द्विविधो बिन्दुः पाण्डुरो लोहितस् तथा ।\nपाण्डुरं शुक्रम् इत्य् आहुर् लोहितं तु महारजः ॥ ७२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Further, the bindu (is) of two kinds, pale-white and blood-red. The pale-white they call semen virile, the blood-red menstrual fluid."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/73",
+      "url": "https://www.siva.sh/goraksha-shataka/73",
+      "position": 73,
+      "inLanguage": "sa",
+      "text": "सिन्दूरद्रवसंकाशं रविस्थाने स्थितं रजः ।\nशशिस्थाने स्थितो बिन्दुस् तयोर् ऐक्यं सुदुर्लभम् ॥ ७३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Rajas (menstrual fluid) secreted in the place of the sun, resembling vermilion, and the bindu secreted in the place of the moon—the mingling of these two is very difficult to accomplish."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/74",
+      "url": "https://www.siva.sh/goraksha-shataka/74",
+      "position": 74,
+      "inLanguage": "sa",
+      "text": "बिन्दुः शिवो रजः शक्तिर् बिन्दुम् इन्दू रजो रविः ।\nउभयोः संगमाद् एव प्राप्यते परमं पदम् ॥ ७४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bindu is Śiva, rajas (is) Śakti; bindu (is) the moon, rajas the sun; from the mingling of these two, verily, one obtains the highest state."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/75",
+      "url": "https://www.siva.sh/goraksha-shataka/75",
+      "position": 75,
+      "inLanguage": "sa",
+      "text": "वायुना शक्तिचारेण प्रेरितं तु महारजः ।\nबिन्दुनैति सहैकत्वं भवेद् दिव्यं वपुस् तदा ॥ ७५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, by moving Śakti, by vāyu the rajas (is) impelled and united with bindu. Then (the body) becomes divine, wonderful in appearance."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/76",
+      "url": "https://www.siva.sh/goraksha-shataka/76",
+      "position": 76,
+      "inLanguage": "sa",
+      "text": "शुक्रं चन्द्रेण संयुक्तं रजः सूर्येण संयुतम् ।\nतयोः समरसैकत्वं यो जानाति स योगवित् ॥ ७६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Śukra (bindu) is joined with the moon, rajas is joined with the sun. One who knows (the means of) uniting the two is an adept."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/77",
+      "url": "https://www.siva.sh/goraksha-shataka/77",
+      "position": 77,
+      "inLanguage": "sa",
+      "text": "उड्डीनं कुरुते यस्माद् अविश्रान्तं महाखगः ।\nउड्डीयानं तद् एव स्यान् मृत्युमातङ्गकेशरी ॥ ७७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even as a great bird is able to fly without taking rest; so indeed uḍḍīyāna may become the lion (which is) the death of the elephant."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/78",
+      "url": "https://www.siva.sh/goraksha-shataka/78",
+      "position": 78,
+      "inLanguage": "sa",
+      "text": "उदरात् पश्चिमे भागे ह्य् अधो नाभेर् निगद्यते ।\nउड्डीयानस्य बन्धोऽयं तत्र बन्धो विधीयते ॥ ७८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This bandha at the back of the abdomen and below the navel is called bandha of the uḍḍīyāna; there bandā (mudrā) is to be practised."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/79",
+      "url": "https://www.siva.sh/goraksha-shataka/79",
+      "position": 79,
+      "inLanguage": "sa",
+      "text": "बध्नाति हि शिराजालम् अधोगामि शिरोजलम् ।\nततो जालंधरो बन्धः कण्ठदुःखौघनाशनः ॥ ७९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Because the jālandharabandha closes the network of channels (all the nāḍīs) and stops the water from flowing down from the head; therefore, it destroys the host of disorders of the throat."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/80",
+      "url": "https://www.siva.sh/goraksha-shataka/80",
+      "position": 80,
+      "inLanguage": "sa",
+      "text": "जालंधरे कृते बन्धे कण्ठसंकोचलक्षणे ।\nपीयूषं न पतत्य् अग्नौ न च वायुः प्रकुप्यति ॥ ८० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The jālandharabandha, characterized by the closing of the throat, having been performed, the nectar does not fall into the fire, nor is the air disturbed."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/81",
+      "url": "https://www.siva.sh/goraksha-shataka/81",
+      "position": 81,
+      "inLanguage": "sa",
+      "text": "पार्ष्णिभागेन संपीड्य योनिम् आकुञ्चयेद् गुदम् ।\nअपानम् ऊर्ध्वम् आकृष्य मूलबन्धो विधीयते ॥ ८१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having pressed the yoni with the back of the left heel, one should contract the rectum; (and then), draw the apāna upward—(thus) is the mūlabandha performed."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/82",
+      "url": "https://www.siva.sh/goraksha-shataka/82",
+      "position": 82,
+      "inLanguage": "sa",
+      "text": "अपानप्राणयोर् ऐक्यात् क्षयान् मूत्रपुरीषयोः ।\nयुवा भवति वृद्धोऽपि सततं मूलबन्धनात् ॥ ८२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From the union of prāṇa and apāna, from the decrease of urine and fæces, even an old man becomes young by much (practice) of the mūlabandha."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/83",
+      "url": "https://www.siva.sh/goraksha-shataka/83",
+      "position": 83,
+      "inLanguage": "sa",
+      "text": "पद्मासनं समारुह्य समकायशिरोधरः ।\nनासाग्रदृष्टिर् एकान्ते जपेद् ॐकारम् अव्ययम् ॥ ८३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having taken the lotus posture, holding the body and neck steady, fixing the sight on the tip of the nose, in a secluded place, one should repeat the unperishable oṁ."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/84",
+      "url": "https://www.siva.sh/goraksha-shataka/84",
+      "position": 84,
+      "inLanguage": "sa",
+      "text": "भूर् भुवः स्वर् इमे लोकाः सोमसूर्याग्निदेवताः ।\nयस्या मात्रासु तिष्ठन्ति तत् परं ज्योतिर् ओम् इति ॥ ८४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That supreme light, oṁ, is (that) in whose elements the worlds bhūḥ, bhavaḥ and svaḥ and the divinities moon, sun and fire exist."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/85",
+      "url": "https://www.siva.sh/goraksha-shataka/85",
+      "position": 85,
+      "inLanguage": "sa",
+      "text": "त्रयः कालास् त्रयो वेदास् त्रयो लोकास् त्रयः स्वेराः ।\nत्रयो देवाः स्थिता यत्र तत् परं ज्योतिर् ओम् इति ॥ ८५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In which the three times, the three Vedas, the three worlds, the three accents, and the three gods are situated, that, oṁ, is the supreme light."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/86",
+      "url": "https://www.siva.sh/goraksha-shataka/86",
+      "position": 86,
+      "inLanguage": "sa",
+      "text": "क्रिया चेच्छा तथा ज्ञाना ब्राह्मी रौद्री च वैष्णवी ।\nत्रिधा शक्तिः स्थिता यत्र तत् परं ज्योतिर् ओम् इति ॥ ८६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In which action and desire and knowledge, Brahmī, Raudrī and Vaiṣṇavī, the threefold śakti, is contained, that, oṁ, is the supreme light."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/87",
+      "url": "https://www.siva.sh/goraksha-shataka/87",
+      "position": 87,
+      "inLanguage": "sa",
+      "text": "अकारश् च तथोकारो मकारो बिन्दुसंज्ञकः ।\nतिस्रो मात्राः स्थिता यत्र तत् परं ज्योतिर् ओम् इति ॥ ८७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That oṁ, in which these three letters A, and likewise U and M, which has the bindu as its mark, exist, is the supreme light."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/88",
+      "url": "https://www.siva.sh/goraksha-shataka/88",
+      "position": 88,
+      "inLanguage": "sa",
+      "text": "वचसा तज् जयेद् बीजं वपुषा तत् समभ्यसेत् ।\nमनसा तत् स्मरेन् नित्यं तत् परं ज्योतिर् ओम् इति ॥ ८८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With the voice one should repeat that bījam; one should practice it with the body; with the mind one should remember it. That, oṁ, is the supreme light."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/89",
+      "url": "https://www.siva.sh/goraksha-shataka/89",
+      "position": 89,
+      "inLanguage": "sa",
+      "text": "शुचिर् वाप्य् अशुचिर् वापि यो जपेत् प्रणवं सदा ।\nलिप्यते न स पापेन पद्मपत्रम् इवाम्भसा ॥ ८९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whether (he be) either pure or impure, one who recites oṁ continually is not besmeared by sin, even as the leaf of the lotus (is not wet) by water."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/90",
+      "url": "https://www.siva.sh/goraksha-shataka/90",
+      "position": 90,
+      "inLanguage": "sa",
+      "text": "चले वाते चलो बिन्दुर् निश्चले निश्चलो भवेत् ।\nयोगी स्थाणुत्वम् आप्नोति ततो वायुं निरोधयेत् ॥ ९० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "So long as the air moves, bindu moves; (and) it becomes stationary (when the air) ceases to move. The Yogī should, therefore, control the air (and) obtain immovability."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/91",
+      "url": "https://www.siva.sh/goraksha-shataka/91",
+      "position": 91,
+      "inLanguage": "sa",
+      "text": "यावद् वायुः स्थितो देहे तावज् जीवो न मुच्यते ।\nमरणं तस्य निष्क्रान्तिस् ततो वायुं निरोधयेत् ॥ ९१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As long as prāṇa remains in the body, life (jīva) does not depart. Its departure (is) death. Therefore, one should become proficient in restraining the prāṇa."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/92",
+      "url": "https://www.siva.sh/goraksha-shataka/92",
+      "position": 92,
+      "inLanguage": "sa",
+      "text": "यावद् बद्धो मरुद् देहे यावच् चित्तं निरामयम् ।\nयावद् दृष्टिर् भ्रुवोर् मध्ये तावत् कालभयं कुतः ॥ ९२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As long as prāṇa is held in the body, so long consciousness (cittam) (is) free from disease. What cause is there for fear of death so long as the sight (remains fixed) between the eyebrows?"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/93",
+      "url": "https://www.siva.sh/goraksha-shataka/93",
+      "position": 93,
+      "inLanguage": "sa",
+      "text": "अतः कालभयाद् ब्रह्मा प्राणायामपरायणः ।\nयोगिनो मुनयश् चैव ततो वायुं निरोधयेत् ॥ ९३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore, from the fear of death, Brahmā (is) intent on prāṇāyāma, as are also Yogīs and sages. Therefore, one should restrain the prāṇa."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/94",
+      "url": "https://www.siva.sh/goraksha-shataka/94",
+      "position": 94,
+      "inLanguage": "sa",
+      "text": "षट्त्रिंशदङ्गुलो हंसः प्रयाणं कुरुते बहिः ।\nवामदक्षिणमार्गेण ततः प्राणोऽभिधीयते ॥ ९४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The prāṇa goes out to a distance of thirty-six fingers through the left and right nostrils. Therefore it is called prāṇa."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/95",
+      "url": "https://www.siva.sh/goraksha-shataka/95",
+      "position": 95,
+      "inLanguage": "sa",
+      "text": "शुद्धिम् एति यदा सर्वं नाडीचक्रं मलाकुलम् ।\nतदैव जायते योगी प्राणसंग्रहणे क्षमः ॥ ९५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the whole group of nāḍis, full of secretions, is purified, then indeed the Yogī becomes capable of restraining the prāṇa."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/96",
+      "url": "https://www.siva.sh/goraksha-shataka/96",
+      "position": 96,
+      "inLanguage": "sa",
+      "text": "बद्धपद्मासनो योगी प्राणं चन्द्रेण पूरयेत् ।\nधारयित्वा यथाशक्ति भूयः सूर्येण रेचयेत् ॥ ९६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Assuming the lotus posture, the Yogī should fill in the prāṇa through the left nostril; then, having held it as long as possible, he should expel it through the right nostril."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/97",
+      "url": "https://www.siva.sh/goraksha-shataka/97",
+      "position": 97,
+      "inLanguage": "sa",
+      "text": "अमृतं दधिसंकाशं गोक्षीररजतोपमम् ।\nध्यात्वा चन्द्रमसो बिम्बं प्राणायामी सुखी भवेत् ॥ ९७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having meditated on the circular image of the moon, nectar as white as curds (and) cow’s milk, (or) of the colour of purest silver, one practising prāṇāyāma should find peace."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/98",
+      "url": "https://www.siva.sh/goraksha-shataka/98",
+      "position": 98,
+      "inLanguage": "sa",
+      "text": "दक्षिणो श्वासम् आकृष्य पूरयेद् उदरं शनैः ।\nकुम्भयित्वा विधानेन पुरश् चन्द्रेण रेचयेत् ॥ ९८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having filled in the breath through the right nostril, one should fill the abdomen slowly; having held it according to the rules he should expel (it slowly) through the left nostril."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/99",
+      "url": "https://www.siva.sh/goraksha-shataka/99",
+      "position": 99,
+      "inLanguage": "sa",
+      "text": "प्रज्वलज्ज्वलनज्वालापुञ्जम् आदित्यमण्डलम् ।\nध्यात्वा नाभिस्थितं योगी प्राणायामी सुखी भवेत् ॥ ९९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having meditated on the circle of the sun, full of a mass of flame of fire burning very brightly in the navel, the Yogī who practices prāṇāyāma should find peace."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/100",
+      "url": "https://www.siva.sh/goraksha-shataka/100",
+      "position": 100,
+      "inLanguage": "sa",
+      "text": "प्राणं चोद् इडया पिबेत् परिमितं भूयोऽन्यया रेचयेत् पीत्वा पिङ्गलया समीरणम् अथो बद्ध्वा त्यजेद् वामया ।\nसूर्यचन्द्रमसोर् अनेन विधिना बिम्बद्वयं ध्यायतः शुद्धा नाडिगणा भवन्ति यमिनो मासत्रयाद् ऊर्ध्वतः ॥ १०० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Meditating in turn on the two images, moon and sun, a (Yogī) should draw in the breath through the left nostril; he should expel it again through the other, according to the limit (of the times already explained): then having drawn in the breath through the right nostril, and having held it, he should expel it through the left nostril. After three months the group of nāḍis of the practicer becomes pure."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/goraksha-shataka/101",
+      "url": "https://www.siva.sh/goraksha-shataka/101",
+      "position": 101,
+      "inLanguage": "sa",
+      "text": "यथेष्टं धारणं वायोर् अनलस्य प्रदीपनम् ।\nनादाभिव्यक्तिर् आरोग्यं जायते नाडिशोधनात् ॥ १०१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By cleansing the nāḍis the prāṇa (is) restrained as desired, the digestive fire (is) kindled, internal sound is heard (becomes manifest), (and) one becomes diseaseless."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/goraksha-shataka"
+      }
+    }
+  ]
+}

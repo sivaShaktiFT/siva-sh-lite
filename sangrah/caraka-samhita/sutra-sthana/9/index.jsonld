@@ -1,0 +1,498 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9",
+  "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9",
+  "lite:kind": "chapter",
+  "position": 9,
+  "name": "Khuddakachatushpada Adhyaya (The four fundamental components of Healthcare)",
+  "alternativeHeadline": "खुड्डाकचतुष्पादोऽध्यायः ",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 28,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/1",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः खुड्डाकचतुष्पादमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter \"Khuddakachatushpada\" (Four fundamental components of healthcare). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/2",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इति ह स्माह भगवानात्रेयः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Atreya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/3",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "भिषग्द्रव्याण्युपस्थाता रोगी पादचतुष्टयम्| गुणवत् कारणं ज्ञेयं विकारव्युपशान्तये ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Four components of Healthcare] Physician, medicine, attendant (nursing staff) and the patient, these are four components which, all in their best of qualities are responsible for the complete cure of disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/4",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "विकारो धातुवैषम्यं, साम्यं प्रकृतिरुच्यते| सुखसञ्ज्ञकमारोग्यं, विकारो दुःखमेव च ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Definitions of disease, health, happiness and unhappiness]  Disequilibrium of dhatus is disease and their equilibrium is health. Health is termed as happiness, while disorder as unhappiness. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/5",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": " चतुर्णां भिषगादीनां शस्तानां धातुवैकृते| प्रवृत्तिर्धातुसाम्यार्था चिकित्सेत्यभिधीयते ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Definition of chikitsa (therapeutics/management of disease)] Employment of all the excellent four – physician etc. – in case of disorder of dhatu with the objective of (re-establishing) their equilibrium is called “Therapeutics”. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/6",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "श्रुते पर्यवदातत्वं बहुशो दृष्टकर्मता| दाक्ष्यं शौचमिति ज्ञेयं वैद्ये गुणचतुष्टयम् ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Qualities of the best vaidya (knowledgeable physician)]  A vaidya should possess the qualities such as proficiency in theoretical knowledge (that is learnt), extensive practical experience, dexterity and purity (of body and mind)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/7",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "बहुता तत्रयोग्यत्वमनेकविधकल्पना| सम्पच्चेति चतुष्कोऽयं द्रव्याणां गुण उच्यते ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Qualities of dravya (medicine)] Abundance (in availability), efficacy (with good pharmacological properties), various pharmaceutical forms and intact qualities of drugs – these are four qualities of the ideal medicine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/8",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": " उपचारज्ञता दाक्ष्यमनुरागश्च भर्तरि| शौचं चेति चतुष्कोऽयं गुणः परिचरे जने ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Qualities of best attendant (caretaker/nursing staff)] Knowledge of taking care of patient (nursing) as well as preparation, dispensing and administration of medicines and healthy recipes, dexterity, affectionate towards patient and purity of body and mind – these are four qualities of attendant. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/9",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "स्मृतिर्निर्देशकारित्वमभीरुत्वमथापि च| ज्ञापकत्वं च रोगाणामातुरस्य गुणाः स्मृताः ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Qualities of best patient] Good memory (to remember treatment guidelines), obedience (to follow given instructions), fearlessness (courage to face adversities of disease) and ability to provide all information about the disease – these are the qualities of patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/10",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "कारणं षोडशगुणं सिद्धौ पादचतुष्टयम्| विज्ञाता शासिता योक्ता प्रधानं भिषगत्र तु ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Importance and role of physician] These four components consist of sixteen qualities, if ideally administered, lead to a successful outcome. But here the physician is most important because of his specific knowledge, administrative capacity and managerial skills. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/11",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "पक्तौ हि कारणं पक्तुर्यथा पात्रेन्धनानलाः| विजेतुर्विजये भूमिश्चमूः प्रहरणानि च ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As in cooking utensils, fuel and fire are complementary for the cook, the battlefield, soldiers and weapons are supporters to the conqueror,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/12",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "आतुराद्यास्तथा सिद्धौ पादाः कारणसञ्ज्ञिताः| वैद्यस्यातश्चिकित्सायां प्रधानं कारणं भिषक् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "similarly for the healing capabilities of the physician, drugs, attendants and patients are the supporters."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/13",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "मृद्दण्डचक्रसूत्राद्याः कुम्भकारादृते यथा| नावहन्ति गुणं वैद्यादृते पादत्रयं तथा ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As the soil, stick, wheel, thread etc. do not serve the purpose (of making pot) without the potter, the other three components are in the same position without the physician. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/14",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "गन्धर्वपुरवन्नाशं यद्विकाराः सुदारुणाः| यान्ति यच्चेतरे वृद्धिमाशूपायप्रतीक्षिणः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Very severe disorders vanish like the (imaginary) city of gandharvas (magician) while even the simplest of disorders aggravated, in spite of the other three components of treatment i.e. drugs, nurse, patient (with all their qualities). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/15",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "सति पादत्रये ज्ञाज्ञौ भिषजावत्र कारणम् | वरमात्मा हुतोऽज्ञेन न चिकित्सा प्रवर्तिता ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Learned and ignorant physicians are responsible for the above two consequences respectively. It is better to self-immolate than be treated by a quack, as a blind man moves groping with the help of the movement of his hand with fear, as a boat without sailors comes under the storm."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/16",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "पाणिचाराद्यथाऽचक्षुरज्ञानाद्भीतभीतवत्| नौर्मारुतवशेवाज्ञो भिषक् चरति कर्मसु ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician who has no knowledge of his area of medicine or science proceeds in the realm of therapeutic management with too much fear and lack of confidence.  Therefore never take treatment from an unknowledgeable physician. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/17",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "यदृच्छया समापन्नमुत्तार्य नियतायुषम्| भिषङ्मानी निहन्त्याशु शतान्यनियतायुषाम् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Such a person regarding himself as a physician cures by chance a patient whose lifespan is certain (who was destined to survive) but kills hundreds having uncertain lifespan. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/18",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "तस्माच्छास्त्रेऽर्थविज्ञाने प्रवृत्तौ कर्मदर्शने| भिषक् चतुष्टये युक्तः प्राणाभिसर उच्यते ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Qualities of pranabhisara (life saviour) physician] Hence, a physician possessing four qualities - indulgence in scientific knowledge, clear understanding, right application, and practical experience - is known as the one who promotes life i.e. pranabhisara."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/19",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "हेतौ लिङ्गे प्रशमने रोगाणामपुनर्भवे| ज्ञानं चतुर्विधं यस्य स राजार्हो भिषक्तमः ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Qualities of a royal physician] The physician, who possesses knowledge of etiology, symptomatology, therapeutics and prevention of diseases, is the best among physicians and is fit for becoming a royal physician."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/20",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "शस्त्रं शास्त्राणि सलिलं गुणदोषप्रवृत्तये| पात्रापेक्षीण्यतः प्रज्ञां चिकित्सार्थं विशोधयेत् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Qualities of ideal vaidya] The merits (good effect) and demerits (bad effects) of weapons, scriptures and water depend on their user. So, physician should purify his intellect (to remove the lacunae) before treating."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/21",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "विद्या वितर्को विज्ञानं स्मृतिस्तत्परता क्रिया| यस्यैते षड्गुणास्तस्य न साध्यमतिवर्तते ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Learning, rationality or capacity for innovative thinking, specific scientific knowledge, memory, devotion to performing timely duties and action (clinical practice) – one who possesses these six qualities, nothing remains unachievable for him. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/22",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "विद्या मतिः कर्मदृष्टिरभ्यासः सिद्धिराश्रयः| वैद्यशब्दाभिनिष्पत्तावलमेकैकमप्यतः ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Learning, wisdom, practical knowledge, experience, accomplishments, and continual guidance from eminent mentors – of these, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/23",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "यस्य त्वेते गुणाः सर्वे सन्ति विद्यादयः शुभाः| स वैद्यशब्दं सद्भूतमर्हन् प्राणिसुखप्रदः ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "even one quality is sufficient to add significance to the degree of vaidya. The one, who possesses all the auspicious qualities like learning etc., deserves to hold the honourable degree of vaidya who showers happiness on all living beings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/24",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "शास्त्रं ज्योतिः प्रकाशार्थं दर्शनं बुद्धिरात्मनः| ताभ्यां भिषक् सुयुक्ताभ्यां चिकित्सन्नापराध्यति ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Importance of scientific studies] Scientific scriptures provide light for illumination (to remove darkness of ignorance or to know things) and one’s own intellect is like eyes. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/25",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "चिकित्सिते त्रयः पादा यस्माद्वैद्यव्यपाश्रयः| तस्मात् प्रयत्नमातिष्ठेद्भिषक् स्वगुणसम्पदि ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician who uses both (scientific knowledge and own intellect) properly, does not commit mistakes during treatment because in treatment, the other three components are dependent on the physician. Hence the physician should make all efforts to enrich his qualities. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/26",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "मैत्री कारुण्यमार्तेषु शक्ये प्रीतिरुपेक्षणम्| प्रकृतिस्थेषु भूतेषु वैद्यवृत्तिश्चतुर्विधेति ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Ideal attitude of physician towards patients]  Friendliness, compassion towards the diseased, attachment to the remediable and indifference to those who are moving towards the end (death) – this is the fourfold attitude of an ideal physician."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/27",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "तत्र श्लोकौ- भिषग्जितं चतुष्पादं पादः पादश्चतुर्गुणः| भिषक् प्रधानं पादेभ्यो यस्माद्वैद्यस्तु यद्गुणः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Summary] Four components of therapeutics, four essential qualities of each component, the reason why the physician is the chief “component”, the qualities of physician, the aspects of knowledge and fourfold attitude of the ideal physician – "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/28",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/9/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "ज्ञानानि बुद्धिर्ब्राह्मी च भिषजां या चतुर्विधा| सर्वमेतच्चतुष्पादे खुड्डाके सम्प्रकाशितमिति ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " all this has been described in this chapter of four components of healthcare management."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9"
+      }
+    }
+  ]
+}

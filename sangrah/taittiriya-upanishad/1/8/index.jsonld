@@ -1,0 +1,56 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/taittiriya-upanishad/1/8",
+  "url": "https://www.siva.sh/taittiriya-upanishad/1/8",
+  "lite:kind": "section",
+  "position": 8,
+  "name": "Anuvāka 8 · Contemplation of Praṇava",
+  "alternativeHeadline": "अनुवाक ८",
+  "isPartOf": {
+    "@type": "Chapter",
+    "@id": "https://www.siva.sh/taittiriya-upanishad/1"
+  },
+  "lite:totalVerses": 2,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/8/1",
+      "url": "https://www.siva.sh/taittiriya-upanishad/1/8/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ॐ इति ब्रह्म । ॐ इतीदं सर्वम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "‘Om’ is Brahman. ‘Om’ is this all."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/1/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/8/2",
+      "url": "https://www.siva.sh/taittiriya-upanishad/1/8/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "ॐ इत्येतदनुकृतिर्ह स्म वा अप्यो श्रावयेत्याश्रावयन्ति । ॐ इति सामानि गायन्ति । ॐ शोमिति शस्त्राणि शंसन्ति । ॐ इत्यध्वर्युः प्रतिगरं प्रतिगृणाति । ॐ इति ब्रह्मा प्रसौति । ॐ इत्यग्निहोत्रमनुजानाति । ॐ इति ब्राह्मणः प्रवक्ष्यन्नाह ब्रह्मोपाप्नवानीति । ब्रह्मैवोपाप्नोति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Om!—this verily is compliance; and on uttering ‘O recite,’ they begin to recite. With Om they sing samans. ‘Om! Som!’—with this do they tell the prayers. ‘Om!’—thus does the Adhvaryu convey acceptance. ‘Om!’—thus assents the Brahma (priest). ‘Om!’—thus one permits the offering of an oblation to Fire. ‘Om!’—thus says the brahmana who is about to recite. “May I obtain Brahman;”—thus wishing, Brahman verily does he obtain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/1/8"
+      }
+    }
+  ]
+}

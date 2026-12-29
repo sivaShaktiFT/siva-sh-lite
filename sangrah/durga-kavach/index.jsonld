@@ -1,0 +1,986 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/durga-kavach",
+  "url": "https://www.siva.sh/durga-kavach",
+  "lite:kind": "hymn",
+  "name": "Durga Kavach",
+  "alternativeHeadline": "श्री दुर्गा कवच",
+  "lite:totalVerses": 56,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/1",
+      "url": "https://www.siva.sh/durga-kavach/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ॐ नमश्चण्डिकायै ॥ मार्कण्डेय उवाच ॥   ॐ यद्गुह्यं परमं लोके सर्वरक्षाकरं नृणाम्। यन्न कस्य चिदाख्यातं तन्मे ब्रूहि पितामह॥१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kavach starts Salutations to Chandika Devi. Thus spoke Markandeya: O Lord Brahmadeva (Grand father of all) , please tell me that which is very secret and has not been told by anyone to anybody else and which Protects all human beings in this world."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/2",
+      "url": "https://www.siva.sh/durga-kavach/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "॥ ब्रह्मोवाच ॥  अस्ति गुह्यतमं विप्र सर्वभूतोपकारकम्। देव्यास्तु कवचं पुण्यं तच्छृणुष्व महामुने॥२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O great Brahmin, there is Devi Kavach (Armour of Goddess) which is most secret and useful to all beings. Please listen to that, O Great Sage. "
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/3",
+      "url": "https://www.siva.sh/durga-kavach/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "प्रथमं शैलपुत्री च द्वितीयं ब्रह्मचारिणी। तृतीयं चन्द्रघण्टेति कूष्माण्डेति चतुर्थकम्॥३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The first form is SHAILAPUTRI- Daughter of the King of Himalayas; Second is BRAHMACHARINI One Who observes the state of celibacy; Third is CHANDRAGANTA- One Who bears the moon around Her neck; Fourth is KOOSHMANDA- Whose Void contains the Universe..... -"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/4",
+      "url": "https://www.siva.sh/durga-kavach/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "पञ्चमं स्कन्दमातेति षष्ठं कात्यायनीति च। सप्तमं कालरात्रीति महागौरीति चाष्टमम्॥४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Fifth is SKANDAMATA- Who gave birth to Karttikeya; Sixth is KATYAYANI Who incarnated to help the Devas and was born in the hermitage of Sage Kathyayana; Seventh is KALARATRI; Eighth is MAHAGAURI- One Who made great penance."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/5",
+      "url": "https://www.siva.sh/durga-kavach/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "नवमं सिद्धिदात्री च नव दुर्गाः प्रकीर्तिताः। उक्तान्येतानि नामानि ब्रह्मणैव महात्मना॥५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ninth is SIDDHIDATRI- One Who grants Moksha. Durga is known by these Names. All these names have been establlished by omniscient Brahmh."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/6",
+      "url": "https://www.siva.sh/durga-kavach/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "अग्निना दह्यमानस्तु शत्रुमध्ये गतो रणे। विषमे दुर्गमे चैव भयार्ताः शरणं गताः॥६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who are frightened, having been surrounded by the enemies on the battlefield, or are burning in fire, or being at an impassable place, if they surrender (to Durga),..... - "
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/7",
+      "url": "https://www.siva.sh/durga-kavach/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "न तेषां जायते किञ्चिदशुभं रणसङ्कटे। नापदं तस्य पश्यामि शोकदुःखभयं न हि॥७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "-  would face no calamity on the battlefield, and would never have grief, sorrow, fear, or evil."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/8",
+      "url": "https://www.siva.sh/durga-kavach/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "यैस्तु भक्त्या स्मृता नूनं तेषां वृद्धिः प्रजायते। ये त्वां स्मरन्ति देवेशि रक्षसे तान्न संशयः॥८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who remember You with great devotion indeed have prosperity. Undoubtedly, O Goddess of the Gods, You Protect those who remember You."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/9",
+      "url": "https://www.siva.sh/durga-kavach/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "प्रेतसंस्था तु चामुण्डा वाराही महिषासना। ऐन्द्री गजसमारूढा वैष्णवी गरुडासना॥९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Goddess Chamunda sits on a corpse, Varahi rides on a buffalo, Aindri is mounted on an elephant and Vaishnavi on a condor."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/10",
+      "url": "https://www.siva.sh/durga-kavach/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "माहेश्वरी वृषारूढा कौमारी शिखिवाहना। लक्ष्मी: पद्मासना देवी पद्महस्ता हरिप्रिया॥१०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Maheswari is riding on a bull, the vehicle of Kaumari is the peacock, Lakshmi, the Beloved of Shri Vishnu, is seated in a lotus and is also holding a lotus in Her Hand."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/11",
+      "url": "https://www.siva.sh/durga-kavach/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "श्वेतरूपधरा देवी ईश्वरी वृषवाहना। ब्राह्मी हंससमारूढा सर्वाभरणभूषिता॥११॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Goddess Ishwari, of white complexion, is riding on a bull and Brahmi, Who is bedecked with all ornaments is seated on a swan."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/12",
+      "url": "https://www.siva.sh/durga-kavach/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "इत्येता मातरः सर्वाः सर्वयोगसमन्विताः। नानाभरणशोभाढ्या नानारत्नोपशोभिता:॥१२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All the mothers are endowed with Yoga and are adorned with different ornaments and jewels."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/13",
+      "url": "https://www.siva.sh/durga-kavach/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "दृश्यन्ते रथमारूढा देव्य: क्रोधसमाकुला:। शङ्खं चक्रं गदां शक्तिं हलं च मुसलायुधम्॥१३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All the Goddesses are seen mounted in chariots and very Angry. They are wielding conch, discus, mace, plough, club, javelin,..... -"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/14",
+      "url": "https://www.siva.sh/durga-kavach/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "खेटकं तोमरं चैव परशुं पाशमेव च। कुन्तायुधं त्रिशूलं च शार्ङ्गमायुधमुत्तमम्॥१४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "- , axe, noose, barbed dart, trident, spears, strong bow and arrows made of horns. "
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/15",
+      "url": "https://www.siva.sh/durga-kavach/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "दैत्यानां देहनाशाय भक्तानामभयाय च। धारयन्त्यायुधानीत्थं देवानां च हिताय वै॥१५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(These Goddesses) are wielding their weapons for destroying the bodies of demons, for the protection of their devotees and for the benefit of the Gods."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/16",
+      "url": "https://www.siva.sh/durga-kavach/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "नमस्तेऽस्तु महारौद्रे महाघोरपराक्रमे। महाबले महोत्साहे महाभयविनाशिनि॥१६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Salutations to You, O Goddess, of very dreadful appearance, of frightening valour, of tremendous strength and energy, the Destroyer of the worst fears."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/17",
+      "url": "https://www.siva.sh/durga-kavach/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "त्राहि मां देवि दुष्प्रेक्ष्ये शत्रूणां भयवर्धिनि। प्राच्यां रक्षतु मामैन्र्दी आग्नेय्यामग्निदेवता॥१७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Devi, it is difficult to have even a glance at You. You increase the fears of Your enemies, please come to my rescue. May Goddess Aindri (Power of Indra) Protect me from the east. Agni Devata (Goddess of Fire) from the south-east,..... - "
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/18",
+      "url": "https://www.siva.sh/durga-kavach/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "दक्षिणेऽवतु वाराही नैर्ऋत्यां खङ्गधारिणी। प्रतीच्यां वारुणी रक्षेद् वायव्यां मृगवाहिनी॥१८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "- Varahi (Shakti of Vishnu in the form of the boar) from the south, Khadgadharini ( holder of the sword) from the south-west, Varuni (The Shakti of Varuna, the rain God) from the west and Mrgavahini, (Whose vehicle is the deer) may Protect me from the north-west."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/19",
+      "url": "https://www.siva.sh/durga-kavach/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "उदीच्यां पातु कौमारी ऐशान्यां शूलधारिणी। ऊर्ध्वं ब्रह्माणी में रक्षेदधस्ताद् वैष्णवी तथा॥१९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Goddess Kaumari (The Shakti of Kumar, that is Karttikeya) Protect me from the north and Goddess Shooladharini from the north-east, Brahmani, (The Shakti of Brahma) from above and Vaishnavi (Shakti of Vishnu) from below, Protect me."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/20",
+      "url": "https://www.siva.sh/durga-kavach/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "एवं दश दिशो रक्षेच्चामुण्डा शववाहना। जया मे चाग्रतः पातु: विजया पातु पृष्ठतः॥२०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus Goddess Chamunda, Who sits on a corps, Protects me from all the ten directions. May Goddess Jaya Protect me from the front and Vijaya from the rear;..... - "
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/21",
+      "url": "https://www.siva.sh/durga-kavach/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "अजिता वामपार्श्वे तु दक्षिणे चापराजिता। शिखामुद्योतिनि रक्षेदुमा मूर्ध्नि व्यवस्थिता॥२१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "- Ajita from the left and Aparajita from the right. Goddess Dyotini may Protect the top­knot and Uma may sit on my head and Protect it."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/22",
+      "url": "https://www.siva.sh/durga-kavach/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "मालाधरी ललाटे च भ्रुवौ रक्षेद् यशस्विनी। त्रिनेत्रा च भ्रुवोर्मध्ये यमघण्टा च नासिके॥२२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May I be Protected by Maladhari on the forehead, Yashswini on the eye-brows, Trinetra between the eye-brows, Yamaghanta on the nose,..... -"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/23",
+      "url": "https://www.siva.sh/durga-kavach/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "शङ्खिनी चक्षुषोर्मध्ये श्रोत्रयोर्द्वारवासिनी। कपोलौ कालिका रक्षेत्कर्णमूले तु शांकरी ॥२३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "- Shankini on both the eyes, Dwaravasini on the ears, may Kalika Protect my cheeks and Shankari the roots of the ears."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/24",
+      "url": "https://www.siva.sh/durga-kavach/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "नासिकायां सुगन्‍धा च उत्तरोष्ठे च चर्चिका। अधरे चामृतकला जिह्वायां च सरस्वती॥२४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May I be Protected by Sugandha-nose, Charchika-lip, Amrtakala-lower lip, Saraswati-tongue,..... -"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/25",
+      "url": "https://www.siva.sh/durga-kavach/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "दन्तान् रक्षतु कौमारी कण्ठदेशे तु चण्डिका। घण्टिकां चित्रघण्टा च महामाया च तालुके॥२५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "- Kaumari-teeth, Chandika­throat, Chitra-ghanta-soundbox, Mahamaya-crown of the head,..... -"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/26",
+      "url": "https://www.siva.sh/durga-kavach/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "कामाक्षी चिबुकं रक्षेद्‍ वाचं मे सर्वमङ्गला। ग्रीवायां भद्रकाली च पृष्ठवंशे धनुर्धरी॥२६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "-  Kamakshi-chin, Sarvamangala-speech, Bhadrakali-neck, Dhanurdhari-back."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/27",
+      "url": "https://www.siva.sh/durga-kavach/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "नीलग्रीवा बहिःकण्ठे नलिकां नलकूबरी। स्कन्धयोः खङ्गिनी रक्षेद्‍ बाहू मे वज्रधारिणी॥२७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May Neelagreeva Protect the outer part of my throat and Nalakoobari-windpipe, may Khadgini Protect my shoulders and Vajra-dharini Protect my arms."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/28",
+      "url": "https://www.siva.sh/durga-kavach/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "हस्तयोर्दण्डिनी रक्षेदम्बिका चाङ्गुलीषु च। नखाञ्छूलेश्वरी रक्षेत्कुक्षौ रक्षेत्कुलेश्वरी॥२८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May Devi Dandini Protect both my hands, Ambika-fingers, Shooleshwari my nails and may Kuleshwari Protect my belly."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/29",
+      "url": "https://www.siva.sh/durga-kavach/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "स्तनौ रक्षेन्‍महादेवी मनः शोकविनाशिनी। हृदये ललिता देवी उदरे शूलधारिणी॥२९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May Mahadevi Protect breast, Shok Vinaashini-mind, Shuladharini-abdomen, Lalita Devi-heart,..... - "
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/30",
+      "url": "https://www.siva.sh/durga-kavach/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "नाभौ च कामिनी रक्षेद्‍ गुह्यं गुह्येश्वरी तथा। पूतना कामिका मेढ्रं गुडे महिषवाहिनी॥३०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "- Kamini-navel, Guhyeshwari-hidden parts, Pootana Kamika-reproductive organs, Mahishavasini-excretory organ."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/31",
+      "url": "https://www.siva.sh/durga-kavach/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "कट्यां भगवतीं रक्षेज्जानुनी विन्ध्यवासिनी। जङ्घे महाबला रक्षेत्सर्वकामप्रदायिनी॥३१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May Goddess Bhagavati Protect my waist, Vindhyavasini-knees and the wish-fulfilling Mahabala may Protect my hips."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/32",
+      "url": "https://www.siva.sh/durga-kavach/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "गुल्फयोर्नारसिंही च पादपृष्ठे तु तैजसी। पादाङ्गुलीषु श्री रक्षेत्पादाधस्तलवासिनी॥३२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May Narashini Protect my ankles. May Taijasi Protect my feet, may Shri Protect my toes. May Talavasini Protect the soles of my feet."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/33",
+      "url": "https://www.siva.sh/durga-kavach/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "नखान् दंष्ट्रा कराली च केशांशचैवोर्ध्वकेशिनी। रोमकूपेषु कौबेरी त्वचं वागीश्वरी तथा॥३३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May Danshtrakarali who appear fearsome with her jaw, Protect my nails, Urdhvakeshini-hair, Kauberi-pores, Vagishwari-skin."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/34",
+      "url": "https://www.siva.sh/durga-kavach/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "रक्तमज्जावसामांसान्यस्थिमेदांसि पार्वती।\nअन्त्राणि कालरात्रिश्च पित्तं च मुकुटेश्वरी॥३४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May Goddess Parvati Protect blood, marrow of the bones, fat and bone; Goddess Kalaratri-intestines. Mukuteshwari-bile and liver."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/35",
+      "url": "https://www.siva.sh/durga-kavach/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "पद्मावती पद्मकोशे कफे चूडामणिस्तथा।\nज्वालामुखी नखज्वालामभेद्या सर्वसन्धिषु॥३५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May Padmavati Protect the Chakras, Choodamani-phlegm (or lungs), Jwalamukhi lustre of the nails and Abhedya-all the joints.\n\n"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/36",
+      "url": "https://www.siva.sh/durga-kavach/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "शुक्रं ब्रह्माणी मे रक्षेच्छायां छत्रेश्वरी तथा।\nअहङ्कारं मनो बुद्धिं रक्षेन्मे धर्मधारिणी॥३६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Brahmani-semen, Chhatreshwari the shadow of my body, Dharmadharini-ego, superego and intellect (buddhi).\n\n"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/37",
+      "url": "https://www.siva.sh/durga-kavach/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "प्राणापानौ तथा व्यानमुदानं च समानकम्।\nवज्रहस्ता च मे रक्षेत्प्राणं कल्याणशोभना॥३७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vajrahasta-pran, apan, vyan, udan, saman (five vital breaths), Kalyanashobhana-pranas (life force).\n\n"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/38",
+      "url": "https://www.siva.sh/durga-kavach/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "रसे रूपे च गन्धे च शब्दे स्पर्शे च योगिनी।\nसत्वं रजस्तमश्चैव रक्षेन्नारायणी सदा॥३८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May Yogini Protect the sense organs, that is, the faculties of tasting, seeing, smelling, hearing and touching. May Narayni protect Sattva, Rajas and Tamas guna."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/39",
+      "url": "https://www.siva.sh/durga-kavach/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "आयू रक्षतु वाराही धर्मं रक्षतु वैष्णवी।\nयशः कीर्तिं च लक्ष्मीं च धनं विद्यां च चक्रिणी॥३९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Varahi-the life, Vaishnavi-dharma, Lakshmi-success and fame, Chakrini-wealth and knowledge.\n\n"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/40",
+      "url": "https://www.siva.sh/durga-kavach/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "गोत्रमिन्द्राणि मे रक्षेत्पशून्मे रक्ष चण्डिके।\nपुत्रान् रक्षेन्महालक्ष्मीर्भार्यां रक्षतु भैरवी॥४०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Indrani protects clan, Chandika-cattle, Mahalakshmi protect children, Bhairavi-wife.\n\n"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/41",
+      "url": "https://www.siva.sh/durga-kavach/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "पन्थानं सुपथा रक्षेन्मार्गं क्षेमकरी तथा।\nराजद्वारे महालक्ष्मीर्विजया सर्वतः स्थिता॥४१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Supatha may Protect my journey and Kshemakari my way. Mahalakshmi (may Protect me) in the king’s court and Vijaya everywhere.\n\n"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/42",
+      "url": "https://www.siva.sh/durga-kavach/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "रक्षाहीनं तु यत्स्थानं वर्जितं कवचेन तु।\nतत्सर्वं रक्ष मे देवी जयन्ती पापनाशिनी॥४२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Goddess Jayanti, any place that has not been mentioned in the Kavach and has thus remained unprotected, may be Protected by You.\n\n"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/43",
+      "url": "https://www.siva.sh/durga-kavach/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "पदमेकं न गच्छेतु यदिच्छेच्छुभमात्मनः।\nकवचेनावृतो नित्यं यत्र यत्रैव गच्छति॥४३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should invariably cover oneself with this Kavacha (by reading) wherever one goes and should not walk even a step without it if one desire auspiciousness."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/44",
+      "url": "https://www.siva.sh/durga-kavach/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "तत्र तत्रार्थलाभश्च विजयः सर्वकामिकः।\nयं यं चिन्तयते कामं तं तं प्राप्नोति निश्चितम्।\nपरमैश्वर्यमतुलं प्राप्स्यते भूतले पुमान्॥४४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then one is successful and get benefits everywhere and all one’s desires are fulfilled and that person enjoys great prosperity on the earth."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/45",
+      "url": "https://www.siva.sh/durga-kavach/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "निर्भयो जायते मर्त्यः सङ्ग्रामेष्वपराजितः।\nत्रैलोक्ये तु भवेत्पूज्यः कवचेनावृतः पुमान्॥४५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(The person who covers himself with Kavacha) becomes fearless, is never defeated in the battle and becomes worthy of being worshipped in the three worlds.\n\n"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/46",
+      "url": "https://www.siva.sh/durga-kavach/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "इदं तु देव्याः कवचं देवानामपि दुर्लभम्।\nय: पठेत्प्रयतो नित्यं त्रिसन्ध्यं श्रद्धयान्वितः॥४६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who reads with faith every day thrice (morning, afternoon and evening), the ‘Kavacha’ of the Devi, which is inaccessible even to the Gods,..... -"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/47",
+      "url": "https://www.siva.sh/durga-kavach/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "दैवी कला भवेत्तस्य त्रैलोक्येष्वपराजितः।\nजीवेद् वर्षशतं साग्रमपमृत्युविवर्जितः॥४७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "- receives the Divine arts, is undefeated in the three worlds, lives for a hundred years and is free from accidental death.\n"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/48",
+      "url": "https://www.siva.sh/durga-kavach/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "नश्यन्ति व्याधय: सर्वे लूताविस्फोटकादयः।\nस्थावरं जङ्गमं चैव कृत्रिमं चापि यद्विषम्॥४८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All disease, like boils, scars, etc. are finished. Moveable (scorpions and snakes) and immoveable (other) poisons cannot affect him.\n\n"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/49",
+      "url": "https://www.siva.sh/durga-kavach/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "अभिचाराणि सर्वाणि मन्त्रयन्त्राणि भूतले।\nभूचराः खेचराशचैव जलजाश्चोपदेशिकाः॥४९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All those, who cast magical spells by mantras or yantras, on others for evil purposes,  malevolent beings moving on the earth, in the sky and the water, all those who mesmerise others, -\n"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/50",
+      "url": "https://www.siva.sh/durga-kavach/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "सहजा कुलजा माला डाकिनी शाकिनी तथा।\nअन्तरिक्षचरा घोरा डाकिन्यश्च महाबला:॥५०॥\n\n\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "- the mesmerizing effects of the demonesses, Sahaja, Kulaja, Daakini, Shakini, the other powerful  and dreadful Daakinis moving in the sky, -"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/51",
+      "url": "https://www.siva.sh/durga-kavach/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "ग्रहभूतपिशाचाश्च यक्षगन्धर्वराक्षसा:।\nब्रह्मराक्षसवेतालाः कूष्माण्डा भैरवादयः॥५१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "- Grah, Bhoot, Pishaacha, Yaksh,Gandharv, Raakshasaa,\nBrahm Raakshas, Vetaala, Kooshmaanda, Bhairva etc. -"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/52",
+      "url": "https://www.siva.sh/durga-kavach/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "नश्यन्ति दर्शनात्तस्य कवचे हृदि संस्थिते।\nमानोन्नतिर्भवेद् राज्ञस्तेजोवृद्धिकरं परम्॥५२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "- are destroyed just by the sight of the person having Kavach in his heart.\nThat person receives more and more respect and prowess."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/53",
+      "url": "https://www.siva.sh/durga-kavach/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "यशसा वर्धते सोऽपी कीर्तिमण्डितभूतले।\nजपेत्सप्तशतीं चण्डीं कृत्वा तु कवचं पूरा॥५३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On the earth he rises in prosperity and fame by reading the Chandi Kavacha and Saptashati.\n\n"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/54",
+      "url": "https://www.siva.sh/durga-kavach/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "यावद्भूमण्डलं धत्ते सशैलवनकाननम्।\nतावत्तिष्ठति मेदिन्यां सन्ततिः पुत्रपौत्रिकी॥५४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "His progeny of children and grandchildren shall thrive in this world, as long as the earth is rich with mountains and forests."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/55",
+      "url": "https://www.siva.sh/durga-kavach/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "देहान्ते परमं स्थानं यात्सुरैरपि दुर्लभम्।\nप्राप्नोति पुरुषो नित्यं महामायाप्रसादतः॥५५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He shall attain an eternal position which cannot be easily accessed even by Devas. Sri Durga Devi as Maha Mayaa shall bless this attainment.\n\n"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/56",
+      "url": "https://www.siva.sh/durga-kavach/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "लभते परमं रूपं शिवेन सह मोदते ॥ॐ॥ ॥५६॥\n\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He shall obtain the eternal form and shall be in the blissful company of Lord Shiva.\n\n"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/durga-kavach/57",
+      "url": "https://www.siva.sh/durga-kavach/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "॥ इति देव्याः कवचं संपूर्णम्‌ ॥\n\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, Sri Devi Kavacham is completed.\n\n"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/durga-kavach"
+      }
+    }
+  ]
+}

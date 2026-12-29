@@ -1,0 +1,49 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana",
+  "url": "https://www.siva.sh/arthashastra/vyasanadhikarana",
+  "lite:kind": "book",
+  "position": 8,
+  "name": "Concerning Vices and Calamities",
+  "alternativeHeadline": "व्यसनाधिकरण",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/arthashastra"
+  },
+  "lite:totalChapters": 5,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/1",
+      "lite:sha256": "de649d1e746fcf9d036f84f15cc4aef857ce55f2329198a87509aa6f234b7309"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/2",
+      "lite:sha256": "639d5c963b8e37241fa6e1753fcb60d1f80ea9e8e07f359bc93bec566c395f0b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/3",
+      "lite:sha256": "bcd8095531fefba9065f728a8040589727343bc64ddbf3947373c707d0373dbc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/4",
+      "lite:sha256": "b79da3987c34d6a6ae06b48a66c30d3686c66e89528b6a3ff5d4c798f0ecdd74"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5",
+      "lite:sha256": "ed22063345054738273bd717e0b39d15cfac80f1067ce23cca7d3e5a8ab71df1"
+    }
+  ]
+}

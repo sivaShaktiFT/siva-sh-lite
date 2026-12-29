@@ -1,0 +1,39 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/taittiriya-upanishad/1/10",
+  "url": "https://www.siva.sh/taittiriya-upanishad/1/10",
+  "lite:kind": "section",
+  "position": 10,
+  "name": "Anuvāka 10 · The Illumination",
+  "alternativeHeadline": "अनुवाक १०",
+  "isPartOf": {
+    "@type": "Chapter",
+    "@id": "https://www.siva.sh/taittiriya-upanishad/1"
+  },
+  "lite:totalVerses": 1,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/10/1",
+      "url": "https://www.siva.sh/taittiriya-upanishad/1/10/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अहं वृक्षस्य रेरिवा । कीर्तिः पृष्ठं गिरेरिव । ऊर्ध्वपवित्रो वाजिनीव स्वमृतमस्मि । द्रविणं सवर्चसम् । सुमेधा अमृतोक्षितः । इति त्रिशङ्कोर्वेदानुवचनम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Mover of the Tree I am; my fame like the mountain’s peak. The High One making (me) pure, I am the very Immortal One as He is in the sun; I am the Lustrous Wealth. Of high wisdom (I am), immortal, undecaying. So runs Trisanku’s teaching of wisdom."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/1/10"
+      }
+    }
+  ]
+}

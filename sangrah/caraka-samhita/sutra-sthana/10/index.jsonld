@@ -1,0 +1,430 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10",
+  "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10",
+  "lite:kind": "chapter",
+  "position": 10,
+  "name": "Mahachatushpada Adhyaya (The four important components of Therapeutics)",
+  "alternativeHeadline": "महाचतुष्पादोऽध्यायः ",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 24,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/1",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातोमहाचतुष्पादमध्यायंव्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound chapter \"Mahachatushpada\" (Four important components of therapeutics). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/2",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इति ह स्माहभगवानात्रेयः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Atreya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/3",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "चतुष्पादंषोडशकलंभेषजमितिभिषजोभाषन्ते, यदुक्तंपूर्वाध्यायेषोडशगुणमिति, तद्भेषजंयुक्तियुक्तमलमारोग्यायेतिभगवान्पुनर्वसुरात्रेयः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Four components of therapeutics] According to physicians, therapeutics has four components which have sixteen qualities. The same has been stated in the preceding chapter, therapeutics with these sixteen qualities have the capacity to eliminate diseases, so said Lord Punarvasu Atreya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/4",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "नेतिमैत्रेयः, किंकारणं? दृश्यन्तेह्यातुराःकेचिदुपकरणवन्तश्चपरिचारकसम्पन्नाश्चात्मवन्तश्चकुशलैश्चभिषग्भिरनुष्ठिताःसमुत्तिष्ठमानाः, तथायुक्ताश्चापरेम्रियमाणाः; तस्माद्भेषजमकिञ्चित्करंभवति, तद्यथा- श्वभ्रेसरसि च प्रसिक्तमल्पमुदकं, नद्यांवास्यन्दमानायांपांसुधानेवापांसुमुष्टिःप्रकीर्णइति; तथाऽपरेदृश्यन्तेऽनुपकरणाश्चापरिचारकाश्चानात्मवन्तश्चाकुशलैश्चभिषग्भिरनुष्ठिताःसमुत्तिष्ठमानाः, तथायुक्ताम्रियमाणाश्चापरे| यतश्चप्रतिकुर्वन्सिध्यति, प्रतिकुर्वन्म्रियते; अप्रतिकुर्वन्सिध्यति, अप्रतिकुर्वन्म्रियते; ततश्चिन्त्यतेभेषजमभेषजेनाविशिष्टमिति ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Maitreya’s Observation and Query]  Maitreya contradicts and puts query – “What is the reason that some patients managed by proper medicaments, attendants, and well qualified physicians, who are also having self control, soon recover from the diseases? On the other hand, in spite of all these, some die? So therapeutics is of no value (in the eradication of diseases). This is just like a drop of water thrown into a ditch or pond or a handful of dust thrown into a flowing river or on a heap of dust. On the contrary, even without proper medicaments, attendants, good physicians, patients having no self control, recover from the diseases, however others in the similar situation also die. To sum up: It may be said that therapeutic measures or no therapeutic measures, results are the same. For one who is taking recourse to therapeutic measures may sometime succeed in recovering from the diseases and may sometimes die as well. Similar is the case with one who does not pay any heed to therapeutic measures”."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/5",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "मैत्रेय [१]  !मिथ्याचिन्त्यतइत्यात्रेयः; किंकारणं, येह्यातुराःषोडशगुणसमुदितेनानेनभेषजेनोपपद्यमानाम्रियन्तइत्युक्तंतदनुपपन्नं, न हिभेषजसाध्यानांव्याधीनांभेषजमकारणंभवति; येपुनरातुराःकेवलाद्भेषजादृतेसमुत्तिष्ठन्ते, न तेषांसम्पूर्णभेषजोपपादनायसमुत्थानविशेषो[२]  नास्ति; यथाहिपतितंपुरुषंसमर्थमुत्थानायोत्थापयन्पुरुषोबलमस्योपादध्यात्, स क्षिप्रतरमपरिक्लिष्ट एवोत्तिष्ठेत्, तद्वत्सम्पूर्णभेषजोपलम्भादातुराः; येचातुराःकेवलाद्भेषजादपिम्रियन्ते, न च सर्वएवतेभेषजोपपन्नाःसमुत्तिष्ठेरन्, नहिसर्वेव्याधयोभवन्त्युपायसाध्याः, नचोपायसाध्यानांव्याधीनामनुपायेनसिद्धिरस्ति, न चासाध्यानांव्याधीनांभेषजसमुदायोऽयमस्ति[३]  न ह्यलंज्ञानवान्भिषङ्मुमूर्षुमातुरमुत्थापयितुं; परीक्ष्यकारिणोहिकुशलाभवन्ति, यथाहियोगज्ञोऽभ्यासनित्यइष्वासोधनुरादायेषुमस्यन्नातिविप्रकृष्टेमहतिकायेनापराधवान्भवति, सम्पादयतिचेष्टकार्यं, तथाभिषक्स्वगुणसम्पन्नउपकरणवान्वीक्ष्यकर्मारभमाणःसाध्यरोगमनपराधःसम्पादयत्येवातुरमारोग्येण; तस्मान्नभेषजमभेषजेनाविशिष्टंभवति ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Reply by Atreya] To this Lord Atreya remarks, “Oh Maitreya! The conclusion derived by you is not correct. Because, to say that the patients adopting the therapeutic measures having the sixteen qualities die is not borne out of facts. Therapeutic measures can never be ineffective in curable diseases. Similarly, even in such cases where patients are cured without proper medication, it should be understood that had there been proper administration of therapeutic measures the process of cure would have been quicker and better. This can be likened to the lifting of a healthy person who has fallen. He can no doubt get up himself but if he is helped and lifted by another person, he would get up sooner and without much difficulty. Similar is the case with patients stated to have been cured without adequate therapeutic measures. Then there is the case where patients die even by taking recourse to adequate therapeutic measures. It is not that all patients taking recourse to therapeutic measures are necessarily cured because all diseases are not curable. Diseases that are curable can be cured only by taking recourse to therapeutic measures. Those that are not curable will certainly not respond to the treatment and not even the ablest physician is capable of curing the moribund patient. An able physician always proceeds with their treatment after proper examination. As an archer having the knowledge and practice (of archery) shoots arrows with the help of his bow and does not commit mistakes in hitting a massive body nearby and thus accomplishes his object, so a physician endowed with his own qualities and other accessories proceeding with the act (of treatment) after proper examination will certainly cure a curable patient without fail. So it is not correct to say that there is no difference between the application and non-application of therapeutic measures”. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/6",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "इदं चनःप्रत्यक्षं- यदनातुरेणभेषजेनातुरंचिकित्सामः , क्षाममक्षामेण, कृशं च दुर्बलमाप्याययामः, स्थूलंमेदस्विनमपतर्पयामः, शीतेनोष्णाभिभूतमुपचरामः, शीताभिभूतमुष्णेन, न्यूनान्धातून्पूरयामः, व्यतिरिक्तान्ह्रासयामः, व्याधीन्मूलविपर्ययेणोपचरन्तःसम्यक्प्रकृतौस्थापयामः; तेषांनस्तथाकुर्वतामयंभेषजसमुदायःकान्ततमोभवति ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[General Principles of Management]  And we see with our own eyes that we cure a patient by taking a recourse to curative therapeutic measures- the depleted body elements by increasing them. We give nourishment to those who are weak and emaciated. We administer reducing therapy to the one who is obese. We treat patients afflicted by heat with cooling measures and the one afflicted by cold with heating measures. We adopt proper measures to replenish the deficient dhatus (tissue elements, doshas and malas) and deplete those that are in excess. We thus bring back the physiological state by treating the diseases with those having opposite properties of causative factors. Thus the group of therapeutic measures gives us the best result in the management of diseases. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/7",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "भवन्तिचात्र- साध्यासाध्यविभागज्ञोज्ञानपूर्वंचिकित्सकः| कालेचारभतेकर्मयत्तत्साधयतिध्रुवम् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Knowledge of prognosis] Consequences of treatment after knowing prognosis:  A physician who can distinguish between curable and incurable diseases and initiates treatment in time with the full knowledge (about the various aspects of the therapeutics) can certainly accomplish his objective (of curing the disease)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/8",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "अर्थविद्यायशोहानिमुपक्रोशमसङ्ग्रहम्| प्राप्नुयान्नियतंवैद्योयोऽसाध्यंसमुपाचरेत् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On the other hand, a physician who undertakes the treatment of an incurable disease would undoubtedly subject himself to the loss of wealth, knowledge and fame and will also earn bad reputation and other royal sanctions or punishments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/9",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "सुखसाध्यंमतंसाध्यंकृच्छ्रसाध्यमथापिच| द्विविधंचाप्यसाध्यंस्याद्याप्यंयच्चानुपक्रमम्  ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Types of Prognosis] Curable diseases are of two types- one that can be cured easily and the other with some difficulty. Similarly, incurable diseases are of two types, viz., one which is palliable and the other which is absolutely irreversible."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/10",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "साध्यानांत्रिविधश्चाल्पमध्यमोत्कृष्टतांप्रति| विकल्पो, न त्वसाध्यानांनियतानांविकल्पना ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Again, the curable diseases have three alternants depending upon the moderate and excellent methods required to cure them. This alternative is, however, not possible with regard to diseases which are absolutely incurable. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/11",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "हेतवःपूर्वरूपाणिरूपाण्यल्पानियस्य च| न च तुल्यगुणोदूष्यो न दोषःप्रकृतिर्भवेत् ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Prognostic criteria for easily curable diseases] The following are the factors that determine the nature of the diseases which are easily curable: 1. Causes, premonitory symptoms, and other signs and symptoms that are mild, 2. Qualities of dhatus involved are not in common with those of the doshas, 3. Doshas constituting the prakriti (physical and mental constitution) of the patient are not similar. 4. The season is not conducive to the growth of the disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/12",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "न च कालगुणस्तुल्यो न देशोदुरुपक्रमः| गतिरेकानवत्वं च रोगस्योपद्रवो न च ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "5. The geographical and bodily positions are not conducive to the growth of the disease. 6. Location of the disease is confined to only one system. 7. Recently originated (not chronic). 8. Having no complications."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/13",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "दोषश्चैकःसमुत्पत्तौदेहःसर्वौषधक्षमः| चतुष्पादोपपत्तिश्चसुखसाध्यस्यलक्षणम् ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " 9. Only one dosha is involved in the pathogenesis of the disease 10. The body is amenable to all kinds of the medicaments and 11. Fourfold therapeutic measures are available."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/14",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "निमित्तपूर्वरूपाणांरूपाणांमध्यमेबले| कालप्रकृतिदूष्याणांसामान्येऽन्यतमस्य च ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Prognostic criteria for curable diseases with difficulty] Following are the factors that determine the nature of the diseases which are difficult to get cured:  1. Causes, premonitory symptoms and other signs and symptoms are of slightly serious nature. 2. The qualities of any one of the kala (season), prakriti (physical including mental constitution) and dhatus (tissue elements) are favorable to the disease (doshas)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/15",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "गर्भिणीवृद्धबालानांनात्युपद्रवपीडितम्| शस्त्रक्षाराग्निकृत्यानामनवंकृच्छ्रदेशजम् ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3. The person suffering from the disease is a pregnant woman, old, or child. 4. There are moderate types of complications. 5. The diseases in which treatment, surgery, application of alkalis and cauterization are involved. 6. The diseases that are not new could we say chronic disease or diseases not of recent onset?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/16",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "विद्यादेकपथंरोगंनातिपूर्णचतुष्पदम्| द्विपथंनातिकालंवाकृच्छ्रसाध्यंद्विदोषजम् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " 7. The diseases occurring in vital parts and joints 8. Diseases involving only one system but not fully supported by the four fold therapeutic measures. 9. Diseases extending to two systems but not very chronic, and 10. Diseases that are caused by the vitiation of two doshas. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/17",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "शेषत्वादायुषोयाप्यमसाध्यंपथ्यसेवया| लब्धाल्पसुखमल्पेनहेतुनाऽऽशुप्रवर्तकम् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Prognostic criteria for palliable diseases] The palliable group of diseases are characterized as follows:  1. As preordained, the patient has survived for a certain period by following a wholesome regimen and as such has enjoyed a little relief, but even a slightest carelessness might quickly aggravate the condition 2. The disease has affected deep seated dhatus"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/18",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "गम्भीरंबहुधातुस्थंमर्मसन्धिसमाश्रितम्| नित्यानुशायिनंरोगंदीर्घकालमवस्थितम् ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " 3. The disease involves a number of dhatus 4. It affects the vital organs and joints 5. It affects the patient continuously for a long time (chronic), and 6. The disease is caused by the vitiation of the two doshas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/19",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "विद्याद्द्विदोषजं तद्वत्प्रत्याख्येयंत्रिदोषजम्| क्रियापथमतिक्रान्तंसर्वमार्गानुसारिणम् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Prognostic criteria for incurable diseases] Likewise, the following factors would determine the absolute incurability of the disease:  1. Disease caused by the vitiation of all the three doshas 2. Disease that transcends all therapeutic measures 3. Diseases that involves all the systems"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/20",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "औत्सुक्यारतिसम्मोहकरमिन्द्रियनाशनम्| दुर्बलस्यसुसंवृद्धंव्याधिंसारिष्टमेव च ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3. Disease causing excitement, restlessness and confusion. 4. Disease which affects the sense organs. 5. The affected person is usually weak and the disease is sufficiently advanced, and 6. The disease having bad prognostic signs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/21",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "भिषजाप्राक्परीक्ष्यैवंविकाराणांस्वलक्षणम्| पश्चात्कर्मसमारम्भःकार्यःसाध्येषुधीमता ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Importance of prognosis] A wise physician should examine the distinctive features of the diseases first and then start his treatment (only) of the curable diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/22",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "साध्यासाध्यविभागज्ञोयःसम्यक्प्रतिपत्तिमान्| न स मैत्रेयतुल्यानांमिथ्याबुद्धिंप्रकल्पयेत् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "So a physician who can distinguish between curable and incurable diseases, and who possesses the right applications, will not subscribe to the wrong notions prevailing among pseudo- physicians like Maitreya, and say that he will certainly succeed in curing diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/23",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "तत्रश्लोकौ-  इहौषधंपादगुणाःप्रभवोभेषजाश्रयः| आत्रेयमैत्रेयमतीमतिद्वैविध्यनिश्चयः ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In brief, therapies, prognostic criteria of the disease and its importance in therapeutics, two different views (in this connection) of Atreya and Maitreya, the conclusion,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/24",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/10/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "चतुर्विधविकल्पाश्चव्याधयःस्वस्वलक्षणाः| उक्तामहाचतुष्पादेयेष्वायत्तंभिषग्जितम् ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "four types of prognosis of diseases and its characteristics are described in this “Detailed chapter on Therapeutics”. Treatment of diseases depends upon these considerations."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10"
+      }
+    }
+  ]
+}

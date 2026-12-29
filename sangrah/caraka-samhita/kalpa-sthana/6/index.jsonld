@@ -1,0 +1,260 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6",
+  "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6",
+  "lite:kind": "chapter",
+  "position": 6,
+  "name": "Kritavedhana Kalpa Adhyaya (Pharmaceutical preparations of Kritavedhana) ",
+  "alternativeHeadline": "कृतवेधनकल्पः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana"
+  },
+  "lite:totalVerses": 14,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/1",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः कृतवेधनकल्पं व्याख्यास्यामः||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter \"Kritavedhana Kalpa\" (Pharmaceutical preparations of kritavedhana)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/2",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इति ह स्माह भगवानात्रेयः||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Atreya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/3",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "कृतवेधननामानि कल्पं चास्य निबोधत| क्ष्वेडः कोशातकी चोक्तं मृदङ्गफलमेव च||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Synonyms]  Now, listen about the synonyms and preparations of kritavedhana. Kshvetheda, koshataki and mridangaphala – these are the synonyms of kritavedhana."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/4",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अत्यर्थकटुतीक्ष्णोष्णं गाढेष्विष्टं गदेषु च| कुष्ठपाण्ड्वामयप्लीहशोफगुल्मगरादिषु||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is intensely pungent, sharply acting and hot and is beneficial in deep seated diseases like kushtha, pandu (anemia), plihavriddhi (splenomegaly), shotha (swelling), gulma, visha (poisoning), etc."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/5",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "क्षीरादि कुसुमादीनां सुरा चैतेषु पूर्ववत्|  सुशुष्काणां तु जीर्णानामेकं द्वे वा यथाबलम्||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Various preparations] Preparations of flower etc. in milk etc. and alcoholic extract should be made as before. One or two old and well dried fruit should be taken,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/6",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "कषायैर्मधुकादीनां नवभिः फलवत् पिबेत्| क्वाथयित्वा फलं तस्य पूत्वा लेहं निधापयेत्||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "according to strength, with decoction of nine madhukadi drugs as in context of madanphala (Catunaregum spinosa (Thunb.) Tiruv.)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/7",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "कृतवेधनकल्कांशं फलाद्यर्धांशसंयुतम् | पृथक् चारग्वधादीनां त्रयोदशभिरासुतम्||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The fruit after preparing its decoction should be strained and made into a linctus by adding paste of kritavedhana one part, phaladi drugs each one – half part and impregnated with decoction of thirteen aragvadhadi drugs separately."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/8",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "शाल्मलीमूलचूर्णानां पिच्छाभिर्दशभिस्तथा वर्तिक्रियाः षट् फलवत्, फलादीनां घृतं तथा||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ten preparations are made with the slimy product obtained from the powder of shalmali (Salmalia malabarica Schott & Endl.) etc. Six caplets and ghrita (Clarified butter) with decoction of phaladi drugs should be prepared as in context of madanaphala (Catunaregum spinosa (Thunb.) Tiruv.). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/9",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "कोशातकानि पञ्चाशत् कोविदाररसे पचेत्| तं कषायं फलादीनां कल्कैर्लेहं पुनः पचेत्||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Fifty fruits of koshataki should be boiled in decoction of kovidara (Bauhinia purpurea Linn.). This decoction should be cooked again with the paste of phaladi drugs in order to make linctus. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/10",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "क्ष्वेडस्य तत्र भागः स्याच्छेषाण्यर्धांशिकानि तु| कषायैः कोविदाराद्यैरेवं तत् कल्पयेत् पृथक्||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Koshataki one part and others each in one-half part should be there in.   This should be prepared separately with decoction of other kovidaradi drugs. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/11",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "कषायेषु फलादीनामानूपं पिशितं पृथक्| कोशातक्या समं पक्त्वा रसं सलवणं पिबेत्||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the decoction of phaladi drugs separately, meat of marshy animals should be cooked along with koshataki. This meat soup added with salt should be taken. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/12",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "फलादिपिप्पलीतुल्यं तद्वत् क्ष्वेडरसं पिबेत्| क्ष्वेडं कासी पिबेत् सिद्धं मिश्रमिक्षुरसेन च||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly meat – soup prepared with koshataki and added with seeds of phaladi drugs may be taken. One suffering from cough should take koshataki mixed and cooked with sugarcane."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/13",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "तत्र श्लोकौ-  क्षीरे द्वौ द्वौ सुरा चैका क्वाथा द्वाविंशतिस्तथा| दश पिच्छा घृतं चैकं षट् च वर्तिक्रियाः शुभाः||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Summary] Now the summing up verses –   Four preparations in milk, one in alcohol, twenty decoctions, ten slimy ones, one ghrita, six caplets, eight in linctus, seven in meat and one in sugarcane juice"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/14",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "लेहेऽष्टौ सप्त मांसे च योग इक्षुरसेऽपरः| कृतवेधनकल्पेऽस्मिन् षष्टिर्योगाः प्रकीर्तिताः||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "thus total sixty formulations have been said in this chapter on pharmaceutical preparations of Kritavedhana."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6"
+      }
+    }
+  ]
+}

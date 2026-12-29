@@ -1,0 +1,243 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42",
+  "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42",
+  "lite:kind": "chapter",
+  "position": 42,
+  "name": "Knowledge of tastes of drugs",
+  "alternativeHeadline": "रसविशेषविज्ञानीयाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 13,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/1",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो रसविशेषविज्ञानीयमध्यायं  व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, we shall discourse on the Chapter, which treats of the specific properties of flavours (Rasa-Vishesha-Vijnaniya-adhyaya)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/2",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/3",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "आकाशपवनदहनतोयभूमिषु  यथासङ्ख्यमेकोत्तरपरिवृद्धाः शब्दस्पर्शरूपरसगन्धाः, तस्मादाप्यो रसः | परस्परसंसर्गात् परस्परानुग्रहात् परस्परानुप्रवेशाच्च सर्वेषु सर्वेषां सान्निध्यमस्ति, उत्कर्षापकर्षात्तु ग्रहणम् | स खल्वाप्यो रसः शेषभूतसंसर्गाद्विदग्धः षोढा विभज्यते; तद्यथा- मधुरोऽम्लो लवणः कटुकस्तिक्तः कषाय इति | ते च भूयः परस्परसंसर्गात्त्रिषष्टिधा भिद्यन्ते | तत्र, भूम्यम्बुगुणबाहुल्यान्मधुरः, भूम्यग्निगुणबाहुल्यादम्लः, तोयाग्निगुणबाहुल्याल्लवणः  , वाय्वग्निगुणबाहुल्यात् कटुकः, वाय्वाकाशगुणबाहुल्यात्तिक्तः, पृथिव्यनिलगुणबाहुल्यात् कषाय इति ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The properties of sky (Akasha), air (Pavana), fire (Dahana), water (Toya), and earth (Bhumi) are sound, touch, color, taste, and smell, respectively, each of the preceding elements possessing one less property than the one immediately succeeding it. Therefore, taste is considered to be a water-originated principle. Due to mutual contact, interdependence, and involvement of all elements with one another, each element contributes to the composition of all material substances. This water-originated taste, modified by its contact with other material elements, can be divided into six different types: sweet, sour, saline, pungent, bitter, and astringent. These, when combined with one another, result in sixty-three different kinds.  Among these, the sweet taste is characterized by the predominance of attributes related to the elements of earth and water. The sour taste is mainly associated with the attributes of earth and fire. The saline taste is dominated by the attributes of water and fire. The pungent taste is mainly associated with air and fire. The bitter taste is characterized by the properties of air and sky, while the astringent taste has attributes of earth and air."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/4",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "तत्र, मधुराम्ललवणा वातघ्नाः, मधुरतिक्तकषायाः पित्तघ्नाः, कटुतिक्तकषायाः श्लेष्मघ्नाः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among these, the sweet, sour, and saline tastes are pacifying for Vata dosha; the sweet, bitter, and astringent tastes are pacifying for Pitta dosha; and the pungent, bitter, and astringent tastes are pacifying for Kapha dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/5",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": " तत्र वायोरात्मैवात्मा, पित्तमाग्नेयं, श्लेष्मा सौम्य इति ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among these, Vata is self-originated, Pitta is originated from heat, and Kapha is originated from the watery principle."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/6",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "त एते रसाः स्वयोनिवर्धना, अन्ययोनिप्रशमनाश्च ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These tastes are self-enhancing and pacify the effects of other sources."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/7",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "केचिदाहुः- अग्नीषोमीयत्वाज्जगतो रसा द्विविधाः- सौम्या आग्नेयाश्च | मधुरतिक्तकषायाः सौम्याः; कट्वम्ललवणा आग्नेयाः | तत्र मधुराम्ललवणाः स्निग्धा गुरवश्च, कटुतिक्तकषाया रूक्षा लघवश्च; सौम्याः शीताः, आग्नेया उष्णाः ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some say there are two kinds of tastes due to the dual nature of the world: Saumya (cold) and Agneya (hot). Sweet, bitter, and astringent tastes are Saumya (cold), while pungent, sour, and saline tastes are Agneya (hot). Among them, sweet, sour, and saline tastes are oily and heavy, while pungent, bitter, and astringent tastes are dry and light. Saumya tastes are cold, and Agneya tastes are hot."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/8",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "तत्र शैत्यरौक्ष्यलाघववैशद्यवैष्टम्भ्यगुणलक्षणो वायुः, तस्य समानयोनिः कषायो रसः; सोऽस्य शैत्याच्छैत्यं वर्धयति, रौक्ष्याद्रौक्ष्यं, लाघवाल्लाघवं, वैशद्याद्वैशद्यं, वैष्टम्भ्याद्वैष्टम्भ्यमिति; (१) | औष्ण्यतैक्ष्ण्यरौक्ष्यलाघववैशद्यगुणलक्षणं पित्तं, तस्य समानयोनिः कटुको रसः; सोऽस्य औष्ण्यादौष्ण्यं वर्धयति, तैक्ष्ण्यात्तैक्ष्ण्यं, रौक्ष्याद्रौक्ष्यं, लाघवाल्लाघवं, वैशद्याद्वैशद्यमिति(२) |  माधुर्यस्नेहगौरवशैत्यपैच्छिल्यगुणलक्षणः श्लेष्मा; तस्य समानयोनिर्मधुरो रसः, सोऽस्य माधुर्यान्माधुर्यं वर्धयति, स्नेहात् स्नेहं, गौरवाद्गौरवं, शैत्याच्छैत्यं, पैच्छिल्यात्पैच्छिल्यमिति (३) | तस्य पुनरन्ययोनिः कटुको रसः; स श्लेष्मणः प्रत्यनीकत्वात् कटुकत्वान्माधुर्यमभिभवति, रौक्ष्यात् स्नेहं, लाघवाद्गौरवम्, औष्ण्याच्छैत्यं, वैशद्यात् पैच्छिल्यमिति | तदेतन्निदर्शनमात्रमुक्तं भवति (४) ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this context, the qualities of coldness, roughness, lightness, non-oiliness, and obstruction are characteristic of Vayu (air). The Kashaya (astringent) taste, which is of the same origin as Vayu, increases coldness, roughness, lightness, non-oiliness, and obstruction. (1)  Pitta (bile) is characterized by warmth, sharpness, roughness, lightness, non-oiliness, and obstruction. The Katuka (bitter) taste, which has the same origin as Pitta, increases warmth, sharpness, roughness, lightness, and non-oiliness. (2)  Kapha (phlegm) is characterized by sweetness, oiliness, heaviness, coldness, and smoothness. The Madhura (sweet) taste, which has the same origin as Kapha, increases sweetness, oiliness, heaviness, coldness, and smoothness. (3)  However, the Katuka (bitter) taste, with a different origin, counteracts Kapha, resulting in predominance of bitterness over sweetness, and changes roughness to oiliness, heaviness to lightness, warmth to coldness, and smoothness to non-smoothness. This is a mere illustration. (4)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/9",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "रसलक्षणमत ऊर्ध्वं वक्ष्यामः- तत्र, यः परितोषमुत्पादयति प्रह्लादयति तर्पयति जीवयति मुखोपलेपं जनयति श्लेष्माणं चाभिवर्धयति स मधुरः; यो दन्तहर्षमुत्पादयति मुखास्रावं जनयति श्रद्धां चोत्पादयति सोऽम्लः; यो भक्तरुचिमुत्पादयति कफप्रसेकं जनयति मार्दवं चापादयति स लवणः; यो जिह्वाग्रं बाधते उद्वेगं जनयति शिरो गृह्णीते नासिकां स्रावयति स कटुकः; यो गले चोषमुत्पादयति मुखवैशद्यं जनयति भक्तरुचिं चापादयति हर्षं च स तिक्तः; यो वक्त्रं परिशोषयति जिह्वां स्तम्भयति कण्ठं बध्नाति हृदयं कर्षति पीडयति च स कषाय इति ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, I will describe the characteristics of different tastes. The Madhura (sweet) taste is one that produces satisfaction, delight, nourishment, vitality, and a coating on the mouth, and also increases Kapha (phlegm). The Amla (sour) taste produces dental pleasure, causes salivation in the mouth, and induces faith. The Lavana (salty) taste increases appetite, induces secretion of Kapha, and brings about softness. The Katuka (bitter) taste causes irritation on the tip of the tongue, produces distress, makes the head feel heavy, and causes nasal discharge. The Tikta (bitter) taste causes dryness in the throat, induces a coating in the mouth, increases appetite, and brings about joy. The Kashaya (astringent) taste dries the mouth, causes the tongue to become numb, binds the throat, depletes the heart, and causes discomfort."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/10",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "रसगुणानत  ऊर्ध्वं वक्ष्यामः- तत्र, मधुरो रसो रसरक्तमांसमेदोऽस्थिमज्जौजःशुक्रस्तन्यवर्धनश्चक्षुष्यः केश्यो वर्ण्यो बलकृत्सन्धानः  शोणितरसप्रसादनो बालवृद्धक्षतक्षीणहितः षट्पदपिपीलिकानामिष्टतमस्तृष्णामूर्च्छादाहप्रशमनः षडिन्द्रियप्रसादनः कृमिकफकरश्चेति; स एवङ्गुणोऽप्येक एवात्यर्थमासेव्यमानः कासश्वासालसकवमथुवदनमाधुर्यस्वरोपघातकृमिगलगण्डानापादयति तथाऽर्बुदश्लीपदबस्तिगुदोपलेपाभिष्यन्दप्रभृतीञ्जनयति(१) | अम्लो जरणः पाचनो दीपनः पवननिग्रहणोऽनुलोमनः कोष्ठविदाही बहिःशीतः [६] क्लेदनः प्रायशो ह्यद्यश्चेति; स एवङ्गुणोऽप्येक एवात्यर्थमुपसेव्यमानो दन्तहर्षनयनसम्मीलनरोमसंवेजनकफविलयनशरीरशैथिल्यान्यापादयति, तथा क्षताभिहतदग्धदष्टभग्नरुग्णशूनप्रच्युतावमूत्रितविसर्पितच्छिन्नभिन्नविद्धोत्पिष्टादीनि पाचयत्याग्नेयस्वभावात् परिदहति कण्ठमुरो हृदयं चेति(२) |  लवणः संशोधनः पाचनो विश्लेषणः क्लेदनः शैथिल्यकृदुष्णः सर्वरसप्रत्यनीको  मार्गविशोधनः सर्वशरीरावयवमार्दवकरश्चेति; स एवङ्गुणोऽप्येक एवात्यर्थमासेव्यमानो गात्रकण्डूकोठशोफवैवर्ण्यपुंस्त्वोपघातेन्द्रियोपतापमुखाक्षिपाकरक्तपित्तवातशोणिताम्लीकाप्रभृतीनापादयति(३) | कटुको दीपनः पाचनो रोचनः शोधनः स्थौल्यालस्यकफकृमिविषकुष्ठकण्डूप्रशमनः सन्धिबन्धविच्छेदनोऽवसादनः स्तन्यशुक्रमेदसामुपहन्ता चेति; स एवङ्गुणोऽप्येक एवात्यर्थमुपसेव्यमानो भ्रममदगलताल्वोष्ठशोषदाहसन्तापबलविघातकम्पतोदभेदकृत् करचरणपार्श्वपृष्ठप्रभृतिषु च वातशूलानापादयति(४) |  तिक्तश्छेदनो रोचनो दीपनः शोधनः कण्डूकोठतृष्णामूर्च्छाज्वरप्रशमनः स्तन्यशोधनो विण्मूत्रक्लेदमेदोवसापूयोपशोषणश्चेति; स एवङ्गुणोऽप्येक एवात्यर्थमुपसेव्यमानो गात्रमन्यास्तम्भाक्षेपकार्दितशिरःशूलभ्रमतोदभेदच्छेदास्यवैरस्यान्यापादयति(५) | कषायः सङ्ग्राहको रोपणः स्तम्भनः शोधनो लेखनः शोषणः पीडनः क्लेदोपशोषणश्चेति; स एवङ्गुणोऽप्येक एवात्यर्थमुपसेव्यमानो हृत्पीडास्यशोषोदराध्मानवाक्यग्रहमन्यास्तम्भ- गात्रस्फुरणचुमुचुमायनाकुञ्चनाक्षेपणप्रभृतीञ्जनयति  ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, I will describe the qualities of the tastes. The Madhura (sweet) taste increases the body’s fluids, tissues, and reproductive substances like blood, fat, bone marrow, semen, and milk. It nourishes, strengthens, and rejuvenates the body, improves vitality, and is beneficial for children and the elderly. It alleviates thirst, faintness, fever, and enhances the body's vitality. When excessively used, it can cause cough, asthma, laziness, and chronic diseases like tumors and ulcers.  The Amla (sour) taste aids digestion, stimulates appetite, and balances the digestive fire. It alleviates indigestion, aids in digestion, and balances the air (Vata) and digestive fire (Agni). It also alleviates excess bile and cold, and induces perspiration. When used excessively, it causes dental pleasure, eye irritation, and skin rashes, and can lead to respiratory issues and other conditions related to fire imbalance.  The Lavana (salty) taste is purifying, promotes digestion, and relieves thirst. It balances all tastes, promotes fluid retention, and softens the body. Excessive use can cause itching, swelling, and discoloration, and may lead to imbalances in bodily fluids and other disturbances.  The Katuka (bitter) taste stimulates digestion, promotes appetite, and cleanses the body. It alleviates heaviness, lethargy, and various ailments. Excessive use can lead to dryness, discomfort, and other disturbances in the body, such as joint pain and skin conditions.  The Tikta (bitter) taste cleanses the body, promotes appetite, and alleviates thirst. It has a drying effect and balances various bodily fluids. Excessive use may cause discomfort, irritability, and other issues like headaches and body stiffness.  The Kashaya (astringent) taste is drying, binding, and reduces excess fluids. It strengthens the body, alleviates pain, and improves overall stability. Excessive use can lead to various issues like dryness, stiffness, and discomfort in the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/11",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "अतः सर्वेषामेव द्रव्याण्युपदेक्ष्यामः | तद्यथा- काकोल्यादिः क्षीरघृतवसामज्जशालिषष्टिकयवगोधूममाषशृङ्गाटककसेरुकत्रपुसैर्वारुकर्कारुकालाबूकालिन्दकतक- गिलोड्यप्रियालपुष्करबीजकाश्मर्यमधूकद्राक्षाखर्जूरराजादनतालनालिकेरेक्षुविकारबलातिबलात्मगुप्ता- विदारीपयस्यागोक्षुरकक्षीरमोरटमधूलिकाकूष्माण्डप्रभृतीनि  समासेन मधुरो वर्गः; दाडिमामलकमातुलुङ्गाम्रातककपित्थकरमर्दबदरकोलप्राचीनामलकतिन्तिडीककोशाम्रकभव्यपारावत- वेत्रफललकुचाम्लवेतसदन्तशठदधितक्रसुराशुक्तसौवीरकतुषोदकधान्याम्लप्रभृतीनि समासेनाम्लो वर्गः; सैन्धवसौवर्चलविडपाक्यरोमकसामुद्रकपक्त्रिमयवक्षारोषरप्रसूतसुवर्चिकाप्रभृतीनि समासेन लवणो वर्गः; पिप्पल्यादिः सुरसादिः शिग्रुमधुशिग्रुमूलकलशुनसुमुखशीतशिवकुष्ठदेवदारुहरेणुकावाल्गुजफल- चण्डागुग्गुलुमुस्तलाङ्गलकीशुकनासापीलुप्रभृतीनि सालसारादिश्च प्रायशः कटुको वर्गः; आरग्वधादिर्गुडूच्यादिर्मण्डूकपर्णीवेत्रकरीरहरिद्राद्वयेन्द्रयववरुणस्वादुकण्टकसप्तपर्णबृहतीद्वयशङ्खिनीद्रवन्ती- त्रिवृत्कृतवेधनकर्कोटककारवेल्लवार्ताककरीरकरवीरसुमनःशङ्खपुष्प्यपामार्गत्रायमाणाशोकरोहिणीवैजयन्ती- सुवर्चलापुनर्नवावृश्चिकालीज्योतिष्मतीप्रभृतीनि समासेन तिक्तो वर्गः; न्यग्रोधादिरम्बष्ठादिः प्रियङ्ग्वादी रोध्रादिस्त्रिफलाशल्लकीजम्ब्वाम्रबकुलतिन्दुकफलानि कतकशाकफलपाषाणभेदकवनस्पतिफलानि सालसारादिश्च प्रायशः कुरुवककोविदारकजीवन्तीचिल्लीपालङ्क्यासुनिषण्णकप्रभृतीनि वरकादयो [मुद्गादयश्च समासेन कषायो वर्गः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, I will describe all types of substances. These are classified into different groups based on their qualities:  Madhura (Sweet) Category: Includes substances like milk, clarified butter, oil, various grains (e.g., barley, wheat, etc.), pulses, and certain herbs such as licorice, and sweet fruits like grapes and dates. This category generally has a nourishing and strengthening effect.  Amla (Sour) Category: Includes substances like pomegranate, amalaki (Indian gooseberry), lime, mango, kapitta, and various sour fruits and herbs. These have a stimulating and digestive effect.  Lavana (Salty) Category: Includes substances like rock salt, sea salt, various types of pickles, and salt-rich herbs. These have a purifying and digestive effect.  Katuka (Bitter) Category: Includes substances like pippali (long pepper), certain bitter herbs, and bitter fruits. These have a digestive and detoxifying effect.  Tikta (Bitter) Category: Includes substances like neem, turmeric, and bitter fruits and herbs. These have a cleansing and digestive effect.  Kashaya (Astringent) Category: Includes substances like various astringent fruits, herbs, and roots. These have a drying and binding effect."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/12",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "तत्रैतेषां रसानां संयोगास्त्रिषष्टिर्भवन्ति | तद्यथा- पञ्चदश द्विकाः, विंशतिस्त्रिकाः, पञ्चदश चतुष्काः, षट् पञ्चकाः, एकशः षड्रसाः, एकः षट्क इति | तेषामन्यत्र प्रयोजनानि वक्ष्यामः ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are 56 combinations of these tastes. They are as follows:  Fifteen combinations of two tastes each. Twenty-three combinations of three tastes each. Fifteen combinations of four tastes each. Six combinations of five tastes each. One combination of six tastes. One combination of all six tastes together. The specific uses of these combinations will be discussed separately."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/13",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "भवति  चात्र- जग्धाः षडधिगच्छन्ति बलिनो वश्यतां रसाः | यथा प्रकुपिता दोषा वशं यान्ति बलीयसः ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The six tastes that are consumed and absorbed lead to the enhancement of strength and control. Just as the aggravated doshas are brought under control by a strong influence, so too do these tastes enhance strength and dominion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42"
+      }
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/amritabindu-upanishad",
+  "url": "https://www.siva.sh/amritabindu-upanishad",
+  "lite:kind": "hymn",
+  "name": "Amṛtabindu Upaniṣad",
+  "alternativeHeadline": "अमृतबिन्दूपनिषत्",
+  "lite:totalVerses": 22,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/1",
+      "url": "https://www.siva.sh/amritabindu-upanishad/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "मनो हि द्विविधं प्रोक्तं शुद्धं चाशुद्धमेव च\nअशुद्धं कामसङ्कल्पं शुद्धं कामविवर्जितम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Manas, verily, is said to be twofold, pure and impure; the impure one is that which has thoughts of objects of desire (Kâma), and the pure one that which is free from desire (Kâma)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/2",
+      "url": "https://www.siva.sh/amritabindu-upanishad/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "मन एव मनुष्याणां कारणं बन्धमोक्षयोः\nबन्धाय विषयासक्तं मुक्त्यै निर्विषयं स्मृतम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Manas, verily, is the cause of bondage and liberation of men: engrossed in objects (it leads) to bondage; free from objects (it leads) to liberation: so they say."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/3",
+      "url": "https://www.siva.sh/amritabindu-upanishad/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "यतो निर्विषयस्यास्य मनसो मुक्तिरिष्यते\nअतो निर्विषयं नित्यं मनः कार्यं मुमुक्षुणा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Since liberation is ensured to this manas (when) free from objects, therefore by the seeker of liberation should the manas be ever made free from objects."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/4",
+      "url": "https://www.siva.sh/amritabindu-upanishad/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "निरस्तविषयासङ्गं संनिरुद्धं मनो हृदि\nयदा यात्यात्मनो भावं तदा तत् परमं पदम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When manas, free from engrossment of objects, well restrained in the heart, attains to the A'tman's being, then it is the supreme abode."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/5",
+      "url": "https://www.siva.sh/amritabindu-upanishad/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "तावदेव निरोद्धव्यं यावद्धृदि गतं क्षयम्\nएतद् ज्ञानं च ध्यानं च शेषो न्यायश्च विस्तरः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "So long only should it be restrained, till it attains dissolution in the heart.\nThis is jnana and dhyana; the rest, mere dispute and prolixity."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/6",
+      "url": "https://www.siva.sh/amritabindu-upanishad/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "नैव चिन्त्यं न चाचिन्त्यं न चिन्त्यं चिन्त्यमेव तत्\nपक्षपातविनिर्मुक्तं ब्रह्म सम्पद्यते तदा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Never to be thought nor unthought, unthinkable but altogether worthy of thought is That, free from one-sidedness; Brahman, then, it becomes."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/7",
+      "url": "https://www.siva.sh/amritabindu-upanishad/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "स्वरेण सन्धयेद्योगमस्वरं भावयेत्परम्\nअस्वरेणानुभावेन भावो वाऽभाव इष्यते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By sound let a man effect Yoga. Then let him meditate upon the not-sound. Then by the realization of the not-sound, the non-being is seen as being."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/8",
+      "url": "https://www.siva.sh/amritabindu-upanishad/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "तदेव निष्कलं ब्रह्म निर्विकल्पं निरञ्जनम्\nतद्ब्रह्माहमिति ज्ञात्वा ब्रह्म सम्पद्यते ध्रुवम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That verily is partless Brahman, which is beyond all thought, unstained. Knowing “That Brahman am I” one becomes Brahman, the immutable."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/9",
+      "url": "https://www.siva.sh/amritabindu-upanishad/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "निर्विकल्पमनन्तं च हेतुदृष्टान्तवर्जितम्\nअप्रमेयमनादिं च यद् ज्ञात्वा मुच्यते बुधः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Beyond all thought and Infinite, beyond argument and illustration, unknowable and causeless; knowing which, the wise man is liberated."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/10",
+      "url": "https://www.siva.sh/amritabindu-upanishad/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "न निरोधो न चोत्पत्तिर्न बद्धो न च साधकः\nन मुमुक्षुर्न वै मुक्त इत्येषा परमार्थता",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "No death, no birth; not the bound, nor the aspiring; not the seeker of liberation, nor the liberated: this is the supreme truth."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/11",
+      "url": "https://www.siva.sh/amritabindu-upanishad/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "एक एवात्मा मन्तव्यो जाग्रत्स्वप्नसुषुप्तिषु\nस्थानत्रयव्यतीतस्य पुनर्जन्म न विद्यते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In jagrat, svapna and sushupti, it should be thought that there is one A’tman alone. To Him who has risen beyond the three states, there is no longer any birth."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/12",
+      "url": "https://www.siva.sh/amritabindu-upanishad/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "एक एव हि भूतात्मा भूतेभूते व्यवस्थितः\nएकधा बहुधा चैव दृश्यते जलचन्द्रवत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For, one only is the Self in all beings, appearing different in different beings. As one, and also as many, is He seen, like the moon in water."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/13",
+      "url": "https://www.siva.sh/amritabindu-upanishad/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "घटसंवृतमाकाशं नीयमाने घटे यथा\nघटो नीयेत नाकाशः तथा जीवो नभोपमः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Just as, when a jar is carried (from place to place, it is) the jar (that) is carried (from place to place), not the akas’a—the akas’a which is enclosed as it were in the jar,—so, jiva is like the akas’a."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/14",
+      "url": "https://www.siva.sh/amritabindu-upanishad/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "घटवद्विविधाकारं भिद्यमानं पुनः पुनः\nतद्भग्नं न च जानाति स जानाति च नित्यशः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Like the jar, (the body) is of different forms, breaking up again and again. And (akas’a) knows not that it is broken, while He always knows."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/15",
+      "url": "https://www.siva.sh/amritabindu-upanishad/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "शब्दमायावृतो नैव तमसा याति पुष्करे\nभिन्ने तमसि चैकत्वमेक एवानुपश्यति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Veiled by word-illusion, never goes one by darkness to the Holy Place. And darkness removed, the One alone sees the Unity."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/16",
+      "url": "https://www.siva.sh/amritabindu-upanishad/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "शब्दाक्षरं परं ब्रह्म तस्मिन्क्षीणे यदक्षरम्\nतद्विद्वानक्षरं ध्यायेद्यदीच्छेच्छान्तिमात्मनः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The syllable Om, the Word, is Para-Brahman. That disappearing, he who knows That which is the Indestructible should meditate upon that Indestructible, if he would seek peace for himself."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/17",
+      "url": "https://www.siva.sh/amritabindu-upanishad/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "द्वे विद्ये वेदितव्ये तु शब्दब्रह्म परं च यत्\nशब्दब्रह्मणि निष्णातः परं ब्रह्माधिगच्छति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Two vidyas, verily, need to be known, the S’abda-Brahman and what is known as the Supreme. The adept in the S’abda-Brahman reaches the Supreme Brahman."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/18",
+      "url": "https://www.siva.sh/amritabindu-upanishad/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "ग्रन्थमभ्यस्य मेधावी ज्ञानविज्ञानतत्परः\nपलालमिव धान्यार्थी त्यजेद्ग्रन्थमशेषतः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having studied books, the wise man, solely devoted to knowledge and wisdom, should give up the books entirely, like the man who, seeking for rice, gives up the husk."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/19",
+      "url": "https://www.siva.sh/amritabindu-upanishad/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "गवामनेकवर्णानां क्षीरस्याप्येकवर्णता\nक्षीरवत्पश्यते ज्ञानं लिङ्गिनस्तु गवां यथा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of the cows of different colours, the milk is of one colour only. The wise man regards wisdom like unto milk, but its forms like unto the cows."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/20",
+      "url": "https://www.siva.sh/amritabindu-upanishad/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "घृतमिव पयसि निगूढं भूतेभूते वसति विज्ञानम्\nसततं मन्थ भद्र मनसा मन्थानभूतेन",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Quite concealed in all beings dwells Vijnana as butter in milk; ever churn, O aspirant! with manas as the churning stick."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/21",
+      "url": "https://www.siva.sh/amritabindu-upanishad/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "ज्ञाननेत्रं समादाय उद्धरेद्वह्निवत्परम्\nनिष्कलं निश्चलं शान्तं तद्ब्रह्माहमिति स्मृतम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With the churning rope of knowledge one should rouse up the Supreme, like unto the fire. “Partless, motionless, tranquil, such a Brahman am I”; so it has been found."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/amritabindu-upanishad/22",
+      "url": "https://www.siva.sh/amritabindu-upanishad/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "सर्वभूताधिवासं यद्भूतेषु च वसत्यपि\nसर्वानुग्राहकत्वेन तदस्म्यहं वासुदेवः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of all beings the abode; He who, as gracious to all, dwells in all beings; He am I, Vasudeva."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/amritabindu-upanishad"
+      }
+    }
+  ]
+}

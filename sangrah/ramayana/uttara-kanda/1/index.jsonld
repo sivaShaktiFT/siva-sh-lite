@@ -1,0 +1,717 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/ramayana/uttara-kanda/1",
+  "url": "https://www.siva.sh/ramayana/uttara-kanda/1",
+  "lite:kind": "chapter",
+  "position": 1,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/ramayana/uttara-kanda"
+  },
+  "lite:totalVerses": 38,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/1",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "प्राप्तराज्यस्य रामस्य राक्षसानां वधे कृते | आजग्मुर्ऋषयः सर्वे राघवं प्रतिनन्दितुम् || ७-१-१",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the slaughter of the rākṣasas had been accomplished (rākṣasānāṃ vadhe kṛte), all the sages came (ājagmur ṛṣayaḥ sarve) unto Rāma, who had regained his kingdom (prāpta-rājyasya rāmasya), in order to congratulate Rāghava (rāghavaṃ pratinanditum). [7-1-1]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/2",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "कौशिको ऽथ यवक्रीतो गार्ग्यो गालव एव च | कण्वो मेधातिथेः पुत्रः पूर्वस्यां दिशि ये श्रिताः || ७-१-२",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kauśika, and likewise Yavakrīta, Gārgya, and Gālava, and Kaṇva, the son of Medhātithi (medhātitheḥ putraḥ)—all those who dwelt in the eastern quarter (pūrvasyāṃ diśi ye śritāḥ)— [7-1-2]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/3",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "स्वस्त्यात्रेयो ऽथ भगवान्नमुचिः प्रमुचिस्तथा | आजग्मुस्ते सहागस्त्या ये श्रिता दक्षिणां दिशम् || ७-१-३",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And the venerable Svastyātreya (svastyātreyo ’tha bhagavān), Namuci, and Pramucis—those who dwelt in the southern quarter (ye śritā dakṣiṇāṃ diśam) came accompanied by Agastya (sahāgastyāḥ). [7-1-3]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/4",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "नृषद्गुः कवषो धौम्यो रौद्रेयश्च महानृषिः | ते ऽप्याजग्मुः सशिष्या वै ये श्रिताः पश्चिमां दिशम् || ७-१-४",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Nṛṣadgu, Kavaṣa, Dhaumya, and the great sage Raudreya—they too arrived together with their disciples (sa-śiṣyāḥ), those who dwelt in the western quarter (ye śritāḥ paścimāṃ diśam). [7-1-4]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/5",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "वसिष्ठः कश्यपो ऽथात्रिर्विश्वामित्रः सगौतमः | जमदग्निर्भरद्वाजस्ते ऽपि सप्तर्षयस्तथा | उदीच्यां दिशि सप्तैते नित्यमेव निवासिनः || ७-१-५",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vasiṣṭha, Kaśyapa, Atri, Viśvāmitra together with Gautama, Jamadagni, and Bharadvāja—those Seven Sages (saptarṣayaḥ) also arrived, all seven of whom are eternally residents of the northern quarter (udīcyāṃ diśi ... nityam eva nivāsinaḥ). [7-1-5]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/6",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "उदीच्यां दिशि सप्तैते नित्यमेव निवासिनः ।। 7.1.6 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These seven always dwell in the northern direction."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/7",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "सम्प्राप्य ते महात्मानो राघवस्य निवेशनम् । विष्टिताः प्रतिहारार्थं हुताशनसमप्रभाः । वेदवेदाङ्गविदुषो नानाशास्त्रविशारदाः ।। 7.1.7 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having reached the royal palace of Rāghava (rāghavasya niveśanam), those high-souled ones, radiant as sacrificial fire (hutāśana-sama-prabhāḥ), stood waiting for the doorkeeper (viṣṭitāḥ pratihārārtham)—men learned in the Vedas and Vedāṅgas (veda-vedāṅga-viduṣaḥ) and deeply versed in manifold scriptures (nānā-śāstra-viśāradāḥ). [7-1-7]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/8",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "द्वाःस्थं प्रोवाच धर्मात्मा अगस्त्यो मुनिसत्तमः । निवेद्यतां दाशरथेर्ऋषीनस्मान्समागतान् ।। 7.1.8 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then the righteous Agastya, foremost among sages (munisattamaḥ), addressed the doorkeeper (dvāḥstham): “Let it be announced to Daśaratha’s son (nivedyatāṃ dāśaratheḥ) that we sages have arrived (ṛṣīn asmān samāgatān)!” [7-1-8]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/9",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "प्रतीहारस्ततस्तूर्णमगस्त्यवचनाद्द्रुतम् । समीपं राघवस्याशु प्रविवेश महात्मनः ।। 7.1.9 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thereupon, at Agastya’s word (agastya-vacanāt), the doorkeeper (pratīhāraḥ), swiftly (tūrṇam) and in utmost haste (drutam), immediately (āśu) entered the presence of the high-souled Rāghava. [7-1-9]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/10",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "नयेङ्गितज्ञः सद्वृत्तो दक्षो धैर्यसमन्वितः । स रामं दृश्य सहसा पूर्णचन्द्रसमप्रभम् ।। 7.1.10 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Skilled in understanding gestures and conduct, well-behaved, dexterous, and endowed with courage — seeing Rama, radiant as the full moon,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/11",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "अगस्त्यं कथयामास सम्प्राप्तमृषिभिः सह ।। 7.1.11 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He announced that Agastya had arrived along with other sages."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/12",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "श्रुत्वा प्राप्तान्मुनींस्तांस्तु बालसूर्यसमप्रभान् । प्रत्युवाच ततो द्वास्स्थं प्रवेशय यथासुखम् ।। 7.1.12 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hearing that those sages, resplendent as the rising sun (bāla-sūrya-samaprabhān), had arrived, Rāma thereupon replied to the doorkeeper (dvāsstham): “Conduct them in at their pleasure (praveśaya yathāsukham)!” [7-1-12]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/13",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "तान् सम्प्राप्तान् मुनीन् दृष्ट्वा प्रत्युत्थाय कृताञ्जलिः । पाद्यार्घ्यादिभिरानर्च गां निवेद्य च सादरम् ।। 7.1.13 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Beholding those sages who had entered (tān samprāptān munīn dṛṣṭvā), Rāma rose to greet them (pratyutthāya) with palms joined in reverence (kṛtāñjaliḥ) and worshipped them with foot-water, guest-offerings, and the rest (pādyārghyādibhir ānarca), respectfully presenting a cow (gāṃ nivedya ca sādaram). [7-1-13]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/14",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "रामो ऽभिवाद्य प्रयत आसनान्यादिदेश ह । तेषु काञ्चनचित्रेषु महत्सु च वरेषु च ।। 7.1.14 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having bowed down in self-restraint (abhivādya prayataḥ), Rāma indicated seats for them (āsanāny ādideśa ha)—upon those spacious and precious seats inlaid with gold (kāñcana-citreṣu mahatsu ca vareṣu ca)— [7-1-14]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/15",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "कुशान्तर्धानदत्तेषु मृगचर्मयुतेषु च । यथार्हमुपविष्टास्ते आसनेष्वृषिपुङ्गवाः ।। 7.1.15 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "—strewn beneath with layers of kuśa grass (kuśāntardhāna-datteṣu) and covered with deerskins (mṛgacarma-yuteṣu ca), upon which those foremost of sages (ṛṣi-puṅgavāḥ) took their seats according to rank (yathārham upaviṣṭāḥ). [7-1-15]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/16",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "रामेण कुशलं पृष्टाः सशिष्याः सपुरोगमाः । महर्षयो वेदविदो रामं वचनमब्रुवन् ।। 7.1.16 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Asked after their well-being by Rāma (rāmeṇa kuśalaṃ pṛṣṭāḥ), those great Veda-knowing sages (maharṣayo vedavidaḥ), attended by their disciples and foremost leaders (sa-śiṣyāḥ sa-purogamāḥ), spoke these words to Rāma: [7-1-16]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/17",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "कुशलं नो महाबाहो सर्वत्र रघुनन्दन । त्वां तु दिष्ट्या कुशलिनं पश्यामो हतशात्रवम् ।। 7.1.17 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“All is well with us everywhere (kuśalaṃ no ... sarvatra), O mighty-armed delight of the Raghus (raghunandana), since by good fortune (diṣṭyā) we behold you safe and well (kuśalinam), with all your foes slain (hata-śātravam). [7-1-17]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/18",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "दिष्ट्या त्वया हतो राजन्रावणो लोकरावणः । न हि भारः स ते राम रावणः पुत्रपौत्रवान् ।। 7.1.18 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“By good fortune, O King, Rāvaṇa—who made the worlds weep (rāvaṇo lokarāvaṇaḥ)—has been slain by you; indeed, O Rāma, that Rāvaṇa, though attended by sons and grandsons (putra-pautravān), was no heavy burden for you (na hi bhāraḥ sa te). [7-1-18]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/19",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "सधनुस्त्वं हि लोकांस्त्रीन्विजयेथा न संशयः । दिष्ट्या त्वया हतो राम रावणो राक्षसेश्वरः ।। 7.1.19 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“For with bow in hand (sa-dhanuḥ), you could conquer the three worlds (lokāṃs trīn vijayethāḥ)—of that there is no doubt! By good fortune, O Rāma, Rāvaṇa, lord of the rākṣasas (rākṣaseśvaraḥ), has been slain by you. [7-1-19]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/20",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "दिष्ट्या विजयिनं त्वाद्य पश्यामः सह सीतया । लक्ष्मणेन च धर्मात्मन्भ्रात्रा त्वद्धितकारिणा ।। 7.1.20 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“By good fortune we behold you today victorious together with Sītā (vijayinaṃ tvādya paśyāmaḥ saha sītayā), and with Lakṣmaṇa, O righteous-souled one, your brother ever devoted to your welfare (bhrātrā tvad-dhita-kāriṇā). [7-1-20]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/21",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "मातृभिर्भ्रातृसहितं पश्यामो ऽद्य वयं नृप । दिष्ट्या प्रहस्तो विकटो विरूपाक्षो महोदरः । अकम्पनश्च दुर्धर्षो निहतास्ते निशाचराः ।। 7.1.21 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Today, O King, we behold you united with your mothers and brothers (mātṛbhir bhrātṛ-sahitam). By good fortune Prahasta, Vikaṭa, Virūpākṣa, Mahodara, and the unassailable Akampana (akampanaś ca durdharṣaḥ)—all those night-roamers have been slain by you (nihatās te niśācarāḥ). [7-1-21]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/22",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "यस्य प्रमाणाद्विपुलं प्रमाणं नेह विद्यते । दिष्ट्या ते समरे राम कुम्भकर्णो निपातितः ।। 7.1.22 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“By good fortune, O Rāma, Kumbhakarṇa—than whose vast proportions no greater bulk exists upon this earth (yasya pramāṇād vipulaṃ pramāṇaṃ neha vidyate)—has been struck down by you in battle (samare ... nipātitaḥ). [7-1-22]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/23",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "त्रिशिराश्चातिकायश्च देवान्तकनरान्तकौ । दिष्ट्या ते निहता राम महावीर्या निशाचराः ।। 7.1.23 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Triśiras and Atikāya, Devāntaka and Narāntaka—by good fortune, O Rāma, those night-roamers of mighty valor (mahāvīryā niśācarāḥ) have been slain by you. [7-1-23]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/24",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "कुम्भश्चैव निकुम्भश्च राक्षसौ भीमदर्शनौ । दिष्ट्या तौ निहतौ राम कुम्भकर्णसुतौ मृधे ।। 7.1.24 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Kumbha and Nikumbha as well, those two rākṣasas of terrifying aspect (rākṣasau bhīma-darśanau)—by good fortune, O Rāma, those two sons of Kumbhakarṇa (kumbhakarṇa-sutau) have been slain in combat (mṛdhe). [7-1-24]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/25",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "युद्धोन्मत्तश्च मत्तश्च कालान्तकयमोपमौ । यज्ञकोपश्च बलवान्धूम्राक्षो नाम राक्षसः ।। 7.1.25 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Yuddhonmatta and Matta, resembling Time the Destroyer and Yama (kālāntaka-yamopamau), and the mighty Yajñakopa, and the rākṣasa named Dhūmrākṣa— [7-1-25]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/26",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "कुर्वन्तः कदनं घोरमेते शस्त्रास्त्रपारगाः । अन्तकप्रतिमैर्बाणैर्दिष्ट्या विनिहतास्त्वया ।। 7.1.26 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“All these masters of weapons and celestial missiles (śastrāstra-pāragāḥ), who wrought terrible carnage (kurvantaḥ kadanaṃ ghoram), have by good fortune been utterly destroyed by you with shafts like Death himself (antaka-pratimair bāṇaiḥ). [7-1-26]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/27",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "दिष्ट्या त्वं राक्षसेन्द्रेण द्वन्द्वयुद्धमुपागतः । देवतानामवध्येन विजयं प्राप्तवानसि ।। 7.1.27 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“By good fortune you met that lord of rākṣasas (rākṣasendreṇa)—invulnerable even to the gods (devatānām avadhyena)—in single combat (dvandva-yuddham upāgataḥ) and attained victory (vijayaṃ prāptavān asi). [7-1-27]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/28",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "सङ्ख्ये तस्य न किञ्चित्तु रावणस्य पराभवः । द्वन्द्वयुद्धमनुप्राप्तो दिष्ट्या ते रावणिर्हतः ।। 7.1.28 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Yet the defeat of that Rāvaṇa in battle is as nothing (saṅkhye tasya na kiñcit tu rāvaṇasya parābhavaḥ); rather, by good fortune was Rāvaṇi [Indrajit], who came forth to single combat (dvandva-yuddham anuprāptaḥ), slain by you (diṣṭyā te rāvaṇir hataḥ)! [7-1-28]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/29",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "दिष्ट्या तस्य महाबाहो कालस्येवाभिधावतः । मुक्तः सुररिपोर्वीर प्राप्तश्च विजयस्त्वया ।। 7.1.29 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“By good fortune, O mighty-armed hero, were you delivered (muktaḥ) from that foe of the gods (suraripoḥ) charging forward like Death himself (kālasyevābhidhāvataḥ), and victory was won by you (prāptaś ca vijayas tvayā). [7-1-29]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/30",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "अभिनन्दाम ते सर्वे संश्रुत्येन्द्रजितो वधम् । सो ऽवध्यः सर्वभूतानां महामायाधरो युधि ।। 7.1.30 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'We all congratulate you, having heard of the slaying of Indrajit. He was invincible to all beings, wielding great illusions in battle.'"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/31",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "विस्मयस्त्वेष चास्माकं तच्छ्रुत्वेन्द्रजितं हतम् ।। 7.1.31 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'Indeed, great is our wonder upon hearing that Indrajit was slain.'"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/32",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "एते चान्ये च बहवो राक्षसाः कामरूपिणः । दिष्ट्या त्वया हता वीरा रघूणां कुलवर्द्धन ।। 7.1.32 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“These and many other shape-shifting rākṣasa heroes (rākṣasāḥ kāma-rūpiṇaḥ) have by good fortune been slain by you, O increaser of the race of the Raghus (raghūṇāṃ kulavarddhana)! [7-1-32]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/33",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "दत्त्वा पुण्यामिमां वीर सौम्यामभयदक्षिणाम् ।। दिष्ट्या वर्धसि काकुत्स्थ जयेनामित्रकर्शन ।। 7.1.33 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Having bestowed this pure and benign sacrificial fee of fearlessness (puṇyām imāṃ ... saumyām abhaya-dakṣiṇām), O hero, crusher of foes (amitra-karśana), by good fortune you flourish through victory (diṣṭyā vardhasi ... jayena), O scion of Kakutstha!” [7-1-33]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/34",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "श्रुत्वा तु तेषां वचनमृषीणां भावितात्मनाम् । विस्मयं परमं गत्वा रामः प्राञ्जलिरब्रवीत् ।। 7.1.34 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hearing those words of the self-perfected sages (ṛṣīṇāṃ bhāvitātmanām), Rāma was filled with supreme astonishment (vismayaṃ paramaṃ gatvā) and spoke with joined palms (prāñjalir abravīt): [7-1-34]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/35",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "भगवन्तः कुम्भकर्णं रावणं च निशाचरम् । अतिक्रम्य महावीर्यौ किं प्रशंसथ रावणिम् ।। 7.1.35 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“O revered ones (bhagavantaḥ), passing over Kumbhakarṇa and the night-roamer Rāvaṇa, both of mighty valor (atikramya mahāvīryau), why do you exalt Rāvaṇi (kiṃ praśaṃsatha rāvaṇim)? [7-1-35]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/36",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "महोदरं प्रहस्तं च विरूपाक्षं च राक्षसम् । मत्तोन्मत्तौ च दुर्धर्षौ देवान्तकनरान्तकौ ।। अतिक्रम्य महावीर्यान् किं प्रशंसथ रावणिम् ॥ 7-1-36 ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Passing over Mahodara, Prahasta, and the rākṣasa Virūpākṣa, as well as the unassailable Matta and Unmatta, Devāntaka and Narāntaka—all warriors of mighty valor (atikramya mahāvīryān)—why do you exalt Rāvaṇi? [7-1-36]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/37",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "अतिकायं त्रिशिरसं धूम्राक्षं च निशाचरम् । अतिक्रम्य महावीर्यान्किं प्रशंसथ रावणिम् ।। 7.1.37 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Passing over Atikāya, Triśiras, and the night-roamer Dhūmrākṣa—warriors of mighty valor—why do you exalt Rāvaṇi? [7-1-37]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/38",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "कीदृशो वै प्रभावो ऽस्य किं बलं कः पराक्रमः । केन वा कारणेनैष रावणादतिरिच्यते ।। 7.1.38 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Of what sort indeed was his majesty (kīdṛśo vai prabhāvo ’sya), what his strength (kiṃ balam), and what his prowess (kaḥ parākramaḥ)? Or for what reason does he surpass Rāvaṇa himself (kena vā kāraṇenaiṣa rāvaṇād atiricyate)? [7-1-38]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/39",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "शक्यं यदि मया श्रोतुं न खल्वाज्ञापयामि वः । यदि गुह्यं न चेद्वक्तुं श्रोतुमिच्छामि कथ्यताम् ।। 7.1.39 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“If it is fitting for me to hear (śakyaṃ yadi mayā śrotum)—by no means do I command you (na khalv ājñāpayāmi vaḥ)—and if it be no secret unfit to speak (yadi guhyaṃ na ced vaktum), I desire to hear it: pray tell me (śrotum icchāmi kathyatām)! [7-1-39]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/40",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "शक्रो ऽपि विजितस्तेन कथं लब्धवरश्च सः । कथं च बलवानन्पुत्रो न पिता तस्य रावणः ।। 7.1.40 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'Even Indra was conquered by him — how did he obtain such boons? How was the son more powerful than his father Ravana?'"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1/41",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/1/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "कथं पितुश्चाभ्यधिको महाहवे शक्रस्य जेता हि कथं स राक्षसः । वराश्च लब्धाः कथयस्व मे ऽद्य तत्पृच्छतश्चास्य मुनीन्द्र सर्वम् ।। 7.1.41 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“How was he superior to his father in great battle (pituś cābhyadhiko mahāhave), how indeed did that rākṣasa become the conqueror of Śakra (śakrasya jetā), and how were his boons obtained (varāś ca labdhāḥ)? Relate all of this to me today, O lord of sages (munīndra), as I ask you here (pṛcchataś cāsya)!” [7-1-41]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/1"
+      }
+    }
+  ]
+}

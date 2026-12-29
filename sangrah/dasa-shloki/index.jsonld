@@ -1,0 +1,187 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/dasa-shloki",
+  "url": "https://www.siva.sh/dasa-shloki",
+  "lite:kind": "hymn",
+  "name": "Dasa Shloki",
+  "alternativeHeadline": "दश श्लोकी",
+  "lite:totalVerses": 10,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/dasa-shloki/1",
+      "url": "https://www.siva.sh/dasa-shloki/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "॥ श्रीः ॥ ॥ दशश्लोकी ॥ न भूमिर्न तोयं न तेजो न वायु र्न खं नेन्द्रियं वा न तेषां समूहः । अनेकान्तिकत्वात्सुषुप्त्येकसिद्ध स्तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ १॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I am neither earth, nor water, nor fire, nor air, nor ether, nor sensory organ, nor the conglomeration of all these; for, all these are transient. I am He that alone remains in deep sleep, the secondless, uncontradictable attributeless Bliss (Siva)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/dasa-shloki"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/dasa-shloki/2",
+      "url": "https://www.siva.sh/dasa-shloki/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "न वर्णा न वर्णाश्रमाचारधर्मा न मे धारणाध्यानयोगादयोऽपि। अनात्माश्रयाहं ममाध्यासहाना त्तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ २॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I am neither castes, nor the rules of caste, society and custom, nor for me are concentration, meditation, Yoga and other practices; for, all this illusion of ‘I’ and ‘mine’ is rooted in the not-self and is therefore dispellable by the knowledge of the self. I am therefore the secondless, uncontradictable, attributeless Bliss (Siva)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/dasa-shloki"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/dasa-shloki/3",
+      "url": "https://www.siva.sh/dasa-shloki/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "न माता पिता वा न देवा न लोका न वेदा न यज्ञा न तीर्थं ब्रुवन्ति । सुषुप्तौ निरस्तातिशून्यात्मकत्वा त्तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ ३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I am neither mother, nor father, nor the gods, nor the worlds, nor the Vedas, nor sacrifices, nor any holy place; for, in deep sleep I am [identical with Brahman which however is] not absolute non-existence. I am therefore the secondless, uncontradictable attributeless Bliss (Siva)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/dasa-shloki"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/dasa-shloki/4",
+      "url": "https://www.siva.sh/dasa-shloki/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "न सांख्यं न शैवं न तत्पाञ्चरात्रं न जैनं न मीमांसकादेर्मतं वा। विशिष्टानुभूत्या विशुद्धात्मकत्वा त्तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ ४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Neither the Sankhya doctrine, nor the Saiva, nor the Pancharatra, nor the Jaina, nor the Mimamsaka, nor any other, holds good. For, by special realisation it is revealed that my nature is absolutely pure. I am therefore the secondless, uncontradictable, attributeless Bliss (Siva)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/dasa-shloki"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/dasa-shloki/5",
+      "url": "https://www.siva.sh/dasa-shloki/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "न चोर्ध्वं न चाधो न चान्तर्न बाह्यं न मध्यं न तिर्यङ् न पूर्वापरा दिक्। वियद्व्यापकत्वादखण्डैकरूप स्तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ ५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I am neither above, nor below, nor inside, nor outside, nor middle, nor across, nor before, nor behind; for I am indivisible and one by nature and am all-pervading like space. I am therefore the secondless, uncontradictable, attributeless Bliss (Siva)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/dasa-shloki"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/dasa-shloki/6",
+      "url": "https://www.siva.sh/dasa-shloki/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "न शुक्लं न कृष्णं न रक्तं न पीतं न कुब्जं न पीनं न ह्रस्वं न दीर्घम्। अरूपं तथा ज्योतिराकारकत्वा त्तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ ६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I am neither white, nor black, nor red, nor yellow, nor bent, nor stout, nor short, nor tall, nor even formless; for, I am of the nature of self-resplendent consciousness. I am therefore the secondless, uncontradictable, attributeless Bliss (Siva)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/dasa-shloki"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/dasa-shloki/7",
+      "url": "https://www.siva.sh/dasa-shloki/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "  न शास्ता न शास्त्रं न शिष्यो न शिक्षा न च त्वं न चाहं न चायं प्रपञ्चः। स्वरूपावबोधो विकल्पासहिष्णु स्तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ ७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There is neither teacher, nor science, nor pupil, nor teaching, nor you (the hearer), nor I (the speaker), nor this empirical universe; for, I am the consciousness of the reality, which does not admit of differentiation. I am therefore the secondless, uncontradictable, attributeless Bliss (Siva)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/dasa-shloki"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/dasa-shloki/8",
+      "url": "https://www.siva.sh/dasa-shloki/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": " न जाग्रन्न मे स्वप्नको वा सुषुप्ति र्न विश्वो न वा तैजसः प्राज्ञको वा। अविद्यात्मकत्वात्त्रयाणां तुरीय स्तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ ८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For me there is neither waking nor dream nor deep sleep, nor am I the self conditioned by any of these three states (visva, taijasa, or prajna); for, all these are of the nature of nescience, but I am the fourth beyond these three. I am therefore the secondless, uncontradictable, attributeless Bliss (Siva)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/dasa-shloki"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/dasa-shloki/9",
+      "url": "https://www.siva.sh/dasa-shloki/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "   अपि व्यापकत्वाद्धि तत्त्वप्रयोगा त्स्वतः सिद्धभावादनन्याश्रयत्वात्। जगत्तुच्छमेतत्समस्तं तदन्य त्तदेकोऽवशिष्टः शिवः केवलोऽहम् ॥ ९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All this universe, being other than the SELF, is unreal; for, the SELF alone is all-inclusive, constitutes the ultimate goal and is self-established and self-dependent. I am therefore the secondless, uncontradictable, attributeless Bliss (Siva)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/dasa-shloki"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/dasa-shloki/10",
+      "url": "https://www.siva.sh/dasa-shloki/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": " न चैकं तदन्यद्द्वितीयं कुतः स्या न्न वा केवलत्वं न चाकेवलत्वम्। न शून्यं न चाशून्यमद्वैतकत्वा त्कथं सर्ववेदान्तसिद्धं ब्रवीमि ॥ १०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It cannot even be said that It is One. How then can there be a second, other than That? There is neither absoluteness nor non-absoluteness, neither non-entity nor entity; for It is absolutely non-dual in Its nature. How then can I describe That which is established by all the Vedantas!"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/dasa-shloki"
+      }
+    }
+  ]
+}

@@ -1,0 +1,702 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21",
+  "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21",
+  "lite:kind": "chapter",
+  "position": 21,
+  "name": "Questions concerning wounds",
+  "alternativeHeadline": " व्रणप्रश्नाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 40,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/1",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो व्रणप्रश्नमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, we shall explain the chapter on the queries related to ulcers."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/2",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/3",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "वातपित्तश्लेष्माण एव देहसम्भवहेतवः | तैरेवाव्यापन्नैरधोमध्योर्ध्वसन्निविष्टैः शरीरमिदं धार्यतेऽगारमिव स्थूणाभिस्तिसृभिः अतश्च त्रिस्थूणमाहुरेके | त एव च व्यापन्नाः प्रलयहेतवः | तदेभिरेव शोणितचतुर्थैः सम्भवस्थितिप्रलयेष्वप्यविरहितं शरीरं भवति ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vata (air), Pitta (bile), and Kapha (phlegm) are the fundamental causes of the body's formation. These three, when balanced and unvitiated, support the body in its lower, middle, and upper regions, much like a house is supported by three pillars. Hence, some refer to the body as \"Tristhuna\" (supported by three pillars). When these same doshas become vitiated, they become the cause of destruction of the body. Even during the processes of formation, sustenance, and destruction, the body is never free from these three, along with the fourth—blood (Rakta)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/4",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": " भवति चात्र- नर्ते देहः कफादस्ति न पित्तान्न च मारुतात् | शोणितादपि वा नित्यं देह एतैस्तु धार्यते ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Without Kapha, the body would lack bones, without Pitta, it would lack heat, and without Vata, it would lack movement. The body cannot exist without blood either. It is these elements—Kapha, Pitta, Vata, and blood—that always sustain the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/5",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": " तत्र ‘वा’ गतिगन्धनयोः, इति धातुः, ‘तप’ सन्तापे, ‘श्लिष’ आलिङ्गने, एतेषां कृद्विहितैः प्रत्ययैर्वातः पित्तं श्लेष्मेति च रूपाणि भवन्ति ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The root 'Va' refers to movement and binding, 'Tapa' refers to heating, and 'Shlish' refers to embracing or enveloping. With the appropriate grammatical forms (affixes), these take the forms of Vata, Pitta, and Kapha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/6",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": " दोषस्थानान्यत ऊर्ध्वं वक्ष्यामः- तत्र समासेन वातः श्रोणिगुदसंश्रयः; तदुपर्यधो नाभेः पक्वाशयः, पक्वामाशयमध्यं पित्तस्य; आमाशयः श्लेष्मणः ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, we will explain the locations of the doshas. Briefly:  Vata resides in the pelvis and rectum. Above it, below the navel, Pitta is located between the large intestine and stomach. Kapha resides in the stomach."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/7",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "अतः परं पञ्चधा विभज्यन्ते | तत्र वातस्य वातव्याधौ वक्ष्यामः; पित्तस्य यकृत्प्लीहानौ हृदयं दृष्टिस्त्वक् पूर्वोक्तं च; श्लेष्मण उरः शिरः कण्ठो जिह्वामूलं सन्धय इति पूर्वोक्तं च; एतानि खलु दोषाणां स्थानान्यव्यापन्नानाम् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, further division is made into five types. Among them, the five types of Vata will be discussed in the context of Vata disorders. The locations of Pitta include the liver, spleen, heart, eyes, skin, and previously mentioned areas. For Kapha, its locations are the chest, head, throat, root of the tongue, and joints, as previously stated. These are indeed the locations of the doshas when they are not imbalanced."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/8",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "भवति चात्र- विसर्गोदानविक्षेपैः सोमसूर्यानिला यथा | धारयन्ति जगद्देहं कफपित्तानिलास्तथा ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is said here: Just as the moon, sun, and wind sustain the universe through release, holding, and movement, similarly, Kapha, Pitta, and Vata sustain the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/9",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "तत्र जिज्ञास्यं किं पित्तव्यतिरेकादन्योऽग्निः? आहोस्वित् पित्तमेवाग्निरिति? | अत्रोच्यते- न खलु पित्तव्यतिरेकादन्योऽग्निरुपलभ्यते, आग्नेयत्वात् पित्ते दहनपचनादिष्वभिप्रवर्तमानेऽग्निवदुपचारः क्रियतेऽन्तरग्निरिति; क्षीणे ह्यग्निगुणे तत्समानद्रव्योपयोगात् , अतिवृद्धे शीतक्रियोपयोगात् , आगमाच्च पश्यामो न खलु पित्तव्यतिरेकादन्योऽग्निरिति ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The passage addresses the nature of Pitta and its relationship with the concept of Agni (digestive fire). It questions whether there is a fire other than Pitta or if Pitta itself is the fire. The response clarifies:  No, there is no fire distinct from Pitta. The nature of Pitta itself is fiery, involved in digestion and transformation. In treatments, Pitta is managed as a type of fire due to its inherent qualities of burning and digestion. When Pitta is weakened, it is treated with substances that balance the fire; when it is excessive, cooling methods are used. Thus, there is no separate fire other than Pitta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/10",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "तच्चादृष्टहेतुकेन  विशेषेण पक्वामाशयमध्यस्थं पित्तं चतुर्विधमन्नपानं पचति, विवेचयति च दोषरसमूत्रपुरीषाणि; तत्रस्थमेव चात्मशक्त्या शेषाणां पित्तस्थानानां शरीरस्य चाग्निकर्मणाऽनुग्रहं करोति, तस्मिन् पित्ते पाचकोऽग्निरिति सञ्ज्ञा; यत्तु यकृत्प्लीह्नोः पित्तं तस्मिन् रञ्जकोऽग्निरिति सञ्ज्ञा, स रसस्य रागकृदुक्तः; यत् पित्तं हृदयस्थं तस्मिन् साधकोऽग्निरिति सञ्ज्ञा, सोऽभिप्रार्थितमनोरथसाधनकृदुक्तः; यद्दृष्ट्यां पित्तं तस्मिन्नालोचकोऽग्निरिति सञ्ज्ञा, स रूपग्रहणाऽधिकृतः; यत्तु त्वचि पित्तं तस्मिन् भ्राजकोऽग्निरिति सञ्ज्ञा, सोऽभ्यङ्गपरिषेकावगाहालेपनादीनां क्रियाद्रव्याणां पक्ता छायानां च प्रकाशकः ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The passage explains the classification of Pitta based on its location and function in the body. It describes how Pitta is categorized into four types based on its role and influence in digestion and other physiological processes:  पाचकाग्नि (Pachaka Agni): This is the digestive fire located in the Pakwashaya (large intestine). It is responsible for digesting food and drinks, and for transforming the dosha, rasa, mutra, and purisha (urine and feces). It supports the body's overall digestion and metabolism, hence its name \"Pachaka\" or digesting fire.  रञ्जकाग्नि (Ranjaka Agni): This type of fire is located in the Yakrit (liver) and Pliha (spleen). It is involved in the formation of blood and is responsible for imparting color to the blood. It also contributes to the body's metabolic processes by transforming and purifying the blood, hence it is known as \"Ranjaka\" or coloring fire.  साधकाग्नि (Sadhaka Agni): Found in the Hṛdaya (heart), this fire is associated with fulfilling desires and aspirations. It plays a role in sustaining mental and emotional balance, as well as the functioning of the heart and overall vitality, hence called \"Sadhaka\" or fulfilling fire.  आलोचकाग्नि (Alochaka Agni): This type of fire is located in the Drishti (eyes). It is responsible for vision and visual perception, thus called \"Alochaka\" or illuminating fire.  भ्राजकाग्नि (Bhrajak Agni): Present in the Tvak (skin), this fire is responsible for the luster and complexion of the skin. It aids in the processes of sweating, oil secretion, and the overall glow of the skin, hence termed \"Bhrajak\" or radiant fire.  In summary, these classifications help in understanding the various types of Pitta and their specific functions within the body. Each type of Pitta has a distinct role that contributes to the overall balance and health of the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/11",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": " भवति चात्र- पित्तं तीक्ष्णं द्रवं पूति नीलं पीतं तथैव च | उष्णं कटुरसं चैव विदग्धं चाम्लमेव च ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The verse describes the characteristics of Pitta as follows:  Pitta is sharp, liquid, foul-smelling, blue, yellow, and also hot, bitter, and sour. It is transformative and acidic in nature."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/12",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "अत ऊर्ध्वं श्लेष्मस्थानान्यनुव्याख्यास्यामः | तत्र, आमाशयः पित्ताशयस्योपरिष्टात् तत्प्रत्यनीकत्वादूर्ध्वगतित्वात्तेजसः, चन्द्र इव आदित्यस्य , चतुर्विधस्याहारस्याधारः; स च तत्रौदकैर्गुणैराहारः प्रक्लिन्नो भिन्नसङ्घातः सुखजरो भवति ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The location of mucus above, we will explain. There, the stomach (āmaśaya) is situated above the bile (pittāśaya), due to its counter-position and its upward movement, resembling the moon relative to the sun, and it is the support for the four types of food. Thus, the food there, being diluted by the qualities of water, becomes dissolved, distinct in composition, and causes comfort and old age."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/13",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "माधुर्यात् पिच्छिलत्वाच्च प्रक्लेदित्वात्तथैव च | आमाशये सम्भवति श्लेष्मा मधुरशीतलः ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mucous (shleshma) present in the stomach (āma-śaya) is sweet (madhura), cool (śītala), and viscous (picchila) due to its sweetness, stickiness, and moisture."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/14",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": " स तत्रस्थ एव  स्वशक्त्या शेषाणां श्लेष्मस्थानानां शरीरस्य चोदककर्मणाऽनुग्रहं करोति; उरःस्थस्त्रिकसन्धारणमात्मवीर्येणान्नरससहितेन हृदयावलम्बनं करोति; जिह्वामूलकण्ठस्थो जिह्वेन्द्रियस्य सौम्यत्वात् सम्यग्रसज्ञाने वर्तते; शिरःस्थः स्नेहसन्तर्पणाधिकृतत्वादिन्द्रियाणामात्मवीर्येणानुग्रहं करोत्; सन्धिस्थः श्लेष्मा सर्वसन्धिसंश्लेषात् सर्वसन्ध्यनुग्रहं करोति  ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mucous in the chest supports the functions of the three systems (trikā-śandhāraṇa) and provides nourishment to the heart (hṛdaya) with the help of the body's own energy (ātma-vīrya) and nutrients.  The mucous at the base of the tongue (jihvā-mūla) and in the throat (kaṇṭha) ensures proper sensory perception due to its mildness (saumya) and completeness in sensory knowledge (samyak-rasa-jñāna).  The mucous in the head (śiraḥ) is responsible for nourishing the senses (indriyāṇām) due to its role in providing lubrication (sneha-santarpaṇa).  The mucous present in the joints (sandhi) supports the joints' functions by maintaining their cohesion and providing overall joint support."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/15",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": " भवति चात्र- श्लेष्मा श्वेतो गुरुः स्निग्धः पिच्छिलः शीत एव च | मधुरस्त्वविदग्धः स्याद्विदग्धो लवण स्मृतः ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mucous is white, heavy, oily, slimy, and cold. It is sweet and non-digested (undigested); if digested, it is salty."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/16",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": " शोणितस्य स्थानं यकृत्प्लीहानौ, तच्च प्रागभिहितं; तत्रस्थमेव शेषाणां शोणितस्थानानामनुग्रहं करोति ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The place of blood is in the liver and spleen, as previously mentioned. It provides support to the other locations of blood within the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/17",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": " भवति चात्र- अनुष्णशीतं मधुरं स्निग्धं रक्तं च वर्णतः | शोणितं गुरु विस्रं स्याद्विदाहश्चास्य पित्तवत् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Blood is characterized by being warm, sweet, oily, and of a reddish color. It is heavy and has a tendency to be non-burning, similar to bile."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/18",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "एतानि खलु दोषस्थानानि; एषु सञ्चीयन्ते [१३] दोषाः | प्राक् सञ्चयहेतुरुक्तः | तत्र सञ्चितानां खलु दोषाणां स्तब्धपूर्णकोष्ठता पीतावभासता मन्दोष्मता चाङ्गानां गौरवमालस्यं चयकारणविद्वेषश्चेति लिङ्गानि भवन्ति | तत्र प्रथमः क्रियाकालः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These are indeed the locations of the doshas; in these, the doshas accumulate. The causes of accumulation were mentioned earlier. The signs of accumulated doshas include stiffness, fullness of the cavity, yellowish appearance, dullness, heaviness in the limbs, and aversion to activities. This represents the first stage of the process."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/19",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "अत ऊर्ध्वं प्रकोपणानि वक्ष्यामः | तत्र बलवद्विग्रहातिव्यायामव्यवायाध्ययनप्रपतनप्रधावनप्रपीडनाभिघातलङ्घनप्लवनतरणरात्रिजागरणभारहरण- गजतुरगरथपदातिचर्याकटुकषायतिक्तरूक्षलघुशीतवीर्यशुष्कशाकवल्लूरवरकोद्दालककोरदूषश्यामाकनीवार- मुद्गमसूराढकीहरेणुकलायनिष्पावानशनविषमाशनाध्यशनवातमूत्रपुरीषशुक्रच्छर्दिक्षवथूद्गारबाष्पवेगविघातादिभिर्विशेषैर्वायुः प्रकोपमापद्यते ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Next, we will discuss the factors causing aggravation. These include excessive physical exertion, overexertion, indulgence in sexual activity, excessive study, falls, running, pressure, blows, walking, swimming, staying awake at night, carrying heavy loads, and activities like riding elephants, horses, and walking long distances. Also, consumption of bitter, astringent, and pungent substances, and foods with cold, dry, and rough qualities contribute to aggravation. Further, it includes intake of substances that are very dry, like certain vegetables, pulses, and grains, and substances with unwholesome qualities. Excessive use of certain medicinal herbs, irregular meals, and inappropriate diet, as well as any other irregularities in the body’s functions such as urine, feces, semen, vomiting, and other excretions, lead to the aggravation of Vata dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/20",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": " स शीताभ्रप्रवातेषु घर्मान्ते च विशेषतः | प्रत्यूषस्यपराह्णे तु जीर्णेऽन्ने च प्रकुप्यति  ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vata dosha especially gets aggravated in cold, cloudy weather and during warm seasons. It also gets aggravated during early morning and late afternoon times, and when consuming old or stale food."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/21",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "क्रोधशोकभयायासोपवासविदग्धमैथुनोपगमनकट्वम्ललवण- तीक्ष्णोष्णलघुविदाहितिलतैलपिण्याककुलत्थसर्षपातसीहरितकशाक- गोधामत्स्याजाविकमांसदधितक्रकूर्चिकामस्तुसौवीरकसुराविकाराम्लफलकट्वरप्रभृतिभिः पित्तं प्रकोपमापद्यते ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pitta dosha gets aggravated by anger, sorrow, fear, excessive exertion, fasting, indulgence in sexual activities, and consumption of bitter, sour, and salty foods. It also gets aggravated by consuming sharp, hot, light, and oily foods, as well as certain specific items like til (sesame seeds), lentils, mustard, haritaki (a type of fruit), wheat, fish, meat, buttermilk, and fermented drinks."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/22",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "तदुष्णैरुष्णकाले च घनान्ते च विशेषतः | मध्याह्ने चार्धरात्रे च जीर्यत्यन्ने च कुप्यति ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pitta dosha particularly gets aggravated by consuming hot foods and beverages, especially in the heat of summer, during midday and mid-afternoon, and when eating old or spoiled food."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/23",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": " दिवास्वप्नाव्यायामालस्यमधुराम्ललवणशीतस्निग्धगुरुपिच्छिलाभिष्यन्दिहायनकयवकनैषधेत्कट- माषमहामाषगोधूमतिलपिष्टविकृतिदधिदुग्धकृशरापायसेक्षुविकारानूपौदकमांसवसाबिसमृणाल- कसेरुकशृङ्गाटकमधुरवल्लीफलसमशनाध्यशनप्रभृतिभिः श्लेष्मा प्रकोपमापद्यते ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Kapha dosha particularly gets aggravated by daytime sleep, excessive exercise, laziness, and consumption of sweet, sour, salty, cold, oily, heavy, sticky foods, as well as substances like honey, ghee, various types of grains and pulses, and certain vegetables and fruits."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/24",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "स शीतैः शीतकाले च वसन्ते च विशेषतः | पूर्वाह्णे च प्रदोषे च भुक्तमात्रे प्रकुप्यति ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kapha is particularly aggravated by cold conditions, during the winter season, and in spring. It also gets aggravated after consuming food in the early morning and evening."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/25",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": " पित्तप्रकोपणैरेव  चाभीक्ष्णं द्रवस्निग्धगुरुभिराहारैर्दिवास्वप्नक्रोधानलातपश्रमाभिघाताजीर्णविरुद्धाध्यशनादिभिर्विशेषैरसृक् प्रकोपमापद्यते ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pitta is aggravated by frequent exposure to hot, liquid, oily, and heavy foods, daytime sleep, anger, fire, heat, exertion, injuries, and incompatible eating and drinking."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/26",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": " यस्माद्रक्तं विना दोषैर्न कदाचित् प्रकुप्यति | तस्मात्तस्य यथादोषं कालं विद्यत् प्रकोपणे ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Since blood does not get aggravated by faults under any circumstances, the time for its aggravation should be known according to the doshas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/27",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": " तेषां प्रकोपात् कोष्ठतोदसञ्चरणाम्लीकापिपासापरिदाहान्नद्वेषहृदयोत्क्लेदाश्च जायन्ते | तत्र द्वितीयः  क्रियाकालः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From their aggravation, the following conditions arise: obstructed bowel movement, excessive thirst, burning sensation, and discomfort or unease in the heart."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/28",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "अत ऊर्ध्वं प्रसरं वक्ष्यामः- तेषामेभिरातङ्कविशेषैः  प्रकुपितानां किण्वोदकपिष्टसमवाय इवोद्रिक्तानां प्रसरो भवति | तेषां वायुर्गतिमत्त्वात् प्रसरणहेतुः सत्यप्यचैतन्ये | स हि रजोभूयिष्ठः; रजश्च प्रवर्तकं सर्वभावानाम् | यथा- महानुदकसञ्चयोऽतिवृद्धः सेतुमवदार्यापरेणोदकेन व्यामिश्रः [२६] सर्वतः प्रधावति, एवं दोषाः कदाचिदेकशो द्विशः समस्ताः शोणितसहिता वाऽनेकधा प्रसरन्ति | तद्यथा- वातः, पित्तं, श्लेष्मा, शोणितं, वातपित्ते, वातश्लेष्माणौ, पित्तश्लेष्माणौ, वातशोणिते, पित्तशोणिते, श्लेष्मशोणिते, वातपित्तशोणितानि, वातश्लेष्मशोणितानि, पित्तश्लेष्मशोणितानि, वातपित्तकफाः, वातपित्तकफशोणितानीति; एवं पञ्चदशधा प्रसरन्ति ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, I will describe the spread of these doshas: When these doshas are aggravated by specific disturbances, they spread similarly to how an excess of fermented liquids spreads.  Due to their association with air, they have a tendency to spread. This is true even if they lack consciousness.  For instance, just as an excess of water that has gathered in a reservoir spreads and mixes with other water, so too do doshas spread in various ways. They can spread individually or in combinations, such as:  Vata, Pitta, Kapha, or combinations like Vata-Pitta, Vata-Kapha, Pitta-Kapha, Vata-Pitta-Kapha, Vata-Pitta with blood, Vata-Kapha with blood, Pitta-Kapha with blood, etc.  Thus, they can spread in fifteen different ways."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/29",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "कृत्स्नेऽर्धेऽवयवे वाऽपि यत्राङ्गे कुपितो भृशम् | दोषो विकारं नभसि मेघवत्तत्र वर्षति ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When a dosha is greatly aggravated in any part or in the entire body, it manifests its disturbance in the space within the body, just as clouds release rain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/30",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "नात्यर्थं कुपितश्चापि लीनो मार्गेषु तिष्ठति | निष्प्रत्यनीकः कालेन हेतुमासाद्य कुप्यति  ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "An aggravated dosha does not stay on the pathways excessively; it remains hidden and manifests its disturbance over time when it encounters its cause."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/31",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "तत्र वायोः पित्तस्थानगतस्य पित्तवत् प्रतीकारः, पित्तस्य च कफस्थानगतस्य कफवत्, कफस्य च वातस्थानगतस्य वातवत्  ; एष क्रियाविभागः ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In that context, the treatment for a dosha located in the site of Vata is as per Vata, for a dosha in the site of Pitta is as per Pitta, and for a dosha in the site of Kapha is as per Kapha; this is the division of treatment actions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/32",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "एवं प्रकुपितानां प्रसरतां वायोर्विमार्गगमनाटोपौ, ओषचोषपरिदाहधूमायनानि पित्तस्य, अरोचकाविपाकाङ्गसादाश्छर्दिश्चेति श्लेष्मणो लिङ्गानि भवन्ति; तत्र तृतीयः क्रियाकालः ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, the symptoms of Vata when aggravated and spreading include difficulty in passage, pain, and other similar symptoms. For Pitta, the symptoms include excessive thirst, burning sensations, and excessive perspiration. For Kapha, symptoms include loss of appetite, indigestion, and vomiting; these are the indications for Kapha. This is the third stage of treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/33",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "अत ऊर्ध्वं स्थानसंश्रयं वक्ष्यामः | एवं प्रकुपितातांस्ताञ् शरीरप्रदेशानागम्य तांस्तान् व्याधीन् जनयन्ति | ते यदोदरसन्निवेशं कुर्वन्ति तदा गुल्म विद्रध्युदराग्निसङ्गानाहविसूचिकातिसारप्रभृतीञ्जनयन्ति; बस्तिगताः प्रमेहाश्मरीमूत्राघातमूत्रदोषप्रभृतीन्; मेढ्रगता निरुद्धप्रकशोपदंशशूकदोषप्रभृतीन्; गुदगता भगन्दरार्शःप्रभृतीन्; वृषणगता वृद्धीः; ऊर्ध्वजत्रुगतास्तूर्ध्वजान्; त्वङ्मंसशोणितस्थाः क्षुद्ररोगान् कुष्ठानि विसर्पांश्च; मेदोगता ग्रन्थ्यपच्यर्बुदगलगण्डालजीप्रभृतीन्; अस्थिगता विद्रध्यनुशयीप्रभृतीन्; पादगताः श्लीपदवातशोणितवातकण्टकप्रभृतीन्; सर्वाङ्गगता ज्वरसर्वाङ्गरोगप्रभृतीन्; तेषामेवमभिसन्निविष्टानां पूर्वरूपप्रादुर्भावः  ; तं प्रतिरोगं वक्ष्यामः | तत्र पूर्वरूपगतेषु चतुर्थः क्रियाकालः ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, we will discuss the locations of doshas. When aggravated doshas affect specific regions of the body, they cause various diseases. For instance, when they affect the abdomen, they can cause conditions such as abdominal masses, swelling, digestive disorders, and fever. When they affect the bladder, they can lead to diseases like diabetes, kidney stones, and urinary problems. When affecting the marrow, they can cause bone diseases, skin diseases, and swelling. When they affect the rectum, they may result in conditions like hemorrhoids and fistulas. When they affect the testicles, they can cause conditions like inflammation or growths. When affecting the upper body, they may lead to conditions affecting the head and neck. When they affect the flesh or blood, they may cause skin diseases or spreading infections. When affecting fat, they may lead to swelling, growths, and other issues. When they affect the bones, they can result in deformities and other bone-related issues. When affecting the feet, they may cause swelling, infections, and other foot conditions. When affecting the entire body, they can cause fever and general body ailments. These are the manifestations of aggravated doshas, and we will discuss the corresponding treatments. This is the fourth stage of treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/34",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "अत ऊर्ध्वं व्याधेर्दर्शनं वक्ष्यामः- शोफार्बुदग्रन्थिविद्रधिविसर्पप्रभृतीनां  प्रव्यक्तलक्षणता ज्वरातीसारप्रभृतीनां च | तत्र पञ्चमः क्रियाकालः ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, we will discuss the manifestations of diseases: For conditions like swelling, tumors, nodules, abscesses, and spreading infections, the observable symptoms are usually associated with fever and diarrhea. This is the fifth stage of treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/35",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "अत ऊर्ध्वमेतेषामवदीर्णानां व्रणभावमापन्नानां षष्ठः क्रियाकालः, ज्वरातिसारप्रभृतीनां च दीर्घकालानुबन्धः | तत्राप्रतिक्रियमाणेऽसाध्यतामुपयान्ति ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, for those who have developed ulcerative conditions from the above-mentioned issues, the sixth stage of treatment is applied, and for conditions like fever and diarrhea, it pertains to long-term consequences. If not properly addressed, these conditions may lead to incurability."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/36",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "भवन्ति चात्र- सञ्चयं च प्रकोपं च प्रसरं स्थानसंश्रयम् | व्यक्तिं भेदं च यो वेत्ति दोषाणां स भवेद्भिषक् ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who understands the accumulation, aggravation, spread, localization, manifestation, and differentiation of the doshas is a skilled physician."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/37",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": " सञ्चयेऽपहृता  दोषा लभन्ते नोत्तरा गतीः | ते तूत्तरासु गतिषु भवन्ति बलवत्तराः ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Doshas that are retained in the accumulation phase do not attain a higher state of movement. However, when they enter the stages of aggravation, spread, and localization, they become more powerful."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/38",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": " सर्वैर्भावैस्त्रिभिर्वाऽपि द्वाभ्यामेकेन वा पुनः | संसर्गे कुपितः क्रुद्धं दोषं दोषोऽनुधावति ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whether by all three (doshas), by two, or by one, in association, an aggravated dosha pursues and causes trouble to the dosha it is in contact with."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/39",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": " संसर्गे यो गरीयान्  स्यादुपक्रम्यः स वै भवेत् | शेषदोषाविरोधेन सन्निपाते तथैव च ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among the doshas in association, the most dominant one should be treated first. The remaining doshas should be managed according to their opposition. Similarly, in a state of aggregation, they should be dealt with."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/40",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": " वृणोति  यस्माद्रूढेऽपि व्रणवस्तु न नश्यति | आदेहधारणात्तस्माद्व्रण इत्युच्यते बुधैः  ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The term \"wound\" (vran) is used for a condition where the wound does not disappear even if it is firmly established. It is called a wound due to its attachment to the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21"
+      }
+    }
+  ]
+}

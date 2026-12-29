@@ -1,0 +1,71 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-10/184",
+  "url": "https://www.siva.sh/rig-veda/mandal-10/184",
+  "lite:kind": "chapter",
+  "position": 184,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-10"
+  },
+  "lite:totalVerses": 3,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-10/184/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-10/184/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "विष्णु॒र्योनिं॑ कल्पयतु॒ त्वष्टा॑ रू॒पाणि॑ पिंशतु । आ सि॑ञ्चतु प्र॒जाप॑तिर्धा॒ता गर्भं॑ दधातु ते ॥ विष्णुर्योनिं कल्पयतु त्वष्टा रूपाणि पिंशतु । आ सिञ्चतु प्रजापतिर्धाता गर्भं दधातु ते ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May Viṣṇu construct the womb, may Tvaṣṭā fabricate the members, may Prajāpati sprinkle (theseed), may Dhātā cherish your embryo."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-10/184"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-10/184/2",
+      "url": "https://www.siva.sh/rig-veda/mandal-10/184/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "गर्भं॑ धेहि सिनीवालि॒ गर्भं॑ धेहि सरस्वति । गर्भं॑ ते अ॒श्विनौ॑ दे॒वावा ध॑त्तां॒ पुष्क॑रस्रजा ॥ गर्भं धेहि सिनीवालि गर्भं धेहि सरस्वति । गर्भं ते अश्विनौ देवावा धत्तां पुष्करस्रजा ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sustain the embryo, Sinīvāli, sustain the embryo, Sarasvatī, may the divine Aśvins, garlanded withlotuses, sustain your embryo."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-10/184"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-10/184/3",
+      "url": "https://www.siva.sh/rig-veda/mandal-10/184/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "हि॒र॒ण्ययी॑ अ॒रणी॒ यं नि॒र्मन्थ॑तो अ॒श्विना॑ । तं त॒त गर्भं॑ हवामहे दश॒मे मा॒सि सूत॑वे ॥ हिरण्ययी अरणी यं निर्मन्थतो अश्विना । तं ते गर्भं हवामहे दशमे मासि सूतवे ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "We invoke your embryo which the A'vins have churned with the golden pieces of touchwood, that you may bring it forth in the tenth month."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-10/184"
+      }
+    }
+  ]
+}

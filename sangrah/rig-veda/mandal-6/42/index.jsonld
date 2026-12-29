@@ -1,0 +1,88 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-6/42",
+  "url": "https://www.siva.sh/rig-veda/mandal-6/42",
+  "lite:kind": "chapter",
+  "position": 42,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-6"
+  },
+  "lite:totalVerses": 4,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-6/42/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-6/42/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "प्रत्य॑स्मै॒ पिपी॑षते॒ विश्वा॑नि वि॒दुषे॑ भर । अ॒रं॒ग॒माय॒ जग्म॒येऽप॑श्चाद्दघ्वने॒ नरे॑ ॥ प्रत्यस्मै पिपीषते विश्वानि विदुषे भर । अरंगमाय जग्मयेऽपश्चाद्दघ्वने नरे ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Offer, (priests), the libation to him who is desirous to drink; who knows all things; whose movements are all-sufficient; who goes readily (to sacrifices); the leader (of holy rites), following no one."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-6/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-6/42/2",
+      "url": "https://www.siva.sh/rig-veda/mandal-6/42/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "एमे॑नं प्र॒त्येत॑न॒ सोमे॑भिः सोम॒पात॑मम् । अम॑त्रेभिॠजी॒षिण॒मिन्द्रं॑ सु॒तेभि॒रिन्दु॑भिः ॥ एमेनं प्रत्येतन सोमेभिः सोमपातमम् । अमत्रेभिॠजीषिणमिन्द्रं सुतेभिरिन्दुभिः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Proceed to the presence of that deep quaffer of the Soma, with the Soma; to the vigorous Indra with vessels (filed) with the efused libations."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-6/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-6/42/3",
+      "url": "https://www.siva.sh/rig-veda/mandal-6/42/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "यदी॑ सु॒तेभि॒रिन्दु॑भि॒: सोमे॑भिः प्रति॒भूष॑थ । वेदा॒ विश्व॑स्य॒ मेधि॑रो धृ॒षत्तंत॒मिदेष॑ते ॥ यदी सुतेभिरिन्दुभिः सोमेभिः प्रतिभूषथ । वेदा विश्वस्य मेधिरो धृषत्तंतमिदेषते ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When, with the effused and flowing Soma, you come into his presence, the sagacious (Indra) knows your wish, and the suppresser (of enemies) assuredly grants it, whateve it may be."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-6/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-6/42/4",
+      "url": "https://www.siva.sh/rig-veda/mandal-6/42/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अ॒स्माअ॑स्मा॒ इदन्ध॒सोऽध्व॑र्यो॒ प्र भ॑रा सु॒तम् । कु॒वित्स॑मस्य॒ जेन्य॑स्य॒ शर्ध॑तो॒ऽभिश॑स्तेरव॒स्पर॑त् ॥ अस्माअस्मा इदन्धसोऽध्वर्यो प्र भरा सुतम् । कुवित्समस्य जेन्यस्य शर्धतोऽभिशस्तेरवस्परत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Offer, priest, to him, and him (only) this libation of (sacrificial) food, and may he ever defend us against the malignity of every superable adversary."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-6/42"
+      }
+    }
+  ]
+}

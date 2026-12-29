@@ -1,0 +1,1 @@
+import{F,L}from"../../index-ab174qsk.js";import{t}from"../../index-skdrw5pc.js";var r=t("answer"),n=t("sense"),o=t("translate");export{r as answer,F as privativeDefinitionLinks,L as rankSenses,n as sense,o as translate};

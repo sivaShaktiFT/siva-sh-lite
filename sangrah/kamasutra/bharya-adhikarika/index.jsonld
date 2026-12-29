@@ -1,0 +1,32 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/kamasutra/bharya-adhikarika",
+  "url": "https://www.siva.sh/kamasutra/bharya-adhikarika",
+  "lite:kind": "book",
+  "position": 4,
+  "name": "Duties and Privileges of the Wife",
+  "alternativeHeadline": "भार्याधिकारिकम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/kamasutra"
+  },
+  "lite:totalChapters": 2,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/bharya-adhikarika/1",
+      "lite:sha256": "5fa92d773d8d41ffd23ab744d23a036766995a316f04951beb058e3a1a433df8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/bharya-adhikarika/2",
+      "lite:sha256": "ef094cb7ad4b940f6145b4751b2cf641fc7d5d3f9bccc7d8d92e6bfc2e931940"
+    }
+  ]
+}

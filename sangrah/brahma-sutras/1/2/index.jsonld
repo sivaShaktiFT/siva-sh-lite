@@ -1,0 +1,566 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/brahma-sutras/1/2",
+  "url": "https://www.siva.sh/brahma-sutras/1/2",
+  "lite:kind": "section",
+  "position": 2,
+  "name": "Section 2",
+  "alternativeHeadline": "खंड २",
+  "isPartOf": {
+    "@type": "Chapter",
+    "@id": "https://www.siva.sh/brahma-sutras/1"
+  },
+  "lite:totalVerses": 32,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/1",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ॐ सर्वत्र प्रसिद्धोपदेशात् ॐ ॥ १.२.१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Brahman is the object to me meditated on), since that which is well known everywhere is taught (here in this Chandogya Upanishad-III-xiv-1,2)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/2",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "ॐ विवक्षितगुणोपपत्तेश्च ॐ ॥ १.२.२॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And this follows from the fact that the intended qualities are justifiable (in the case of Brahman)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/3",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "ॐ अनुपपत्तेस्तु न शारीरः ॐ ॥ १.२.३॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And the embodied individual soul is not surely meant, because the qualities do not fit in with it."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/4",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "ॐ कर्मकर्तृव्यपदेशाच्च ॐ ॥ १.२.४॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And because there is reference to the object and subject."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/5",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "ॐ शब्दविशेषात् ॐ ॥ १.२.५॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Owing to the difference in the (case-endings of the two) words."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/6",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "ॐ स्मृतेश्च ॐ ॥ १.२.६॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(This follows) from the Smriti also."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/7",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "ॐ अर्भकौकस्त्वात् तद्व्यपदेशाच्च नेति चेन्न निचाय्यत्वादेवं व्योमवच्च ॐ ॥ १.२.७॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If it be objected that the supreme Self is not taught here, because of the smallness of the abode and because of its being referred to as such, then we say: No, for this is done for the sake of contemplation, as is seen in the case of space."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/8",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "ॐ संभोगप्राप्तिरिति चेन्न वैशेष्यात् ॐ ॥ १.२.८॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " If it objected that God will be subject to the experience (of happiness and sorrow as a result of unity), we say, not so, for there is a difference."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/9",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "ॐ अत्ता चराचरग्रहणात् ॐ ॥ १.२.९॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The eater (is God), on account of the appropriation of all that moves and does not move."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/10",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "ॐ प्रकरणाच्च ॐ ॥ १.२.१०॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And (this follows) from the context."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/11",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "ॐ गुहां प्रविष्टावात्मानौ हि तद्दर्शनात् ॐ ॥ १.२.११॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " The two who have entered into the cavity (of the heart) are the individual Self and the supreme Self, for that is what is seen (in other texts)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/12",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "ॐ विशेषणाच्च ॐ ॥ १.२.१२॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And because there is a specification."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/13",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "ॐ अन्तर उपपत्तेः ॐ ॥ १.२.१३॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The One inside (is God), for that is logical."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/14",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "ॐ स्थानादिव्यपदेशाच्च ॐ ॥ १.२.१४॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And (this follows) from the mention of place etc."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/15",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "ॐ सुखविशिष्टाभिधानादेव च ॐ ॥ १.२.१५॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And this so for the further reason that the One possessed of bliss is referred to (in the Text, “The One that”)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/16",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "ॐ श्रुतोपनिषत्कगत्यभिधानाच्च ॐ ॥ १.२.१६॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And because the course to be followed by one who has heard the secret teaching is spoken of."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/17",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "ॐ अनवस्थितेरसंभवाच्च नेतरः ॐ ॥ १.२.१७॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "None other can be the Person in the eye on account of impermanence and impossibility."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/18",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "ॐ अन्तर्याम्यधिदैवादिषु तद्धर्मव्यपदेशात् ॐ ॥ १.२.१८॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " The internal Ruler in the divine and other contexts (is the supreme Self), since the characteristics of that (supreme Self) are spoken of."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/19",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "ॐ न च स्मार्तं अतद्धर्माभिपालात् ॐ ॥ १.२.१९॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Neither Pradhana, known from the (Samkhya) Smriti, is the internal Ruler, for qualities that do not belong to Pradhana are spoken of."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/20",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "ॐ शरीरश्चोभयेऽपि हि भेदेनैनमधीयते ॐ ॥ १.२.२०॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The embodied soul also (is not the internal Ruler); for the followers of both the recensions read of this one as different."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/21",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "ॐ अदृश्यत्वादिगुणको धर्मोक्तेः ॐ ॥ १.२.२१॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The entity, possessed of the qualities of not being seen etc., is Brahman, for Its characteristics are spoken of."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/22",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "ॐ विशेषणभेदव्यपदेशाभ्यां नेतरौ ॐ ॥ १.२.२२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And the other two (viz., the individual soul and Pradhana) are not meant, for there is the mention of the distinctive characteristics (of Brahman) and (Its) difference (from the two)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/23",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "ॐ रूपोपन्यासाच्च ॐ ॥ १.२.२३॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And because there is a presentation of form."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/24",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "ॐ वैश्वानरः साधारणशब्दविशेषात् ॐ ॥ १.२.२४॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vaisvanara (the Cosmic Person) is the supreme Lord, for though the (two) words (Self and Vaisvanara) denote many things, they are used specifically."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/25",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "ॐ स्मर्यमाणमनुमानं स्यादिति ॐ ॥ १.२.२५॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The form referred to in the Smriti is an indicatory mark (that Vaisvanara means the supreme Lord). Hence Vaisvanara is God."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/26",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "ॐ शब्दादिभ्योऽन्तः प्रतिष्ठानान्नेति चेन्न तथा दृष्ट्युपदेशादसंभवात्पुरुषविध्मपि चैनमधीयते ॐ ॥ १.२.२६॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If it be objected that Vaisvanara is not the supreme Self because of the word used as well as other factors, and because of residence inside, then we say: not so, because the instruction is to conceive of Brahman as such, because the specification is inapplicable to others and because they mention Him even as a person (Purusha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/27",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "ॐ अत एव न देवता भूतं च ॐ ॥ १.२.२७॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For these very reasons (Vaisvanara is) neither the deity nor the element."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/28",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "ॐ साक्षादप्यविरोधं जैमिनिः ॐ ॥ १.२.२८॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "According to Jaimini, there is no contradiction even in case of direct meditation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/29",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "ॐ अभिव्यक्तेरित्याश्मरथ्यः ॐ ॥ १.२.२९॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " According to Asmarathya, it is from the point of view of manifestation (that God is referred to as spatially limited)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/30",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "ॐ अनुस्मृतेर्बादरिः ॐ ॥ १.२.३०॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "According to Badari (God is spoken of as spatially limited) on account of being meditated on."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/31",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "ॐ सम्पत्तेरिति जैमिनिः तथा हि दर्शयति ॐ ॥ १.२.३१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "According to Jaimini, the spatial limitation is (justifiable) because of the meditation based on superimposition; for this is shown (in another text)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/2/32",
+      "url": "https://www.siva.sh/brahma-sutras/1/2/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "ॐ आमनन्ति चैनमस्मिन् ॐ ॥ १.२.३२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And they (the followers of the Jabala branch) remember (ie., read of) this One (ie., God) in this place (ie., in between the head and the chin)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/2"
+      }
+    }
+  ]
+}

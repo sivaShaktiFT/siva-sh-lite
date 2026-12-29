@@ -1,0 +1,239 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita",
+  "url": "https://www.siva.sh/siva-purana/kotirudra-samhita",
+  "lite:kind": "book",
+  "position": 4,
+  "name": "Koṭirudra-Saṃhitā",
+  "alternativeHeadline": "कोटिरुद्रसंहिता",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/siva-purana"
+  },
+  "lite:totalChapters": 43,
+  "lite:chapterLabel": "अध्यायः",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/1",
+      "lite:sha256": "ffe50c6a4b05defabdd5b471dda3fbc64d7743324fa8e98fb8b6e062d515f0b3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/2",
+      "lite:sha256": "ed27e313edf5ec1b925021237f28048a8985075e029815e7a8e4c62bf87774a6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/3",
+      "lite:sha256": "d04e5e5f43fbc85c52c666f4b9b4e2c9f5f10904257ab35a75d23a8af18193e6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/4",
+      "lite:sha256": "1d414f751387a439d99543a0c6e6135d29307493abc0591b2c27d75f772127e8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/5",
+      "lite:sha256": "3981ade4218a2cc9ecfbd9db6f6c509fa3b600b61800ec31254492f7e8320a6c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/6",
+      "lite:sha256": "f709a57c23f41fe8b328b6503d783a86f274ddbe6d5b129cb17322b9114ee88a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/7",
+      "lite:sha256": "3bc2aa7b964130b7ca3c3cb8948def0daa741f36407654569f88b87002fec863"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/8",
+      "lite:sha256": "e6a4fe6165288b391c284503cc6a2684f4256de42dcdee2a0a427f34c06ace68"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/9",
+      "lite:sha256": "7d6420a92bcbc24efbdd85b4a1b94f8ec8f267c1911ff1429d07d701fa46abd0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/10",
+      "lite:sha256": "9c6bc8cdefaf431aefc81cfb4952d6f0002aff55721948f221a97925a7e66670"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/11",
+      "lite:sha256": "1c8c24849ac5c7ac548d45d5961e159275bbe83517ed95ecf090d813db40885d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/12",
+      "lite:sha256": "e275b9c4802fa02de412aee58c21b9f911f98d5a448cf526684128d4b72a9048"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/13",
+      "lite:sha256": "ac306a87ad5d2d6806fe996c2df10dfeacd49e66017b7278b02b01a893f496cc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/14",
+      "lite:sha256": "7df5a1d68c9f1c1fb6bcb6fd813ae92954bc991c5bf02156cdb00850bdd5dfbc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/15",
+      "lite:sha256": "4d071741223bc8c792462e8239cf24728625425bec740cccf6b211b0649d2705"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/16",
+      "lite:sha256": "50674a0d990182c45fe78d85a5fc555391b08b0f6162718307a9102f96b63a43"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/17",
+      "lite:sha256": "07930398e3ef75ea0e4578090c661319ab2e05ad1aaf10c66ff9cdf777624e51"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/18",
+      "lite:sha256": "0908c6e7636e6faa6ced563f9a1ed68bfaa036055aa1db2324bfb048d8f84bfe"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/19",
+      "lite:sha256": "5387247b611a022aca24530d2356f4008bbf2cfad6091861ececa655c1affdc4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/20",
+      "lite:sha256": "352a6c7cc18747cbe1693f3c58ce9216b215691510385ea0afebe9cdec8060fe"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/21",
+      "lite:sha256": "a271707dd5124599de4f6f6a172b86bab4c3e11d8e3b76ed094bfc576ded0f1e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/22",
+      "lite:sha256": "a9d01a91dbc3977173d0f4c7fb0d2ec1bdf4ba44142705936b7fab4af90c6c1c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/23",
+      "lite:sha256": "48b7736983388cee696c180968494e8f80b4f1f2c7ddc226a8420f5140d9aa07"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/24",
+      "lite:sha256": "5f8ee3786c28d8904db102de2ca55d7d013238723ef9fdb206bfa62de3d25d89"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/25",
+      "lite:sha256": "135ec39bdba33d5514681f3f98fb1a0df11c0b8c3d749168648418a88a92d330"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/26",
+      "lite:sha256": "8d4719cbdadd0dcd09de917bcc79077168e715442e2adeca04141947502fe9c6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/27",
+      "lite:sha256": "b8d8478c613406a0dcd683ab78d5fed796f69b073e8c62c29c4edaaa60115e8c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/28",
+      "lite:sha256": "fc457beed2264c9a53b6f40132c484df1fb3e02570dd57ea42ce7b975bec6615"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/29",
+      "lite:sha256": "0b2ed0cd85cc00a701e44a78a6606e0c1d9773ca66015dd81b2f6fd4ece079a7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/30",
+      "lite:sha256": "06d74ab8c91ad4cef1d2e3143f8e0030ada95d0e8f7e1f8b214f07d16f977d2a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/31",
+      "lite:sha256": "75f358f2c7b6d623a64501618227e81c46f9fc1f4ea71e73e809891b2b69ebca"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/32",
+      "lite:sha256": "793c27276378c583b50e0daa6b20d01f6a3b698b93c7e0cd1a974539e9ff7185"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/33",
+      "lite:sha256": "486184db9a4ecc187bc95f2ac7e2efc645e2e22a77d4304fdb7331c9dc9f8910"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/34",
+      "lite:sha256": "9ae2f74a576e2fadae95a0887985c07c822bc02606cd04772437f934ee361812"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/35",
+      "lite:sha256": "0e653707fd6a78e69c32fda8a2997a8839e4de61efe901ccacee5c530153808e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/36",
+      "lite:sha256": "754eb44593e02e39c214f9fb4b270eae14098acf9ef5c029c40bad707de9f0c5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/37",
+      "lite:sha256": "4810c1799515e5475d67158f0f9ed69f5bc5cf984b094487f0c556caf297a825"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/38",
+      "lite:sha256": "671e0a46ac40a4eabf9b57a4e74ecf669e8e1604897ddc1f3569f8557bcb934f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/39",
+      "lite:sha256": "68e9ae245ad97fad099a3cfaeb3c86a33a9bbea26eccbf0d90e67c63e5bf26dd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/40",
+      "lite:sha256": "a0cbe778ff26db2ed428c8be89badf1db1caa7a9e1ee94affd2c455ed752a02a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/41",
+      "lite:sha256": "2f31a4fee0e1f1117db9d48601a971728d5f24da5373ab6d8f3085c9c9ee4a51"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/42",
+      "lite:sha256": "2616d6da070be549309ae61476e1929faa266b5e53f1ef4544235dc5d886a61a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita/43",
+      "lite:sha256": "6a8cff70b9f5aedb51d79698b2423a0454f8f6ea5bcaeb65c028a528b2a85e98"
+    }
+  ]
+}

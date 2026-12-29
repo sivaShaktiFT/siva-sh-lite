@@ -1,0 +1,52 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/kamasutra/vaisika",
+  "url": "https://www.siva.sh/kamasutra/vaisika",
+  "lite:kind": "book",
+  "position": 6,
+  "name": "About Courtesans",
+  "alternativeHeadline": "वैशिकम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/kamasutra"
+  },
+  "lite:totalChapters": 6,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/vaisika/1",
+      "lite:sha256": "c49b213f28a83f932bb02e61ad5c9234b3cee1fe19639deed86e99b73318284d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/vaisika/2",
+      "lite:sha256": "2e1a78c8b08cb3e5beaea8afe6dcf4331a129e60c285d2e36a97251107e30f1a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/vaisika/3",
+      "lite:sha256": "8bbc329bd53494d6bf4fb45e92d060a3a0ab28a61d09596d477b67ef98eed970"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/vaisika/4",
+      "lite:sha256": "3e1a9f6e59fd47fe5fcb69474f717dd6a708838c332d646d4fb7b61db8490104"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/vaisika/5",
+      "lite:sha256": "5bcdacecdaf4ccf114e258e4c27fc2e45f27bd695c73fd422321d2a10c125cd6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/vaisika/6",
+      "lite:sha256": "11a5b4b137c59b3d89722284dbe6fd01d963042f1dde199b5533a524a59df94e"
+    }
+  ]
+}

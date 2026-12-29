@@ -1,0 +1,50 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/kamasutra/sadharana",
+  "url": "https://www.siva.sh/kamasutra/sadharana",
+  "lite:kind": "book",
+  "position": 1,
+  "name": " Sadharana ( General Topics )",
+  "alternativeHeadline": " साधारणम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/kamasutra"
+  },
+  "lite:totalChapters": 5,
+  "lite:totalVerses": 40,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/sadharana/1",
+      "lite:sha256": "f0db246ee245025f87f811b8327e23ec66ab88ca2838515d9b35793e0a0b97d2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/sadharana/2",
+      "lite:sha256": "b10cf27c05f55149f96449e112b7860b277738213feb2e0ca57169378af60f2f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/sadharana/3",
+      "lite:sha256": "4dedda7fcb70258d7a434525982929e44887d00ac41c498cf836e4bb2354679a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/sadharana/4",
+      "lite:sha256": "eae8e251f95fc75b516012619aa584e7abb833252cb952dbeb6857d9e9d30ab3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/sadharana/5",
+      "lite:sha256": "951b9e60551e1994d680766a822a73773358c7068e19214583eec89b2cf7c017"
+    }
+  ]
+}

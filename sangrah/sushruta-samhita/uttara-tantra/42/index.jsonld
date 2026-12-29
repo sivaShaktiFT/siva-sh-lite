@@ -1,0 +1,2504 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42",
+  "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42",
+  "lite:kind": "chapter",
+  "position": 42,
+  "name": "Symptoms and Treatment of Abdominal Tumors (Gulma)",
+  "alternativeHeadline": "गुल्मप्रतिषेधाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra"
+  },
+  "lite:totalVerses": 146,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/1",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो गुल्मप्रतिषेधं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the chapter which deals with the symptoms and) medical treatment of Gulma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/2",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/3",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "यथोक्तैः कोपनैर्दोषाः कुपिताः कोष्ठमागताः | जनयन्ति नृणां गुल्मं स पञ्चविध उच्यते ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By the aggravation of the doshas (bodily humors) due to anger, they reach the stomach (Koshtha) and cause Gulma (abdominal disorders), which is said to be of five kinds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/4",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "हृद्बस्त्योरन्तरे ग्रन्थिः सञ्चारी यदि वाऽचलः | चयापचयवान् वृत्तः स गुल्म इति कीर्तितः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If there is a knot or obstruction between the heart and bladder, which is either movable or fixed, and causes a cyclical increase and decrease, it is said to be Gulma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/5",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "पञ्च गुल्माश्रया नॄणां पार्श्वे हृन्नाभिबस्तयः |  गुपितानिलमूलत्वाद्गूढमूलोदयादपि  ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are five types of Gulma in humans, which are located in the sides, heart, navel, and bladder. Due to the hidden nature of the underlying causes and their connection to the disturbances in the wind (Vata), their origin is subtle and not easily perceptible."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/6",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "गुल्मवद्वा विशालत्वाद्गुल्म इत्यभिधीयते |  स यस्मादात्मनि चयं गच्छत्यप्स्विव बुद्बुदः ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A condition is called Gulma when it expands and becomes large, much like a bubble that grows and moves upward in water. This is similar to the way the disease, Gulma, grows within the body and expands."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/7",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "अन्तः सरति यस्माच्च न पाकमुपयात्यतः |  स व्यस्तैर्जायते दोषैः समस्तैरपि चोच्छ्रितैः ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When something moves inside without undergoing digestion or transformation, it causes disturbance by accumulating and becoming deranged due to all the doshas (bodily humors), leading to an aggravated state. This is the nature of the condition described."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/8",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "पुरुषाणां तथा स्त्रीणां ज्ञेयो रक्तेन चापरः |  सदनं मदन्ता वह्नेराटोपोऽन्त्रविकूजनम् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The condition is to be recognized by the presence of blood, which is another sign. It causes intense discomfort in both men and women, resembling the roaring of a fire inside, akin to the crackling sound of burning wood."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/9",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "विण्मूत्रानिलसङ्गश्च सौहित्यासहता तथा | द्वेषोऽन्ने वायुरूर्ध्वं च पूर्वरूपेषु गुल्मिनाम् ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The condition is also characterized by the difficulty in passing urine, the obstruction caused by the deranged wind (Vayu), and an intense aversion to food. These symptoms indicate the presence of Gulma, which causes the wind to rise upward, affecting the body in its earlier forms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/10",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": " हृत्कुक्षिशूलं मुखकण्ठशोषो वायोर्निरोधो विषमाग्निता च | ते ते विकाराः पवनात्मकाश्च भवन्ति गुल्मेऽनिलसम्भवे तु ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The conditions of heart and abdominal pain, dryness of the mouth and throat, obstruction of wind, irregular digestive fire, and other such disorders are caused by the deranged wind (Vayu) in the body. These are the signs of Gulma that arise due to the disturbance of the wind element."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/11",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "स्वेदज्वराहारविदाहदाहास्तृष्णाऽङ्गरागः कटुवक्त्रता च | पित्तस्य लिङ्गान्यखिलानि यानि पित्तात्मके तानि भवन्ति गुल्मे ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms of Gulma caused by the deranged Pitta include sweating, fever, excessive thirst, burning sensations, redness of the body, and a bitter taste in the mouth. These are all signs that indicate the presence of Pitta-related disturbances in the body, which manifest in the condition of Gulma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/12",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "स्तैमित्यमन्नेऽरुचिरङ्गसादश्छर्दिः प्रसेको मधुरास्यता च | कफस्य लिङ्गानि च यानि तानि भवन्ति गुल्मे कफसम्भवे तु ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms of Gulma caused by the deranged Kapha include loss of appetite, heaviness in the body, indigestion, vomiting, and excessive salivation. These signs indicate the disturbances associated with Kapha, which manifest in the condition of Gulma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/13",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "सर्वात्मकः सर्वविकारयुक्तः सोऽसाध्य उक्तः, ... |  ... क्षतजं प्रवक्ष्ये | नवप्रसूताऽहितभोजना या या चामगर्भं विसृजेदृतौ  वा ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who is affected by all the bodily constituents and various disorders is considered to be incurable, as I shall explain. Injuries caused by certain actions, or improper food intake, especially during pregnancy or postpartum, can lead to severe complications."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/14",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "वायुर्हि तस्याः परिगृह्य रक्तं करोति गुल्मं सरुजं सदाहम् | पैत्तस्य लिङ्गेन समानलिङ्गं विशेषणं चाप्यपरं निबोध ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The wind, by causing an imbalance in the blood, produces a painful and constant swelling, known as Gulma. The symptoms of Pitta (bile) are similar to those of Vata, but with a distinct aggravation. Pay attention to this specific distinction."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/15",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "न स्पन्दते नोदरमेति वृद्धिं भवन्ति लिङ्गानि च गर्भिणीनाम् | तं गर्भकालातिगमे चिकित्स्यमसृग्भवं गुल्ममुशन्ति तज्ज्ञाः ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It does not pulsate, nor does it cause any internal movement, but it increases in size, and the symptoms of pregnant women are similar. In such cases, when the pregnancy period exceeds its normal term, it is treated by those knowledgeable about the condition of blood-related Gulma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/16",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "वातगुल्मार्दितं स्निग्धं युक्तं स्नेहविरेचनैः | उपाचरेद्यथाकालं निरूहैः सानुवासनैः ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person suffering from Vata-related Gulma should be treated with appropriate timing using oleaginous therapies, such as oil-based purgatives, enemas, and oil applications, as per the proper procedure."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/17",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "पित्तगुल्मार्दितं स्निग्धं काकोल्यादिघृतेन तु | विरिक्तं मधुरैर्योगैर्निरूहैः समुपाचरेत् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person suffering from Pitta-related Gulma should be treated with soothing therapies using ghee (such as Kakolya ghee) and purgative and enema treatments prepared with sweet substances, as per the proper procedure."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/18",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "श्लेष्मगुल्मार्दितं स्निग्धं पिप्पल्यादिघृतेन तु | तीक्ष्णैर्विरिक्तं तद्रूपैर्निरूहैः समुपाचरेत् ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person suffering from Kapha-related Gulma should be treated with soothing therapies using ghee (such as Pippali ghee) and purgative and enema treatments prepared with sharp or heating substances, as per the proper procedure."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/19",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "सन्निपातोत्थिते गुल्मे त्रिदोषघ्नो विधिर्हितः |  पित्तवद्रक्तगुल्मिन्या नार्याः कार्यः क्रियाविधिः ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of Gulma arising from a combination of the three doshas (Sannipata), a treatment that eliminates the three doshas is beneficial. For women suffering from Pitta-related or blood-related Gulma, the treatment should be carried out according to the prescribed methods."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/20",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "विशेषमपरं चास्याः शृणु रक्तविभेदनम् | पलाशक्षारतोयेन  सिद्धं सर्पिः प्रयोजयेत् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Furthermore, listen to the specific treatment for her, which involves blood-letting. A medicated ghee prepared with the juice of Palasha ash and water should be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/21",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "दद्यादुत्तरबस्तिं च पिप्पल्यादिघृतेन तु | उष्णैर्वा भेदयेद्भिन्ने विधिरासृग्दरो हितः ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should administer an upward enema with ghee infused with Pippali, or alternatively, use a method involving warmth to break up the blockage. This treatment is beneficial in cases of bleeding disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/22",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "आनूपौदकमज्जानो वसा तैलं घृतं दधि | विपक्वमेकतः शस्तं वातगुल्मेऽनुवासनम् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The paste made from the fat of animals living in the water (like fish), oil, ghee, and curd, when properly cooked, should be used for anointing in cases of Vata-related Gulma. This treatment is beneficial for alleviating the condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/23",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "जाङ्गलैकशफानां तु वसा सर्पिश्च पैत्तिके |  तैलं जाङ्गलमज्जान एवं गुल्मे कफोत्थिते ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For Pittaja Gulma, the fat of animals from the forest, including that of a deer or similar creature, along with oil and the marrow of jungle animals, should be used in the treatment. This method is also effective for Gulma caused by Kapha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/24",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "धात्रीफलानां स्वरसे षडङ्गं विपचेद्घृतम् | शर्करासैन्धवोपेतं तद्धितं वातगुल्मिने ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The fruit of the Amla (Indian gooseberry), along with its juice, should be mixed with six ingredients and cooked with ghee. It should then be flavored with sugar and rock salt, and this preparation is beneficial for treating Vata-induced Gulma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/25",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "चित्रकव्योषसिन्धूत्थपृथ्वीकाचव्यदाडिमैः | दीप्यकग्रन्थिकाजाजीहपुषाधान्यकैः समैः ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The combination of Chitraka (Plumbago), Vyosha (A type of medicinal plant), Sindhu (possibly referring to a plant), Uthpatha (growth), Prithvika (earth), Achvya (possibly a type of medicinal root), and Dāḍima (pomegranate) along with digestive, binding, and seedling properties, should be prepared to treat disorders like Gulma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/26",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "दध्यारनालबदरमूलकस्वरसैर्घृतम् | तत्पिबेद्वातगुल्माग्निदौर्बल्याटोपशूलनुत् ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The preparation involves using the fresh juice of dadhyarnala (a type of medicinal plant), badara root (ber fruit), and other herbs mixed with ghee. This mixture should be consumed to treat disorders like Vatagulma (gastric and digestive disorders) associated with indigestion, weakness, bloating, or pain due to wind (Vata) imbalances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/27",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "हिङ्गुसौवर्चलाजाजीविडदाडिमदीप्यकैः | पुष्करव्योषधान्याम्लवेतसक्षारचित्रकैः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hingus, Sauvarcalā, Jājī, Vidda, Dāḍima, Deepyaka, Pushkara, Vyosha, Dhanya, Amla, Vetas, Kṣāra, and Chitraka are combined to prepare a medicinal mixture."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/28",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "शटीवचाजगन्धैलासुरसैश्च विपाचितम् | शूलानाहहरं सर्पिर्दध्ना चानिलगुल्मिनाम् ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shatī, Vacha, Jagandhaila, Asuras, and other ingredients, when processed, form a clarified butter that alleviates pain and is beneficial for those suffering from wind-related tumors."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/29",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "विडदाडिमसिन्धूत्थहुतभुग्व्योषजीरकैः | हिङ्गुसौवर्चलक्षाररुग्वृक्षाम्लाम्लवेतसैः ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vidadāḍima, Sindhū-uddha, Hutabhuga, Vyosha, Jeeraka, Hingus, Sauvarcala, Kshara, Rugvriksha, and Amala (together) when processed, form a mixture beneficial for alleviating pain and ailments related to acidity and indigestion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/30",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "बीजपूररसोपेतं सर्पिर्दधिचतुर्गुणम् | साधितं दाधिकं नाम गुल्महृत् प्लीहशूलजित् ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The clarified butter mixed with the juice of Bījapūra (carom seeds) in four times the quantity is known as Dādhika. It is beneficial for treating Gulma (abdominal disorders) and alleviating pain in the spleen (Pīṭhā-Śūla)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/31",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "रसोनस्वरसे सर्पिः पञ्चमूलरसान्वितम् | सुरारनालदध्यम्लमूलकस्वरसैः सह ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clarified butter mixed with the juice of Rasona (garlic) and combined with the juices of five roots, along with the juice of Surārāṇa, Nāla (wild turmeric), and sour root vegetables, is used for medicinal purposes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/32",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "व्योषदाडिमवृक्षाम्लयवानीचव्यसैन्धवैः | हिङ्ग्वम्लवेतसाजाजीदीप्यकैश्च समांशिकैः ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mixture of Vyosha (long pepper), Dāḍima (pomegranate), tree sap, sour, bitter, and salty substances, along with Hing (asafoetida), sour substances, Jājī (a type of medicinal herb), and other digestive ingredients, is used in the treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/33",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "सिद्धं गुल्मग्रहण्यर्शःश्वासोन्मादक्षयज्वरान् | कासापस्मारमन्दाग्निप्लीहशूलानिलाञ्जयेत् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The prepared remedy for the treatment of Gulma (abdominal mass) should be used to relieve conditions such as cough, epilepsy, wasting fever, indigestion, pleen pain, and wind-related ailments like flatulence."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/34",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "दधि सौवीरकं सर्पिः क्वाथौ मुद्गकुलत्थजौ | पञ्चाढकानि विपचेदावाप्य द्विपलान्यथ ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The clarified butter should be mixed with curd, and in a decoction of mudga (green gram) and kulattha (horse gram), the five types of leguminous seeds should be processed, and after obtaining the required quantity, they should be consumed accordingly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/35",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "सौवर्चलं सर्जिकां च देवदार्वथ सैन्धवम् | वातगुल्मापहं सर्पिरेतद्दीपनमेव च ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The clarified butter mixed with Saurchala (rock salt), Sarsika (mustard seeds), Devadaru (Cedrus deodara), and Saindhava (rock salt) is beneficial for relieving wind-related abdominal tumors (Vata-gulma) and also serves as a digestive stimulant."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/36",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "तृणमूलकषाये तु जीवनीयैः पचेद्घृतम् | न्यग्रोधादिगणे वाऽपि गणे वाऽप्युत्पलादिके ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the decoction of grass roots, clarified butter should be prepared with life-giving substances, such as Nyagrodha (Indian banyan), Gana (group of plants), or Utpaladi (such as blue lotus), and other similar plants."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/37",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "रक्तपित्तोत्थितं घ्नन्ति घृतान्येतान्यसंशयम् |  आरग्वधादौ विपचेद्दीपनीययुतं घृतम् ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These substances, when prepared with clarified butter, eliminate the doubts arising from conditions caused by blood-related disorders (raktapitta). The clarified butter, prepared with ingredients like Argavadha (a type of medicinal plant) and others, should be used with heating agents."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/38",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "क्षारवर्गे पचेच्चान्यत् पचेन्मूत्रगणेऽपरम् | घ्नन्ति गुल्मं कफोद्भूतं घृतान्येतान्यसंशयम् ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the alkaline group, other ingredients should be cooked, and similarly, in the group of urine-related substances, the clarified butter prepared with them eliminates doubts. These clarified butters are effective in treating the tumors caused by an increase in Kapha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/39",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "यथादोषोच्छ्रयं चापि चिकित्सेत्सान्निपातिकम् |  चूर्णं हिङ्ग्वादिकं वाऽपि घृतं वा प्लीहनाशनम् ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should treat the condition based on the aggravated dosha, especially in cases of a combined dosha (Sannipātika). The powder of ingredients like Hing (asafoetida) or similar substances, or clarified butter, is beneficial in alleviating spleen-related issues."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/40",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "पिबेद्गुल्मापहं काले सर्पिस्तैल्वकमेव वा |  तिलेक्षुरकपालाशसार्षपं यावनालजम् ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "At the proper time, one should drink the oil or clarified butter that is beneficial for curing the gulma (abdominal tumors). It can be made with ingredients like sesame oil, the oil of the seeds of the bottle gourd, or mustard seeds, along with other beneficial substances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/41",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "भस्म मूलकजं चापि गोजाविखरहस्तिनाम् | मूत्रेण महिषीणां च पालिकैश्चावचूर्णितैः ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Also, one should use the ash made from the roots of certain plants, along with the dung of cows, buffaloes, and elephants, and mix it with the urine of cows and the powder of palasha flowers."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/42",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "कुष्ठसैन्धवयष्ट्याह्वनागरकृमिघातिभिः | साजमोदैश्च दशभिः सामुद्राच्च पलैर्युतम् ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It (the medicine) should be mixed with the powder of Kushta, Saindhava, Yashthimadhu, Nagara, and Krimighati, along with the ten kinds of intoxicants and the seashells."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/43",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "अयःपात्रेऽग्निनाऽल्पेन पक्त्वा लेह्य(ह)मथोद्धरेत् | तस्य मात्रां पिबेद्दध्ना सुरया सर्पिषाऽपि वा ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In an iron vessel, it should be cooked with a small amount of fire, then made into a paste and taken. Afterward, it should be consumed in the prescribed quantity with either wine or clarified butter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/44",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "धान्याम्लेनोष्णतोयेन कौलत्थेन रसेन वा | गुल्मान् वातविकारांश्च क्षारोऽयं हन्त्यसंशयम् ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With warm water, sour grains, or the juice of kola seeds, this alkaline substance destroys the wind disorders, without a doubt, and also cures the swellings (gulma)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/45",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "स्वर्जिकाकुष्ठसहितः क्षारः केतकिजोऽपि वा | तैलेन शमयेत् पीतो गुल्मं पवनसम्भवम् ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The alkaline substance, whether it is from swarjika, leprosy, or from the ketaki plant, when taken with oil, pacifies and cures the gulma caused by wind."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/46",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "पीतं सुखाम्बुना वाऽपि स्वर्जिकाकुष्ठसैन्धवम् |  वृश्चीव(र)मुरुबूकं  च वर्षाभूर्बृहतीद्वयम् ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If consumed with pleasant water, the alkaline substances from swarjika, leprosy, or salt can cure conditions like the sting of a scorpion, the bites of a large snake, or the effects of intense rainfall or the great elements."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/47",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "चित्रकं च जलद्रोणे पक्त्वा पादावशेषितम् | मागधीचित्रकक्षौद्रलिप्ते कुम्भे निधापयेत् ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After roasting the chitraka in a pot, the remaining residue of the feet should be placed inside a pot that is smeared with the paste of Magadhi, chitraka, and kshoudra, and then stored inside."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/48",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "मधुनः प्रस्थमावाप्य पथ्याचूर्णार्धसंयुतम् | बुसोषितं  दशाहं तु जीर्णभक्तः पिबेन्नरः ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person should take a portion of honey mixed with half the prescribed powder and drink it after it has been dried and kept for ten days. This should be consumed by someone who has digested their food properly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/49",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "अरिष्टोऽयं जयेद्गुल्ममविपाकमरोचकम् |  पाठानिकुम्भरजनीत्रिकटुत्रिफलाग्निकम् ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This decoction (Arishta) cures a painful and indigestible swelling. It is made with a mixture of Trikatu (a combination of three pungent spices) and three fruits, which kindle the digestive fire, and is kept in a special vessel overnight."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/50",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "लवणं वृक्षबीजं च तुल्यं स्यादनवो गुडः | पथ्याभिर्वा युतं  चूर्णं गवां मूत्रयुतं पचेत् ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The salt, the seed of the tree, and an equal quantity of jaggery should be mixed. This mixture, when combined with appropriate powders and cow's urine, should be cooked."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/51",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "गुटिकास्तद्घनीभूतं कृत्वा खादेदभुक्तवान् | गुल्मप्लीहाग्निसादांस्ता नाशयेयुरशेषतः ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having made the mixture into pills, one should consume them after meals. These pills will completely eliminate the diseases of the spleen, stomach, and digestive fire."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/52",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "हृद्रोगं ग्रहणीदोषं पाण्डुरोगं च दारुणम् |  सशूले सोन्नतेऽस्पन्दे दाहपाकरुगन्विते ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This (treatment) is effective in curing heart disease, disorders of the intestines, and the severe disease of pallor. It also addresses conditions with pain, swelling, lack of pulsation, burning sensations, and other related symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/53",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "गुल्मे रक्तं जलौकोभिः सिरामोक्षेण वा हरेत् |  सुखोष्णा जाङ्गलरसाः सुस्निग्धा व्यक्तसैन्धवाः ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of gulma (abdominal tumors), blood should be removed either by leeches or by bloodletting. The remedies should be made with warm, smooth, and clear saline substances like jungle resin and well-prepared salt."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/54",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "कटुत्रिकसमायुक्ता हिताः पाने तु गुल्मिनाम् |  पेया वातहरैः सिद्धाः कौलत्था संस्कृता रसाः ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The beverages that are mixed with pungent and bitter substances are beneficial for those suffering from gulma (abdominal tumors). These should be prepared with kaulattha (a type of plant) and processed with substances that alleviate Vata dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/55",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "खलाः सपञ्चमूलाश्च गुल्मिनां भोजने हिताः |  बद्धवर्चोनिलानां तु सार्द्रकं क्षीरमिष्यते ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The vegetables along with the five roots are beneficial for those suffering from gulma when consumed in their diet. For those afflicted with obstructed bowel movements and Vata dosha, a mixture of fresh milk is recommended."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/56",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "कुम्भीपिण्डेष्टकास्वेदान् कारयेत् कुशलो भिषक् |  गुल्मिनः सर्व एवोक्ता दुर्विरेच्यतमा भृशम् ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A skilled physician should prepare steamed dough balls (kumhīpiṇḍa) for a person suffering from gulma. All types of gulma are said to be caused by severe constipation, and they are difficult to treat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/57",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "अतश्चैतांस्तु सुस्विन्नान् स्रंसनेनोपपादयेत् |  विम्लापनाभ्यञ्जनानि  तथैव दहनानि च ||५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore, one should prepare these medicines by thoroughly cooking them using the process of sramsana (decoction). The procedures of vimlapanana (washing), abhyanga (oil massage), and dahana (cauterization) are similarly employed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/58",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "उपनाहाश्च कर्तव्याः सुखोष्णाः साल्वणादयः | उदरोक्तानि सर्पींषि मूत्रवर्तिक्रियास्तथा  ||५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bandages should be applied warm and comfortable, using ingredients like salt. Additionally, remedies like serpents, urinary treatments, and similar procedures for abdominal issues should be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/59",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "लवणानि च योज्यानि यान्युक्तान्यनिलामये |  वातवर्चोनिरोधे तु सामुद्रार्द्रकसर्षपैः ||५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Salt should be used in combination with those remedies that are suitable for pacifying the dosha associated with wind. To control the afflictions caused by the vata dosha, they should be mixed with mustard seeds from the sea or similar substances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/60",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "कृत्वा पायौ विधातव्या वर्तयो मरिचोत्तराः |  दन्तीचित्रकमूलेषु तथा वातहरेषु च ||६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The powders should be prepared with pepper and should be applied to the base of the teeth, as well as to the areas that relieve vata. Additionally, the powders should be made from ingredients such as the root of the bitter gourd and other herbs that balance vata."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/61",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "कुर्यादरिष्टान् सर्वांश्च श्लोकस्थाने यथेरितान् |  स्वादेद्वाऽप्यङ्कुरान् भृष्टान् पूतीकनृपवृक्षयोः ||६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should prepare all the mentioned medicines at the prescribed places as stated in the verses. These should either be seasoned or prepared with the sprouted seeds, as well as the fruits of the decayed or matured trees of the king's grove."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/62",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "ऊर्ध्ववातं मनुष्यं च गुल्मिनं न निरूहयेत् |  पिबेत्त्रिवृन्नागरं वा सगुडां वा हरीतकीम् ||६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should not administer an enema to a person suffering from upward-vayu (a type of air imbalance) or to a person with a gulma (abdominal lump). Instead, they should drink triphala, or mix it with jaggery or haritaki (a medicinal herb)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/63",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "गुग्गुलुं त्रिवृतां दन्तीं द्रवन्तीं सैन्धवं वचाम् | मूत्रमद्यपयोद्राक्षारसैर्वीक्ष्य बलाबलम् ||६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should use gugglu, trivrita, danti, dravanti, saindhava (rock salt), and vachā (Acorus calamus), along with urine, fresh wine, or grape juice, considering their strength or potency."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/64",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "एवं पीलूनि भृष्टानि  पिबेत् सलवणानि तु |  पिप्पलीपिप्पलीमूलचव्यचित्रकसैन्धवैः ||६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this way, one should drink the pounded peelings along with salt, using pippali (long pepper), pippali root, chavyā (tamarind), chitraka, and saindhava (rock salt)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/65",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "युक्ता हन्ति सुरा गुल्मं शीघ्रं काले प्रयोजिता |  बद्धविण्मारुतो गुल्मी भुञ्जीत पयसा यवान् ||६५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When consumed at the appropriate time, alcohol mixed with these ingredients quickly destroys the swelling of the abdomen (gulma). The gulma, caused by the binding of vayu (wind), can be treated by drinking milk with yavāna (barley)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/66",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "कुल्माषान् वा बहुस्नेहान् भक्षयेल्लवणोत्तरान् |  अथास्योपद्रवः शूलः  कथञ्चिदुपजायते ||६६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should consume kulmāṣa (a type of grain or food), or foods with abundant oil, along with salt. However, if this is not done properly, it may lead to the development of a complication like pain or discomfort (śūla) in the abdomen."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/67",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "शूलं  निखानितमिवासुखं येन तु वेत्त्यसौ |  तत्र विण्मूत्रसंरोधः कृच्छ्रोच्छ्वासः स्थिराङ्गता ||६७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The one who experiences pain as if it is buried deeply, understands that this is the condition. In such a case, there will be difficulty in urination, labored breathing, and a stiff body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/68",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "तृष्णा दाहो भ्रमोऽन्नस्य विदग्धपरिवृद्धिता | रोमहर्षोऽरुचिश्छर्दिर्भुक्तवृद्धिर्जडाङ्गता ||६८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thirst, burning sensation, confusion, and excessive increase of hunger, along with goosebumps, lack of appetite, vomiting, indigestion, and stiffness of the body, occur when the condition has worsened."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/69",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "वाय्वादिभिर्यथासङ्ख्यं मिश्रैर्वा... |  ...वीक्ष्य योजयेत् | पथ्यात्रिलवणं क्षारं हिङ्गुतुम्बुरुपौष्करम् ||६९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As per the proportion of the doshas, one should combine mixtures such as the pathya (wholesome) substances, including three types of salt, alkali, hing (asafoetida), tumbaru (spikenard), and pushkara (the root of the plant), and then apply it as per the prescription after considering the condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/70",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "यवानीं च हरिद्रां च विडङ्गान्यम्लवेतसम् | विदारीत्रिफलाऽभीरुशृङ्गाटीगुडशर्कराः ||७०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mixture should include yāvānī , haridrā (turmeric), vidāri (Indian kudzu), triphala, abīru (a medicinal plant), śṛṅgāṭī (a type of root), guḍa (jaggery), and śarkarā (sugar). These ingredients are to be used for the preparation of the medicine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/71",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/71",
+      "position": 71,
+      "inLanguage": "sa",
+      "text": "काश्मरीफलयष्ट्याह्वपरूषकहिमानि च | षड्ग्रन्थातिविषादारुपथ्यामरिचवृक्षजान् ||७१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The ingredients include Kashmiri fruits, licorice, wild beans, cooling substances, six types of medicinal plants, roots, and plants mentioned in the texts, such as pepper and tree-based herbs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/72",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/72",
+      "position": 72,
+      "inLanguage": "sa",
+      "text": "कृष्णामूलकचव्यं च नागरक्षारचित्रकान् | उष्णाम्लकाञ्जिकक्षीरतोयैः श्लोकसमापनान् ||७२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The ingredients include black root vegetables, pungent herbs, and medicinal plants such as Nagaraksha, Chitraka, and others. These are to be mixed with warm, sour, and milk-based decoctions, as described in the verses."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/73",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/73",
+      "position": 73,
+      "inLanguage": "sa",
+      "text": "यथाक्रमं विमिश्रांश्च द्वन्द्वे सर्वांश्च सर्वजे |  तथैव सेकावगाहप्रदेहाभ्यङ्गभोजनम् ||७३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "According to the proper sequence, the mixtures should be applied in pairs, covering all aspects of the treatment. Similarly, one should practice procedures like sprinkling, immersion, massages, and diet."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/74",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/74",
+      "position": 74,
+      "inLanguage": "sa",
+      "text": "शिशिरोदकपूर्णानां भाजनानां च धारणम् | वमनोन्मर्दनस्वेदलङ्घनक्षपणक्रियाः ||७४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The vessels filled with cold water should be maintained, along with practices such as emesis, rubbing, sweating, and procedures for overcoming obstacles."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/75",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/75",
+      "position": 75,
+      "inLanguage": "sa",
+      "text": "स्नेहादिश्च क्रमः सर्वो विशेषेणोपदिश्यते |  वल्लूरं मूलकं मत्स्यान् शुष्कशाकानि वैदलम् ||७५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The process of nourishment is described in detail, with special emphasis on the use of items like vallura (a type of medicinal plant), root vegetables, fish, dry greens, and dried herbs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/76",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/76",
+      "position": 76,
+      "inLanguage": "sa",
+      "text": "न खादेदालुकं गुल्मी मधुराणि फलानि च |  विना गुल्मेन यच्छूलं गुल्मस्थानेषु जायते ||७६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should not eat sweet fruits like the melon when suffering from a tumor, as consuming them without addressing the tumor can lead to the development of pain in the affected area."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/77",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/77",
+      "position": 77,
+      "inLanguage": "sa",
+      "text": "निदानं तस्य वक्ष्यामि रूपं च सचिकित्सितम् |  वातमूत्रपुरीषाणां निग्रहादतिभोजनात् ||७७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I will now describe the cause of this condition, its symptoms, and its treatment. It arises from the excess consumption of food, leading to the accumulation of wind, urine, and stool."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/78",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/78",
+      "position": 78,
+      "inLanguage": "sa",
+      "text": "अजीर्णाध्यशनायासविरुद्धान्नोपसेवनात् | पानीयपानात् क्षुत्काले विरूढानां च सेवनात् ||७८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is caused by overeating, consuming incompatible foods, drinking improper beverages, eating during times of hunger, and the consumption of foods that are not suitable when combined."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/79",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/79",
+      "position": 79,
+      "inLanguage": "sa",
+      "text": "पिष्टान्नशुष्कमांसानामुपयोगात्तथैव च | एवंविधानां द्रव्याणामन्येषां चोपसेवनात् ||७९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is also caused by the use of ground grains, dry meats, and the consumption of such substances, as well as the intake of other similar items."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/80",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/80",
+      "position": 80,
+      "inLanguage": "sa",
+      "text": "वायुः प्रकुपितः कोष्ठे शूलं सञ्जनयेद्भृशम् | निरुच्छ्वासी भवेत्तेन वेदनापीडितो नरः ||८०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the air (Vayu) becomes aggravated in the abdomen, it causes intense pain (Shula). The person becomes unable to breathe properly and is afflicted with pain and distress."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/81",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/81",
+      "position": 81,
+      "inLanguage": "sa",
+      "text": "शङ्कुस्फोटनवत्तस्य  यस्मात्तीव्राश्च वेदनाः | शूलासक्तस्य लक्ष्यन्ते तस्माच्छूलमिहोच्यते ||८१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The pain experienced by the person, which is as intense as a bursting of a conch, is sharp and severe. This pain, which is associated with the blockage (of the channels), is referred to as \"Shula\" in this context."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/82",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/82",
+      "position": 82,
+      "inLanguage": "sa",
+      "text": "निराहारस्य यस्यैव तीव्रं शूलमुदीर्यते | प्रस्तब्धगात्रो भवति कृच्छ्रेणोच्छ्वसितीव च ||८२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person who remains without food, and experiences intense pain (Shula), becomes stiff in the body, as though struggling to breathe with great difficulty."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/83",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/83",
+      "position": 83,
+      "inLanguage": "sa",
+      "text": "वातमूत्रपुरीषाणि कृच्छ्रेण कुरुते नरः | एतैर्लिङ्गैर्विजानीयाच्छूलं वातसमुद्भवम् ||८३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person who experiences difficulty in passing wind, urine, and stool, can recognize that the pain (Shula) is caused by an imbalance of Vata, based on these signs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/84",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/84",
+      "position": 84,
+      "inLanguage": "sa",
+      "text": "तृष्णा दाहो मदो मूर्च्छा तीव्रं शूलं तथैव च | शीताभिकामो भवति शीतेनैव प्रशाम्यति ||८४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thirst, burning sensation, intoxication, fainting, and intense pain (Shula) are symptoms associated with this condition. The person experiencing these symptoms may have a strong desire for cold, and these symptoms are alleviated by cold."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/85",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/85",
+      "position": 85,
+      "inLanguage": "sa",
+      "text": "एतैर्लिङ्गैर्विजानीयाच्छूलं पित्तसमुद्भवम् |  शूलेनोत्पीड्यमानस्य हृल्लास उपजायते ||८५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By these signs, one can recognize that the pain (Shula) originates from an imbalance of Pitta. When the person suffering from this pain is relieved, there arises a feeling of pleasure or satisfaction in the heart."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/86",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/86",
+      "position": 86,
+      "inLanguage": "sa",
+      "text": "अतीव पूर्णकोष्ठत्वं तथैव गुरुगात्रता | एतच्छ्लेष्मसमुत्थस्य शूलस्योक्तं निदर्शनम् ||८६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Excessive fullness of the abdomen and heaviness of the body are signs of pain (Shula) arising from an imbalance of mucus (Kapha). These are the symptoms indicative of such a condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/87",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/87",
+      "position": 87,
+      "inLanguage": "sa",
+      "text": "सर्वाणि दृष्ट्वा रूपाणि निर्दिशेत्सान्निपातिकम् | सन्निपातसमुत्थानमसाध्यं तं विनिर्दिशेत् ||८७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having observed all the symptoms, one should diagnose the condition as a sannipātic (a condition arising from the combined disturbance of the three doshas). A sannipātic disorder is considered difficult to cure and should be recognized accordingly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/88",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/88",
+      "position": 88,
+      "inLanguage": "sa",
+      "text": "शूलानां लक्षणं प्रोक्तं... |  ...चिकित्सां तु निबोध मे | आशुकारी हि पवनस्तस्मात्तं त्वरया जयेत् ||८८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The characteristics of pain (shūla) have been explained. Now, listen to the treatment for it. Since the wind (vāyu) is quick in nature, it must be treated promptly for quick success."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/89",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/89",
+      "position": 89,
+      "inLanguage": "sa",
+      "text": "तस्य शूलाभिपन्नस्य स्वेद एव सुखावहः |  पायसैः कृशरापिण्डैः स्निग्धैर्वा पिशितैर्हितः ||८९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For one suffering from pain (shūla), sweating is beneficial and soothing. It is also helpful to consume gruel made from thin, lean balls or nourishing foods, or to use oily preparations like clarified butter (ghee)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/90",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/90",
+      "position": 90,
+      "inLanguage": "sa",
+      "text": "त्रिवृच्छाकेन वा स्निग्धमुष्णं भुञ्जीत भोजनम् | चिरबिल्वाङ्कुरान् वापि तैलभृष्टांस्तु भक्षयेत् ||९०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should consume food that is made with Trivrit (Operculina turpethum) or other oily, warm preparations. Alternatively, one can eat long-preserved bilva fruit (Aegle marmelos) sprouts or foods fried in oil."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/91",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/91",
+      "position": 91,
+      "inLanguage": "sa",
+      "text": "वैहङ्गांश्च रसान् स्निग्धान् जाङ्गलान् शूलपीडितः | यथालाभं निषेवेत मांसानि बिलशायिनाम् ||९१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person suffering from pain due to colic should consume fatty, thick liquids, and jungle herbs. According to their preference, they may also consume the meat of animals that dwell in caves or burrows."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/92",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/92",
+      "position": 92,
+      "inLanguage": "sa",
+      "text": "सुरा सौवीरकं चुक्रं मस्तूदश्वित्तथा दधि | सकाललवणं पेयं शूले वातसमुद्भवे ||९२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For a person suffering from colic pain caused by wind, it is beneficial to drink a mixture of alcohol, sour buttermilk, and fermented milk, along with salt."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/93",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/93",
+      "position": 93,
+      "inLanguage": "sa",
+      "text": "कुलत्थयूषो युक्ताम्लो लावकीयूषसंस्कृतः | ससैन्धवः समरिचो वातशूलविनाशनः ||९३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A preparation made with the juice of kulattha (horse gram) mixed with sourness, along with the juice of lavaki (a type of sour fruit) and seasoned with salt and black pepper, is effective in relieving wind-induced colic pain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/94",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/94",
+      "position": 94,
+      "inLanguage": "sa",
+      "text": "विडङ्गशिग्रुकम्पिल्लपथ्याश्यामाम्लवेतसान् | सुरसामश्वमूत्रीं  च सौवर्चलयुतान् पिबेत् ||९४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A preparation made with the powder of vidanga (Embelia ribes), shigruka (a type of plant), and pilli (another medicinal herb), mixed with astringent, black, and sour substances, along with the juice of horse urine and salted substances, is beneficial for consumption."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/95",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/95",
+      "position": 95,
+      "inLanguage": "sa",
+      "text": "मद्येन वातजं शूलं क्षिप्रमेव प्रशाम्यति |  पृथ्वीकाजाजिचविकायवानीव्योषचित्रकाः ||९५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The pain caused by wind (vata) is quickly relieved by alcohol. A mixture of earth, jaji, javika, vanni, vyosha, and chitraka (plants with medicinal properties) can be used to treat this condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/96",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/96",
+      "position": 96,
+      "inLanguage": "sa",
+      "text": "पिप्पल्यः पिप्पलीमूलं सैन्धवं चेति चूर्णयेत् | तानि चूर्णानि पयसा पिबेत् काम्बलिकेन वा ||९६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The powders of pippali, pippali root, and saindhava (rock salt) should be mixed. These powders can be consumed with milk or with kambalika (a preparation) for relief."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/97",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/97",
+      "position": 97,
+      "inLanguage": "sa",
+      "text": "मध्वासवेन चुक्रेण सुरासौवीरकेण वा | अथवै(चै)तानि चूर्णानि मातुलुङ्गरसेन वा ||९७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The powders can also be consumed with madhvāsava (a sweetened wine), chukra (a type of preparation), or surāsauviraka (a fermented drink) or with the juice of māṭulunga (citron)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/98",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/98",
+      "position": 98,
+      "inLanguage": "sa",
+      "text": "तथा बदरयूषेण भावितानि पुनः पुनः | तानि हिङ्गुप्रगाढानि सह शर्करया पिबेत् ||९८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly, those powders that have been treated with the juice of badara (jujube) should be consumed repeatedly with hing (asafoetida) and sugar."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/99",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/99",
+      "position": 99,
+      "inLanguage": "sa",
+      "text": "सह दाडिमसारेण वर्तिः कार्या भिषग्जिता | सा वर्तिर्वातिकं शूलं क्षिप्रमेव व्यपोहति ||९९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The medicated ball (vartī) should be prepared with pomegranate pulp and used by the physician. This ball quickly relieves the pain caused by a vata-type colic or abdominal pain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/100",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/100",
+      "position": 100,
+      "inLanguage": "sa",
+      "text": "गुडतैलेन वा लीढा पीता मद्येन वा पुनः |  बुभुक्षाप्रभवे शूले लघु सन्तर्पणं हितम् ||१००||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the pain of the abdomen (colic) arises from hunger, drinking a preparation made with jaggery and oil, or alternatively with wine, is beneficial. It is helpful to provide light nourishment in such cases to relieve the pain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/101",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/101",
+      "position": 101,
+      "inLanguage": "sa",
+      "text": "उष्णैः क्षीरैर्यवागूभिः स्निग्धैर्मांसरसैस्तथा |  वातशूले समुत्पन्ने रूक्षं स्निग्धेन भोजयेत् ||१०१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When wind-induced pain (Vata-type pain) arises, it is recommended to consume dry, oily foods such as warm milk, barley gruel, and fatty meats. These help to soothe the pain effectively."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/102",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/102",
+      "position": 102,
+      "inLanguage": "sa",
+      "text": "सुसंस्कृताः प्रदेयाः स्युर्घृतपूरा विशेषतः | वारुणीं च पिबेज्जन्तुस्तथा सम्पद्यते सुखी ||१०२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Well-prepared and ghee-infused medicines, especially those with alcohol (like wine), should be consumed. These, when properly prepared, lead to a happy and healthy outcome."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/103",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/103",
+      "position": 103,
+      "inLanguage": "sa",
+      "text": "एतद्वातसमुत्थस्य शूलस्योक्तं चिकित्सितम् |  अथ पित्तसमुत्थस्य क्रियां वक्ष्याम्यतः परम् ||१०३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This treatment for the pain caused by Vata has been described. Now, I will explain the treatment for pain arising from Pitta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/104",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/104",
+      "position": 104,
+      "inLanguage": "sa",
+      "text": "स सुखं छर्दयित्वा तु पीत्वा शीतोदकं नरः | शीतलानि च सेवेत सर्वाण्युष्णानि वर्जयेत् ||१०४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person suffering from Pitta-induced pain should drink cold water after vomiting, and consume cold substances while avoiding all hot items."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/105",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/105",
+      "position": 105,
+      "inLanguage": "sa",
+      "text": "मणिराजतताम्राणि भाजनानि च सर्वशः | वारिपूर्णानि तान्यस्य शूलस्योपरि निक्षिपेत् ||१०५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The vessels made of gold, silver, and copper, when filled with water, should be placed over the pain area caused by the pain (shool) for relief."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/106",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/106",
+      "position": 106,
+      "inLanguage": "sa",
+      "text": "गुडः शालिर्यवाः क्षीरं सर्पिःपानं विरेचनम् | जाङ्गलानि च मांसानि भेषजं पित्तशूलिनाम् ||१०६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The following remedies are beneficial for alleviating pain caused by pitta-type conditions (pittashool): jaggery, rice, barley, milk, ghee, purgatives, and meats from wild animals. These should be used as medicines for treating pitta-induced pain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/107",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/107",
+      "position": 107,
+      "inLanguage": "sa",
+      "text": "रसान् सेवेत पित्तघ्नान् पित्तलानि विवर्जयेत् | पालाशं धान्वनं वाऽपि पिबेद्यूषं सशर्करम् ||१०७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For pitta-related ailments, one should consume remedies that pacify pitta, avoiding those that aggravate it. This includes drinking decoctions made from palasha (Butea monosperma) or dhanvanna (possibly a specific herb or formulation), mixed with sugar. These help to reduce the effects of pitta and provide relief from related discomfort."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/108",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/108",
+      "position": 108,
+      "inLanguage": "sa",
+      "text": "परुषकाणि मृद्वीकाखर्जूरोदकजान्यपि | तत् पिबेच्छर्करायुक्तं पित्तशूलनिवारणम् ||१०८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "To alleviate pitta-related pain (pitta-shula), one should drink a mixture of coarse (parushaka) and soft (mridvika) dates, along with water from these dates. Adding sugar (sharkara) to this concoction helps to pacify the pitta and relieve the associated discomfort."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/109",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/109",
+      "position": 109,
+      "inLanguage": "sa",
+      "text": "अशने भुक्तमात्रे तु प्रकोपः श्लैष्मिकस्य च | वमनं कारयेत्तत्र पिप्पलीवारिणा भिषक् ||१०९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When there is an exacerbation of kapha (sluggishness or congestion) due to food intake, the physician should induce vomiting by using a decoction of pippali (long pepper) mixed with water to cleanse the system. This helps in reducing the excess kapha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/110",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/110",
+      "position": 110,
+      "inLanguage": "sa",
+      "text": "रूक्षः स्वेदः प्रयोज्यः स्यादन्याश्चोष्णाः क्रिया हिताः | पिप्पली शृङ्गवेरं च श्लेष्मशूले भिषग्जितम् ||११०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For treating kapha-related conditions like mucus-related pain (shleshma-shula), the physician should employ dry (rukshta) sweating therapies along with other warming treatments. Additionally, pippali (long pepper) and shringavera (Zingiber officinale, ginger) are beneficial for pacifying the discomfort caused by excess mucus (kapha). These treatments are considered effective for managing such conditions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/111",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/111",
+      "position": 111,
+      "inLanguage": "sa",
+      "text": "पाठां वचां त्रिकटुकं तथा कटुकरोहिणीम् | चित्रकस्य च निर्यूहे  पिबेद्यूषं सहार्जकम् ||१११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The combination of Patha (Cissampelos pareira), Vacha (Acorus calamus), Trikatu (a mixture of black pepper, long pepper, and ginger), and Katukarohini (Picrorhiza kurroa), along with Chitraka (Plumbago zeylanica) in the form of a decoction, should be taken with the addition of honey or sugar syrup (Arjaka). This combination is beneficial for promoting digestion and alleviating discomfort caused by vitiated doshas, particularly for conditions related to the digestive system."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/112",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/112",
+      "position": 112,
+      "inLanguage": "sa",
+      "text": "एरण्डफलमूलानि मूलं गोक्षुरकस्य च | शालपर्णीं पृश्निपर्णीं बृहतीं कण्टकारिकाम् ||११२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The roots of castor fruit (Eranda), the root of Gokshura (Tribulus terrestris), Shalaparna (Alangium salviifolium), Prishniparni (Uraria picta), Brihati (Solanum indicum), and Kantakari (Solanum xanthocarpum) are mentioned here. These herbs are often used in Ayurvedic formulations to balance doshas, particularly for conditions like swelling, inflammation, and pain. The combination of these roots can support detoxification, relieve pain, and improve digestive and urinary functions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/113",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/113",
+      "position": 113,
+      "inLanguage": "sa",
+      "text": "दद्याच्छृगालविन्नां च सहदेवां तथैव च | महासहां क्षुद्रसहां मूलमिक्षुरकस्य च ||११३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should give the roots of the jackal's grain (Shṛgālavin), Sahadeva (a medicinal plant), Mahāsaha, and the small-leaved Sahā, as well as the root of Ikṣuraka (a type of sugarcane or related plant)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/114",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/114",
+      "position": 114,
+      "inLanguage": "sa",
+      "text": "एतत् सम्भृत्य सम्भारं जलद्रोणे विपाचयेत् | चतुर्भागावशेषं तु यवक्षारयुतं पिबेत् ||११४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After preparing this mixture, it should be boiled in a water vessel. The remaining one-fourth part should be consumed mixed with barley-ash water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/115",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/115",
+      "position": 115,
+      "inLanguage": "sa",
+      "text": "वातिकं पैत्तिकं वाऽपि श्लैष्मिकं सान्निपातिकम् | प्रसह्य नाशयेच्छूलं छिन्नाभ्रमिव मारुतः ||११५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whether the pain is caused by vata, pitta, or kapha, or due to a combination of these (sannipatik), one should forcefully destroy the pain, like the wind dispersing a cloud."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/116",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/116",
+      "position": 116,
+      "inLanguage": "sa",
+      "text": "पिप्पली स्वर्जिकाक्षारो यवाश्चित्रक एव च | सेव्यं चैतत् समानीय भस्म कुर्याद्विचक्षणः ||११६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pepper, Śvārjika alkali, barley, and Citra (a medicinal herb) should be gathered and, by an expert, converted into ash (for treatment)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/117",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/117",
+      "position": 117,
+      "inLanguage": "sa",
+      "text": "तदुष्णवारिणा पीतं श्लेष्मशूले भिषग्जितम् |  रुणद्धि मारुतं श्लेष्मा कुक्षिपार्श्वव्यवस्थितः ||११७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That which is drunk with hot water, when taken by someone suffering from mucus-related pain, causes the mucus to bind the wind (air element), which is located in the abdomen and flanks."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/118",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/118",
+      "position": 118,
+      "inLanguage": "sa",
+      "text": "स संरुद्धः करोत्याशु साध्मानं  गुड्गुडायनम् | सूचीभिरिव निस्तोदं कृच्छ्रोच्छ्वासी तदा नरः ||११८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the wind is obstructed, it quickly causes difficulty in breathing, like a needle obstructing the flow. The person then experiences harsh, labored breathing, as if suffocated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/119",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/119",
+      "position": 119,
+      "inLanguage": "sa",
+      "text": "नान्नं वाञ्छति नो निद्रामुपैत्यर्तिनिपीडितः | पार्श्वशूलः स विज्ञेयः कफानिलसमुद्भवः ||११९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who does not desire food or sleep and is troubled by pain—such a person, suffering from pain in the side, is to be understood as having a condition caused by an imbalance of both phlegm and wind."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/120",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/120",
+      "position": 120,
+      "inLanguage": "sa",
+      "text": "तत्र पुष्करमूलानि हिङ्गु सौवर्चलं विडम् | सैन्धवं तुम्बुरुं पथ्यां चूर्णं कृत्वा तु पाययेत् ||१२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In that case, one should prepare a powder of the following: the root of the lotus (Pushkara), hing (asafoetida), sauvarchala (black salt), vidanga (Embelia ribes), salt, tumbaru (Caryota urens), and other beneficial substances, and consume it with water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/121",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/121",
+      "position": 121,
+      "inLanguage": "sa",
+      "text": "पार्श्वहृद्बस्तिशूलेषु यवक्वाथेन संयुतम् | सर्पिः प्लीहोदरोक्तं वा घृतं वा हिङ्गुसंयुतम् ||१२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For pain in the sides, chest, bladder, and abdomen, a decoction of barley should be mixed with ghee, or clarified butter (ghee) should be mixed with hing (asafoetida) and taken."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/122",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/122",
+      "position": 122,
+      "inLanguage": "sa",
+      "text": "बीजपूरकसारं वा पयसा सह साधितम् | एरण्डतैलमथवा मद्यमस्तुपयोरसैः ||१२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Either the seed pulp (of a plant) mixed with milk, or castor oil or alcohol mixed with milk or clarified butter should be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/123",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/123",
+      "position": 123,
+      "inLanguage": "sa",
+      "text": "भोजयेच्चापि पयसा जाङ्गलेन रसेन वा |  प्रकुप्यति यदा कुक्षौ वह्निमाक्रम्य मारुतः ||१२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He should also consume food mixed with milk or with a jungle juice (plant extract). When the fire (digestive fire) in the stomach is aggravated, the air (vata) attacks and causes trouble."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/124",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/124",
+      "position": 124,
+      "inLanguage": "sa",
+      "text": "तदाऽस्य भोजनं भुक्तं सोपस्तम्भं न पच्यते | उच्छ्वसित्यामशकृता शूलेनाहन्यते मुहुः ||१२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, the food consumed does not get digested properly and causes obstruction. The person experiences repeated vomiting and is constantly afflicted by pain from the side (or stomach), which is aggravated by the colic (shoola)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/125",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/125",
+      "position": 125,
+      "inLanguage": "sa",
+      "text": "नैवासने न शयने तिष्ठन्  वा लभते सुखम् | कुक्षिशूल इति ख्यातो वातादामसमुद्भवः ||१२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who does not eat, sleep, or rest properly does not experience comfort. The pain in the abdomen, known as 'kukkshi-shool', is caused by the aggravation of vata and is a result of improper lifestyle."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/126",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/126",
+      "position": 126,
+      "inLanguage": "sa",
+      "text": "वमनं कारयेत्तत्र लङ्घयेद्वा यथाबलम् | संसर्गपाचनं कुर्यादम्लैर्दीपनसंयुतैः ||१२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Induce vomiting in such a case, or perform fasting according to the capacity of the individual. Also, engage in the process of digestion with the help of sour substances and stimulants."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/127",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/127",
+      "position": 127,
+      "inLanguage": "sa",
+      "text": "नागरं दीप्यकं चव्यं हिङ्गु सौवर्चलं विडम् | मातुलुङ्गस्य बीजानि तथा श्यामोरुबूकयोः ||१२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Use nagara (dry ginger), deepyaka, chavyam (a type of pepper), hing (asafoetida), sauvarchala, vidanga, and the seeds of matulunga (bitter orange), as well as the seeds of the shyaamo-urubuka (black urubuka) in the treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/128",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/128",
+      "position": 128,
+      "inLanguage": "sa",
+      "text": "बृहत्याः कण्टकार्याश्च क्वाथं शूलहरं पिबेत् |  वचा सौवर्चलं हिङ्गु कुष्ठं सातिविषाऽभया ||१२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should drink a decoction of bṛhatyā (a large, bitter herb) and kantakāryā (a plant with thorns) that relieves pain. Additionally, one should consume vācā (Acorus), sauvarchala, hing (asafoetida), and kuṣṭha (a type of medicinal herb), along with āṭivisha and abhayā (two other medicinal plants)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/129",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/129",
+      "position": 129,
+      "inLanguage": "sa",
+      "text": "कुटजस्य च बीजानि सद्यःशूलहराणि तु | विरेचने  प्रयुञ्जीत ज्ञात्वा दोषबलाबलम् ||१२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The seeds of Kutaja (Holarrhena antidysenterica), which immediately relieve pain, should be used for purgation, after understanding the strength or weakness of the doshas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/130",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/130",
+      "position": 130,
+      "inLanguage": "sa",
+      "text": "स्नेहबस्तीन्निरूहांश्च कुर्याद्दोषनिबर्हणान् |  उपनाहाः स्नेहसेका धान्याम्लपरिषेचनम् ||१३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should administer oil enemas (snehavasti) and decoction enemas (niruha) that eliminate the doshas. Additionally, one should apply fomentation (upanaha), oil compresses (snehaseka), and use sour grains for sprinkling (amla parishesana)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/131",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/131",
+      "position": 131,
+      "inLanguage": "sa",
+      "text": "अवगाहाश्च शस्यन्ते यच्चान्यदपि तद्धितम् |  कफपित्तावरुद्धस्तु मारुतो रसमूर्च्छितः ||१३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Baths (avagaha) are also beneficial, and anything else that is appropriate for the condition should be used. When the doshas of Kapha and Pitta are obstructed, the Vata (air element) becomes disturbed, leading to a loss of the digestive juices (rasamurcchita) and resulting in fainting or weakness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/132",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/132",
+      "position": 132,
+      "inLanguage": "sa",
+      "text": "हृदिस्थः कुरुते शूलमुच्छ्वासारोधकं  परम् | स हृच्छूल इति ख्यातो रसमारुतसम्भवः ||१३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the pain is located in the heart, causing intense chest pain and difficulty in breathing, it is known as 'Hriddhool' (heart-related pain), and it arises from the disturbance of the rasa (digestive juices) and air (Vata) dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/133",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/133",
+      "position": 133,
+      "inLanguage": "sa",
+      "text": "तत्रापि कर्माभिहितं यदुक्तं हृद्विकारिणाम् |  संरोधात् कुपितो वायुर्बस्तिमावृत्य तिष्ठति ||१३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Furthermore, the treatment for heart disorders, as described earlier, involves the condition where the aggravated air (Vata) becomes obstructed and remains trapped in the bladder, causing a blockage."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/134",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/134",
+      "position": 134,
+      "inLanguage": "sa",
+      "text": "बस्तिवङ्क्षणनाभीषु ततः शूलोऽस्य जायते | विण्मूत्रवातसंरोधी बस्तिशूलः स मारुतात् ||१३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From the disturbance of the bladder and the navel area, pain (Shoola) arises. This is due to the obstruction of urine and air (Vata) in the bladder, resulting in bladder pain caused by the aggravated Vata."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/135",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/135",
+      "position": 135,
+      "inLanguage": "sa",
+      "text": "नाभ्यां वङ्क्षणपार्श्वेषु कुक्षौ मेढ्रान्त्रमर्दकः | मूत्रमावृत्य गृह्णाति मूत्रशूलः स मारुतात्  ||१३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When there is a blockage in the navel, sides, abdomen, or the lower part of the abdomen (including the bladder and kidneys), and when the urine is obstructed, the pain of urination (mootrashoola) arises due to the disturbance of Vata (air)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/136",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/136",
+      "position": 136,
+      "inLanguage": "sa",
+      "text": "वायुः प्रकुपितो यस्य रूक्षाहारस्य देहिनः | मलं रुणद्धि कोष्ठस्थं मन्दीकृत्य तु पावकम् ||१३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the air (Vayu) is aggravated in a person who consumes dry foods, it blocks the excretory system (digestive fire) and causes constipation by disturbing the function of the digestive fire (Pāvak)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/137",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/137",
+      "position": 137,
+      "inLanguage": "sa",
+      "text": "शूलं सञ्जनयंस्तीव्रं स्रोतांस्यावृत्य तस्य हि | दक्षिणं यदि वा वामं कुक्षिमादाय जायते ||१३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the intense pain (Shoola) is generated, it obstructs the channels (srotas). If it affects the right or left side of the abdomen, it causes pain in the corresponding region of the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/138",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/138",
+      "position": 138,
+      "inLanguage": "sa",
+      "text": "सर्वत्र वर्धते क्षिप्रं भ्रमन्नथ सघोषवान् | पिपासा वर्धते तीव्रा भ्रमो मूर्च्छा च जायते ||१३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Everywhere, it quickly intensifies, wandering and making a loud noise. Thirst increases greatly, and dizziness and fainting also occur."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/139",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/139",
+      "position": 139,
+      "inLanguage": "sa",
+      "text": "उच्चारितो मूत्रितश्च न शान्तिमधिगच्छति | विट्शूलमेतज्जानीयाद्भिषक् परमदारुणम् ||१३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the patient urinates loudly and cannot achieve relief, the physician should recognize this as a severe form of wind-induced pain (Vata-shool), which is extremely painful."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/140",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/140",
+      "position": 140,
+      "inLanguage": "sa",
+      "text": "क्षिप्रं दोषहरं कार्यं भिषजा साधु जानता | स्वेदनं शमनं चैव निरूहाः स्नेहबस्तयः ||१४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician, knowing well, should quickly administer remedies that eliminate the doshas. This includes therapies such as sweating, soothing treatments, enemas, and oil-based bastis."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/141",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/141",
+      "position": 141,
+      "inLanguage": "sa",
+      "text": "पूर्वोद्दिष्टान् पाययेत योगान् कोष्ठविशोधनान् | उदावर्तहराश्चास्य क्रियाः सर्वाः सुखावहाः ||१४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should administer the previously mentioned remedies (yogas) to cleanse the bowel. These treatments, which alleviate upward movement of doshas (udavarta), are all beneficial and bring comfort."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/142",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/142",
+      "position": 142,
+      "inLanguage": "sa",
+      "text": "अतिमात्रं यदा भुक्तं पावके मृदुतां गते | स्थिरीभूतं तु तत्कोष्ठे वायुरावृत्य तिष्ठति ||१४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When food is consumed in excess, and after it is digested by the digestive fire (pitta), it becomes softened. At that point, air (vayu), obstructed in the intestines, remains trapped and settled in the abdomen."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/143",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/143",
+      "position": 143,
+      "inLanguage": "sa",
+      "text": "अविपाकगतं ह्यन्नं शूलं तीव्रं करोत्यति | मूर्च्छाऽऽध्मानं विदाहश्च हृदुत्क्लेशो विलम्बिका ||१४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Food that is not properly digested (undigested food) causes severe pain (shoola), leading to intense discomfort. It results in fainting, belching, burning sensations, and distress in the heart, causing a delay in digestion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/144",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/144",
+      "position": 144,
+      "inLanguage": "sa",
+      "text": "विरिच्यते छर्दयति कम्पतेऽथ विमुह्यति | अविपाकाद्भवेच्छूलस्त्वन्नदोषसमुद्भवः ||१४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to indigestion, the person may experience vomiting, trembling, and even fainting. Such pain (shoola) arises from the fault in the food intake or improper digestion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/145",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/145",
+      "position": 145,
+      "inLanguage": "sa",
+      "text": " वमनं लङ्घनं स्वेदः पाचनं फलवर्तयः | क्षाराश्चूर्णानि गुटिकाः शस्यन्ते शूलनाशनाः ||१४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vomiting, purging, sweating, digestion, and fruit-based remedies, along with alkaline powders and pills, are effective in alleviating the pain (shoola) and are considered to be useful for its treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/146",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42/146",
+      "position": 146,
+      "inLanguage": "sa",
+      "text": "गुल्मावस्थाः क्रियाः कार्या यथावत् सर्वशूलिनाम् ||१४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Treatment methods should be applied as appropriate for all types of pain, especially in the case of gulma (abdominal masses or swelling)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42"
+      }
+    }
+  ]
+}

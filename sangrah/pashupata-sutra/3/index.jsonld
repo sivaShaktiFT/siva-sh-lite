@@ -1,0 +1,360 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/pashupata-sutra/3",
+  "url": "https://www.siva.sh/pashupata-sutra/3",
+  "lite:kind": "chapter",
+  "position": 3,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/pashupata-sutra"
+  },
+  "lite:totalVerses": 26,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/1",
+      "url": "https://www.siva.sh/pashupata-sutra/3/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अव्यक्तलिङ्गी",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[He will be of unmanifested marks.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/2",
+      "url": "https://www.siva.sh/pashupata-sutra/3/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "व्यक्ताचारः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[He is of manifested practices.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/3",
+      "url": "https://www.siva.sh/pashupata-sutra/3/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अवमतः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Insulted]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/4",
+      "url": "https://www.siva.sh/pashupata-sutra/3/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "सर्वभूतेषु",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Among all created beings.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/5",
+      "url": "https://www.siva.sh/pashupata-sutra/3/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "परिभूयमानश्चरेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "he should wander about being abused."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/6",
+      "url": "https://www.siva.sh/pashupata-sutra/3/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "अपहतपाप्मा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Free from defects because of the reproach of others,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/7",
+      "url": "https://www.siva.sh/pashupata-sutra/3/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "परेषां परिवादात्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Free from defects because of the reproach of others,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/8",
+      "url": "https://www.siva.sh/pashupata-sutra/3/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "पापं च तेभ्यो ददाति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "he gives them [his] sin,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/9",
+      "url": "https://www.siva.sh/pashupata-sutra/3/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "सुकृतं च तेषामादत्ते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[And he receives their merit (born of good deeds).]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/10",
+      "url": "https://www.siva.sh/pashupata-sutra/3/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "तस्मात्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[On account of that.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/11",
+      "url": "https://www.siva.sh/pashupata-sutra/3/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "प्रेतवच् चरेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[He should wander like a Preta.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/12",
+      "url": "https://www.siva.sh/pashupata-sutra/3/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "क्राथेत वा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or let him [feign] snores,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/13",
+      "url": "https://www.siva.sh/pashupata-sutra/3/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "स्पन्देत वा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Or he should tremble.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/14",
+      "url": "https://www.siva.sh/pashupata-sutra/3/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "मण्टेत वा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Or he should walk limping.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/15",
+      "url": "https://www.siva.sh/pashupata-sutra/3/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "शृङ्गारेत वा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Or he should practise wooing.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/16",
+      "url": "https://www.siva.sh/pashupata-sutra/3/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "अपितत्कुर्यात्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[He should also do that.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/17",
+      "url": "https://www.siva.sh/pashupata-sutra/3/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "अपितद्भाषेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[And he should speak like that.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/19",
+      "url": "https://www.siva.sh/pashupata-sutra/3/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "परिभूयमानो हि विद्वान् कृत्स्नतपा भवति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For the wise one, being abused, accomplishes all austerity."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/20",
+      "url": "https://www.siva.sh/pashupata-sutra/3/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "अत्रेदं ब्रह्म जपेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Here is the brahma-[mantra] he should repeat:"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/3/24",
+      "url": "https://www.siva.sh/pashupata-sutra/3/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "सर्वेभ्यः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[(Salutation) to All]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/3"
+      }
+    }
+  ]
+}

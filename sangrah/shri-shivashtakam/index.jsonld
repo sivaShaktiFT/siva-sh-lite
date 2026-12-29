@@ -1,0 +1,170 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/shri-shivashtakam",
+  "url": "https://www.siva.sh/shri-shivashtakam",
+  "lite:kind": "hymn",
+  "name": "Shri Shivashtakam",
+  "alternativeHeadline": "श्रीशिवाअष्टकम",
+  "lite:totalVerses": 9,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-shivashtakam/1",
+      "url": "https://www.siva.sh/shri-shivashtakam/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "प्रभुं प्राणनाथं विभुं विश्वनाथं जगन्नाथनाथं सदानन्दभाजम् । भवद्भव्यभूतेश्वरं भूतनाथं शिवं शङ्करं शम्भुमीशानमीडे ॥ १ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I pray You, Siva, Sankara, Sambhu, Who is the Lord, Who is the Lord of our lives, Who is Vibhu, Who is the Lord of the world, Who is the Lord of Vishnu (Jagannatha), Who is always dwelling in happiness, Who imparts light or shine to everything, Who is the Lord of living beings, Who is the Lord of ghosts, and Who is the Lord of everyone. ॥ 1 ॥"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-shivashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-shivashtakam/2",
+      "url": "https://www.siva.sh/shri-shivashtakam/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "गले रुण्डमालं तनौ सर्पजालं महाकालकालं गणेशाधिपालम् । जटाजूटगङ्गोत्तरङ्गैर्विशालं शिवं शङ्करं शम्भुमीशानमीडे ॥ २ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I pray You, Siva, Sankara, Sambhu, Who has a garland of skull around the neck, Who has a net of snakes around His body, Who is the destroyer of the immense-destroyer Kala, Who is the lord of Ganesa, Whose matted-hair are spread-out by the presence of the waves of Ganga falling on His head, and Who is the Lord of everyone. ॥ 2 ॥"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-shivashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-shivashtakam/3",
+      "url": "https://www.siva.sh/shri-shivashtakam/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "मुदामाकरं मण्डनं मण्डयन्तं महामण्डलं भस्मभूषाधरं तम् । अनादिह्यपारं महामोहहारं शिवं शङ्करं शम्भुमीशानमीडे ॥ ३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I pray You, Siva, Sankara, Sambhu, Who scatters happiness [in the world], Who is ornating the universe, Who is the immense universe Himself, Who is possessing the adornment of ashes, Who is without a beginning, Who is without a measure, Who removes the greatest attachments, and Who is the Lord of everyone. ॥ 3 ॥"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-shivashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-shivashtakam/4",
+      "url": "https://www.siva.sh/shri-shivashtakam/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "वटाधोनिवासं महाट्टाट्टहासं महापापनाशं सदासुप्रकाशम् । गिरीशं गणेशं महेशं सुरेशं शिवं शङ्करं शम्भुमीशानमीडे ॥ ४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I pray You, Siva, Sankara, Sambhu, Who resides below a Vata (Banyan) tree, Who possesses an immense laughter, Who destroys the greatest sins, Who is always resplendent, Who is the Lord of Himalaya, various Gana and the demi-gods, Who is the great Lord, and Who is the Lord of everyone. ॥ 4 ॥"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-shivashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-shivashtakam/5",
+      "url": "https://www.siva.sh/shri-shivashtakam/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "गिरिन्द्रात्मजासंग्रहीतार्धदेहं गिरौ संस्थितं सर्वदा सन्नगेहम् । परब्रह्मब्रह्मादिभिर्वन्ध्यमानं शिवं शङ्करं शम्भुमीशानमीडे ॥ ५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I pray You, Siva, Sankara, Sambhu, Who shares half of His body with the daughter of Himalaya, Who is situated in a mountain (Kailasa), Who is always a resort for the depressed, Who is the Atman, Who is reverred by (or Who is worthy of reverence by) Brahma and others, and Who is the Lord of everyone. ॥ 5 ॥"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-shivashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-shivashtakam/6",
+      "url": "https://www.siva.sh/shri-shivashtakam/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "कपालं त्रिशूलं कराभ्यां दधानं पदाम्भोजनम्राय कामं ददानम् । बलीवर्दयानं सुराणां प्रधानं शिवं शङ्करं शम्भुमीशानमीडे ॥ ६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I pray You, Siva, Sankara, Sambhu, Who holds a skull and a trident in the hands, Who endows the desires of those who are humble to His lotus-feet, Who uses an Ox as a vehicle, Who is supreme and above various demi-gods, and Who is the Lord of everyone. ॥ 6 ॥"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-shivashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-shivashtakam/7",
+      "url": "https://www.siva.sh/shri-shivashtakam/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "शरच्चन्द्रगात्रं गुणानन्द पात्रं त्रिनेत्रं पवित्रं धनेशस्य मित्रम् । अपर्णाकलत्रं चरित्रं विचित्रं शिवं शङ्करं शम्भुमीशानमीडे ॥ ७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I pray You, Siva, Sankara, Sambhu, Who has a face like the Winter-moon, Who is the subject of happiness of Gana, Who has three eyes, Who is pure, Who is the friend of Kubera (controller of wealth), Who is the consort of Aparna (Parvati), Who has eternal characteristics, and Who is the Lord of everyone. ॥ 7 ॥"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-shivashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-shivashtakam/8",
+      "url": "https://www.siva.sh/shri-shivashtakam/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "हरं सर्पहारं चिता भूविहारं भवं वेदसारं सदा निर्विकारम् । श्मशाने वसन्तं मनोजं दहन्तं शिवं शङ्करं शम्भुमीशानमीडे ॥ ८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I pray You, Siva, Sankara, Sambhu, Who is known as Hara, Who has a garland of snakes, Who roams around the cremation grounds, Who is the universe, Who is the summary of the Veda (or the One discussed by Veda), Who is always dispassionate, Who is living in the cremation grounds, Who is burning desires born in the mind, and Who is the Lord of everyone. ॥ 8 ॥"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-shivashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-shivashtakam/9",
+      "url": "https://www.siva.sh/shri-shivashtakam/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "स्तवं यः प्रभाते नरः शूलपाणे पठेत् सर्वदा भर्गभावानुरक्तः । स पुत्रं धनं धान्यमित्रं कलत्रं विचित्रं समासाद्य मोक्षं प्रयाति ॥ ९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who, with devotion to Lord Shiva, recite this prayer while holding a trident every morning, attain liberation after fulfilling their duties as dutiful sons, acquiring wealth, friends, life partners, and leading a fruitful life. May Lord Shiva, the auspicious one, bless you all with His love and protect you under His guidance. ॥ 9 ॥"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-shivashtakam"
+      }
+    }
+  ]
+}

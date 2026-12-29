@@ -1,0 +1,75 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-2",
+  "url": "https://www.siva.sh/srimad-bhagavatam/skandam-2",
+  "lite:kind": "book",
+  "position": 2,
+  "name": "Skandam 2",
+  "alternativeHeadline": "स्कंध २",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/srimad-bhagavatam"
+  },
+  "lite:totalChapters": 10,
+  "lite:totalVerses": 392,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-2/1",
+      "lite:sha256": "e853803300de9134f671c1cc0a833c10c8c42321c1d003a739864feb57b83a9d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-2/2",
+      "lite:sha256": "4a7104bb82b1e97aebc532134624926403a4b7ea7e2b32ef1dca091cfb7dd3d1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-2/3",
+      "lite:sha256": "02fbd6336b89e946eef926c50be4aec9fd78eae4c2bc40c52465823d4fa5a0af"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-2/4",
+      "lite:sha256": "703b92f8bf27ffef590754645a4b9ad2310f64793017725d2fd29aa3da229d12"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-2/5",
+      "lite:sha256": "315c4a8a2cbe2f9e09eeba272563dce1ec2c960fc360cb723d079eea17243ed8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-2/6",
+      "lite:sha256": "415e2e40f0425d44a37ba741834d941e14a614539e4d3c636035b75e38674365"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-2/7",
+      "lite:sha256": "6c94815f499e7c254ddb6bbdaa5964872eb2bf8902bb3481d81adaa7e6e982c2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-2/8",
+      "lite:sha256": "aabd9aa7036da0a26e11c3411947f1e39433965ec0bbc60997f35edcb36fecef"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-2/9",
+      "lite:sha256": "9b4eb3e479bcab4007aaa589d88d1b55d13e78fcdb8e7d4f398c0abcb6c74444"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-2/10",
+      "lite:sha256": "99fc04ad8515d5db1720864ff21b8f6d3d68afb5eff0730d4108a6b57f138500"
+    }
+  ]
+}

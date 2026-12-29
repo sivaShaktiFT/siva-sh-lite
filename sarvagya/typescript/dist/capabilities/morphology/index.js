@@ -1,0 +1,1 @@
+import{z,w,S,i,P,T,V,te}from"../../index-ab174qsk.js";import{t}from"../../index-skdrw5pc.js";var r=t("compound"),e=t("morphosyntax");export{w as adverbialWords,r as compound,z as compoundStemProposals,S as degreeWords,te as derivativeWords,i as grammaticalWords,e as morphosyntax,V as participialMembers,T as verbalContactReadings,P as verbalReadings};

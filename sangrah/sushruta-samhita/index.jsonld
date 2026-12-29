@@ -1,0 +1,47 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "BookSeries",
+  "@id": "https://www.siva.sh/sushruta-samhita",
+  "url": "https://www.siva.sh/sushruta-samhita",
+  "lite:kind": "epic",
+  "name": "Sushruta Samhita",
+  "alternativeHeadline": " सुश्रुतसंहिता",
+  "lite:totalBooks": 6,
+  "hasPart": [
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana",
+      "lite:sha256": "9c18d06ea3a120545944f507ae3f24cbcd295f32a8d089775e91ffd218a0bcb9"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana",
+      "lite:sha256": "6dde9c739fcc48caae00295473f818dd858a6534d9d50e877f7ca2ed6f91f8a9"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana",
+      "lite:sha256": "6b0f7763310dbb9dae424406027844fe46436ce4e1b19ab1e7c4c12550e780e4"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana",
+      "lite:sha256": "ded10881bd047312b34be4dd5b08a8cb0fa648bf620e250009d2eaa37904b5f8"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana",
+      "lite:sha256": "e34e73447b7910a1fafa3345da3a3e29c4983f14ff3006a1ba73ce40aed2ea93"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra",
+      "lite:sha256": "21cf771c0655341d9e848d61f0d6517eef279bd976406b78b9b9ecd8dc22a53c"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "BookSeries",
+  "@id": "https://www.siva.sh/mahabharat",
+  "url": "https://www.siva.sh/mahabharat",
+  "lite:kind": "epic",
+  "name": "Mahabharat",
+  "alternativeHeadline": "महाभारत",
+  "lite:totalBooks": 18,
+  "lite:totalVerses": 100000,
+  "hasPart": [
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva",
+      "lite:sha256": "9e73b9c53f67d305006ace252586d7ee85e768442ec824b53a9503e5863e93fd"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva",
+      "lite:sha256": "b1c809b358b2996baf88389782b5a8fd532d540b047a30c2159e86cd3e73f542"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva",
+      "lite:sha256": "4a679508677e7fe68351e5a677ed4f60d76159e97cf0adc97e147b73900f5092"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/mahabharat/virata-parva",
+      "lite:sha256": "4964b1e2cd0ae2d9c492c906c4d2ce62358f32f8542a9bde66872e8b8dee35b2"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva",
+      "lite:sha256": "8398560cbf91e1f148e273fdc7734a99760961b25711e9fcc103dc63cd86df23"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva",
+      "lite:sha256": "3f6824b70b6ee47701c2707da28826e174e741e25897b1931d28fcf1592b7add"
+    }
+  ]
+}

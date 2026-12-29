@@ -1,0 +1,15 @@
+{
+  "name": "siva-sh-lite",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun app/src/main.ts",
+    "test": "bun test ./app/test",
+    "typecheck": "bun check --no-script --project app",
+    "format": "bun fmt app package.json README.md",
+    "lint": "bun lint --no-script app",
+    "check": "bun check --no-script --project app",
+    "build": "bun app/src/build.ts",
+    "preview": "bun app/src/preview.ts"
+  }
+}

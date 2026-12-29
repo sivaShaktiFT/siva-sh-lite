@@ -1,0 +1,129 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/arthashastra/vinayadhikarika",
+  "url": "https://www.siva.sh/arthashastra/vinayadhikarika",
+  "lite:kind": "book",
+  "position": 1,
+  "name": "Concerning Discipline",
+  "alternativeHeadline": "विनयाधिकारिक",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/arthashastra"
+  },
+  "lite:totalChapters": 21,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/1",
+      "lite:sha256": "23a24d76504ed4c30bcdf6f7bc0fa3e7c8fceab47f19b2a361d024a49bfaeaeb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/2",
+      "lite:sha256": "e4c84f19e551b41e76f4015ac58c063685a07f963b0b628cd5d7d3164a1330cc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/3",
+      "lite:sha256": "0fa6ca87a0e9f6c21b02c4a173f0a4120550bfc40bcbc56bbfd6d99988289a36"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/4",
+      "lite:sha256": "7bee8fd044e8a33ffd7961622be18c600c9125cab52fa9df14a7f08fdbcf28df"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/5",
+      "lite:sha256": "c706b00001f47fcabc0fe1f9f45fc74489a51574de04c996371cc95c87807850"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/6",
+      "lite:sha256": "c502a6a7244b3934ded917bed0a17b9f83b5c2f4c0fde541d4c687c62a98caaa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/7",
+      "lite:sha256": "c4928f224dc127178cb2aff2016b73095f5477115242fe801ec0ff5ad8b2c595"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/8",
+      "lite:sha256": "35ff248461fc2f286c7f53f3b24beff3f36c0e96e618b16a6693a59af55da914"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/9",
+      "lite:sha256": "d6b9ff1d6e3b66960234974d6469c53471871470eb3323e2dc75361d9ff1b501"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/10",
+      "lite:sha256": "44330b3cf0f1b9e86512114d77e849a002ba96b64b872a869eac5375292d58b0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/11",
+      "lite:sha256": "1ae00e13bd9b0b21c01969e35c27ba1f088bcb1f4a475cd05d738062dfe6213d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/12",
+      "lite:sha256": "b55948d5cce22d8e66d1b60b3adc2903ea61991310a2c3078fc767c0a51a4981"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/13",
+      "lite:sha256": "d4784bc46575fc3214bcdc655b4aef8f10e34c94fb5e0b1306e7d7f4c1c7041d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/14",
+      "lite:sha256": "7a19d332762c68765347df7906c27fb5997f72613c0e5f915113434b5c756bba"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/15",
+      "lite:sha256": "7d4fd34a56d126d382c9b212cd1a261ae190350b7e670b35716303fbb3d33515"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/16",
+      "lite:sha256": "15d86025fc66a2760e2866eeb6db16e54bb46eb8c88638266d29a243461554de"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/17",
+      "lite:sha256": "fc70dfb8c362fa4eed87846a575baaaa9a307af296b6b58b44b61b0f2395a2ff"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/18",
+      "lite:sha256": "b69581bff9cb2d934e94fbea525a81a12b720fc29a387b7629f929f0745b62df"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/19",
+      "lite:sha256": "8479be02623f6122da357780b1818b932a2b2e7275eeefa6180031c32012ea2b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/20",
+      "lite:sha256": "48f6c86081442a8f882e716efe69453ec107e794374f8427f2e5ee63cf471b1a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika/21",
+      "lite:sha256": "c0acdda644fe718fef1ba0480e0a57034b453d2af8ef6974c7c98b3b62a4b6f5"
+    }
+  ]
+}

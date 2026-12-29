@@ -1,0 +1,632 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/ramayana/uttara-kanda/18",
+  "url": "https://www.siva.sh/ramayana/uttara-kanda/18",
+  "lite:kind": "chapter",
+  "position": 18,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/ramayana/uttara-kanda"
+  },
+  "lite:totalVerses": 35,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/1",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "प्रविष्टायां हुताशं तु वेदवत्यां स रावणः | पुष्पकं तु समारुह्य परिचक्राम मेदिनीम् || ७-१८-१",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When Vedavatī had entered the sacrificial fire (praviṣṭāyāṃ hutāśaṃ tu vedavatyām), that Rāvaṇa ascended Puṣpaka (puṣpakaṃ tu samāruhya) and roamed once more across the earth (paricakrāma medinīm). [7-18-1]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/2",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "ततो मरुत्तं नृपतिं यजन्तं सह दैवतैः | उशीरबीजमासाद्य ददर्श स तु रावणः || ७-१८-२",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, arriving at the region of Uśīrabīja (uśīrabījam āsādya), Rāvaṇa beheld King Marutta (maruttaṃ nṛpatim) performing a sacrifice in the company of the gods (yajantaṃ saha daivataiḥ). [7-18-2]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/3",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "संवर्तो नाम ब्रह्मर्षिः साक्षाद्भ्राता बृहस्पतेः | याजयामास धर्मज्ञः सर्वैर्देवगणैर्वृतः || ७-१८-३",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A brahmarṣi named Saṃvarta (saṃvarto nāma brahmarṣiḥ), the full brother of Bṛhaspati (sākṣād bhrātā bṛhaspateḥ) and knower of dharma (dharmajñaḥ), was officiating at the sacrifice (yājayām āsa), surrounded by all the hosts of gods (sarvair devagaṇair vṛtaḥ). [7-18-3]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/4",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "दृष्ट्वा देवास्तु तद्रक्षो वरदानेन दुर्जयम् | तिर्यग्योनिं समाविष्टास्तस्य दर्शनभीरवः || ७-१८-४",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Beholding that rākṣasa, unconquerable by virtue of his boon (varadānena durjayam), the gods, fearful even of meeting his gaze (tasya darśana-bhīravaḥ), entered into animal wombs (tiryag-yoniṃ samāviṣṭāḥ). [7-18-4]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/5",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "इन्द्रो मयूरः संवृत्तो धर्मराजस्तु वायसः | कृकलासो धनाध्यक्षो हंसश्च वरुणो ऽभवत् || ७-१८-५",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Indra became a peacock (indro mayūraḥ saṃvṛttaḥ), Dharmarāja [Yama] a crow (dharmarājas tu vāyasaḥ), the Lord of Wealth [Kubera] a chameleon (kṛkalāso dhanādhyakṣaḥ), and Varuṇa became a wild swan (haṃsaś ca varuṇo ’bhavat). [7-18-5]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/6",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "अन्येष्वपि गतेष्वेवं देवेष्वरिनिषूदन | रावणः प्राविशद्यज्ञं सारमेय इवाशुचिः || ७-१८-६",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the other gods too had departed in this same manner (anyeṣv api gateṣv evaṃ deveṣu), O slayer of foes (ariniṣūdana), Rāvaṇa entered the sacrifice (prāviśad yajñam) like an impure hound (sārameya ivāśuciḥ). [7-18-6]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/7",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "तं च राजानमासाद्य रावणो राक्षसाधिपः | प्राह युद्धं प्रयच्छेति निर्जितो ऽस्मीति वा वद || ७-१८-७",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Approaching that king, Rāvaṇa, overlord of the rākṣasas (rāvaṇo rākṣasādhipaḥ), declared: “Grant me battle (yuddhaṃ prayaccha), or else declare ‘I am vanquished’ (nirjito ’smīti vā vada)!” [7-18-7]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/8",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "ततो मरुत्तो नृपतिः को भवानित्युवाच तम् | अपहासं ततो मुक्त्वा रावणो वाक्यमब्रवीत् || ७-१८-८",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thereupon King Marutta said to him, “Who are you (ko bhavān)?” Letting out a derisive laugh (apahāsaṃ tato muktvā), Rāvaṇa then spoke these words: [7-18-8]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/9",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "अकुतूहलभावेन प्रीतो ऽस्मि तव पार्थिव | धनदस्यानुजं यो मां नावगच्छसि रावणम् || ७-१८-९",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“I am delighted with your unawed indifference, O lord of earth (akutūhala-bhāvena prīto ’smi tava pārthiva), that you do not recognize me—Rāvaṇa, the younger brother of the Giver of Wealth (dhanadasyānujaṃ ... rāvaṇam)! [7-18-9]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/10",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "त्रिषु लोकेषु को ऽन्यो ऽस्ति यो न जानाति मे बलम् | भ्रातरं येन निर्जित्य विमानमिदमाहृतम् | ततो मरुत्तः स नृपस्तं रावणमथाब्रवीत् || ७-१८-१०",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Who else exists across the three worlds (triṣu lokeṣu ko ’nyo ’sti) who does not know my might (yo na jānāti me balam), by whom my brother was conquered and this aerial car carried off (bhrātaraṃ yena nirjitya vimānam idam āhṛtam)?” Then that king Marutta addressed Rāvaṇa thus: [7-18-10]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/11",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "धन्यः खलु भवान्येन ज्येष्ठो भ्राता रणे जितः | न त्वया सदृशः श्लाध्यस्त्रिषु लोकेषु विद्यते || ७-१८-११",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Blessed indeed are you (dhanyaḥ khalu bhavān), by whom an elder brother was conquered in battle (yena jyeṣṭho bhrātā raṇe jitaḥ)! No one as praiseworthy as you (na tvayā sadṛśaḥ ślādhyaḥ) exists in all the three worlds! [7-18-11]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/12",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "नाधर्मसहितं श्लाध्यं तल्लोकं प्रतिसंहितम् | कर्म दौरात्म्यकं कृत्वा श्लाघ्यसे भ्रातृनिर्जयात् || ७-१८-१२",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“No deed bound up with unrighteousness is praiseworthy (nādharma-sahitaṃ ślādhyam) or esteemed throughout the world (tal lokaṃ pratisaṃhitam); having committed an act of sheer wickedness (karma daurātmyakaṃ kṛtvā), you boast of conquering your own brother (ślāghyase bhrātṛ-nirjayāt)! [7-18-12]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/13",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "क त्वं प्राक्केवलं धर्मं चरित्वा लब्धवान्वरम् | श्रूतपूर्वं हि न मया भाषसे यादृशं स्वयम् || ७-१८-१३",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“What pure dharma did you formerly practice (prāk kevalaṃ dharmaṃ caritvā) to obtain your boon (labdhavān varam)? Never before have I heard (śrutapūrvaṃ hi na mayā) such words as you yourself now utter (bhāṣase yādṛśaṃ svayam)! [7-18-13]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/14",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "तिष्ठेदानीं न मे जीवन्प्रतियास्यसि दुर्मते | अद्य त्वां निशितैर्बाणैः प्रेषयामि यमक्षयम् || ७-१८-१४",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Stand fast now—you shall not depart alive from me, O evil-minded wretch (na me jīvan pratiyāsyasi durmate)! This very day I shall dispatch you with keen shafts (niśitair bāṇaiḥ) to the abode of Yama (preṣayāmi yamakṣayam)!” [7-18-14]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/15",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "ततः शरासनं गृह्य सायकांश्च नराधिपः | रणाय निर्ययौ क्रुद्धः संवर्तो मार्गमावृणोत् || ७-१८-१५",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thereupon, seizing his bow and arrows (śarāsanaṃ gṛhya sāyakāṃś ca), that lord of men (narādhipaḥ) sallied forth in wrath for combat (raṇāya niryayau kruddhaḥ), when Saṃvarta blocked the path (saṃvarto mārgam āvṛṇot). [7-18-15]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/16",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "सो ऽब्रवीत्स्नेहसंयुक्तं मरुत्तं तं महानृषिः | श्रोतव्यं यदि मद्वाक्यं सम्प्रहारो न ते क्षमः | माहेश्वरमिदं सत्रमसमाप्तं कुलं दहेत् || ७-१८-१६",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That great sage spoke with affection (sneha-saṃyuktam) to Marutta: “If my word is to be heeded (śrotavyaṃ yadi mad-vākyam), combat is not fitting for you (samprahāro na te kṣamaḥ); this sacrificial session of Maheśvara (māheśvaram idaṃ satram), left unfinished, would burn your entire lineage (asamāptaṃ kulaṃ dahet)! [7-18-16]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/17",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "माहेश्वरमिदं सत्रमसमाप्तं कुलं दहेत् ।। 7.18.17 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This sacrifice of Maheshvara (Shiva), if left unfinished, would consume your whole line."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/18",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "दीक्षितस्य कुतो युद्धं क्रोधित्वं दीक्षिते कुतः । संशयश्च जये नित्यं राक्षसश्च सुदुर्जयः ।। 7.18.18 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“How can there be warfare for one consecrated in sacrifice (dīkṣitasya kuto yuddham), and how can wrathfulness dwell in a consecrated sacrificer (krodhitvaṃ dīkṣite kutaḥ)? Moreover, victory is ever uncertain (saṃśayaś ca jaye nityam), and this rākṣasa is exceedingly hard to vanquish (rākṣasaś ca sudurjayaḥ)!” [7-18-18]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/19",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "स निवृत्तो गुरोर्वाक्यान्मरुत्तः पृथिवीपतिः । विसृज्य सशरं चापं स्वस्थो मखमुखो ऽभवत् ।। 7.18.19 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Desisting at his preceptor’s word (sa nivṛtto guror vākyāt), Marutta, lord of the earth (pṛthivīpatiḥ), laid down his bow with its arrows (visṛjya saśaraṃ cāpam) and, restored to composure, turned his face toward the sacrifice (svastho makhamukho ’bhavat). [7-18-19]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/20",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "ततस्तं निर्जितं मत्वा घोषयामास वै शुकः । रावणो जयतीत्युच्चैर्हर्षान्नादं विमुक्तवान् ।। 7.18.20 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thereupon, deeming him vanquished (taṃ nirjitaṃ matvā), Śuka loudly proclaimed (ghoṣayām āsa vai śukaḥ), “Rāvaṇa is victorious (rāvaṇo jayati)!” and let out a roar of exultation (harṣān nādaṃ vimuktavān). [7-18-20]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/21",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "तान्भक्षयित्वा तत्रस्थान्महर्षीन्यज्ञमागतान् । वितृप्तो रुधिरैस्तेषां पुनः सम्प्रययौ महीम् ।। 7.18.21 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having devoured the great sages assembled there (tān bhakṣayitvā tatrasthān maharṣīn) who had come to the sacrifice (yajñam āgatān), and sated to the full with their blood (vitṛpto rudhirais teṣām), Rāvaṇa set forth once more across the earth (punaḥ samprayayau mahīm). [7-18-21]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/22",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "रावणे तु गते देवाः सेन्द्राश्चैव दिवौकसः । ततः स्वां योनिमासाद्य तानि सत्त्वानि चाब्रुवन् ।। 7.18.22 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When Rāvaṇa had departed (rāvaṇe tu gate), the gods—the sky-dwellers led by Indra (devāḥ sendrāś caiva divaukasaḥ)—then resumed their own proper forms (svāṃ yonim āsādya) and addressed those creatures (tāni sattvāni cābruvan): [7-18-22]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/23",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "हर्षात्तदाब्रवीदिन्द्रो मयूरं नीलबर्हिणम् । प्रीतो ऽस्मि तव धर्मज्ञ भुजङ्गाद्धि न ते भयम् ।। 7.18.23 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With delight Indra then spoke to the dark-plumed peacock (mayūraṃ nīla-barhiṇam): “I am pleased with you, O knower of dharma (prīto ’smi tava dharmajña)—indeed, you shall have no fear from serpents (bhujaṅgād dhi na te bhayam)! [7-18-23]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/24",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "इदं नेत्रसहस्रं तु यत्त्वद्बर्हे भविष्यति । वर्षमाणे मयि मुदं प्राप्स्यसे प्रीतिलक्षणाम् । एवमिन्द्रो वरं प्रादान्मयूरस्य सुरेश्वरः ।। 7.18.24 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“And these thousand eyes of mine (idaṃ netra-sahasraṃ tu) shall appear upon your tail-plumes (yat tvad-barhe bhaviṣyati); whenever I pour down rain (varṣamāṇe mayi), you shall attain joy bearing the mark of my favor (mudaṃ prāpsyase prīti-lakṣaṇām)!” Thus did Indra, lord of the gods, bestow a boon upon the peacock (varaṃ prādān mayūrasya). [7-18-24]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/25",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "नीलाः किल पुरा बर्हा मयूराणां नराधिप । सुराधिपाद्वरं प्राप्य गताः सर्वे ऽपि बर्हिणः ।। 7.18.25 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Formerly, O lord of men (narādhipa), the tail-feathers of peacocks were simply dark blue (nīlāḥ kila purā barhā mayūrāṇām); upon receiving that boon from the sovereign of the gods (surādhipād varaṃ prāpya), all of them became truly splendid-plumed (gatāḥ sarve ’pi barhiṇaḥ). [7-18-25]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/26",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "धर्मराजो ऽब्रवीद्राम प्राग्वंशे वायसं स्थितम् । पक्षिंस्तवास्मि सुप्रीतः प्रीतस्य वचनं शृणु ।। 7.18.26 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dharmarāja then spoke, O Rāma, to the crow perched upon the eastern sacrificial pavilion (prāgvaṃśe vāyasaṃ sthitam): “O bird, I am greatly pleased with you (pakṣiṃs tavāsmi suprītaḥ)—hear now the word of one who is pleased (prītasya vacanaṃ śṛṇu)! [7-18-26]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/27",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "यथान्ये विविधै रोगै; पीड्यन्ते प्राणिनो मया । ते न ते प्रभविष्यन्ति मयि प्रीते न संशयः ।। 7.18.27 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'As other living creatures are afflicted by me with various diseases, those diseases shall have no power over you, since I am pleased — of this there is no doubt.'"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/28",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "मृत्युतस्ते भयं नास्ति वरान्मम विहङ्गम । यावत्त्वां न वधिष्यन्ति नरास्तावद्भविष्यसि ।। 7.18.28 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“You shall have no fear from death (mṛtyutas te bhayaṃ nāsti) by my boon, O sky-ranger (varān mama vihaṅgama); so long as men do not slay you (yāvat tvāṃ na vadhiṣyanti narāḥ), so long shall you live (tāvad bhaviṣyasi)! [7-18-28]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/29",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "एते मद्विषयस्था वै मानवाः क्षुद्भयार्दिताः । त्वयि भुक्ते तु तृप्तास्ते भविष्यन्ति सबान्धवाः ।। 7.18.29 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“And these mortals abiding in my realm (ete mad-viṣayasthā vai mānavāḥ), tormented by hunger and dread (kṣud-bhayārditāḥ)—when you have eaten (tvayi bhukte tu), they together with their kinsmen shall become completely satisfied (tṛptās te bhaviṣyanti sabāndhavāḥ)!” [7-18-29]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/30",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "वरुणस्त्वब्रवीद्धंसं गङ्गातोयविहारिणम् । श्रूयतां प्रीतिसंयुक्तं वचः पत्ररथेश्वर ।। 7.18.30 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Varuṇa in turn spoke to the swan sporting in the waters of the Gaṅgā (haṃsaṃ gaṅgā-toya-vihāriṇam): “Let this affectionate speech be heard (śrūyatāṃ prīti-saṃyuktaṃ vacaḥ), O sovereign of winged creatures (patraratheśvara)! [7-18-30]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/31",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "वर्णो मनोहरः सौम्यश्चन्द्रमण्डलसन्निभः । भविष्यति तवोदग्रः शुद्धफेनसमप्रभः ।। 7.18.31 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“A captivating and serene hue (varṇo manoharaḥ saumyaḥ), resembling the orb of the full moon (candramaṇḍala-sannibhaḥ), lofty and bright as pure white foam (udagraḥ śuddha-phena-samaprabhaḥ), shall henceforth be yours (bhaviṣyati)! [7-18-31]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/32",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "मच्छरीरं समासाद्य कान्तो नित्यं भविष्यसि । प्राप्स्यसे चातुलां प्रीतिमेतन्मे प्रीतिलक्षणम् ।। 7.18.32 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Entering my very body (mac-charīraṃ samāsādya), you shall ever remain lovely (kānto nityaṃ bhaviṣyasi) and attain incomparable delight (prāpsyase cātulāṃ prītim)—this shall be the token of my favor (etan me prīti-lakṣaṇam)!” [7-18-32]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/33",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "हंसानां हि पुरा राम नीलवर्णः सपाण्डुरः । पक्षा नीलाग्रसंवीताः क्रोडाः शष्पाग्रनिर्मलाः ।। 7.18.33 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Formerly, O Rāma, the hue of swans was blue mingled with pale white (nīla-varṇaḥ sapāṇḍuraḥ): their wings were bordered at the tips with dark blue (pakṣā nīlāgra-saṃvītāḥ), and their breasts spotless as tips of tender young grass (kroḍāḥ śaṣpāgra-nirmalāḥ). [7-18-33]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/34",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "अथाब्रवीद्वैश्रवणः कृकलासं गिरौ स्थितम् । हैरण्यं सम्प्रयच्छामि वर्णं प्रीतस्तवाप्यहम् ।। 7.18.34 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then Vaiśravaṇa [Kubera] addressed the chameleon perched upon the mountain (kṛkalāsaṃ girau sthitam): “Pleased with you as well, I bestow upon you a golden hue (hairaṇyaṃ samprayacchāmi varṇaṃ prītas tavāpy aham)! [7-18-34]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/35",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "सद्रव्यं च शिरो नित्यं भविष्यति तवाक्षयम् । एष काञ्चनको वर्णो मत्प्रीत्या ते भविष्यति ।। 7.18.35 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Your head shall forever be endowed with golden splendor, imperishable (sadravyaṃ ca śiro nityaṃ bhaviṣyati tavākṣayam); through my favor this golden color (eṣa kāñcanako varṇaḥ) shall ever be yours!” [7-18-35]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18/36",
+      "url": "https://www.siva.sh/ramayana/uttara-kanda/18/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "एवं दत्त्वा वरांस्तेभ्यस्तस्मिन्यज्ञोत्सवे सुराः । निवृत्ताः सह राज्ञा ते पुनः स्वभवनं गताः ।। 7.18.36 ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having thus bestowed boons upon them at that sacrificial festival (evaṃ dattvā varāṃs tebhyas tasmin yajñotsave), those gods (surāḥ), turning back together with the king (nivṛttāḥ saha rājñā te), departed once more to their own celestial abode (punaḥ svabhavanaṃ gatāḥ). [7-18-36]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/uttara-kanda/18"
+      }
+    }
+  ]
+}

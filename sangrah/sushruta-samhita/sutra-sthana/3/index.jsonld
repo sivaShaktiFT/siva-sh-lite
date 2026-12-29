@@ -1,0 +1,974 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3",
+  "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3",
+  "lite:kind": "chapter",
+  "position": 3,
+  "name": "Classification of Ayurveda",
+  "alternativeHeadline": "अध्ययनसंप्रदानीयाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 56,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/1",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": " अथातोऽध्ययनसम्प्रदानीयमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discuss the chapter which deals with the classification of the Ayurveda and the order [in which the venerable Dhanvantari discoursed on them to his pupils]. Adhyayana-Sampradaniya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/2",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Thus spoke the Lord Dhanvantari.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/3",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "प्रागभिहितं सविंशमध्यायशतं पञ्चसु स्थानेषु | तत्र सूत्रस्थानमध्यायाः [१] षट्चत्वारिंशत्, षोडश निदानानि, दश शारीराणि, चत्वारिंशच्चिकित्सितानि, अष्टौ कल्पाः, तदुत्तरं षट्षष्टिः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It has been stated before, that a hundred and twenty chapters have been distributed among the five parts or subdivisions (of the present work, in the following order Forty six in the part of Definitive Aphorisms ( Sutra-Sthana); sixteen in the part dealing with the Etiology of diseases (Nidana); ten in the part explaining the Anatomy and physiology of the human body (Sharira Sthana); forty in the part of Therapeutics Chikitsita; and eight in the part dealing with poisons and their antidotes (Kalpa-Sthana). In addition to these the Uttara-Tantra consists of sixty-six chapters."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/4",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "वेदोत्पत्तिः शिष्यनयस्तथाऽध्ययनदानिकः | प्रभाषणाग्रहरणावृतुचर्याऽथ यान्त्रिकः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The origins of the Veda, the methods of teaching disciples, the rules for studying and giving instruction, as well as the practices for recitation, the handling of manuscripts, and the mechanical aspects are covered.\" "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/5",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "शस्त्रावचारणं योग्या विशिखा क्षारकल्पनम् | अग्निकर्म जलौकाख्यो ह्यध्यायो रक्तवर्णनम् ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The section on the use of weapons, the preparation of arrows, the methods of alkaline treatment, the procedures involving fire, and the description of blood-colored phenomena are covered in this chapter.\" "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/6",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "दोषधातुमलाद्यानां विज्ञानाध्याय एव च | कर्णव्यधामपक्वैषावालेपो व्रण्युपासनम् ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The chapter on the understanding of the doshas, dhatus, and malas includes the knowledge of ear diseases, the treatment of wounds, the application of ointments, and the care of wounds.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/7",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "हिताहितो व्रणप्रश्नो व्रणास्रावश्च यः पृथक् | कृत्याकृत्यविधिर्व्याधिसमुद्देशीय एव च ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The chapter on what is beneficial and detrimental, the questions regarding wounds, the exudation from wounds, and the instructions on actions to be taken or avoided in the context of diseases, is indeed separate and specifically related to diseases.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/8",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "विनिश्चयः शस्त्रविधौ प्रनष्टज्ञानिकस्तथा | शल्योद्धृतिर्व्रणज्ञानं दूतस्वप्ननिदर्शनम् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The determination of the appropriate use of instruments, the lost or confused knowledge of science, the removal of foreign bodies, the knowledge of wounds, and the indications of messengers and dreams are also covered.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/9",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "पञ्चेन्द्रियं तथा छाया स्वभावाद्वैकृतं तथा | अवारणो युक्तसेनीय आतुरक्रमभूमिकौ ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The five senses, as well as the shadow (or reflection), are naturally subject to alteration. The coverings (or conditions) and the appropriate application for the stages of illness and treatment are also included.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/10",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "मिश्रकाख्यो  द्रव्यगणः संशुद्धौ शमने च यः | द्रव्यादीनां च विज्ञानं विशेषो द्रव्यगोऽपरः ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The tenth chapter describes the category of substances known as Mishrakākhya. It explains the purification of substances, their application in treatment, and the special knowledge of substances and their properties.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/11",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "रसज्ञानं वमनार्थमध्यायो रेचनाय च | द्रवद्रव्यविधिस्तद्वदन्नपानविधिस्तथा ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The eleventh chapter deals with the knowledge of Rasa (taste or essence) for purposes of emesis (vomiting) and purgation. It also covers the methods of administering liquids and substances for these treatments.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/12",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "सूचनात् सूत्रणाच्चैव सवनाच्चार्थसन्ततेः  | षट्चत्वारिंशदध्यायं सूत्रस्थानं प्रचक्षते ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The twelfth chapter specifies that there are forty-six chapters in the Sutrasthana (the section on principles). This is according to the instruction, the systematization, and the continuity of meaning.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/13",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "वातव्याधिकमर्शांसि साश्मरिश्च भगन्दरः | कुष्ठमेहोदरं मूढो [१] विद्रधिः परिसर्पणम् ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The thirteenth chapter deals with disorders associated with excessive vata, including those involving stones, diseases of the nose, leprosy, dropsy, and various types of ulcers, along with conditions like fistulas and the management of these ailments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/14",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "ग्रन्थिवृद्धिक्षुद्रशूकभग्नाश्च  मुखरोगिकम् | हेतुलक्षणनिर्देशान्निदानानीति षोडश ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The fourteenth chapter addresses conditions like growths, minor disorders, injuries, diseases of the mouth, and various indications and classifications related to the causes and diagnosis of these conditions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/15",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "भूतचिन्ता रजःशुद्धिर्गर्भावक्रान्तिरेव च | व्याकरणं च गर्भस्य शरीरस्य च यत्स्मृतम् ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The fifteenth chapter covers the following topics: the consideration of elements (bhuta), purification of rajas (mental and physiological activity), complications in pregnancy (garbha), and the methodology for managing and understanding these conditions. It also includes the study of the body (sharira) and its functions as it pertains to these areas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/16",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "प्रत्येकं मर्मनिर्देशः सिरावर्णनमेव च | सिराव्यधो धमनीनां गर्भिण्या व्याकृतिस्तथा ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This chapter deals with the description of each vital point (marmas), the details of veins (siras), and the complications (vyakriti) related to pregnant women (garbhini). It also includes an explanation of the arteries (dhamanis)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/17",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "निर्दिष्टानि दशैतानि शारीराणि महर्षिणा | विज्ञानार्थं शरीरस्य भिषजां योगिनामपि ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The ten bodily systems (shariiras) have been described by the great sage for the purpose of understanding the body, useful for both physicians and yogis."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/18",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "द्विव्रणीयो व्रणः सद्यो भग्नानां वातरोगिकम् | महावातिकमर्शांसि साश्मरिश्च भगन्दरः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A two-fold wound is one that is either immediate or caused by a fracture, affecting Vata (wind) disorders. It includes major conditions like chronic skin diseases, leprosy, and piles."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/19",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "कुष्ठानां महतां चापि मैहिकं पैडिकं तथा | मधुमेहचिकित्सा च तथा चोदरिणामपि ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Treatment for significant skin diseases includes leprosy and disorders related to diabetes, as well as for various types of jaundice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/20",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "मूढगर्भचिकित्सा च विद्रधीनां विसर्पिणाम् | ग्रन्थिवृद्ध्युपदंशानां तथा च क्षुद्ररोगिणाम् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment for conditions such as obstructed pregnancy, leprosy, and spreading skin diseases, as well as for glandular swellings, elephantiasis, and minor ailments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/21",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "शूकदोषचिकित्सा च तथा च मुखरोगिणाम् | शोफस्यानागतानां च निषेधो मिश्रकं तथा ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment for disorders caused by seminal impurities, diseases of the mouth, and conditions leading to swelling. Also, the prohibition of using mixtures for certain conditions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/22",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "वाजीकरं च यत् क्षीणे सर्वाबाधशमोऽपि च | मेधायुष्करणं चापि स्वभावव्याधिवारणम् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The remedy for weakness, which is also effective in relieving all ailments; it is beneficial for enhancing intellect and longevity, and it helps in preventing natural diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/23",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "निवृत्तसन्तापकरं कीर्तितं च रसायनम् | स्नेहोपयौगिकः स्वेदो वमने सविरेचने ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The substance known as Rasayana, which alleviates suffering and is renowned for its benefits. It is used in the forms of oleation, sweating, emesis, and purgation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/24",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "तयोर्व्यापच्चिकित्सा च नेत्रबस्तिविभागिकः | नेत्रबस्तिविपत्सिद्धिस्तथा चोत्तरबस्तिकः ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment for these conditions involves the following:  Vyayapacchikitsa: Treatment for chronic ailments. Netra Basti Vibhaga: Division and application of eye therapy through Basti (medicated enema). Netra Basti Vipatsiddhi: Effectiveness of eye therapy. Uttara Basti: Application of Basti (medicated enema) for upper body ailments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/25",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "निरूहक्रमसञ्ज्ञश्च तथैवातुरसञ्ज्ञकः | धूमनस्यविधिश्चान्त्यश्चत्वारिंशदिति स्मृताः ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment includes:  Niruha Kramasanjna: The systematic approach for Niruha (medicated enema) treatment. Aturasanjna: The classification or treatment of ailments in the context of Niruha. Dhoomanasya Vidhi: The procedure for treating nasal disorders through smoke therapy. Antya: The concluding or final stages of treatment. These are part of the forty-four (or chatuḥṣaṣṭi) treatments as described."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/26",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "प्रायश्चित्तं प्रशमनं चिकित्सा शान्तिकर्म च | पर्यायास्तस्य निर्देशाच्चिकित्सास्थानमुच्यते ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatments for:  Prayaschitta: Atonement or repentance treatments. Prashamana: Methods for alleviating symptoms or providing relief. Chikitsa: Therapeutic treatment. Shantikarama: Peaceful or calming procedures. These are also included in the treatment methods, and the guidelines for these treatments are specified in the text."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/27",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "अन्नस्य रक्षा विज्ञानं स्थावरस्येतरस्य च | सर्पदष्टविषज्ञानं तस्यैव च चिकित्सितम् ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The science of preserving food and the knowledge of treating bites from serpents and other poisons are also covered within the same framework of treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/28",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "दुन्दुभेर्मूषिकाणां च कीटानां कल्प एव च | अष्टौ कल्पाः समाख्याता विषभेषजकल्पनात् ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The eight types of remedies (Kalpas) include those for the ailments caused by the bites of Dundubhi (a mythical creature), mice, and insects, as well as the formulation of antidotes for poison."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/29",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "अध्यायानां शतं विंशमेवमेतदुदीरितम् || अतः परं स्वनाम्नैव तन्त्रमुत्तरमुच्यते ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The number of chapters is said to be one hundred and twenty-five. Therefore, the remainder is designated as the concluding Tantra under its own name. This Tantra, ascribed to those who have undertaken its composition, addresses the following issues."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/30",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "अधिकृत्य कृतं यस्मात्तन्त्रमेतदुपद्रवान् | औपद्रविक इत्येष तस्याग्र्यत्वान्निरुच्यते ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Since this Tantra has been compiled by an authorized person, it is considered as a primary work. It is referred to as \"Upadravika\" due to its prominent status."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/31",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "सन्धौ वर्त्मनि शुक्ले च कृष्णे सर्वत्र दृष्टिषु | संविज्ञानार्थमध्याया गदानां तु प्रति प्रति ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the context of the three times (dawn, noon, and night), and on the white and black days, in all visions, the chapters related to the knowledge of the essence of the text are enumerated in detail."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/32",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "चिकित्साप्रविभागीयो वाताभिष्यन्दवारणः | पैत्तस्य श्लैष्मिकस्यापि रौधिरस्य तथैव च ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The division concerning treatments for diseases involves methods for addressing disorders caused by Vata, Abhishyanda (congestion), and Varana (protection), as well as for Pitta, Shleshma (mucus), and Roudhira (blood) imbalances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/33",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "लेख्यभेद्यनिषेधौ च छेद्यानां वर्त्मदृष्टिषु | क्रियाकल्पोऽभिघातश्च कर्णोत्थास्तच्चिकित्सितम् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The classification of methods for treating lesions, prohibitions, and separations, as well as the techniques for treating injuries and conditions arising in the ear, are also included in this chapter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/34",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "घ्राणोत्थानां च विज्ञानं तद्गदप्रतिषेधनम् | प्रतिश्यायनिषेधश्च शिरोगदविवेचनम् ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The knowledge about conditions arising from the nose, their remedies, the prevention of recurrence, the prohibition of symptoms, and the distinctions of head diseases are included."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/35",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "चिकित्सा तद्गदानां च शालाक्यं तन्त्रमुच्यते | नवग्रहाकृतिज्ञानं स्कन्दस्य च निषेधनम् ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment and knowledge related to various diseases, including the understanding of the Nine Planets' forms and the prevention of ailments related to Skanda, are included in this tantra."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/36",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "अपस्मारशकुन्योश्च रेवत्याश्च पुनः पृथक् | पूतनायास्तथाऽन्धायाः शीतपूतनमण्डिका ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatments for epilepsy and various forms of tremors, as well as for specific conditions like the ailments associated with Revati, are covered separately. Additionally, it addresses the treatment of conditions related to Putana, blindness, and diseases caused by cold and poison."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/37",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "नैगमेषचिकित्सा च ग्रहोत्पत्तिः सयोनिजा | कुमारतन्त्रमित्येतच्छारीरेषु च कीर्तितम् ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatments related to Naimesha (the lunar divisions), the causes of afflictions caused by celestial bodies, and Sayonija (inborn conditions) are described. Additionally, the text includes details on the Kumaratantra (pediatrics) and related aspects, all within the realm of Shariira (physical medicine)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/38",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "ज्वरातिसारशोषाणां गुल्महृद्रोगिणामपि | पाण्डूनां रक्तपित्तस्य मूर्च्छायाः पानजाश्च ये ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Treatments for jvara (fever), atisara (diarrhea), shosha (emaciation), gulma (abdominal tumors), hridroga (heart disease), pandu (anemia), raktapitta (bleeding disorders), moorchchhaya (fainting), and paana (intoxication) are described."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/39",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "तृष्णायाश्छर्दिहिक्कानां निषेधः श्वासकासयोः | स्वरभेदचिकित्सा च कृम्युदावर्तिनोः पृथक् ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatments for trishna (thirst), chardhi (vomiting), hikka (hiccup), nishedha (restriction) for shwasa (asthma) and kasa (cough), swara-bheda (voice disorders), krimi (parasitic infections), udavarta (intestinal obstruction), and other conditions are described separately."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/40",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "विसूचिकारोचकयोर्मूत्राघातविकृच्छ्रयोः | इति कायचिकित्सायाः शेषमत्र प्रकीर्तितम् ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The remaining aspects of kaya-chikitsa (general treatment) related to visuchika (dysentery), rochaka (anorexia), mutraghata (urinary obstruction), and vikruchchhaya (wasting) are described here."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/41",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "अमानुषनिषेधश्च तथाऽऽपस्मारिकोऽपरः | उन्मादप्रतिषेधश्च भूतविद्या निरुच्यते ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The prohibition of supernatural actions, the treatment of apasmara (epilepsy), the prevention of unmada (madness), and the principles of bhuta-vidya (spiritual science) are discussed here."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/42",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "रसभेदाः स्वस्थवृत्तं युक्तयस्तान्त्रिकाश्च याः | दोषभेदा इति ज्ञेया अध्यायास्तन्त्रभूषणाः ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The distinctions of rasa (taste), the healthy constitution, the methods of treatment, and the divisions of doshas (bodily humors) are to be known as the chapters of the Tantra that embellish the knowledge."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/43",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "श्रेष्ठत्वादुत्तरं ह्येतत्तन्त्रमाहुर्महर्षयः | बह्वर्थसङ्ग्रहाच्छ्रेष्ठमुत्तरं वाऽपि पश्चिमम् ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to its superiority, this Tantra is considered the best by the great sages. Because it encompasses many aspects of knowledge, it is regarded as superior, even if compared to the later or western ones."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/44",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "शालाक्यतन्त्रं कौमारं चिकित्सा कायिकी च या | भूतविद्येति चत्वारि तन्त्रे तूत्तरसञ्ज्ञिते ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The four Tantras are: Shalakyatantra, Kumāratantra, Chikitsā Kāyiki, and Bhūta Vidyā. Among these, the Uttara Tantra is the one that is considered superior."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/45",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "वाजीकरं चिकित्सासु रसायनविधिस्तथा | विषतन्त्रं पुनः कल्पाः शल्यज्ञानं समन्ततः ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the medical sciences, the following are emphasized:  Vājīkaraṇa: Rejuvenation therapy Rasāyana: Alchemical and rejuvenative treatments Viṣatantra: Poison treatments Kalpāḥ: Formulations or recipes Śalya: Surgical knowledge"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/46",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "इत्यष्टाङ्गमिदं तन्त्रमादिदेवप्रकाशितम् | विधिनाऽधीत्य युञ्जाना भवन्ति प्राणदा भुवि ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, this Tantra, as revealed by Ādideva (the primordial deity), is comprised of the Eightfold Path. By studying it according to the prescribed method and practicing it, one becomes a life-giver on earth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/47",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "एतद्ध्यवश्यमध्येयम्, अधीत्य च कर्माप्यवश्यमुपासितव्यम्, उभयज्ञो हि भिषग् राजार्हो भवति ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This must be studied with diligence and practiced accordingly; indeed, a physician who performs both the study and the practice is worthy of royal respect."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/48",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "भवन्ति चात्र- यस्तु केवलशास्त्रज्ञः कर्मस्वपरिनिष्ठितः | स मुह्यत्यातुरं प्राप्य प्राप्य भीरुरिवाहवम् ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who is only knowledgeable in the scriptures but does not engage in practical application will bewilder the patient when faced with a real case, much like a cowardly person facing a dangerous situation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/49",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "यस्तु कर्मसु निष्णातो धार्ष्ट्याच्छास्त्रबहिष्कृतः | स सत्सु पूजां नाप्नोति वधं चर्च्छति राजतः ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who is skilled in practical work but disregards the scriptures out of arrogance will not gain respect from the good people; instead, he will be scorned and treated with contempt like a criminal."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/50",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "उभावेतावनिपुणावसमर्थौ स्वकर्मणि | अर्धवेदधरावेतावेकपक्षाविव द्विजौ ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Both types of practitioners—one skilled in only theoretical knowledge but not in practical application, and the other proficient in practical work but lacking in theoretical knowledge—are like two Brahmins who, although versed in half of the Veda each, are incomplete and limited in their capabilities."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/51",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "ओषध्योऽमृतकल्पास्तु शस्त्राशनिविषोपमाः | भवन्त्यज्ञैरुपहृतास्तस्मादेतान् [१] विवर्जयेत् ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Medicines that are like nectar and those that are compared to weapons or tools should be avoided. These should be shunned because they are often offered with rituals or ceremonies, which can be misleading."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/52",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "स्नेहादिष्वनभिज्ञो यश्छेद्यादिषु च कर्मसु | स निहन्ति जनं लोभात् कुवैद्यो नृपदोषतः ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who is ignorant of the methods related to oils and other treatments, and who performs procedures involving cutting and other techniques without proper knowledge, harms people out of greed. Such a person is known as a quack and is at fault before the king."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/53",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "यस्तूभयज्ञो मतिमान् स समर्थोऽर्थसाधने | आहवे कर्म निर्वोढुं द्विचक्रः स्यन्दनो यथा ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who is knowledgeable in both theory and practice, and who is proficient in the application of his skills, is capable of performing tasks successfully, much like a well-functioning two-wheeled chariot that smoothly accomplishes its journey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/54",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "अथ वत्स! तदेतदध्येयं यथा तथोपधारय मया प्रोच्यमानं- अथ शुचये कृतोत्तरासङ्गायाव्याकुलायोपस्थितायाध्ययनकाले शिष्याय यथाशक्ति गुरुरुपदिशेत् पदं पादं श्लोकं वा; ते च पदपादश्लोका भूयः क्रमेणानुसन्धेयाः, एवमेकैकशो घटयेदात्मना चानुपठेत्; अद्रुतमविलम्बितमविशङ्कितमननुनासिकं सुव्यक्ताक्षरमपीडितवर्णमक्षिभ्रुवौष्ठहस्तैरनभिनीतं सुसंस्कृतं नात्युच्चैर्नातिनीचैश्च स्वरैः पठेत् | न चान्तरेण कश्चिद्व्रजेत् तयोरधीयानयोः ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O dear one! Therefore, this should be understood as follows: During the period of study, when a disciple, who is pure and attentive, is present, the teacher should instruct them in the verse by teaching one verse or one part of a verse at a time. The disciple should then study these parts in sequence, and memorize them diligently. The recitation should be precise, without hesitation, well-pronounced, and with a clear articulation of letters. It should not be too loud or too soft. The recitation should be done with proper control of the eyes, eyebrows, and lips, and should not be hurried or performed carelessly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/55",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "भवतश्चात्र | शुचिर्गुरुपरो दक्षस्तन्द्रानिद्राविवर्जितः | पठन्नेतेन विधिना शिष्यः शास्त्रान्तमाप्नुयात् ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O dear one, the disciple who is pure, attentive, and free from sloth, and who studies under a competent teacher, following this method, will attain mastery over the scriptures."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/56",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": " वाक्सौष्ठवेऽर्थविज्ञाने प्रागल्भ्ये कर्मनैपुणे | तदभ्यासे च सिद्धौ च यतेताध्ययनान्तगः ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the mastery of eloquence, understanding of meanings, previous knowledge, and skill in actions, one should strive for excellence through practice and continued study."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3"
+      }
+    }
+  ]
+}

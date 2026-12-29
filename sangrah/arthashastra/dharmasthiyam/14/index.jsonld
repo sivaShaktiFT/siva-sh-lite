@@ -1,0 +1,668 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14",
+  "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14",
+  "lite:kind": "chapter",
+  "position": 14,
+  "name": "Rules Regarding Labourers; And Co-Operative Undertaking. ",
+  "alternativeHeadline": "श्रमसहकार",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/arthashastra/dharmasthiyam"
+  },
+  "lite:totalVerses": 38,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/1",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "गृहीत्वा वेतनं कर्म अकुर्वतो भृतकस्य द्वादश पणो दण्डः, संरोधश् च आ करणात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A servant neglecting or unreasonably putting off work for which he has received wages shall be fined 12 panas and be caught-hold of till the work is done. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/2",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "अशक्तः कुत्सिते कर्मणि व्याधौ व्यसने वा अनुशयं लभेत, परेण वा कारयितुम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who is incapable to turn out work, or is engaged to do a mean job, or is suffering from disease, or is involved in calamities shall be shown some concession or allowed to get the work done by a substitute. The loss incurred by his master or employer owing to such delay shall be made good by extra work. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/3",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "तस्य व्यय कर्मणा लभेत भर्ता वा कारयितुम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "An employer may be at liberty to get the work done by (another) provided there is no such adverse condition that the former shall not employ another servant to execute the work, nor shall the latter go elsewhere for work. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/4",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "\"न अन्यस् त्वया कारयितव्यो, मया वा न अन्यस्य कर्तव्यम्\" इत्य् अवरोधे भर्तुर् अकारयतो भृतकस्य अकुर्वतो वा द्वादश पणो दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "An employer not taking work from his labourer or an employee not doing his employers work shall be fined 12 panas. An employee who has received wages to do a certain work which is however, not brought to termination shall not, of his own accord, go elsewhere for work. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/5",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "कर्म निष्ठापने भर्तुर् अन्यत्र गृहीत वेतनो न असकामः कुर्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "My preceptor holds that not taking work on the part of an employer from his employee when the latter is ready, shall be regarded as work done by the labourer. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/6",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "\"उपस्थितम् अकारयतः कृतम् एव विद्याद्\" इत्य् आचार्याः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"If [the employer does] not get the work done when [the employee] is ready, it shall be regarded as work done,\" thus [say] the teachers."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/7",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "न इति कौटिल्यः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But Kautilya objects to it; "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/8",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "कृतस्य वेतनं न अकृतस्य अस्ति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "for wages are to be paid for work done, but not for work that is not done. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/9",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "स चेद् अल्पम् अपि कारयित्वा न कारयेत् कृतम् एव अस्य विद्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If an employer, having caused his labourer to do a part of work, will not cause him to do the rest for which the latter may certainly be ready, then also the unfinished portion of the work has to be regarded as finished. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/10",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "देश काल अतिपातनेन कर्मणाम् अन्यथा करणे वा न असकामः कृतम् अनुमन्येत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But owing to consideration of changes that have occurred in time and place or owing to bad workmanship of the labourer, the employer may not be pleased with what has already been turned out by the labourer."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/11",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "सम्भाषिताद् अधिक क्रियायां प्रयासं न मोघं कुर्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Also the workman may, if unrestrained, do more than agreed upon and thereby cause loss to the employer"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/12",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "तेन संघ भृता व्याख्याताः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The same rules shall apply to guilds of workmen (sanghabhritáh.) "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/13",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "तेषाम् आधिः सप्त रात्रम् आसीत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Guilds of workmen shall have a grace of seven nights over and above the period agreed upon for fulfilling their engagement."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/14",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "ततो अन्यम् उपस्थापयेत्, कर्म निष्पाकं च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Beyond that time they shall find substitutes and get the work completed. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/15",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "न च अनिवेद्य भर्तुः संघः कंचित् परिहरेद् उपनयेद् वा ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Without taking permission from their employer, they shall neither leave out anything undone nor carry away anything with them from the place of work."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/16",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "तस्य अतिक्रमे चतुर् विंशति पणो दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "They shall be fined 24 panas for taking away anything and 12 panas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/17",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "संघेन परिहृतस्य अर्ध दण्डः ॥ इति भृतक अधिकारः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "for leaving out anything undone. Thus the Rules regarding labourers. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/18",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "संघ भृताः सम्भूय समुत्थातारो वा यथा सम्भाषितं वेतनं समं वा विभजेरन् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Guilds of workmen (sanghabhritáh, workmen employed by Companies) as well as those who carry on any cooperative work (sambhúya samutthátarah) shall divide their earnings (vetanam = wages) either equally or as agreed upon among themselves. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/19",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "कर्षण वैदेहका वा सस्य पण्य आरम्भ पर्यवसान अन्तरे सन्नस्य यथा कृतस्य कर्मणः प्रत्यंशं दद्युः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Cultivators or merchants shall, either at the end or in the middle of their cultivation or manufacture, pay to their labourers as much of the latter's share as is proportional to the work done."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/20",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "पुरुष उपस्थाने समग्रम् अंशं दद्युः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the labourers, giving up work in the middle, supply substitutes, they shall be paid their wages in full. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/21",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "संसिद्धे तु उद्धृत पण्ये सन्नस्य तदानीम् एव प्रत्यंशं दद्युः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But when commodities are being manufactured, wages shall be paid out according to the amount of work turned out. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/22",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "सामान्या हि पथि सिद्धिश् च असिद्धिश् च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "for such payment does not affect the favourable or unfavourable results on the way (i.e., in the sale of merchandise by peddlars). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/23",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "प्रक्रान्ते तु कर्मणि स्वस्थस्य अपक्रामतो द्वादश पणो दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A healthy person who deserts his company after work has been begun shall be fined 12 panas. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/24",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "न च प्राकाम्यम् अपक्रमणे ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " for none shall, of his own accord, leave his company. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/25",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "चोरं त्व् अभय पूर्वं कर्मणः प्रत्यंशेन ग्राहयेद्, दद्यात् प्रत्यंशम् अभयं च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Any person who is found to have neglected his share of work by stealth shall be shown mercy (abhayam) for the first time and given a proportional quantity of work anew with promise of proportional share of earnings as well. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/26",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "पुनः स्तेये प्रवासनम्, अन्यत्र गमने च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In case of negligence for a second time or of going elsewhere, he shall be thrown out of the Company (pravásanam)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/27",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "महा अपराधे तु दूष्यवद् आचरेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If he is guilty of a glaring offence (maháparádhe), he shall be treated as the condemned."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/28",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "याजकाः स्वा प्रचार द्रव्य वर्जं यथा सम्भाषितं वेतनं समं वा विभजेरन् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Co-operation in sacrificial acts.) Priests cooperating in a sacrifice shall divide their earnings either equally or as agreed upon excepting what is especially due to each or any of them. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/29",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "अग्निष्टोम आदिषु च क्रतुषु दीक्षणाद् ऊर्ध्वं तृतीयम् अंशं, मध्यम उपसद ऊर्ध्वम् अर्धम् अंशं, सुत्ये प्रातः सवनाद् ऊर्ध्वं पाद ऊनम् अंशम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If a priest employed in such sacrifices as Agnishtoma, etc., dies after the ceremony of consecration, (his claimant) shall get 1/5th of the promised or prescribed present (dakshiná); after the ceremony consecrating the purchase of Soma, ¼th of the present; after the ceremony called Madhyamopasad; or Pravargyodvásana, 1/3rd of the present; and after the ceremony called Maya, ½ of the share. If in the sacrifice called Sutya, the same thing happens after the ceremony called Prátassavana, ¾ths, of the share shall be paid."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/30",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "माध्यन्दिनात् सवनाद् ऊर्ध्वं समग्रम् अंशं लभेत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " after the ceremony called Madhyandina, the present shall be paid in full;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/31",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "नीता हि दक्षिणा भवन्ति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "for by that time the payment of presents shall be over."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/32",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "बृहस्पति सव वर्जं प्रतिसवनं हि दक्षिणा दीयन्ते ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In every sacrifice except the one called Brihaspatisavana, it is usual to pay presents."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/33",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "तेन अहर् गण दक्षिणा व्याख्याताः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The same rule shall apply to the presents payable in Aharganas, sacrifices so called. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/34",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "सनानाम् आ दश अहो रात्रात् शेष भृताः कर्म कुर्युः, अन्ये वा स्व प्रत्ययाः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The surviving priests carrying the balance of the present or any other relatives of a dead priest shall perform the funeral ceremony of the dead for ten days and nights. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/35",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "कर्मण्य् असमाप्ते तु यजमानः सीदेद्, ऋत्विजः कर्म समापय्य दक्षिणां हरेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the sacrificer himself (he who has instituted the sacrifice) dies, then the remaining priests shall complete the sacrifice and carry away the presents. If a sacrificer sends out any priest before completing the sacrifice, he shall be punished with the first amercement. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/36",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "असमाप्ते तु कर्मणि याज्यं याजकं वा त्यजतः पूर्वः साहस दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If a sacrificer sending out a priest happens to be a person who has not kept the sacrificial fire, or to be a preceptor or one who has already performed sacrifices, then the fines shall be 100, 1000, and 1000 panas respectively. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/37",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "अनाहित अग्निः शत गुरु यज्वा च सहस्रगुः । सुरापो वृषली भर्ता ब्रह्महा गुरु तल्पगः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As it is certain that sacrificial merits fall in value when performed in company with a drunkard, the husband of a Súdra woman, a murderer of a Bráhman, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14/38",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/14/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "असत् प्रतिग्रहे युक्तः स्तेनः कुत्सित याजकः । अदोषस् त्यक्तुम् अन्योन्यं कर्म संकर निश्चयात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or one who has violated the chastify of the wife of his preceptor, a receiver of condemnable gifts, or is a thief, or one whose performance of sacrificial acts is condemnable, it is no offence to send out such a priest. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/14"
+      }
+    }
+  ]
+}

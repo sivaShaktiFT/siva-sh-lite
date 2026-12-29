@@ -1,0 +1,787 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18",
+  "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18",
+  "lite:kind": "chapter",
+  "position": 18,
+  "name": "Poulticing and bandaging of wounds",
+  "alternativeHeadline": "व्रणालेपनबन्धविध्यध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 45,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/1",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": " अथातो व्रणालेपनबन्धविधिमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, I will explain the chapter on the methods for applying dressings and binding of wounds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/2",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/3",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "आलेप आद्य उपक्रमः , एष सर्वशोफानां सामान्यः प्रधानतमश्च, तं च प्रतिरोगं वक्ष्यामः- ततो बन्धः प्रधानं, तेन शुद्धिर्व्रणरोपणमस्थिसन्धिस्थैर्यं च ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A medicinal plaster (Alepana) is the primary and most important remedy for all types of swelling. We will now discuss the specific plasters for different diseases. However, bandages (Vandha) play a more crucial role as they are essential for purification, healing of ulcers, and stability of joints."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/4",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "तत्र  प्रतिलोममालिम्पेत् | प्रतिलोमे हि सम्यगौषधमवतिष्ठतेऽनुप्रविशति रोमकूपान् स्वेदवाहिभिश्च सिरामुखैर्वीर्यं प्राप्नोति ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " medicinal plaster should be applied in the opposite direction to the local hair growth (Pratiloma). When applied in this manner, the plaster adheres firmly to the affected area and naturally permeates through the hair follicles and sweat ducts, thereby delivering its potency and efficacy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/5",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "न च शुष्यमाणमुपेक्षेत, अन्यत्र पीडयितव्यात् | शुष्को ह्यपार्थको रुक्करश्च ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should not neglect a plaster once it becomes dry, as it may otherwise cause pain elsewhere. A dried plaster can become harmful and act as a caustic agent."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/6",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": " स त्रिविधः- प्रलेपः, प्रदेह, आलेपश्च | प्रलेपप्रदेहयोरन्तरं  - तत्र प्रलेपः शीतस्तनुरविशोषी विशोषी वा; प्रदेहस्तूष्णः शीतो वा बहलोऽबहुरविशोषी च; मध्यमोऽत्रालेपः | तत्र, रक्तपित्तप्रसादकृदालेपः; प्रदेहो वातश्लेष्मप्रशमनः शोधनो रोपणः शोफवेदनापहश्च; तस्योपयोगः क्षताक्षतेषु; यस्तु क्षतेषूपयुज्यते स भूयः ‘कल्क’ इति सञ्ज्ञां लभते निरुद्धालेपनसञ्ज्ञः; तेनास्रावसन्निरोधो मृदुता पूतिमांसापकर्षणमनन्तर्दोषता व्रणशुद्धिश्च भवति ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are three types of medicinal plasters: Pralepa, Pradeha, and Alepana.  Pralepa: This type of plaster is applied thin and can be either cold and non-absorptive or warm and absorptive. Pradeha: This type can be thick or thin, warm or cold, and acts as a non-absorptive agent. It is used for pacifying deranged Vayu (air) and Kapha (phlegm), aiding in union, purification, and healing, and alleviating pain and swelling. It is used in all types of swelling, whether ulcerated or not. Alepana: This type is intermediate between Pralepa and Pradeha. It is used for pacifying deranged blood and Pitta, and is specifically called Kalka or Niruddha-Alepana when applied over ulcers. Its functions include arresting hemorrhage, softening the ulcer, withdrawing putrified flesh, preventing pus formation, and correcting deranged humors to promote healing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/7",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "अविदग्धेषु शोफेषु हितमालेपनं भवेत् | यथास्वं दोषशमनं दाहकण्डूरुजापहम् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For non-infected swellings, applying a beneficial plaster is advised. It should be suitable for the individual's constitution and should alleviate the specific dosha, burning sensation, and itching."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/8",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "त्वक्प्रसादनमेवाग्र्यं मांसरक्तप्रसादनम् | दाहप्रशमनं श्रेष्ठं रुजाकण्डूविनाशनम् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The primary effect of a plaster should be to soothe the skin. It should also address the condition of flesh and blood. A plaster that alleviates burning, pain, and itching is considered superior."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/9",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "मर्मदेशेषु ये रोगा गुह्येष्वपि तथा नृणाम् | संशोधनाय तेषां हि कुर्यादालेपनं भिषक् ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For diseases located in vital areas or hidden parts of the body, a physician should apply a plaster for the purpose of purification."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/10",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "(षड्भागं  पैत्तिके स्नेहं चतुर्भागं तु वातिके | अष्टभागं तु कफजे स्नेहमात्रां प्रदापयेत्) ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(One should use six parts of clarified butter for a Pitta disorder, four parts for a Vata disorder, and eight parts for a Kapha disorder. The quantity of the medicinal fat should be proportionate accordingly.)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/11",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": " तस्य  प्रमाणं महिषार्द्रचर्मोत्सेधमुपदिशन्ति ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(The standard measure for this is given as the size of a hide of a buffalo.)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/12",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "न चालेपं रात्रौ प्रयुञ्जीत , मा भूच्छैत्यविहतोष्मणस्तदनिर्गमाद्विकारप्रवृत्तिरिति ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(A plaster should not be applied at night, for it would obstruct the natural escape of heat from the swelling due to its inherent moisture, leading to aggravated symptoms.)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/13",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "प्रदेहसाध्ये व्याधौ तु हितमालेपनं दिवा | पित्तरक्ताभिघातोत्थे सविषे च विशेषतः ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(For diseases that are treated with plasters of the Pradeha type, it is beneficial to apply the plaster during the day, especially in cases of afflictions caused by Pitta and Rakta, or where poison is involved.)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/14",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "न च पर्युषितं लेपं कदाचिदवचारयेत् | उपर्युपरि लेपं च न कदाचित् प्रदापयेत् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(A previously applied plaster should never be used again. Also, a new plaster should not be applied over an old one at any time.)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/15",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "ऊष्माणं वेदनां दाहं घनत्वाज्जनयेत् स हि | न च तेनैव लेपेन प्रदेहं दापयेत् पुनः | शुष्कभावात्स निर्वीर्यो युक्तोऽपि स्यादपार्थकः ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(A plaster that has become dry and solid due to heat and pain should not be applied again. This is because it may not be effective and could be inappropriate even if it seems suitable.)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/16",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": " अत ऊर्ध्वं व्रणबन्धनद्रव्याण्युपदेक्ष्यामः; तद्यथा- क्षौमकार्पासाविकदुकूलकौशेयपत्रोर्णचीनपट्टचर्मान्तर्वल्कलालाबूशकललताविदलरज्जुतूलफलसन्तानिकालौहानीति  ; तेषां व्याधिं कालं चावेक्ष्योपयोगः; प्रकरणतश्चैषामादेशः ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Here, we will discuss the materials used for wound binding that should be applied upwards, such as cloth, cotton, silk, wool, linen, bark, and leather, along with various fibers like jute, hemp, and different kinds of threads and ropes. The choice of these materials depends on the type of disease and time of application."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/17",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "तत्र कोशदामस्वस्तिकानुवेल्लितमु(प्र)तोलीमण्डलस्थगिकायमकखट्वाचीनविबन्धवितानगोफणाः  पञ्चाङ्गी चेति चतुर्दश बन्धविशेषाः | तेषां नामभिरेवाकृतयः प्रायेण व्याख्याताः ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among these, the 14 types of binding materials are identified by their names, which describe their shapes and forms. These include:  Koshadama Swastika Anuvellita Mato Toli Mandalasthagika Yamakakhatva Chinavibandha Vitanaga Gophana Panchangi Chandana Vagbhata Asvattha These bindings are generally described by their specific names."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/18",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "तत्र कोशमङ्गुष्ठाङ्गुलिपर्वसु विदध्यात्, दाम सम्बाधेऽङ्गे, सन्धिकूर्चकभ्रूस्तनान्तरतलकर्णेषु स्वस्तिकं, अनुवेल्लितं शाखासु, ग्रीवामेढ्रयोः मु(प्र)तोलीं, वृत्तेऽङ्गे मण्डलम्, अङ्गुष्ठाङ्गुलिमेढ्राग्रेषु स्थगिकां, यमलव्रणयोर्यमकं, हनुशङ्खगण्डेषु खट्वाम्, अपाङ्गयोश्चीनं, पृष्ठोदरोरःसु विबन्धं, मूर्धनि वितानं, चिबुकनासौष्ठांसबस्तिषु गोफणां, जत्रुण ऊर्ध्वं पञ्चाङ्गीमिति; यो वा यस्मिन् शरीरप्रदेशे सुनिविष्टो भवति तं तस्मिन् विदध्यात् ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this context:  Kosham: To be applied on the thumb and finger joints. Dama: To be used on the affected area. Swastika: For the areas around joints, the bridge of the nose, and other regions. Anuvellita: For use on branches or limbs. Mato: To be applied on the neck or chest. Toli: For the throat or neck. Mandala: Applied in a circular manner on joints or other areas. Stagika: For the thumb and finger joints. Yamaka: Used on wounds or injuries. Khattva: For the chin, cheekbones, and other facial areas. Cheena: For the corners of the eyes or edges. Vibandha: Applied on the back or sides. Vitananga: To be used on the head. Gophana: For the chin, nose, and other facial areas. Panchangi: Applied above the shoulder. Each of these should be applied in the respective body areas where they are suited."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/19",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": " यन्त्रणमूर्ध्वमधस्तिर्यक् च ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Apply the substance in the following directions: upwards, downwards, and horizontally."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/20",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": " तत्र घनां कवलिकां दत्त्वा वामहस्तपरिक्षेपमृजुमनाविद्धमसङ्कुचितं मृदु पट्टं निवेश्य बध्नीयात् | न च व्रणस्योपरि कुर्याद्ग्रन्थिमाबाधकरं च ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thereafter, place a thick, soft, and smooth pad on the affected area, pressing it gently with the left hand. Secure it in place without causing any constriction. Do not apply it on top of the wound or over any swelling that might cause obstruction."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/21",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": " न च विकेशिकौषधे अतिस्निग्धे अतिरूक्षे विषमे वा कुर्वीत; यस्मादतिस्नेहात् क्लेदो, रौक्ष्याच्छेदो, दुर्न्यासाद्व्रणवर्त्मावघर्षणमिति ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should not use excessively oily or excessively dry medicines, nor those with an extreme nature. Excessive oiliness can cause moisture, excessive dryness can cause tearing, and extreme conditions can lead to abrasion of the wound path."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/22",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "तत्र व्रणायतनविशेषाद्बन्धविशेषस्त्रिविधो भवति- गाढः, समः, शिथिल इति ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In that case, the type of bandage is determined by the specific nature of the ulcer, and it can be categorized into three types: tight (Gāḍha), moderate (Sama), and loose (Śithila)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/23",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "पीडयन्नरुजो  गाढः सोच्छ्वासः शिथिलः स्मृतः | नैव गाढो न शिथिलः समो बन्धः प्रकीर्तितः ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bandage is categorized as tight (Gāḍha), moderate (Sama), or loose (Śithila) based on the type of pain and the nature of the wound. A bandage is neither considered tight nor loose if it is of a moderate type."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/24",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": " तत्र स्फिक्कुक्षिकक्षावङ्क्षणोरुशिरःसु गाढः, शाखावदनकर्णकण्ठमेढ्रमुष्कपृष्ठपार्श्वोदरोरःसु समः, अक्ष्णोः सन्धिषु च शिथिल इति ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this context, the tight (Gāḍha) bandage is applied to the buttocks, abdomen, armpits, groin, thighs, and head; the moderate (Sama) bandage is used for the limbs, face, ears, neck, genitals, scrotum, back, sides, abdomen, and chest; and the loose (Śithila) bandage is applied around the eyes and joints."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/25",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "तत्र पैत्तिकं गाढस्थाने समं बध्नीयात्, समस्थाने शिथिलं, शिथिलस्थाने नैव; एवं शोणितदुष्टं च; श्लैष्मिकं शिथिलस्थाने समं, समस्थाने गाढं, गाढस्थाने गाढतरं; एवं वातदुष्टं च ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this context, for Paittika (conditions caused by aggravated pitta), a moderate (Sama) bandage should be applied in areas where a tight (Gāḍha) bandage is recommended, a loose (Śithila) bandage in areas for a moderate one, and no bandage at all in areas requiring a loose one. Similarly, for conditions involving vitiated blood (Śoṇita Duṣṭa), the same principles apply. For Kaphaja (conditions caused by aggravated kapha), a moderate bandage is applied in loose bandage areas, a tight bandage in moderate bandage areas, and an even tighter bandage in areas where a tight one is required. The same principle is applied in conditions caused by aggravated vāta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/26",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "तत्र पैत्तिकं शरदि ग्रीष्मे द्विरह्नो बध्नीयात्, रक्तोपद्रुतमप्येवं; श्लैष्मिकं हेमन्तवसन्तयोस्त्र्यहात् , वातोपद्रुतमप्येवम् | एवमभ्यूह्य बन्धविपर्ययं च कुर्यात् ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this context, for Paittika (pitta-related) conditions, bandages should be applied twice a day in the seasons of Sharad (autumn) and Grishma (summer), and similarly for conditions involving blood disorders (Raktopadruta). For Kaphaja (kapha-related) conditions, bandages should be applied every three days during Hemanta (winter) and Vasanta (spring), and similarly for conditions affected by vāta. Accordingly, adjustments in the bandaging regimen should be made depending on the circumstances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/27",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": " तत्र, समशिथिलस्थानेषु गाढं बद्धे विकेशिकौषधनैरर्थक्यं शोफवेदनाप्रादुर्भावश्च, गाढसमस्थानेषु शिथिलं बद्धे विकेशिकौषधपतनं पट्टसञ्चाराद्व्रणवर्त्मावघर्षणमिति; गाढशिथिलस्थानेषु समं बद्धे च गुणाभाव इति ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In areas that require a moderate or loose bandage, if a tight bandage is applied, it leads to improper healing, causing swelling and the onset of pain. Similarly, in areas requiring a tight bandage, if a loose one is applied, the bandage and medicine slip, and the edges of the wound are irritated by the movement of the cloth. In both cases, applying a balanced bandage inappropriately does not bring about the desired benefit."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/28",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": " अविपरीतबन्धे वेदनोपशान्तिरसृक्प्रसादो मार्दवं च ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of a proper bandage, there is relief from pain, improvement in blood circulation, and the affected area becomes soft."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/29",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": " अबध्यमानो दंशमशकतृणकाष्ठोपलपांशुशीतवातातपप्रभृतिभिर्विशेषैरभिहन्यते व्रणः, विविधवेदनोपद्रुतश्च दुष्टतामुपैति, आलेपनादीनि चास्य विशोषमुपयान्ति ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "An unbandaged wound is especially aggravated by bites from mosquitoes, grass, wood, stones, dust, cold air, sunlight, and other factors, causing various pains and leading to worsening of the condition. Moreover, the applied ointments and other treatments dry out."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/30",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": " चूर्णितं मथितं भग्नं विश्लिष्टमतिपातितम् | अस्थिस्नायुसिराच्छिन्नमाशु बन्धेन रोहति ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A fractured, crushed, broken, dislocated, or severely injured bone, tendon, or vein heals quickly with proper bandaging."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/31",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "सुखमेवं व्रणी शेते सुखं गच्छति तिष्ठति | सुखं शय्यासनस्थस्य क्षिप्रं संरोहति व्रणः ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, the wounded person sleeps comfortably, moves and stands with ease. The wound of one who lies or sits comfortably heals quickly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/32",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "अबन्ध्याः पित्तरक्ताभिघातविषनिमित्ता यदा शोफदाहपाकरागतोदवेदनाभिभूताः क्षाराग्निदग्धाः पाकात् प्रकुथितप्रशीर्णमांसाश्च  भवन्ति ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When unbandaged, those affected by conditions caused by pitta, blood disorders, trauma, or poison, as well as those suffering from severe inflammation, burning, swelling, redness, and pain—whether due to the application of alkali or fire—develop wounds where the flesh becomes inflamed, decayed, and disintegrated due to infection."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/33",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "कुष्ठिनामग्निदग्धानां पिडका मधुमेहिनाम् | कर्णिकाश्चोन्दुरुविषे विषजुष्टाश्च ये व्रणाः ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Wounds in leprosy patients, those burned by fire, blisters in diabetes, and wounds affected by poisons or those treated with poisons."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/34",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "मांसपाके न बध्यन्ते गुदपाके च दारुणे | स्वबुद्ध्या चापि विभजेत्कृत्याकृत्यांश्च बुद्धिमान् ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of severe burns or boils, especially those affecting the anal area, one should avoid using binding treatments. A wise person should use their judgment to discern appropriate actions and avoid inappropriate ones."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/35",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "देशं दोषं च विज्ञाय व्रणं च व्रणकोविदः | ऋतूंश्च परिसङ्ख्याय ततो बन्धान्निवेशयेत् ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Understanding the region, the type of imbalance, and the wound itself, the expert in wound care should assess the seasons and then apply the appropriate bandage."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/36",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "ऊर्ध्वं तिर्यगधस्ताच्च यन्त्रणा त्रिविधा स्मृता | यथा च बध्यते बन्धस्तथा वक्ष्याम्यशेषतः ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The methods of bandaging are categorized into three types: vertical, horizontal, and diagonal. The process of bandaging will be described in detail."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/37",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "घनां कवलिकां दत्त्वा मृदु चैवापि पट्टकम् | विकेशिकामौषधं च नातिस्निग्धं समाचरेत् ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After applying a thick layer of the medicated paste, place a soft, pliable bandage. The application of the medicinal ointment should not be excessively oily."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/38",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "प्रक्लेदयत्यतिस्निग्धा तथा रूक्षा क्षिणोति च | युक्तस्नेहा रोपयति दुर्न्यस्ता वर्त्म घर्षति ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "An excessively oily application causes maceration, while an overly dry one causes cracking. A well-balanced ointment promotes healing and does not damage the wound channel."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/39",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "विषमं च व्रणं कुर्यात् स्तम्भयेत् स्रावयेत्तथा | यथाव्रणं विदित्वा तु योगं वैद्यः प्रयोजयेत् ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " If the wound is irregular, it should be treated by either constricting or draining it. The physician should apply the appropriate treatment according to the nature of the wound."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/40",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "पित्तजे रक्तजे वाऽपि सकृदेव परिक्षिपेत् | असकृत् कफजे वाऽपि वातजे च विचक्षणः ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For wounds caused by pitta or rakta (blood), treatment should be applied once. However, for wounds caused by kapha or vata, the treatment should be applied repeatedly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/41",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "तलेन प्रतिपीड्याथ स्रावयेदनुलोमतः | सर्वांश्च बन्धान् गूढान्तान् सन्धींश्च विनिवेशयेत् ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After applying pressure from above and inducing discharge by opposing the flow, the physician should address all hidden bindings and joints."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/42",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "ओष्ठस्याप्येष सन्धाने यथोद्दिष्टो विधिः स्मृतः | बुद्ध्योत्प्रेक्ष्याभियुक्तेन तथा चास्थिषु जानता ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " This method for the lips is remembered as described for the joints. The knowledgeable physician should also apply it to the bones with careful consideration and appropriate technique."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/43",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "उत्तिष्ठतो निषण्णस्य शयनं चाधिगच्छतः | गच्छतो विविधैर्यानैर्नास्य दुष्यति स व्रणः ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A wound that is exposed to various unfavorable conditions will deteriorate for one who is rising, sitting, or lying down."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/44",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "ये च  स्युर्मांससंस्था वै त्वग्गताश्च तथा व्रणाः | सन्ध्यस्थिकोष्ठलप्राप्ताश्च सिरास्नायुगतास्तथा ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those wounds that involve muscle tissue or are located in the skin, and those that reach the joints, bones, or blood vessels, are classified accordingly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/45",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "तथाऽवगाढगम्भीराः सर्वतो विषमस्थिताः | नैते साधयितुं शक्या ऋते बन्धाद्भवन्ति हि ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly, deep and profound wounds that are unevenly situated cannot be treated except by proper bandaging."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18"
+      }
+    }
+  ]
+}

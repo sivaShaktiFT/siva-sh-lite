@@ -1,0 +1,736 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4",
+  "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4",
+  "lite:kind": "chapter",
+  "position": 4,
+  "name": "Vagrancy, Elopement And Short And Long Sojournments.",
+  "alternativeHeadline": "भ्रमण और पलायन",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/arthashastra/dharmasthiyam"
+  },
+  "lite:totalVerses": 42,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/1",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "पति कुलान् निष्पतितायाः स्त्रियाः षट् पणो दण्डः, अन्यत्र विप्रकारात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "IF under any other excuse than danger, a woman gets out of her husband's house, she shall be fined 6 panas. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/2",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "प्रतिषिद्धायां द्वादश पणः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If she gets out against the order (of her husband) to the contrary, she shall be fined 12 panas. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/3",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "प्रतिवेश गृह अतिगतायाः षट् पणः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If she goes beyond her neighbouring house (prativesagrihatigatáyah), she shall be fined 6 panas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/4",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "प्रातिवेशिक भिक्षुक वैदेहकानाम् अवकाश भिक्षा पण्य दाने द्वादश पणो दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If she allows into her house her neighbour, takes into her house the alms of any mendicant, or the merchandise of any merchant, she shall be fined 12 panas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/5",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "प्रतिषिद्धानां पूर्वः साहस दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If she deals as above though expressly forbidden, she shall be punished with the first amercement."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/6",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "पर गृह अतिगतायाश् चतुर् विंशति पणः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If she goes out beyond the surrounding houses (parigrihátigatáyam), she shall be fined 24 panas. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/7",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "पर भार्या अवकाश दाने शत्यो दण्डः, अन्यत्र आपद्भ्यः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If under any other excuse than danger, she takes into her house the wife of another man, she shall be fined 100 panas. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/8",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "वारण अज्ञानयोर् निर्दोषः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " But she will not be guilty if the entrance is effected without her knowledge or against her orders to the contrary. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/9",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "\"पति विप्रकारात् पति ज्ञाति सुख अवस्थ ग्रामिक अन्वाधि भिक्षुकी ज्ञाति कुलानाम् अन्यतमम् अपुरुषं गन्तुम् अदोषः\" इति आचार्याः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "My teacher says:--With a view to avoid danger, it is no offence for women to go to any male person who is a kinsman of her husband, or is a rich and prosperous gentleman (sukhávastha), or is the head-man of the village or is one of her guardians (anvádhikula)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/10",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "स पुरुषं वा ज्ञाति कुलम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or who belongs to the family of a mendicant woman, or to any one of her own kinsmen. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/11",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "कुतो हि साध्वी जनस्यच् छलम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From whom then could a virtuous woman experience deceit?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/12",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "सुखम् एतद् अवबोद्धुम्, इति कौटिल्यः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"This is easy to understand,\" says Kauṭilya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/13",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "प्रेत व्याधि व्यसन गर्भ निमित्तम् अप्रतिषिद्धम् एव ज्ञाति कुल गमनम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is no offence for women to go to the houses of kinsmen under the circumstances of death, disease, calamities, and confinement of women. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/14",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "तन् निमित्तं वारयतो द्वादश पणो दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whoever prevents her going under such circumstances, shall be fined 12 panas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/15",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "तत्र अपि गूहमाना स्त्री धनं जीयेत, ज्ञातयो वा छादयन्तः शुल्क शेषम् ॥ इति निष्पतनम् ।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If a woman conceals herself under such circumstances, she shall forfeit her endowment. If her kinsmen conceal her (with a view to exempt her from giving her aid under such circumstances), they shall lose the balance of sulka, money due to them from her husband for giving her in marriage. Thus vagrancy is dealt with. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/16",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "पति कुलान् निष्पत्य ग्राम अन्तर गमने द्वादश पणो दण्डः स्थाप्या आभरण लोपश् च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Elopement or Criminal Rendezvous.) If leaving her husband's house, a woman goes to another village, she shall not only pay a fine of 12 panas, but also forfeit her endowment and jewels (sthápyábharanalopascha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/17",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "गम्येन वा पुंसा सह प्रस्थाने चतुर् विंशति पणः सर्व धर्म लोपश् च, अन्यत्र भर्म दान तीर्थ गमनाभ्याम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If under any other excuse than receiving her subsistence or pilgrimage (bharmádánatirthagamanábhyámanyatra), a woman goes to any other place even in company with an associable man, she shall not only pay a fine of 24 panas, but also lose all kinds of social privileges (sarvadharmalopascha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/18",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "पुंसः पूर्वः साहस दण्डः तुल्य श्रेयसोः, पापीयसो मध्यमः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But the man who allows such a woman to accompany him in his journey shall be punished with the first amercement. If both of them (man, and woman) have similar ideals in life (tulyasreyasoh) and are of sinful life (pápiyasoh), each of them shall be punished with the middle-most amercement. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/19",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "बन्धुर् अदण्ड्यः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If he whom a woman accompanies in her journey is her near relative, he shall not be punished."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/20",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "प्रतिषेधे अर्ध दण्डाः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If a relative allows a woman to accompany him, though he is forbidden, he shall be punished with half the above fine (middlemost amercement)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/21",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "पथि व्यन्तरे गूढ देश अभिगमने मैथुन अर्थेन शङ्कित प्रतिषिद्धायां वा पथ्य् अनुसरणे संग्रहणं विद्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If on a road, or in the middle of a forest, or in any other concealed places a woman falls into the company of any other man, or if, with a view to enjoyment, she accompanies a suspicious or forbidden man, she shall be guilty of elopement (sangrahanam vidyát)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/22",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "ताल अवचर चारण मत्स्य बन्धक लुब्धक गो पालक शौण्डिकानाम् अन्येषां च प्रसृष्ट स्त्रीकाणां पथ्य् अनुसरणम् अदोषः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " It is no offence for women to fall into the company of actors, players, singers, fishermen, hunters, herdsmen, vintners, or persons of any other kind who usually travel with their women. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/23",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "प्रतिषिद्धे वा नयतः पुंसः स्त्रियो वा गच्छन्त्यास् त एव अर्ध दण्डाः ॥ इति पथ्य् अनुसरणम् ।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " If a man takes a woman with him on his journey, though forbidden to do so, or if a woman accompanies a man though she is forbidden to do so, half of the above fines shall be meted out to them. Thus elopement is dealt with. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/24",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "ह्रस्व प्रवासिनां शूद्र वैश्य क्षत्रिय ब्राह्मणानां भार्याः संवत्सर उत्तरं कालम् आकाङ्क्षेरन् अप्रजाताः, संवत्सर अधिकं प्रजाताः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Re-marriage of women.) Wives who belong to Súdra, Vaisya, Kshatriya or Bráhman caste, and who have not given birth to children should wait as long as a year for their husbands who have gone abroad for a short time; but if they are such as have given birth to children, they should wait for their absent husbands for more than a year. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/25",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "प्रतिविहिता द्वि गुणं कालम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If they are provided with maintenance, they should wait for twice the period of time just mentioned."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/26",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "अप्रतिविहिताः सुख अवस्था बिभृयुः, परं चत्वारि वर्षाण्य् अष्टौ वा ज्ञातयः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If they are not so provided with, their well-to-do gnátis should maintain them either for four or eight years. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/27",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "ततो यथा दत्तम् आदाय प्रमुञ्चेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then the gnátis should leave them to marry after taking what had been presented to them on the occasion of their marriages. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/28",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "ब्राह्मणम् अधीयानं दश वर्षाण्य् अप्रजाता, द्वादश प्रजाता, राज पुरुषम् आयुः क्षयाद् आकाङ्क्षेत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If [her] husband is a Brāhmaṇa studying abroad, his childless wife should wait for him for ten years; if she has children, for twelve years. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/29",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "सवर्णतश् च प्रजाता न अपवादं लभेत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the husband is of Kshatriya caste, his wife should wait for him till her death;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/30",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "कुटुम्ब ऋद्धि लोपे वा सुख अवस्थैर् विमुक्ता यथा इष्टं विन्देत, जीवित अर्थम् आपद् गता वा ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "but even if she bears children to a savarna husband, (i.e., a second husband belonging to the same gotra as that of the former husband) with a view to avoid the extinction of her race, she shall not be liable to contempt thereof (savarnatascha prajátá ná pavádam labheta). If the wife of an absent husband lacks maintenance and is deserted by well-to-do gnátis, she may remarry one whom she likes and who is in a position to maintain her and relieve her misery. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/31",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "धर्म विवाहात् कुमारी परिग्रहीतारम् अनाख्याय प्रोषितम् अश्रूयमाणं सप्त तीर्थान्य् आकाङ्क्षेत, संवत्सरं श्रूयमाणम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A young wife (kumárí) who is wedded in accordance with the customs of the first four kinds of marriage (dharmaviváhát), and whose husband has gone abroad and is heard of shall wait for him for the period of seven menses (saptatirthányákánksheta), provided she has not publicly announced his name. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/32",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "आख्याय प्रोषितम् अश्रूयमाणं पञ्च तीर्थान्य् आकाङ्क्षेत, दश श्रूयमाणम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " but she shall wait for him a year in case of her having announced the name of her absent husband who is heard of. In the case of a husband who is gone abroad but who is not heard of, his wife shall wait for the period of five menses, but if the absent husband is not heard of, his wife shall wait for him for the period of ten menses."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/33",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "एक देश दत्त शुल्कं त्रीणि तीर्थान्य् अश्रूयमाणम्, श्रूयमाणं सप्त तीर्थान्य् आकाङ्क्षेत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of a husband who is gone abroad and is not heard of, his wife shall, if she has received only a part of sulka from him, wait for him for the period of three menses; but if he is heard of, she shall wait for him for the period of seven menses. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/34",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "दत्त शुल्कं पञ्च तीर्थान्य् अश्रूयमाणम्, दश श्रूयमाणम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A young wife who has received the whole amount of sulka shall wait for the period of five menses for her absent husband who is not heard of; but if he is heard of, she shall wait for him for the period of ten menses."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/35",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "ततः परं धर्मस्थैर् विसृष्टा यथा इष्टं विन्देत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "hen with the permission of judges (dharma-sthairvisrishtá), she may marry one whom she likes"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/36",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "तीर्थ उपरोधो हि धर्म वध इति कौटिल्यः ॥ इति ह्रस्व प्रवासः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "for neglect of intercourse with wife after her monthly ablution is, in the opinion of Kautilya, a violation of one's duty (tirthoparodho hi dharmavadha iti Kautilyah). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/37",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "दीर्घ प्रवासिनः प्रव्रजितस्य प्रेतस्य वा भार्या सप्त तीर्थान्य् आकाङ्क्षेत, संवत्सरं प्रजाता ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of husbands who have long gone abroad (dirgrhapravásinah), who have become ascetics, or who have been dead, their wives, having no issue, shall wait for them for the period of seven menses; but if they have given birth to children, they shall wait for a year."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/38",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "ततः पति सोदर्यं गच्छेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then (each of these women) may marry the brother of her husband."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/39",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "बहुषु प्रत्यासन्नं धार्मिकं भर्म समर्थं कनिष्ठम् अभार्यं वा ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If there are a number of brothers to her lost husband, she shall marry such a one of them as is next in age to her former husband, or as is virtuous and is capable of protecting her, or one who is the youngest and unmarried."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/40",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "तद् अभावे अप्य् असोदर्यं सपिण्डं कुल्यं वा आसन्नम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If there are no brothers to her lost husband, she may marry one who belongs to the same gotra as her husband's or relative. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/41",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "एतेषाम् एष एव क्रमः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But if there are many such persons as can be selected in marriage, she shall choose one who is a nearer relation of her lost husband. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4/42",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/4/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "एतान् उत्क्रम्य दायादान् वेदने जार कर्मणि । जार स्त्री दातृ वेत्तारः सम्प्राप्ताः संग्रह अत्ययम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If a woman violates the above rule by remarrying one who is not a kinsman (dáyáda) of her husband, then the woman and the man who remarry each other, those that have given her in remarriage and those who have given their consent to it shall all be liable to the punishment for elopement. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/4"
+      }
+    }
+  ]
+}

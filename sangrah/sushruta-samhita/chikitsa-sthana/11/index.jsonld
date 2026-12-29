@@ -1,0 +1,243 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11",
+  "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11",
+  "lite:kind": "chapter",
+  "position": 11,
+  "name": "The diseases of the urinary tracts",
+  "alternativeHeadline": "प्रमेहचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 13,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/1",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः प्रमेहचिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the medical treatment of the diseases of the urinary tracts (Prameha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/2",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/3",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "द्वौ प्रमेहौ भवतः- सहजोऽपथ्यनिमित्तश्च | तत्र सहजो मातृपितृबीजदोषकृतः, अहिताहारजोऽपथ्यनिमित्तः | तयोः पूर्वेणोपद्रुतः कृशो रूक्षोऽल्पाशी पिपासुर्भृशं परिसरणशीलश्च भवति; उत्तरेण स्थूलो बह्वाशी स्निग्धः शय्यासनस्वप्नशीलः प्रायेणेति ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are two types of Prameha: congenital and that caused by injudicious diet.  The first type, congenital (Sahaja), is due to a defect in the seeds of one’s parents, while the second type is caused by unwholesome food.  The symptoms of the first type include emaciation, dryness, diminished appetite, excessive thirst, and restlessness; whereas the second type is characterized by obesity, voracity, a glossiness of the body, increased sleepiness, and a tendency to lie down or relax."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/4",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "तत्र कृशमन्नपानप्रतिसंस्कृताभिः क्रियाभिश्चिकित्सेत, स्थूलमपतर्पणयुक्ताभिः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of emaciation, one should treat the patient with nutritious food and drink, along with appropriate therapies; while in the case of obesity, depletory measures such as fasting should be employed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/5",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": " सर्व एव च परिहरेयुः सौवीरकतुषोदकशुक्तमैरेयसुरासवतोयपयस्तैलघृतेक्षुविकारदधिपिष्टान्नाम्लयवागूपानकानि ग्राम्यानूपौदकमांसानि चेति ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All patients suffering from Prameha should avoid (the different species of wine and fermented liquor known as) Sauviraka, Tushodaka, Shukta, Maireya, Sura, and asava, as well as water, oil, clarified butter, milk, any modification of the expressed juice of sugarcane, cakes, milk-curd, acidic preparations, Panaka, and the flesh of domestic and aquatic animals, and those which frequent swamps or marshy places."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/6",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": " ततः शालिषष्टिकयवगोधूमकोद्रवोद्दालकाननवान् भुञ्जीत चणकाढकीकुलत्थमुद्गविकल्पेन, तिक्तकषायाभ्यां च शाकगणाभ्यां निकुम्भेङ्गुदीसर्षपातसीतैलसिद्धाभ्यां, बद्धमूत्रैर्वा जाङ्गलैर्मांसैरपहृतमेदोभिरनम्लैरघृतैश्चेति ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The diet should consist of sufficiently old and matured Shali and Shashtika rice, barley, wheat, Kodrava, and Uddalaka, with the different preparations of Chanaka, Adhaki, Kulattha, or Mudga pulse. Alternatively, the meal should be taken with the Shakas (potherbs) of bitter or astringent taste, cooked with the oils of Nikumbha, Ingudi, mustard, or linseed oil; or with the soup of the lean flesh of Jangala animals that are possessed of anti-diuretic properties, cooked without any clarified butter and unseasoned with any acid juice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/7",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "तत्रादित एव प्रमेहिणं स्निग्धमन्यतमेन तैलेन प्रियङ्ग्वादिसिद्धेन वा घृतेन वामयेत् प्रगाढं विरेचयेच्च, विरेचनादनन्तरं सुरसादिकषायेणास्थापयेन्महौषधभद्रदारुमुस्तावापेन मधुसैन्धवयुक्तेन, दह्यमानं च न्यग्रोधादिकषायेण निस्तैलेन ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of emaciation, the patient suffering from Prameha should be anointed with any of the oils of Nikumbha, Ingudi, or any medicated clarified butter cooked with the drugs of the Priyangvadi group. After this, a strong emetic should be given, followed by the administration of a decoction of the Surasadi group mixed with honey and Saindhava salt to establish the treatment. If there is a burning sensation, a decoction of Nyagrodha and other drugs should be used without any oil."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/8",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "ततः शुद्धदेहमामलकरसेन हरिद्रां मधुसंयुक्तां पाययेत्, त्रिफलाविशालादेवदारुमुस्तकषायं वा, शालकम्पिल्लकमुष्कककल्कमक्षमात्रं वा मधुमधुरमामलकरसेन हरिद्रायुतं, कुटजकपित्थरोहीतकबिभीतकसप्तपर्णपुष्पकल्कं वा निम्बारग्वधसप्तपर्णमूर्वाकुटजसोमवृक्षपलाशानां वा त्वक्पत्रमूलफलपुष्पकषायाणि, एते पञ्च योगाः सर्वमेहानामपहन्तारो व्याख्याताः ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After purification of the body, the patient should be given a decoction of Haridra mixed with honey. Alternatively, one can administer a decoction of Triphala, Vishala, Deva-daru, or a mixture of Shala, Kampillaka, and Mushkaka, sweetened with honey and Amalaka. Other options include the powders of the flowers of Kutaja, Kapittha, Rohitaka, Vibhitaka, and Saptaparna, or a decoction of Nimba, Aragvadha, Saptaparna, Murva, Kutaja, Soma-vriksha, and Palasha. These five preparations have been explained as remedies for all types of Meha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/9",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "विशेषश्चात  ऊर्ध्वं- तत्रोदकमेहिनं पारिजातकषायं पाययेत्, इक्षुमेहिनं वैजयन्तीकषायं, सुरामेहिनं निम्बकषायं, सिकतामेहिनं चित्रककषायं, शनैर्मेहिनं खदिरकषायं, लवणमेहिनं पाठाऽगुरुहरिद्राकषायं  , पिष्टमेहिनं हरिद्रादारुहरिद्राकषायं, सान्द्रमेहिनं सप्तपर्णकषायं, शुक्रमेहिनं दूर्वाशैवलप्लवहठकरञ्जकसेरुककषायं ककुभचन्दनकषायं वा, फेनमेहिनं त्रिफलारग्वधमृद्वीकाकषायं, मधुमधुरमिति; पैत्तिकेषु नीलमेहिनं शालसारादिकषायमश्वत्थकषायं वा पाययेत्, हरिद्रामेहिनं राजवृक्षकषायं, अम्लमेहिनं न्यग्रोधादिकषायं, क्षारमेहिनं त्रिफलाकषायं, मञ्जिष्ठामेहिनं मञ्जिष्ठाचन्दनकषायं, शोणितमेहिनं गुडूचीतिन्दुकास्थिकाश्मर्यखर्जूरकषायं मधुमिश्रं; अत ऊर्ध्वमसाध्येष्वपि योगान् यापनार्थं वक्ष्यामः, तद्यथा- सर्पिर्मेहिनं कुष्ठकुटजपाठाहिङ्गुकटुरोहिणीकल्कं गुडूचीचित्रककषायेण पाययेत्, वसामेहिनमग्निमन्थकषायं शिंशपाकषायं वा, क्षौद्रमेहिनं कदरक्रमुककषायं  , हस्तिमेहिनं तिन्दुककपित्थशिरीषपलाशपाठामूर्वादुःस्पर्शाकषायं मधुमधुरं हस्त्यश्वशूकरखरोष्ट्रास्थिक्षारं चेति; दह्यमानमौदककन्दक्वाथसिद्धां यवागूं क्षीरेक्षुरसमधुरां पाययेत् ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In particular, for the patient with Udaka Meha, a decoction of Parijata should be given; for the patient with Ikshu Meha, the decoction of Vaijayanti; for Surama Meha, the decoction of Nimba; for Sikata Meha, the decoction of Chitraka; for Shana Meha, the decoction of Khadira; for Lavana Meha, the decoction of Patha, Aguru, and Haridra; for Pishta Meha, the decoction of Haridra, Daru, and Haridra; for Sandra Meha, the decoction of Saptaparna; for Shukra Meha, the decoction of Durva, Shaivala, Plava, Hatha, Karanja, and Seruka; for Phena Meha, the decoction of Triphala, Aragvada, and Mridvika.   In the case of Paittika Meha, the decoction of Shala, Saara, or Ashvattha should be given; for Haridra Meha, the decoction of Rajavriksha; for Amala Meha, the decoction of Nyagrodha; for Kshara Meha, the decoction of Triphala; for Manjishtha Meha, the decoction of Manjishtha and Chandan; for Shonita Meha, the decoction of Guduchi, Tinduka, Asthikashma, and Khajura mixed with honey.  Furthermore, for the cases that are difficult to treat, we will discuss the remedies as follows: for a patient with Meha due to Sarpir, administer the decoction of Kushtha, Kutaja, Patha, Hinguka, and Katurohini mixed with Guduchi and Chitraka; for a patient with Vasa Meha, give the decoction of Agnimantha or Shinsapa; for Kshoudra Meha, the decoction of Kadarakrama; for Hasti Meha, the decoction of Tinduka, Kapittha, Shirish, and Palasha mixed with Durva; also, for patients experiencing burning sensations, administer the boiled decoction made from Yava, Goonja, Ksheera, Ikshurasa, and honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/10",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "ततः प्रियङ्ग्वनन्तायूथिकापद्मात्रायन्तिकालोहितिकाम्बष्ठादाडिमत्वक्शालपर्णीपद्मतुङ्गकेशर- धातकीबकुलशाल्मलीश्रीवेष्टकमोचरसेष्वरिष्टानयस्कृतीर्लेहानासवांश्च कुर्वीत; शृङ्गाटकगिलोड्यबिसमृणालकाशकसेरुकमधुकाम्रजम्ब्वसनतिनिशककुभकट्वङ्गरोध्रभल्लातक- पलाशचर्मवृक्षगिरिकर्णिकाशीतशिवनिचुलदाडिमाजकर्णहरिवृक्षराजादनगोपघोण्टाविकङ्कतेषु वा; यवान्नविकारांश्च सेवेत; यथोक्तकषायसिद्धां यवागूं चास्मै प्रयच्छेत्, कषायाणि वा पातुम् ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, for the treatment, one should prepare the following: for Priyanga, Vananta, Ayuthika, Padma, Traya, Antika, Lohitika, Ambashtha, Adadimat, Twak, Shalaparni, Padma, Tungakesara, Dhathaki, Bakula, Shalmali, Shree, Veshṭaka, Mocharasa, Ishwara, and Anayasa Kṛti, and other preparations like Leha and Asava.  For the preparation of these medicines, one can use the following ingredients: Shringataka, Giloda, Bisha, Mrināla, Kasharuka, Madhuka, Amra, Jambu, Basanta, Nishaka, Kukhata, Twanga, Rodhra, Bhallataka, Palasha, Charm, Vriksha, Girikarnika, Shita, Shiva, Nichula, Adadima, Jaḳarna, and Harivriksha.   Additionally, any food items that can be consumed should be provided, including Yava and those prepared from the previously mentioned decoction, or simply the decoction itself for drinking."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/11",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": " महाधनमहिताहारमौषधद्वेषिणमीश्वरं वा पाठाभयाचित्रकप्रगाढमनल्पमाक्षिकमन्यतममासवं पाययेत्, अङ्गारशूल्योपदंशं वा माध्वीकमभीक्ष्णं, क्षौद्रकपित्थमरिचानुविद्धानि चास्मै पानभोजनान्युपहरेत्, उष्ट्राश्वतरखरपुरीषचूर्णानि चास्मै दद्यादशनेषु; हिङ्गुसैन्धवयुक्तैर्यूषैः सार्षपैश्च रागैर्भोजयेत्; अविरुद्धानि चास्मै पानभोजनान्युपहरेद्रसगन्धवन्ति च; प्रवृद्धमेहास्तु व्यायामनियुद्धक्रीडागजतुरगरथपदातिचर्यापरिक्रमणान्यस्त्रोपास्त्रे  वा सेवेरन् ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should drink a potion prepared with Mahadhan, Ahitahara, and the medicinal qualities that dispel obstacles or worries, along with a mixture of Chartak, Pragaadha, and Alpa Makshika. Additionally, one may consume Amashwa, Angarashula, Upadansha, and Madhvika, along with rich offerings of Kshaudra, Kapiththa, and Maricha. For the occasions, one should also provide Ustrashwa, Tarakha, Purisha Churna.  The food should be seasoned with Hing and Saindhava, using various Raga, and also include drinks that are fragrant and flavorful. However, if there are aggravated conditions of Meha, then one should partake in exercise, engaging in activities like wrestling, games, and movement involving elephants, horses, chariots, and infantry, as well as participating in shooting practices and other relevant activities."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/12",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "अधनस्त्वबान्धवो वा पादत्राणातपत्रविरहितो भैक्ष्याशी ग्रामैकरात्रवासी मुनिरिव संयतात्मा योजनशतमधिकं वा गच्छेत्, महाधनो वा श्यामाकनीवारवृत्तिरामलककपित्थतिन्दुकाश्मन्तकफलाहारो मृगैः सह वसेत्, तन्मूत्रशकृद्भक्षः सततमनुव्रजेद्गाः, ब्राह्मणो वा शिलोञ्छवृत्तिर्भूत्वा ब्रह्मरथमुद्धरेत्, कृषेत् सततमितरः खनेद्वा कूपं, कृशं तु सततं रक्षेत् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who is firm in self-discipline should travel for a hundred yojanas, just like a sage residing in a village for a night without any attachments. A wealthy person should enjoy the company of animals like deer, while feasting on fruits such as Shyamaka, Kanivara, Amalaki, Kapiththa, and Tinduka.  One should regularly follow the path of righteousness and enjoy the products of the land. A Brahmin, while maintaining a life of integrity, should uplift the spiritual vehicle (Brahmaratha) and continually engage in agricultural activities or dig a well. However, one who is lean should always be protected from harm."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/13",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "भवति चात्र- अधनो वैद्यसन्देशादेवं कुर्वन्नतन्द्रितः | संवत्सरादन्तराद्वा प्रमेहात् प्रतिमुच्यते ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is said here that one who, without being lethargic, performs the prescribed actions according to the advice of a physician will be freed from the disease of Prameha within a year or even sooner."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11"
+      }
+    }
+  ]
+}

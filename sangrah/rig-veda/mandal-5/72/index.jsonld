@@ -1,0 +1,71 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-5/72",
+  "url": "https://www.siva.sh/rig-veda/mandal-5/72",
+  "lite:kind": "chapter",
+  "position": 72,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-5"
+  },
+  "lite:totalVerses": 3,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-5/72/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-5/72/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "आ मि॒त्रे वरु॑णे व॒यं गी॒र्भिर्जु॑हुमो अत्रि॒वत् । नि ब॒र्हिषि॑ सदतं॒ सोम॑पीतये ॥ आ मित्रे वरुणे वयं गीर्भिर्जुहुमो अत्रिवत् । नि बर्हिषि सदतं सोमपीतये ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "We invoke Mitra and Varuṇa with hymns, like (our progenitor) Atri; do you sit down upon the sacred grass to drink the Soma libation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-5/72"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-5/72/2",
+      "url": "https://www.siva.sh/rig-veda/mandal-5/72/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "व्र॒तेन॑ स्थो ध्रु॒वक्षे॑मा॒ धर्म॑णा यात॒यज्ज॑ना । नि ब॒र्हिषि॑ सदतं॒ सोम॑पीतये ॥ व्रतेन स्थो ध्रुवक्षेमा धर्मणा यातयज्जना । नि बर्हिषि सदतं सोमपीतये ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Steady are you in your functions, whom men animate by (their) devotion; come and sit down upon the sacred grass to drink the Soma libation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-5/72"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-5/72/3",
+      "url": "https://www.siva.sh/rig-veda/mandal-5/72/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "मि॒त्रश्च॑ नो॒ वरु॑णश्च जु॒षेतां॑ य॒ज्ञमि॒ष्टये॑ । नि ब॒र्हिषि॑ सदतां॒ सोम॑पीतये ॥ मित्रश्च नो वरुणश्च जुषेतां यज्ञमिष्टये । नि बर्हिषि सदतां सोमपीतये ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May Mitra and Varuṇa, accept wiht satisfaction our sacrifice; come and sit down upon the sacred grass to drink the Soma libation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-5/72"
+      }
+    }
+  ]
+}

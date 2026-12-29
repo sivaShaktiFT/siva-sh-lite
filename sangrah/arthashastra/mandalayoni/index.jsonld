@@ -1,0 +1,34 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/arthashastra/mandalayoni",
+  "url": "https://www.siva.sh/arthashastra/mandalayoni",
+  "lite:kind": "book",
+  "position": 6,
+  "name": "The Source of Sovereign States",
+  "alternativeHeadline": "मण्डलयोनि",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/arthashastra"
+  },
+  "lite:totalChapters": 2,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1",
+      "lite:sha256": "ede60ec3f6aa3fe2e3b9aacf0d1202157e806c9ae9b1ff6886d0e3c4e3e5b1ee"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/2",
+      "lite:sha256": "4a327c7e4c80713f6a5b31e3df49ad5d2bc441b107da5fe4afc54d9d950e274f"
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/nyayabindu/1",
+  "url": "https://www.siva.sh/nyayabindu/1",
+  "lite:kind": "chapter",
+  "position": 1,
+  "name": "Perception",
+  "alternativeHeadline": "प्रथमः प्रत्यक्षपरिच्छेदः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/nyayabindu"
+  },
+  "lite:totalVerses": 21,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/1",
+      "url": "https://www.siva.sh/nyayabindu/1/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "सम्यग्ज्ञानपूर्विका सर्वपुरुषार्थसिद्धिरिति तद् व्युत्पाद्यते ॥१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All successful human action is preceded by right knowledge. Therefore this (knowledge will be here) investigated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/2",
+      "url": "https://www.siva.sh/nyayabindu/1/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "द्विविधं सम्यग्ज्ञानम् ॥ २ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Right knowledge is twofold."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/3",
+      "url": "https://www.siva.sh/nyayabindu/1/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "प्रत्यक्षमनुमानञ्चेति ॥ ३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Direct and indirect (perceptive and inferential)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/4",
+      "url": "https://www.siva.sh/nyayabindu/1/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "तत्र प्रत्यक्षं कल्पनाऽपोढमभ्रान्तम् ॥ ४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Direct knowledge means here neither construction (judgment) nor illusion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/5",
+      "url": "https://www.siva.sh/nyayabindu/1/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "अभिलापसंसर्गयोग्यप्रतिभासा प्रतीतिः कल्पना ॥ ५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Construction (or judgment) implies a distinct cognition of a mental reflex which is capable of coalescing with a verbal designation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/6",
+      "url": "https://www.siva.sh/nyayabindu/1/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "तया रहितं तिमिराशुभ्रमणनौयानसंक्षोभाद्यनाहितविभ्रमं ज्ञानं प्रत्यक्षम् ॥ ६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Knowledge exempt from such (construction), when it is not affected by an illusion produced by colour-blindness, rapid motion, travelling on board a ship, sickness or other causes, is perceptive (right) knowledge."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/7",
+      "url": "https://www.siva.sh/nyayabindu/1/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "तत् चतुर्विधम् ॥ ७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is fourfold."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/8",
+      "url": "https://www.siva.sh/nyayabindu/1/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "इन्द्रियज्ञानम् ॥ ८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sense knowledge (sensation)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/9",
+      "url": "https://www.siva.sh/nyayabindu/1/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "स्वविषयानन्तरविषयसहकारिणेन्द्रियज्ञानेन समनन्तरप्रत्ययेन जनितं तन्मनोविज्ञानम् ॥ ९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mental sensation follows (the first moment of every) sense-cognition (which is thus) its immediately preceding homogeneous cause. (The latter) is cooperating with (the corresponding moment of) the object, (i. e., with that momentary object) which immediately follows the proper (momentary) object (of sensation)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/10",
+      "url": "https://www.siva.sh/nyayabindu/1/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "सर्वचित्तचैत्तानामात्मसंवेदनम् ॥ १० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Every consciousness and every mental phenomenon are self-conscious."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/11",
+      "url": "https://www.siva.sh/nyayabindu/1/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "भूतार्थभावनाप्रकर्षपर्यन्तजं योगिज्ञानं चेति ॥ ११ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The (mystic) intuition of the Saint (the Yogi) is produced from the subculminational state of deep meditation on transcendental reality."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/12",
+      "url": "https://www.siva.sh/nyayabindu/1/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "तस्य विषयः स्वलक्षणम् ॥ १२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Its object is the (extreme) particular."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/13",
+      "url": "https://www.siva.sh/nyayabindu/1/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "यस्यार्थस्य संनिधानासंनिधानाभ्यां ज्ञानप्रतिभासभेदस्तत् स्वलक्षणम् ॥ १३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the mental image varies according as the object is near or remote, the object then is the particular."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/14",
+      "url": "https://www.siva.sh/nyayabindu/1/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "तदेव परमार्थसत् ॥ १४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That alone (which is unique) represents ultimate reality."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/15",
+      "url": "https://www.siva.sh/nyayabindu/1/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "अर्थक्रियासामर्थ्यलक्षणत्वाद्वस्तुनः ॥ १५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Because the essence of reality is just efficiency."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/16",
+      "url": "https://www.siva.sh/nyayabindu/1/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "अन्यत् सामान्यलक्षणम् ॥ १६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Different from it is the universal character (of the object)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/17",
+      "url": "https://www.siva.sh/nyayabindu/1/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "सोऽनुमानस्य विषयः ॥ १७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is the province of indirect knowledge (inference)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/18",
+      "url": "https://www.siva.sh/nyayabindu/1/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "तदेव च प्रत्यक्षं ज्ञानं प्रमाणफलम् ॥ १८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This direct cognition itself is the result of cognizing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/19",
+      "url": "https://www.siva.sh/nyayabindu/1/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "अर्थप्रतीतिरूपत्वात् ॥ १९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It has the form of a distinct cognition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/20",
+      "url": "https://www.siva.sh/nyayabindu/1/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "अर्थसारूप्यमस्य प्रमाणम् ॥ २० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The source of cognizing consists in coordination (between the constructed image and its real) object."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/1/21",
+      "url": "https://www.siva.sh/nyayabindu/1/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "तद्वशादर्थप्रतीतिसिद्धेरिति ॥ २१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Owing to this, a distinct cognition of the object is produced."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/1"
+      }
+    }
+  ]
+}

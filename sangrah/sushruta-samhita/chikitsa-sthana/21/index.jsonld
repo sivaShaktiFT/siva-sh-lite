@@ -1,0 +1,328 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21",
+  "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21",
+  "lite:kind": "chapter",
+  "position": 21,
+  "name": "The medical treatment of poison caused by a Shuka (water insect)",
+  "alternativeHeadline": " शूकरोगचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 18,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/1",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः शूकदोषचिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the medical treatment of the Sores on the penis produced by the Suka, a kind of poisonous insect (Shuka-Roga). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/2",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/3",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "संलिख्य सर्षपीं सम्यक् कषायैरवचूर्णयेत् | कषायेष्वेव तैलं च कुर्वीत व्रणरोपणम् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The affected part should be well-scarified and dusted with astringent powders. An oil should be prepared with these astringents for the purpose of healing the wound."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/4",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अष्ठीलिकां जलौकोभिर्ग्राहयेच्च  पुनः पुनः | तथा चानुपशाम्यन्तीं कफग्रन्थिवदुद्धरेत् ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of Ashthi-lika, leeches should be applied repeatedly. If the swelling does not subside, it should be treated as a Kaphaja Granthi (glandular swelling)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/5",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "स्वेदयेद्ग्रथितं शश्वन्नाडीस्वेदेन बुद्धिमान् | सुखोष्णैरुपनाहैश्च सुस्निग्धैरुपनाहयेत् ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The wise physician should constantly foment the affected area with Nadi-Sveda and apply lukewarm poultices that are well-oiled."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/6",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "कुम्भीकां पाकमापन्नां भिन्द्याच्छुद्धां तु रोपयेत् | तैलेन त्रिफलालोध्रतिन्दुकाम्रातकेन तु ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of Kumbhika that have undergone suppuration, one should incise the area, purify it, and then heal it with oil prepared from Triphala, Lodhra, Tinduka, and Amrataka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/7",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": " ग्राहयित्वा जलौकोभिरलजीं सेचयेत्ततः | कषायैस्तेषु सिद्धं च तैलं रोपणमिष्यते ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After applying leeches to the affected area of Alaji, one should affuse it with a decoction, and then apply the prepared oil for healing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/8",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "बलातैलेन कोष्णेन मृदितं परिषेचयेत् | मधुरैः सर्पिषा स्निग्धैः सुखोष्णैरुपनाहयेत् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The affected area should be affused with warm Vala oil and poulticed with a lukewarm plaster made from sweet and oily substances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/9",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "सम्मूढपिडकां क्षिप्रं जलौकोभिरुपाचरेत् | भित्त्वा पर्यागतां चापि लेपयेत् क्षौद्रसर्पिषा ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of Sammudha-Pidaka, leeches should be applied quickly. After opening the growth, it should be treated with a mixture of honey and clarified butter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/10",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "अवमन्थे गते पाकं भिन्ने तैलं विधीयते | धवाश्वकर्णपत्तङ्गसल्लकीतिन्दुकीकृतम् ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of Avamantha, when suppuration occurs, an incision should be made, and the affected area should be treated with oil prepared from Dhava, Ashva-Karna, Pattanga, Shallaki, and Tinduka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/11",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "क्रियां पुष्करिकायां तु शीतां सर्वां प्रयोजयेत् | जलौकोभिर्हरेच्चासृक् सर्पिषा चावसेचयेत् ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of Pushkarika, all kinds of cooling measures should be employed, and blood should be let out by applying leeches. Then, the affected area should be affused with clarified butter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/12",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "स्पर्शहान्यां हरेद्रक्तं प्रदिह्यान्मधुरैरपि | क्षीरेक्षुरससर्पिर्भिः सेचयेच्च सुशीतलैः ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of loss of touch, blood should be drawn, and sweet substances should be applied. The affected area should then be sprinkled with a very cool mixture of milk, sugarcane juice, and ghee."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/13",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "पिडकामुत्तमाख्यां च बडिशेनोद्धरेद्भिषक् | उद्धृत्य मधुसंयुक्तैः कषायैरवचूर्णयेत् ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of the condition known as Uttama-Pidaka, the physician should elevate it with a wooden instrument. After this, it should be dusted with a decoction mixed with honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/14",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "रसक्रिया विधातव्या लिखिते शतपोनके | पृथक्पर्ण्यादिसिद्धं च देयं तैलमनन्तरम् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of Shata-ponaka, the process of Rasa-Kriya should be performed, and then oil prepared with the Prithak-parnyadi drugs should be applied afterward."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/15",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "क्रियां कुर्याद्भिषक् प्राज्ञस्त्वक्पाकस्य विसर्पवत् |  रक्तविद्रधिवच्चापि क्रिया शोणितजेऽर्बुदे ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should perform the treatment for Tvakpaka as done for Visarpa (erysipelas) and for Rakta-vidradhi (blood-related swellings), and likewise for the tumor caused by blood."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/16",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "कषायकल्कसर्पींषि तैलं चूर्णं रसक्रियाम् | शोधनं रोपणं चैव वीक्ष्य वीक्ष्यावचारयेत् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should carefully consider the decoction, paste, oil, powder, Rasa-Kriya, and methods for purification and healing, observing the condition closely."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/17",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "हितं च सर्पिषः पानं पथ्यं चापि विरेचनम् | हितः शोणितमोक्षश्च यच्चापि लघु भोजनम् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The appropriate intake of clarified butter, along with purgation, is beneficial. Additionally, the removal of vitiated blood and light meals are also advantageous."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/18",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "अर्बुदं मांसपाकं च विद्रधिं तिलकालकम् | प्रत्याख्याय प्रकुर्वीत भिषक् सम्यक् प्रतिक्रियाम् ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should properly address the conditions of Arvuda, Mamsa-paka, Vidradhi, and Tila-Kalaka by appropriately managing their treatments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21"
+      }
+    }
+  ]
+}

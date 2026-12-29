@@ -1,0 +1,136 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/saptasloki-gita",
+  "url": "https://www.siva.sh/saptasloki-gita",
+  "lite:kind": "hymn",
+  "name": "Saptaślokī Gītā",
+  "alternativeHeadline": "सप्तश्लोकी गीता",
+  "lite:totalVerses": 7,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/saptasloki-gita/1",
+      "url": "https://www.siva.sh/saptasloki-gita/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ओमित्येकाक्षरं ब्रह्म व्याहरन् मामनुस्मरन् । यः प्रयाति त्यजन् देहं स याति परमां गतिम् ॥ १ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Aum!” the one-syllabled ETERNAL, reciting, thinking upon Me, he who goeth forth, abandoning the body, he goeth on the highest path."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/saptasloki-gita"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/saptasloki-gita/2",
+      "url": "https://www.siva.sh/saptasloki-gita/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "स्थाने हृषीकेश तव प्रकीर्त्या जगत् प्रहृष्यत्यनुरज्यते च । रक्षांसि भीतानि दिशो द्रवन्ति सर्वे नमस्यन्ति च सिद्धसङ्घाः ॥ २ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hrishikesha! in Thy magnificence Rightly the world rejoiceth, hymning Thee; The Râkshasas to every quarter fly In fear; the hosts of Siddhas prostrate fall."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/saptasloki-gita"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/saptasloki-gita/3",
+      "url": "https://www.siva.sh/saptasloki-gita/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "सर्वतः पाणिपादं तत्सर्वतोऽक्षिशिरोमुखम्। सर्वतः श्रुतिमल्लोके सर्वमावृत्य तिष्ठति ॥ ३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Everywhere THAT hath hands and feet, everywhere eyes, heads, and mouths; all-hearing, He dwelleth in the world, enveloping all,"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/saptasloki-gita"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/saptasloki-gita/4",
+      "url": "https://www.siva.sh/saptasloki-gita/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "कविं पुराणमनुशासितार मणोरणीयांसमनुस्मरेद्यः । सर्वस्य धातारमचिन्त्यरूपमादित्यवर्णं तमसः परस्तात् ॥ ४ ॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who thinketh upon the Ancient, the Omniscient, the All-Ruler, minuter than the minute, the supporter of all, of form unimaginable, refulgent as the sun beyond the darkness,"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/saptasloki-gita"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/saptasloki-gita/5",
+      "url": "https://www.siva.sh/saptasloki-gita/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "ऊर्ध्वमूलमधः शाखमश्वत्थं प्राहुरव्ययम् । छन्दांसि यस्य पर्णानि यस्तं वेद स वेदवित् ॥ ५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With roots above, branches below, the Asvattha is said to be indestructible; the leaves of it are hymns; he who knoweth it is a Veda-knower."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/saptasloki-gita"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/saptasloki-gita/6",
+      "url": "https://www.siva.sh/saptasloki-gita/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "सर्वस्य चाहं हृदि सन्निविष्टोमत्तः स्मृतिर्ज्ञानमपोहनं च । वेदैश्च सर्वैरहमेव वेद्योवेदान्तकृद्वेदविदेव चाहम् ॥ ६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And I am seated in the hearts of all, and from Me memory and wisdom and their absence. And that which is to be known in all the Vedas am I; and I indeed the Veda-knower and the author of the Vedanta."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/saptasloki-gita"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/saptasloki-gita/7",
+      "url": "https://www.siva.sh/saptasloki-gita/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु । मामेवैष्यसि युक्त्वैवमात्मानं मत्परायणः ॥ ७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On Me fix thy mind, be devoted to Me; sacrifice to Me; prostrate thyself before Me; harmonised thus in the SELF, thou shalt come unto Me, having Me as thy supreme goal."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/saptasloki-gita"
+      }
+    }
+  ]
+}

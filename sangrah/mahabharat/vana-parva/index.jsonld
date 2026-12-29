@@ -1,0 +1,1519 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/mahabharat/vana-parva",
+  "url": "https://www.siva.sh/mahabharat/vana-parva",
+  "lite:kind": "book",
+  "position": 3,
+  "name": "Book of the Forest",
+  "alternativeHeadline": "वन पर्व",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/mahabharat"
+  },
+  "lite:totalChapters": 299,
+  "lite:chapterLabel": "उप-पर्व",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/1",
+      "lite:sha256": "a6fbd51984522ffd6ada3026ae8ec4cc61d3c9fc66d8b2de779da97957fe2133"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/2",
+      "lite:sha256": "8d5a44d0cf19dbba25f4b73351347c12a2a8e42af8e9527e200a42333d67e4db"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/3",
+      "lite:sha256": "17e42509653599b36bef7c9e2b4b46216142654b75f6224935b083c5ce9a20bd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/4",
+      "lite:sha256": "a02d96d0cda853bb055030fb5e33ba258043cc23afd19dbf61aeac5e6e9833d6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/5",
+      "lite:sha256": "998820efaf6e729d8031a63b7907100c41ee5b5426ee4ecefbd9c7a3af9ede99"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/6",
+      "lite:sha256": "b269c1c7f3e8e5e8f53da7122ff39351e3da86d1ec1d6ab9a276140a6ce8e04f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/7",
+      "lite:sha256": "f5e16b31ec91dd1f403827b7fe71b85cb3b936e0af244540881e8bff4b8b8b3c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/8",
+      "lite:sha256": "6af4b41816ddba993cdeb9ea302ac2ed1a57b3dc4031a3514e1f91747ed703ac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/9",
+      "lite:sha256": "b683b58bcdb3cea265814b37542c89cae6d29f88e2fffd058bbb67fb0e272c2a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/10",
+      "lite:sha256": "f57bcf98aebaf70e95de50e6d6368a29d41ba4afcbcaa8c0a2bd6f3592177031"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/11",
+      "lite:sha256": "35b06adafb53ece3f86f00f92ba029e8ae5f9dfb4cc399869e9f34159964a200"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/12",
+      "lite:sha256": "909e58d979c2fe7526551f81fd53ff2dec5aecfa34da78d878022b01ac9496e9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/13",
+      "lite:sha256": "0b5d946882747f7536fa896ff2b0b7737c72f45eb9bd8e9f3b98775431e35428"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/14",
+      "lite:sha256": "55adc4a1a1bbc3a5beab746ca5c1009904f50a97a6d204709c1b9c2246a00431"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/15",
+      "lite:sha256": "7d1fd85c56b96e846d6518278699e431553d56ff39dc80f0050255d10bb17374"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/16",
+      "lite:sha256": "251fdca57c5c14752bbbe114dd3bf78b0b9b1fe80905b656c41189f81a5298ac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/17",
+      "lite:sha256": "b77787728c2c80f40f4f0052534208f1d58ebda02bd84ab9356263a1ee561914"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/18",
+      "lite:sha256": "f958a450c42bf5abd42b80c677fcef6826dd24980ed213453d4611764ebf4b95"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/19",
+      "lite:sha256": "ae69b163ef45d77f1f588389aa4723a3e2fc57455a1a73148384e7e4b47d0050"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/20",
+      "lite:sha256": "a195b3b5dff204d3cd29f5a52616726fcb355ab97b44c266017cab1259c7ddd5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/21",
+      "lite:sha256": "883075e9f6db7dfa023278941ff63b607a5c359c2926bc77f468524caa03cf29"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/22",
+      "lite:sha256": "b66d121613b3801201b7c3dd0a75db31fdd6baf2006ebe361bd7b53a2b46db0e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/23",
+      "lite:sha256": "38eabbca76e8a3fdc226faeb02d991b40f88c72f247a15f872a84b3f3fed5320"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/24",
+      "lite:sha256": "c61792881fc79c1fca9d9fc4e4a25e0f9a3fdbe9885cbc8717d510e8f220eef0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/25",
+      "lite:sha256": "1e31e17a083220680c9c99e59b4c64c8e2ce210400caeec3fb472ed4664d91ff"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/26",
+      "lite:sha256": "a5d283883c3a95ff84bf56a12afb7a3478bbc29b1913dfbcd682d8af356c334c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/27",
+      "lite:sha256": "dd5b868a3285c7925702923d86f2e957ad15875ba7dc96f8dd69c2f04d82f525"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/28",
+      "lite:sha256": "0e0001b85b97310bf124535687f2d0d49730647a605fc9ccf498b610bd02e213"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/29",
+      "lite:sha256": "0d4e03e8ddea813cbc1046756b61a6330552b276e1e198c7611bed481b0e39c1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/30",
+      "lite:sha256": "e92fd8c0ee7a197dca217799a9d30dd77cdc15173fae0f0171bce86bb6985452"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/31",
+      "lite:sha256": "9db708f7ca7d61eb7b33a91f12245b37b4c93cac1cf8dc8c1ff5509fcd32669e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/32",
+      "lite:sha256": "acae8cbf89c45e967a23b6a43d2c858a15b7e4de8b831d39bf5ecb7edf551e7a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/33",
+      "lite:sha256": "ff843b4c5cdf5e2c28707dd982f4ee8ba3d7c0b0abdc69fce949ec23c79ef372"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/34",
+      "lite:sha256": "37c3e0e8826fb15f646e66618e816870631bdea730e82a7537a09c98159f35c4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/35",
+      "lite:sha256": "e357e9bbc2d8109b5d58f4df2ccc991f482e32fc76b3c13da1c31c17b82a9fcb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/36",
+      "lite:sha256": "1520591498138463cd1dfab2023defff6bfa4da2c024ddaaccc5c891c2f2d7ad"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/37",
+      "lite:sha256": "1b9219a496bd9729a16003aa3d43d16da74a0c6e7e7bfc367e6446b12bbc6c2d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/38",
+      "lite:sha256": "2861758ace32afa1d7d333511361e4cde6e814e631d9797e231efd093c719bde"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/39",
+      "lite:sha256": "0bea84aec2e88938f0f5fae249a4d60a72fa1fcef0b45a31bb28228b71d43760"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/40",
+      "lite:sha256": "88cc593e1ce91eafd6693ae40bcf10400d93ab55daf468d557f9dbd210336832"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/41",
+      "lite:sha256": "cc94e728e9929c3913b9c3a1493ef20a10000feb53734b2639728870c4b927a0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/42",
+      "lite:sha256": "14a23391401826b396f35894a8a0776ccb450de66cdd28998f2915191565dd2c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/43",
+      "lite:sha256": "13e06a14ee46aa7e33f16454d0163fa07f35af2206ac664b80323b8ab01aa63c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/44",
+      "lite:sha256": "4929678f819e4afac4fdddfd6afa1ebf31f2382d6a38e9a4709a2ccf874feb08"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/45",
+      "lite:sha256": "7de251c8c514e8cb4f1631d6c383ce775f363d43e4242564a6f131ac5d48f137"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/46",
+      "lite:sha256": "58567a5c07dec04b34481f55bf135b71340969ca7e9c1cfa6b888e883f97f862"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/47",
+      "lite:sha256": "7740e99f534527fd0e12112cb52633a1869e412881fbfdd1eb699611b41ee524"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/48",
+      "lite:sha256": "fabc67c6f66af52685750e346c34c5d31e0bc9684327e24d8ffe997232e6e5a9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/49",
+      "lite:sha256": "f14f40d8c401ab1cd9956c2e70302304dcc6386d3f107b3ee1ba7a7f71b0c8e7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/50",
+      "lite:sha256": "53bd86990cd3fdc1d447a391c9e195d81ff9a3ad38f4662d1c3c73472110bd75"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/51",
+      "lite:sha256": "ed23edf5c5a2067122346195f9775c432c3bcd0857d6f51bf1aefd5efb149225"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/52",
+      "lite:sha256": "4a8081c6a44821444aec7dbe745d1628138bdd0d19f80988c2b37ac8d23b9638"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/53",
+      "lite:sha256": "2b92b0c5593616e369a1600bec981a5ef8fa27b10e555a6923829da2959b803f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/54",
+      "lite:sha256": "42a74271c2f31058d4c721a8b7475eff9e1dd05122c02ff5cf131b53fc802296"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/55",
+      "lite:sha256": "9319193cda49eb2b75aab154ad2ae8b894a81a0adbfb8d505f9a358a0741d26d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/56",
+      "lite:sha256": "c349054a90084c24426775c360e8beda488110d84c056888908745e687c50f0c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/57",
+      "lite:sha256": "8ec35ff96cdb095d5a1125e49fa28dd78483ebc05242826ff821e54358501efa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/58",
+      "lite:sha256": "a3f02e05b310792d8881eae4ee594334b4f5365761a57124a749e975a06cdb9b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/59",
+      "lite:sha256": "7b640f5969b423544399a45871d44ddea1a01557c4c1be0e9eaa36c8724b84d5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/60",
+      "lite:sha256": "902712648307272e1f37faa755e0096f970ee9489a611dc67017c7124b113649"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/61",
+      "lite:sha256": "d26521366dd5acbb5792141585e4dab6c009360b3dda46edb260d26ee3d322fa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/62",
+      "lite:sha256": "48e0361db3c25e522f730362dab0194c81a40f79ad2ffd8bc8279bbc3a49ec01"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/63",
+      "lite:sha256": "19b8174e9006cd72030cb3f1e092e4dfcfa917d36b837cb99d3c5c77a025d163"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/64",
+      "lite:sha256": "aa586620dfaaadd9c74aa75a24581848332472938e0d3376c8a2b4b78fb2fefa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/65",
+      "lite:sha256": "de560eaa1d99198aabb8586f65fa91f2ba79337b6e2299f6ca3d4a3b6ff5bbd7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/66",
+      "lite:sha256": "ca29fac530117c9c5ab82ae1ab097a5c93c72b8621f0e32a2096a7e61464b55d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/67",
+      "lite:sha256": "b32204521250d11411786dd2c57204ea97fa63cb30f106da8cab9ded9d6b8730"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/68",
+      "lite:sha256": "fe2bf77b4d44ee22ca2ea16eaf4251921db477766277c64d9efef1b5376b9dc6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/69",
+      "lite:sha256": "49779b9db956b51b1166fc2c701528e8989d3cccea2eff8931e6ee59f141c4ef"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/70",
+      "lite:sha256": "689f339502a7baac46495eb92459744fefd53f6a0b0c9a62c9862f48b82aaa0e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/71",
+      "lite:sha256": "64ac8b88da79823f7b8e5c279351818786933cfd30cf682a59542d415f86ccac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/72",
+      "lite:sha256": "9af96fe8a6b6e11668d56a99cc6b074fa58f43f7fdcb797530ae5c86b13139f0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/73",
+      "lite:sha256": "1275e66d4bced8f408926e8647648e80a658284ed4624e4d9cabd11a38164e11"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/74",
+      "lite:sha256": "ce322077a39da1a7e91ff03233c178d5a01e6d9974605cb904f3a538ba78a87d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/75",
+      "lite:sha256": "efe93d1288ccec51d918b30969c07c3f8beea69b6e58c2670ae50047674beba8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/76",
+      "lite:sha256": "b8b863b3db5fb4841bd7338ab08047f7bcf6965669e62efaceaa6300b95d3a00"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/77",
+      "lite:sha256": "75d8ad39385cefd7dc2fab380727dac1e40ffaa2e3d33d164e46d39bcd2191ae"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/78",
+      "lite:sha256": "a1ae52dcd7620b012a2af5ff0b7903fad54e82c80c61c0c53ec9701f2b546548"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/79",
+      "lite:sha256": "8c5191262406574e7b5c516760e04d2a951157bbde6584d7a367bd68a394bfad"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/80",
+      "lite:sha256": "811644c3aae0d8c843defcbb3f4c5273992c3ec2cb30471d6a6ca9e9a656effb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/81",
+      "lite:sha256": "8f4d1b06e954da47e2155fd5e92da7f6de8ad5f23f69f3c738f43943f6e5ec8b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/82",
+      "lite:sha256": "37bda2045e8dbc38aa7779b9f23166081b0690c761280403ec389a24bfaa0b07"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/83",
+      "lite:sha256": "9614200b525abb8358e94701b3fbf82f4e37f9b1823750ff0b798b6338f0fa09"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/84",
+      "lite:sha256": "2de40daeb9575a0cbcac1bb82ef195b0039ac37c092bc481d9252ae73914da28"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/85",
+      "lite:sha256": "5cdb61e984b46df83bc53e7bba13136b041173581331a7df8bb23e7854fee384"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/86",
+      "lite:sha256": "1753166f411815954bef300e48e299fa579c5219dcba34dfce60c4a25f779fc9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/87",
+      "lite:sha256": "a8d893850fda77d10e4643eb0fdad6b31bdc61b030fef9162c5074b2c9b57bbf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/88",
+      "lite:sha256": "6aba50ec3b3f99c7a4da179697c6b1fd70785b6995af50d6bc6c182c43c1d133"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/89",
+      "lite:sha256": "ace500012cb90b1d4433d47018a9d86bb5a516477dd4e5d2d7d30e1f6629c78f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/90",
+      "lite:sha256": "697fd351f244137cc6688b676f932b42620157ff43316de9922e482b59777530"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/91",
+      "lite:sha256": "32c61fe4fafd877eaa1fcdc723f10fd3865b91e3fabb0e6861ba83d79ce15e51"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/92",
+      "lite:sha256": "53a70e6eb10075936a10b0aa36513598664ad015300a2e4e7faf6ab72e977d6c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/93",
+      "lite:sha256": "54e0d9f1a5052ad6c4571cba32cc2261557033d320e989db85c9d19b0d6672cc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/94",
+      "lite:sha256": "f340c57d85998bd57b4c0c21e6f9c66413b8329fafe4db29d6e4a2a3ecd78c48"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/95",
+      "lite:sha256": "aec134b44f2ac0408ce7c81e57708390a06c506783450f8a03dfcacc6223feec"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/96",
+      "lite:sha256": "8ef3c3f7e4b1817adf18e77330f3e1876f88ceb052b6137314dd91232fb861a1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/97",
+      "lite:sha256": "5a5fecd9287d25fa9cdf844a335bf8b8bd4794ea62b4288e89f4137639a4741f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/98",
+      "lite:sha256": "4b1c79e6ed4a769e52372e4bf78ef2f04c71256a58a270f0eeed7820e88589cd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/99",
+      "lite:sha256": "aa9513615656ffb98d01f9b90de8d7e80d5a47cb7c92b78f18b3a3ef0f98a885"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/100",
+      "lite:sha256": "fdcb4c1ecd7200b1193e358eaed2e1ef3b595b1c96b87bc047baa4287aed878c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/101",
+      "lite:sha256": "904775bbc47c92ccd9af0070fe7fd23844a38102179c09e14e247a0a181d47da"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/102",
+      "lite:sha256": "3e8036fa194b6c5be60946b7935458908ad5134b6142fea3f255ba2f6e123fcd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/103",
+      "lite:sha256": "fb383714a637c674fb07fd6a6b8e43e7c637837a804ae6ca5509bd1c380e81e7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/104",
+      "lite:sha256": "5067e5a6457b146f53d92609e193ad5954b8c47ef78c5545d65c494f1c024b3b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/105",
+      "lite:sha256": "f48cfbf3dfefb5241ced25b3a8ef117996d5e072117578044619c96a5049f8b5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/106",
+      "lite:sha256": "2ef45dba02e399f46375b9661e5c2148d7644b751565e9478ec23b11586c6af6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/107",
+      "lite:sha256": "9b616aed765534afc5b1611841f6f2550cbfa5b15c56c7cc5bd3b456d85779e9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/108",
+      "lite:sha256": "2293703cdb938001d3ab755a4f6e5077b50f48d7872a275654ffc1484ca83444"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/109",
+      "lite:sha256": "0e024bd4be674cdc34aab190cd11c61c7de6993ab3261b1c1abe79caada9b120"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/110",
+      "lite:sha256": "93d512789bff6ea4527912f0401d7586985ad8d37b50219eee845a6526b26edc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/111",
+      "lite:sha256": "b4470ba0df86c083009d5ce48caf4c9baca4202c91d4c42ac18718a3049f4251"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/112",
+      "lite:sha256": "977885631078bfa6ad688a8f3938ef16cdca3540c263f0426f4ff1d18d44d6d3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/113",
+      "lite:sha256": "f02344296a782a9fd7b7a1366d8a85e7ae4c1002253c28921262f4fc563738c4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/114",
+      "lite:sha256": "bc0015a2bd39238a73302bafcabf66dcef33e71f286fc7b6e218f2395f5966ab"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/115",
+      "lite:sha256": "fc698bb028a0a581312400d67d6b1cd5e7326c042023552674ae2ba686434652"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/116",
+      "lite:sha256": "0693cc38813b905b4e41c0b316778bd2a2728c92267c78fc0f85b325210dac41"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/117",
+      "lite:sha256": "0129f7c3cc93f40e528a8a5e6909d75d8cb83db6d4307545071a173991a880cb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/118",
+      "lite:sha256": "0f5e839d38d94c93ef43d83a4d526081841c62673c978df47e62e29e9d079b34"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/119",
+      "lite:sha256": "f0a0e47617a75cbf8ca6dabe8b024d524813c166e6c36ebd5ef9865488d215e9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/120",
+      "lite:sha256": "281c2f07cd44ece9a323beeff18b9ef25b81243d24f8eda77ed830272b76cc2e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/121",
+      "lite:sha256": "c85ed69fc6af3136b12d65f9c41296aaa7c22e088f2e170c9414c8caaf7dc56a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/122",
+      "lite:sha256": "afa4e61576f1cb3c3c8d1cd389d53709eb54948f1e4b0cf02afdd54e067fcf3e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123",
+      "lite:sha256": "7efadb4637ac8294ed13f7ff6f4c593a367195770b370d0fa5f76dbe6e2008d6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/124",
+      "lite:sha256": "88ff96aa2847529c21e99f6623043352f6acd813958dfff39a5ef034f5734785"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/125",
+      "lite:sha256": "9869e1f83dfb6890248f219a8447d897cf91f58780911dd5960b476226d961a4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/126",
+      "lite:sha256": "493e352c7e1501a0c7bdff561e4847acde8e7f19cebee428c934e37a396cd604"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/127",
+      "lite:sha256": "7642c970d1f7edc494a12577c926b0c51e8e152388f6a9ea4b176a3f75fca574"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/128",
+      "lite:sha256": "72706b4302e76666107adee1a583ba5ed92e1f2dd0f69c82b2d28197c14c187a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/129",
+      "lite:sha256": "a4e5b8ac58e85e1357691a78004ef6933b30163d836d4a14b977610936a7273d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/130",
+      "lite:sha256": "0dd0f77edd83c5b239804ed8706bc559aac9adbe159b3c881b2ff2c41d7a9429"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/131",
+      "lite:sha256": "5dcfa676193e0b706c7f3c9e02272612064c7f784ab4c4699ae21c693951d429"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/132",
+      "lite:sha256": "53f7b257af613aaf4426435b8016df6017f0fa42c6c451e321e7ca07889e27b2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/133",
+      "lite:sha256": "af0e3d05401c566ed343b416af565ffcb158224ff57f9cdb789706bac91eada2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/134",
+      "lite:sha256": "1f48307e730ef4398a701d5315e464a7ebb7c85b00e3ae2b294a38b0176402be"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/135",
+      "lite:sha256": "495c48460770395c6d24f73e2f7a65cbf8cda56511c6d06081b629c78edb2135"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/136",
+      "lite:sha256": "5717551f6f568a8a055328d9346d43d4af48f6d87475cd3990826b75bd4a48f7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/137",
+      "lite:sha256": "eb2cb0bcebd0c2ab28206edec178d41dcbb3045135364611d1e533227745452c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/138",
+      "lite:sha256": "b40e8688aa79591bc34c8324fa9882d30fdbed6cb41753a863bf526a8b1a0167"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/139",
+      "lite:sha256": "d612a1e97473441e0d1671564101045c9befd7fd79e10ae0e752da9cc78d7543"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/140",
+      "lite:sha256": "964f1d5de010d3cb2ecc20f58441273854e555dcb74cd1331511356e4b2ace3a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/141",
+      "lite:sha256": "a6b705bb59c4cbb865bbbd8214e9e250d47d1452d484dd581242f6d903970249"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/142",
+      "lite:sha256": "d740706a1f90d63292528af9e78413d76369bcf1d18eecd9b9d7b27f0dac7512"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/143",
+      "lite:sha256": "8449ef562a737ddc92e23ff9444da836625bc5f1c240b4530c504d098f8159db"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/144",
+      "lite:sha256": "3bee2bd0ba99f3cce8b8219b5fde53705efdd22705b21cbdc56eb1b88f5a5de3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/145",
+      "lite:sha256": "4ed809f6977c5d1207a54bbb7aa83a7cd24ede2f2be32879d8a8ee28e21a14b4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/146",
+      "lite:sha256": "be296a5632ab62e914bd9af27ea4699e5a83556adbe65c001e6db90677b25be2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/147",
+      "lite:sha256": "ff807071b7cf24b0e0fffd2968b85b9e847ebd05bd931698135f9e8ee0d82d0a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/148",
+      "lite:sha256": "a5fb1f12c0f6e5e43d022ccf6ceac8f9dd140efe1c1a3e44f3f3d17cae5976a0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/149",
+      "lite:sha256": "d0f32358d10a78669c5d7fa3ccd1cd27af5ecae90eb626daeac34e876e3e5155"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/150",
+      "lite:sha256": "3c1d778c666578874f914fb0bebac9d94cb93fb61838362e28613e81cabbebb7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/151",
+      "lite:sha256": "57ba16fdc488a9a2300c06cd219c6edc11553fb3d901348bd7d5c2df48f647a9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/152",
+      "lite:sha256": "f3047de2cd17a380380217445ec55bd1ff530c42e6dca10aea22e5ada5ca65b5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/153",
+      "lite:sha256": "8c729b6bfda855071b327ea0e6c8f318b390b23e0569cf291e4f951b0627c2a7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/154",
+      "lite:sha256": "acc7958bbea863eafa5ea1bc404c280c306394d2925cbfc42501764a3090e2ce"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/155",
+      "lite:sha256": "d1f30df3300c0de1f58c18b707732a92ebc1809219fa25c4d0f00b2cfe2638a7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/156",
+      "lite:sha256": "3d7c80ec0a55168dd17310409dd47cc4f7900634f6749875b2b0cfe31ca83e69"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/157",
+      "lite:sha256": "badb48f4bb82d54d45e9972e65489984e7b1b2ba51a74d6ca104c1af5b7abe0e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/158",
+      "lite:sha256": "307fe05194de00162c8242cb9cfb517bae1905d2eb2d2d2c1dc77964b8ab4460"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/159",
+      "lite:sha256": "b960ad47847ee6288061eab2290faef82bd041527f50bf0db250df33a3ca7303"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/160",
+      "lite:sha256": "47d2d81a4b61882cc0cd449f118ba9c5d949694f1d4e97e7a0ed09ab5f77654b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/161",
+      "lite:sha256": "30b2df7d3051bb7d62f345b013f3a5d9c0ccfb74365ffcecee1d7e9282c740f9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/162",
+      "lite:sha256": "80f63af569f3bef728ef9c069dffe3ae78b022abaefd30c6fa1daa062051d80e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/163",
+      "lite:sha256": "7738579518bba01eb85c8a7f2798f5dfd9acf6915d146a0e5421552d1b1d7332"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/164",
+      "lite:sha256": "fdc2ce8a02aa78e57af462874bb3d48abbbff36d2d58a3b0356a7b2ed8b0cd6f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/165",
+      "lite:sha256": "41773c1203ef0a0de9f5fb4fdc52d1a5be0d5166b033ab1936fca69853709a0c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/166",
+      "lite:sha256": "40bf48d7d0139b300bad7e127adc8d742f3c135ae8c899e382c784b291e340ad"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/167",
+      "lite:sha256": "dc296c6a86898177421ba9e30eaff028231178cf3b6a2e866eef7c6e9b495ac1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/168",
+      "lite:sha256": "ce6d1755b77f733cb591d746a71a5b0f29763b8c7703a540a2f5119571602c5f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/169",
+      "lite:sha256": "3a08b3186a3e0ff7d7a312a9dfd597f6521d0d55d7b4cdaecd5a4ff5ae6a166c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/170",
+      "lite:sha256": "2e8b44a823685b335bfc3807bc52b83eb4d21aacc21df4bb3bb0958e1c770711"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/171",
+      "lite:sha256": "5e0650c33c803062c9aa486c095d8f69f60f308113e422e9225dc316ab937492"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/172",
+      "lite:sha256": "241cb633cc2967c05f388b2a683d1100aa1fc9b1d707feb6e07a8ed19823ca2d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/173",
+      "lite:sha256": "eb20031b1a8a739a7e7de0a8abaf9deb0ffe4310beeb04f1593cbba70df3639c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/174",
+      "lite:sha256": "44c4bb3f61b93291af433d1886be23276f0ddb9fcfacec394770a107df7bc61a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/175",
+      "lite:sha256": "8e94e1daf332c28cc86bdd243d23bd0ed8e4adec9add969fbba90d2270da85bb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/176",
+      "lite:sha256": "6c0e635f85f87efd9f32806bc119dc8ae723117542bce9aba6166047b8182691"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/177",
+      "lite:sha256": "982c90f8c964f36675daa378dea8d945ed118104cd27cc7af703057a0676354e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/178",
+      "lite:sha256": "c31d15b2944e4f2de0487e3592e5d619a6f94dc9f7bed9e5dd7c1c0c8d081dfe"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/179",
+      "lite:sha256": "8d4c0484d9a499331dc6818e9fc2927a2f4738d0fb7771ce69d300f18327f3b3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/180",
+      "lite:sha256": "ee973f9cb37653166785123ce3e268b85654ad46ba53c21af852f77c6a39ac29"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/181",
+      "lite:sha256": "7c04f572e62f0b38ac683497fcb6a61bd8a52d93d90ade09ba060cc18b6b15c8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/182",
+      "lite:sha256": "afd02d423dbc44c4b036ada716593ba882a44d3ec13d741cb31231f409a8527a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/183",
+      "lite:sha256": "16632c2a00c07a61d877343ac67390aa1a89658aec66aab1168df144ce1f69bb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/184",
+      "lite:sha256": "dbdb7daf3f2df0d3fc9fab333ef5246f952bda8f26d6957d841ac829efcf5866"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/185",
+      "lite:sha256": "0776c132cdbcb993b2ed465072e0f1f17011c5f910971da80abd53506954e344"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/186",
+      "lite:sha256": "731fc366cbaa0872fb7cb2407e19d4f3c4252a32ace7d22f6a2de3d1a221e64a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/187",
+      "lite:sha256": "b2ac6c038c365fd7f7321e726a2117241d4b58b5caeeca4973697c25d1efebbf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/188",
+      "lite:sha256": "6f8ac1b766f9264d88b2915134e05ecb92086915ee6baeb869fc4e1a617f8551"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/189",
+      "lite:sha256": "b1f9a5710ab22c8a48da3e7e0eae29444139d24ecedccf3c38ec3e371f2f34e3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/190",
+      "lite:sha256": "a152a9d1857a0b721bfc6fbc2cbe65b4d01f647e4a7ce188901a394139e80acd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/191",
+      "lite:sha256": "1d6caeec795f4001d5e05869251bac2efe61a0ddac2d720763fedf879a412167"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/192",
+      "lite:sha256": "a38492fecb2876367ff5590b9ef110d650e62a1e22eba561352d245f8f18beda"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/193",
+      "lite:sha256": "a3e1a2928356578161051ac4a643468b7eb0d636d5908838284af4943ae37fbb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/194",
+      "lite:sha256": "aa7c61a5ac9061fcacbc7e8962cd292dccf1887bb7de80be820f543e05401885"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/195",
+      "lite:sha256": "c6dba627e92469df4def58273b3970410e782d4691b56839aab3665bd764d0f3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/196",
+      "lite:sha256": "bd8ce3c44eb91dfb715e2a6b01ab1970e504dd72131403bc531c99c00c9014a0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/197",
+      "lite:sha256": "a665cf4d707198423ab0dccb04c1986f0047e1e613cb353b1c49ca2b4c7e3a77"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/198",
+      "lite:sha256": "d7a3fd66b6c70a5096c6ba51d0d88a4987c8566bdf6c4b199b078900c8f0abc8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/199",
+      "lite:sha256": "27b90b44e7d68f7e9690926517a7400dc18a02706341870bde3c947d555b1676"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/200",
+      "lite:sha256": "ea69c60d7a15457a8b530d496a943d92bb9e316bfcbeeef8635db4d7178b975d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/201",
+      "lite:sha256": "886db231c01640930f64e66c411497a0048a078659c6e2af422da77f597dd2a0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/202",
+      "lite:sha256": "8aaf5d11b7aed39e0edededce1b958708d8e175428220301c988c158950be757"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/203",
+      "lite:sha256": "64f91e76e4f0097886fd0c8ab08998c1cd65f188a5ec3822dab607fe65676893"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/204",
+      "lite:sha256": "17d1c6fc3a10355ed33e2dc6b1803285cb0652d4d30f6192875a6e9b7809227d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/205",
+      "lite:sha256": "87b6482fd5e6d83141b494e1ff0d85c59ba9a3968c98c8b0c104fc9f0f7a74ab"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/206",
+      "lite:sha256": "e442109b77fb81567447da0568a93a744a71d2e958b4f3494e8a155e8808c8b7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/207",
+      "lite:sha256": "834c59d9927cb6bdecb9767e4c98418971551285fb6fc5080c27e3f8d2612931"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/208",
+      "lite:sha256": "2116b47644366ff32f1d19670560656f73cbf22242d47a391dbeda6809e3e941"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/209",
+      "lite:sha256": "3d29454aa8fa3a463bc2761d9162a63eb5dd78099745e050fd5841f29d975466"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/210",
+      "lite:sha256": "a7076c699610afb3d6e5238b6789674e446c6e818238e7785b8fa246b0e37c72"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/211",
+      "lite:sha256": "5bbecc0404a3928a5dc7eb5976d77c201b64f60ccedb78f23a4ee525099c1ced"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/212",
+      "lite:sha256": "dbf54cf1b180ed19efad561eb288d8ad28c3c57dbe5a9f221d3fcebd0aaedb95"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/213",
+      "lite:sha256": "f77d2d9cc12595ac5e47360adb9d8b955ed3ad866b3bb14093328906f0d5eebd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/214",
+      "lite:sha256": "116792484337e2739d94de96995b58579d48cd2f95cc1ccba65dccbf46579b95"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/215",
+      "lite:sha256": "2e1dcd04f179cfaef007508e47fc7d895dba5016a36ddf469522643089ea854f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/216",
+      "lite:sha256": "3f4a031fe0e7d450eae56b58177dc7eb9443320669c43e14e6f82f0a71d8cfa7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/217",
+      "lite:sha256": "401231a962ffb77d9ec37899f89a4ee71144d1b5df4a87b4c1a2e475cceea9d7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/218",
+      "lite:sha256": "4fc7a8891447f265c682d7d0a857e67098802c86c13522e74d94cfc32ae8981a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/219",
+      "lite:sha256": "52d6d7cca3c3c6ba9d793b9f18c9662f1eade0f3483a53ad8f0cb6c29da4ee53"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/220",
+      "lite:sha256": "a35bfccde68a103233cfee4668d11f0a9d988589f7949f91bb7315b24653ffdc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/221",
+      "lite:sha256": "c25f26841aaf5c7aee3732b29ac76593d51d83bd504587040f6de1da92609649"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/222",
+      "lite:sha256": "2e64643d136211ea00252ee03089c6f9c1a82ec1f43c0efd33ee55a43f971d89"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/223",
+      "lite:sha256": "0f941919032c3cba49366d9920e5b3ccbeb65f28bccff790ff4efec903d7b99a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/224",
+      "lite:sha256": "274ce589377ea9f3ddf9bad17a1600b008896518b414a45865b24d552e00d2e5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/225",
+      "lite:sha256": "69e82a62856a5e1ca3a643f306207d174e177ef4ee877610476a08118f52bde4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/226",
+      "lite:sha256": "7925f70703c3c5ded640e101a2da2042e3e4b0c7b3fa618ac4737baae94efcc7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/227",
+      "lite:sha256": "20f836fb5801ae7fd1108b2024a4b72cf7df74495732b198cb3ac004a218584a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/228",
+      "lite:sha256": "0dc098713ca5092371bdb9406bc9810938fc73a5fbe958b33fa944cf8f457bb2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/229",
+      "lite:sha256": "4941cc00dd14afcfd923060941662b0dc07079ad839b1d4c99efe3063fe17cb3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/230",
+      "lite:sha256": "5cbcfc06883bea03d07b214dd2d41550e45c98ba0b067b61d83182b61bba2df4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/231",
+      "lite:sha256": "af915cabdb7e7ef2be218c996ffb0390be5bb858f0bb2ce9037525cf57b60c6b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/232",
+      "lite:sha256": "4cf45714587b11258110bf2893a4998b8e52e47281a99b3cf2f6023a9824f1b1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/233",
+      "lite:sha256": "20ea79e8dd48d2da6477b93d636a42d4612ca3c4a9b6d82e61eb029e1645d1be"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/234",
+      "lite:sha256": "9128eb15b1a2193b2aacee3d25d9e71bf164469e78a0c768ac528093cff873bc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/235",
+      "lite:sha256": "9c87db72dca4ca2182c6681d91eebbeb752a05e257d81e31df705ab1ef157012"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/236",
+      "lite:sha256": "bd6fa027a69bf913a53c63394718dafba6439e5a1505e7c00d5e014f99192a0d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/237",
+      "lite:sha256": "dd9401e082d284586fe868b3f44cfcb7d394a7f9e6724b699b9ad03d73435f01"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/238",
+      "lite:sha256": "beb122ef8f2d9bd4f2dcee30c30ca91a9c5b65f1dfc57c17a2fcdbdb8056fb29"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/239",
+      "lite:sha256": "cc81149cb481d6c7c6a1cf8f8236ec0ef390882889ea8e654b5a83b4efce858c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/240",
+      "lite:sha256": "e783e4580f72832b9e4812c4529f73cae4101dda83abc6ef19c2d60bc9e99f1d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/241",
+      "lite:sha256": "888dc54a84458f6232462d6b2ff4c58a220238eb830c7cd3a3af47854ba60197"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/242",
+      "lite:sha256": "c388f5b4a74b8a2c5903fb4dabfc0593a0eee539695f84895e38f044d8f22aad"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/243",
+      "lite:sha256": "47452ec916ff24a2199a6802c257b18fa5b22ee327a7afe37c689d562b8a6ce3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/244",
+      "lite:sha256": "ea858d2ac6f7701b81c7489bdc266d826d0d86e0723f408b02def53c973cfb09"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/245",
+      "lite:sha256": "4700f2784be14a656b606dfe3f734cf5d15cfaddc3bd70e64729693c057b1f05"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/246",
+      "lite:sha256": "dca6121fe7fa0be9253108f48030c2ef67431077850887593bcf0b0c2fed05fa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/247",
+      "lite:sha256": "c653f3d2e710aa3e64ea34bdbb89e1b595d52bd06ad83e544da4d6b609312b9b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/248",
+      "lite:sha256": "de1c38b8986af658c48bd6d5189b9f2a1d130d0f5012e9875707cad45b63a093"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/249",
+      "lite:sha256": "747a70ea25a29a2512a755ae5fc8974f3da6f07d0110046693cbf8b724e18bbf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/250",
+      "lite:sha256": "1a722671913d39531866de021671e8bb8f844ce2dd17677f1121cb11fc77b001"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/251",
+      "lite:sha256": "36fb0c13ce1de297372d95b642da2382df826eb7ce1d4f40a620c537fcf605ca"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/252",
+      "lite:sha256": "00decd6c0400711488606c69cd5175c8eff0a803f987f1273e39f8f0b23bfb9f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/253",
+      "lite:sha256": "097a42ca70b7c7587bc17ba2d1f5c1fad0829cb185831c98f75a1aa404bbca96"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/254",
+      "lite:sha256": "0e9d0c82b513d84d9949b7bdb49f16b7a88efe87dc5753ff1afeb8b70fa4cf97"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/255",
+      "lite:sha256": "bacbd6f863900e04e9f4fc7aeb5319356a743fa1202c8db6f0d5a9dd9cc0db90"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/256",
+      "lite:sha256": "723451e0b05fd2655ed6c81bd2c692c7d9d6cbf196301922cd5c762865cb7bdc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/257",
+      "lite:sha256": "7adba694fe319ffd5d9979727be355a4e6157d042ff6188c0c36b5f63cdaa2ae"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/258",
+      "lite:sha256": "1789b3123a505d1fab2a66becb0f46c737939445e723cc8c72352e0af920c075"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/259",
+      "lite:sha256": "12374cd09d7179e0d1b49b27bb1776dc7fd7e1deec1d9de12bcfbb53c2905ea5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/260",
+      "lite:sha256": "5d3d606699fd363cff01f19c10bc423be9a92854500fa582317ad4419a285505"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/261",
+      "lite:sha256": "04b660510b1ddda5a9197b9068db9f263cfeae31e3442c13c7c2b1f940e72f52"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/262",
+      "lite:sha256": "c42a0c5ab7a8000c6ec56a4fa17ce74631d05c21986eb5c6e31949adb71c8cbe"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/263",
+      "lite:sha256": "414080a545b139ea0345077a2c5a06659819e9f7ab46ddbe87ed77d23caa6f9b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/264",
+      "lite:sha256": "2ff14b271ccc918eea9ee5baddfa5760b21811e0ff2b5aa2a33617157a145584"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/265",
+      "lite:sha256": "0ee7844bd4d2bb4cad30ee5a22248318a2bbd15b6a85d50c0a3f0d3406d3dd00"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/266",
+      "lite:sha256": "5f31d7ec849b1f6e02577eabe844f80f95981354a0891a5b3029f19daf7092ac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/267",
+      "lite:sha256": "b1d528c22dbcc14072643ba5539275eb7d938e2e90207e97849ec88bde320c56"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/268",
+      "lite:sha256": "592b9ff253023a7fe388add76b7ef20bdaac075daeab764bad0392d6083602a5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/269",
+      "lite:sha256": "edea15ebcc95e1f5d7a8f4e314fc85c047c80316f18537f8f70273bf650f0789"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/270",
+      "lite:sha256": "e1f4f7f595f9fabcf3f504f0f682750b169152c1c22e56bf1b9a273c288ba00c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/271",
+      "lite:sha256": "0858c5be1c6737eab10906a65b77af82cd786f51d58596e4d34bf144d6bc87f8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/272",
+      "lite:sha256": "e0721d45817ac0dd7735e74d3d97b1e7e128a759218c6c83993c5d4919a0ffc7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/273",
+      "lite:sha256": "819987980fe896ee28d505343a0f9ff0825e0075e5d647e210af20aea0cde8b3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/274",
+      "lite:sha256": "dd493286f7f7909d6d1107554129820f49332918323f9d16a86243e960c1b1c2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/275",
+      "lite:sha256": "801e783e1f4e9cb544a967d24df8a787bff603f3b00a852ff6074d332e3f9a20"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/276",
+      "lite:sha256": "87508c7de8c72fb042de947dc37e934295aa5b39af5a5159162f68508f6f2e2c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/277",
+      "lite:sha256": "f1ca96412119345cebdbaa8a548aebe7ae57b55d2e5f1516ccf414d623911a11"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/278",
+      "lite:sha256": "24ca05c0a17b4fb28558b3671aec44987dc24e5285baa2e296a67cc1c684710d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/279",
+      "lite:sha256": "8b835efdb7c11af4447284d1cb6edd4eaf773fabea114c9128e1a911a1f0c406"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/280",
+      "lite:sha256": "17ed3ea3165f43acc048fccd2a36ddf63e94709768c9b183decb7a02f8ecb022"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/281",
+      "lite:sha256": "266027d1147d7347c14d2e061a02974a0fe2e5fa17ca148158bf467371d15c58"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/282",
+      "lite:sha256": "a2cf6c0abc01d7de7266986e77c07247adbef5b0023ae27f40bba42830992384"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/283",
+      "lite:sha256": "0cda470235167fc162cce38a01174d4159b646dfb1334b8295a43d5f573f2bff"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/284",
+      "lite:sha256": "7ed91b57e33ecd057cefda594538250da5195ce6e5a658dcb172feb922ded67f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/285",
+      "lite:sha256": "352bd747f05ea9c747a53a86d86d6819b18004f8b4eb14261bb2352db8d0dd38"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/286",
+      "lite:sha256": "81b5f98419f66317b0227e4f70922fc14e670c3566276f1b16f03d3e7311ad7b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/287",
+      "lite:sha256": "93f3c34c287db44d477c3d5b729bbcd8db571adeb0f5b91d5c967b25a617befa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/288",
+      "lite:sha256": "cbfa02b37c6f6644e97084f083c79a781ec3cbf4c071014d30d8eb15588cd773"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/289",
+      "lite:sha256": "b4d911f3b1f480fd1bc6dae86d2fd001ec055585ee8461ed48571ec2b91723c5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/290",
+      "lite:sha256": "d7da1d53241dcde92b6500d37a42e8ddacf534ab54b401a9774018eb4351f54d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/291",
+      "lite:sha256": "58a75dde6b0cf0920d707b479bd0f1674abbf3f3bc3377acc2b3d8e63c16312f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/292",
+      "lite:sha256": "ac5f4b3007ae7b9e127f1a75dceee04ca74965a171e849477313f85b2e08a75c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/293",
+      "lite:sha256": "4e289f41efa22b983c874ed8533de3505507c1a1792db119d7d06395895f1a3d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/294",
+      "lite:sha256": "dd07d4534bdeea4080f0da2a781554baf86fbb4618f56ddea1d7c91642cf242c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/295",
+      "lite:sha256": "ea1a83fa75176c354aa07505c031a39c81523facd18c5254ae5372540d1b38be"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/296",
+      "lite:sha256": "c583d98b26bcefa9b7d5de6c666faff88883d12c6f00e62c5b23877a30e68afc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/297",
+      "lite:sha256": "8978f7c6463421eb0c72a80c21f824d1e9a18889fa1982eac7edbd59150c9368"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/298",
+      "lite:sha256": "582201c5cd876f8b40706e4a500c31c30e68f11eef7cba10c69bf83574548057"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/299",
+      "lite:sha256": "8303d792cab1ec26670cc553b72c84830b2bff3f83c8e9ea9bb2a9dca9b27140"
+    }
+  ]
+}

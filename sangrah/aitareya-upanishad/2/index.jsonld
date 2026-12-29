@@ -1,0 +1,27 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/aitareya-upanishad/2",
+  "url": "https://www.siva.sh/aitareya-upanishad/2",
+  "lite:kind": "chapter",
+  "position": 2,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/aitareya-upanishad"
+  },
+  "lite:totalSections": 1,
+  "lite:totalVerses": 6,
+  "lite:chapterType": "sectioned",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/aitareya-upanishad/2/1",
+      "lite:sha256": "94f288cae996d5c7e43d2d2bb4765138814a4edfa22acdb3f43839813902e758"
+    }
+  ]
+}

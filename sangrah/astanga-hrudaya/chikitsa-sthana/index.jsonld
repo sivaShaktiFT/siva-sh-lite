@@ -1,0 +1,133 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana",
+  "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana",
+  "lite:kind": "book",
+  "position": 4,
+  "name": "Chikitsa Sthana",
+  "alternativeHeadline": "चिकित्सास्थानम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/astanga-hrudaya"
+  },
+  "lite:totalChapters": 22,
+  "lite:totalVerses": 1973,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/1",
+      "lite:sha256": "744d00643058bec0eabd9e7122d220efce0d661438bf6f8651d79bb44db89528"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2",
+      "lite:sha256": "0e7e4ea4d34ff7247391aa5b4e830463dcb872b175d86bc908960f28ebadfcc9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/3",
+      "lite:sha256": "2993f3eab9879ef20ea3963079d5612932d4ffa5c31bd4adb2a37bf6c44f80a0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/4",
+      "lite:sha256": "b94e3df9509a130494e67867ecb664af9eed787733a5184fbda8cec2a6f75fe9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/5",
+      "lite:sha256": "7d77b7b0f007974a5c5b1d911350acd065a246eccba7fb1b39c97de8f5382fbc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/6",
+      "lite:sha256": "0978a29e266736290fbbeaa0642f4df8bb8f78188c323f97bd2b24f3a3383a36"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/7",
+      "lite:sha256": "df4c2af98f65bd594dfe71aec61b5e0867ad1aac2d40191b487719a403a9c5f6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/8",
+      "lite:sha256": "eebeb3a3d91667c63258b0f0bc1abe2f994c2eb8a6b9b37b436f2eb4943b0975"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/9",
+      "lite:sha256": "6e43e0b5ca89734d6790b1a8d8bd912af064262b5089d29cde828a266cc436ea"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/10",
+      "lite:sha256": "abfc13173bbc42d0819cf2116665670d1b5f7259841ccfcd9df22b042dd36a0f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/11",
+      "lite:sha256": "4dbf7084cc0f0d45a1fd1b0c11b8c726618cd7908a78e441c009bb04ff11ea09"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/12",
+      "lite:sha256": "4d918ccd5e14bada6d7c8b6c59c0d0eb8cc6a88a91f2ddc3db67c0749a94573c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/13",
+      "lite:sha256": "c3c3b164bc8d75babe2c368d00315bd0261819f71cda4aac048167ab3cd3d51d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/14",
+      "lite:sha256": "6bd2bf29ba67e127aa47911b58df05f56008019be09a497fbd6f6dd2765fb5ba"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/15",
+      "lite:sha256": "0be790bd25c54c9ed2f5f38554c71bc62ba438cc3c03d99eab64f4ae57c31923"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/16",
+      "lite:sha256": "3405a7e52fc9f301c2712453bedbb7caafbb13936733e380aad4be1de362b62d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/17",
+      "lite:sha256": "3afdd8d4ea2727d0d9e675a86ecbbc33ae51f575d85eb9d8bb9b725bf5ecb9b6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/18",
+      "lite:sha256": "31cbc1e5c5533096900700a0d870b1d5de5605f247bc939591b47c21d6f8e292"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/19",
+      "lite:sha256": "5c0fa8144d441f3f845888b69c7235175ec80530e604e736363937014635569b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/20",
+      "lite:sha256": "b1c3befc1e45bb191c3220e8eccec7b44e8ea7622728ed35f58dd5aa2cbb318a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/21",
+      "lite:sha256": "76fc3bf508f814d925291ac128dcdffffd0e38c5faa22ed4bfdfad66f635e217"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/22",
+      "lite:sha256": "e83c048da05efd6c0c25f1214ac50b1d67e3d3515aacdfa89d566ca930f43b61"
+    }
+  ]
+}

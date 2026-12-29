@@ -1,0 +1,594 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/mahabharat/bhishma-parva",
+  "url": "https://www.siva.sh/mahabharat/bhishma-parva",
+  "lite:kind": "book",
+  "position": 6,
+  "name": "Book Of Bhīṣma",
+  "alternativeHeadline": "भीष्म पर्व",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/mahabharat"
+  },
+  "lite:totalChapters": 117,
+  "lite:chapterLabel": "उप-पर्व",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/1",
+      "lite:sha256": "77fec1a3d087558ecba3182ff4447cf48ab803b3c07455df9dbfd758a3949f1a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2",
+      "lite:sha256": "2d22d4e1ae15ef90b8799d3e21bd0ecc24353a8b422f74ac5a449d6dbd5d155a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/3",
+      "lite:sha256": "386cb239ef467379a948d6a4ef3f6285ff5d4c7dc780a8daa0459f1a67d85fc0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/4",
+      "lite:sha256": "e7c4a694917a93ce9f9143638da9866b62d151ba9286a240e6981cdbfa267004"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/5",
+      "lite:sha256": "b317b83fc0cc0a640adde4ef850e043b79d883a825ad5b6e684e2d991aba0573"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/6",
+      "lite:sha256": "70e315edc2614b23a15d970ccfe383f5b011bbf4862291fbae425880e6e71494"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/7",
+      "lite:sha256": "a8ea03088c922d12714aefa4e24502342ab19f58f3202c2f4649fbeae7030dd2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/8",
+      "lite:sha256": "3dbe46b2fbfdbb5c15ae2844117dee28842f9818e2109d3c30811caa8040d939"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/9",
+      "lite:sha256": "9ae21e02456502ae0a7fc7915a732a7673f64bc3c7e6fcb069dc0a3bd154b7ef"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/10",
+      "lite:sha256": "ed9524e3b31ea68b86fbde62ae3fdae6819150121d42b9dff9ce2cea486abe3c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/11",
+      "lite:sha256": "b6e7ccd56ccbbda3a1ace4f37c535af9de81710d73f20b7a38accecc13432e3a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/12",
+      "lite:sha256": "6be0c86ffafee621cb36eb0abd4b3bbb84a980b94d3cd2528b92e642a0ff0b2d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/13",
+      "lite:sha256": "668bbde220930acd5f74a8aa455e9c18c0415e012cecc0c0ff69b3746809b716"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/14",
+      "lite:sha256": "10c2ec21993332fa523d9b9e2260e0e8b9c0de49d9bfc49bd29ff1bbee7ed18e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/15",
+      "lite:sha256": "957fc2b9844105008abdd858c28d75459151f98a1f80523dbe2e9a3eec395c39"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/16",
+      "lite:sha256": "00dfea92d371dbae94b04d35fd2bb60c5501a98a36a3c85d2b7ce97cefb9e220"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/17",
+      "lite:sha256": "1f977d3e36337a628b2d1e1e16a4bbc09fbbadac5bd9e163e13c0c424d879c95"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/18",
+      "lite:sha256": "cb2aeb7290fdbd008715921113da1f00562ce83ef0148e2d5e3d8c3003fd572e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/19",
+      "lite:sha256": "fa8680baa3a60f128c1839217d28e18427ec67cf0e11c4fd2ff302de5080643d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/20",
+      "lite:sha256": "5948b324dc98ac0e1a2a6d2af30a58136ecdf92985159b01daa471f6c20cb96b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/21",
+      "lite:sha256": "f054918dedb9658deadc8d9196c4327fa8fde5150b4cb949588a42f92471bdd1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/22",
+      "lite:sha256": "cf4e5d6d37952250568f899bf0ddd419366fd3d257f84f59453748bd434179f5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/23",
+      "lite:sha256": "b511041b9036d0e1ac26a5cc409cd0d218e0dfcf7d9d20275d0bf332d3bcf718"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/24",
+      "lite:sha256": "c3f991efac3668d29b5d80e5dcb4428e8aabe558fbbb15da98cd99f5a3063c8b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/25",
+      "lite:sha256": "819eebf558497d85395992c302794737da98cfac16afe3396776b9ebd5ab4c95"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/26",
+      "lite:sha256": "ba4d50ba15b6de96971be264602ff1b646707c2219e34f0c8951cb104ca00e9b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/27",
+      "lite:sha256": "e5a613ddf9adfef5b5c1a80916a259099af21bb6d2e8ab0a4f154f11ab5af9dd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/28",
+      "lite:sha256": "cba98a289836c4fe4e2afda807f623f2c669c2193e1ddfcd842e422fde4be209"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/29",
+      "lite:sha256": "2e86ecbe796749c961febfa39622c39d134d8864c3ff0b81513aa8bd8f7ef44c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/30",
+      "lite:sha256": "22cdb0f4d78530c38fc39963dba6a05aa44577d6c53ad4db2321982289386846"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/31",
+      "lite:sha256": "a0e0bc0f43abb49af703e4f8e93946348bffa69b3a8fe562a8f23ff04a3f833a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/32",
+      "lite:sha256": "fcb8857bde68925e566103857d44c6006a92c642cf2a7cf2bf6beec2a1baa720"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33",
+      "lite:sha256": "7b2ea2e3750642553dea900c3d37b5cc43a105d2b349900334f408633b6e4fc0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/34",
+      "lite:sha256": "15b1b81131a9d6876b319ce7e56db0aa1072a294710bf3f776be336d003fe2d5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/35",
+      "lite:sha256": "58f9c82025f922f2bd9592ffdbfcc2662e73a22b877daaf64911bb90c711033f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/36",
+      "lite:sha256": "14e93d2c6484952af55f68f7f8008d27f96e71c4246144fd94463e03eb16015d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/37",
+      "lite:sha256": "91d652e9b198155196fc127097be2fc9f05c2e44420387cd942200352c404e01"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/38",
+      "lite:sha256": "9f86088c6a5e18b1ac520904641898a2a411213ae3e6c0a3880bd65549ddc82b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/39",
+      "lite:sha256": "a5ae9d639d0e7098660cd57abc62c58607ef55c130ce5b238a21343838052797"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/40",
+      "lite:sha256": "dd8177515e47e7fba5c5414baf6053431f2d266dcbf0fbefa41bd9a79f3936a7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/41",
+      "lite:sha256": "795e44f5b686045546d82f286cea83ae4b9119cbc0d1fbdd97730e4b1ca5dd86"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/42",
+      "lite:sha256": "011ac61d3601a69f8bdf62883072fdbe7d8c156defcbc44604996f68a5585a8c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/43",
+      "lite:sha256": "7633a42bf498ca0997bebe530e216f6edf58bf44bf086905212ee5ca5f4a6a34"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/44",
+      "lite:sha256": "14b0c483e78b1d815d648901898286e6a91d4d3c13cdbb1f250355aa6fe5f72d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/45",
+      "lite:sha256": "85cabd079822d42c50ff356ef9e2058074ea94a7bc78f2cccba4818f9b7b5110"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/46",
+      "lite:sha256": "da47c50038b8ee3b2b8379da3c73d90cbc77c07cd15e622ddb4fc3ceed5ecf1c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/47",
+      "lite:sha256": "cb56e45e21bafa51fe952731d87fba916cdef201996cda879bee8fff78237951"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/48",
+      "lite:sha256": "7c5898fab5d02206f9cfc39f8382ee75b1fc45169b76eead1ac69e990a385f1c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/49",
+      "lite:sha256": "8ccc885af43d1435a37059ee325001bbbf952ffbc1a89b5173f2db36ffe23d9c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/50",
+      "lite:sha256": "41aa4aabb2a338ddc717c5386bfa2e66a40caa8ec4f45f9c944ea289a00f3094"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/51",
+      "lite:sha256": "4875707d641ae0e9c46e6baa74b28f7a95616ce3fc46dc5a596de297b1010339"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/52",
+      "lite:sha256": "bb48bb62854fa1c339d25027e02f817841c9188de25acbda2206dd6e58a8d561"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/53",
+      "lite:sha256": "df5540fc27905f6884609545188bc9a7a4c3d74389ef716890d1ea48c82ba431"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/54",
+      "lite:sha256": "a004f021ba9bdfd862473ff0c32d283a0c6dceafe331d454e7762a7a3bc43863"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/55",
+      "lite:sha256": "e321f19c549f1e14b5c045fdbf7a91e8b2006e7ee7e94de9e145ef98adbf6ca5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/56",
+      "lite:sha256": "9c3d100827db950dc83ff56041db5b3ef9baefaac79ff653c94247ff4e48e714"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/57",
+      "lite:sha256": "fbc8bb48a71fc3b1cd243030016153dd1a7277bfb0d29a3aa3e584f875926e2a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/58",
+      "lite:sha256": "b1646d075762a0fe098ec503fa649cc15e4f873f5b26eeea433b576193957b0a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/59",
+      "lite:sha256": "9e6d99643e5dee8866323e4256cfe3adafd16a244300b997ea5d05d9b3dbc3c9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/60",
+      "lite:sha256": "9df1ce6395856a87875f363d0ec4dd3cc68387d450360943dc1a8c07095aefdd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/61",
+      "lite:sha256": "99b60d23ce4203f2d7f924b112f1183533c8d12dba3acc7df462356856bfc5f9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/62",
+      "lite:sha256": "22f84450b23e5633689e90330a9edc39324246cf479285b5f2707c58f799f048"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/63",
+      "lite:sha256": "891145321e6911ae922a9ca73ac3d7aab02a5367636f850adc1046787863ec32"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/64",
+      "lite:sha256": "0ba9e37a84e64576fd27a4a251fb211fd9c32af885ffe62fdb42802976857412"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/65",
+      "lite:sha256": "c634b4a6a1e0e487a22f039487d98072ee43307cb2b72b5f96f50ef3b0b23cae"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/66",
+      "lite:sha256": "2bec12baf6cc98db2386bfe3b438ee3357185c6d2d816a4b7c8999a88d8f0541"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/67",
+      "lite:sha256": "640261d2f4305248cd1b115dc4b3d27022773e9a9fc980e7346a0b39f1adb296"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/68",
+      "lite:sha256": "1df944ea66a6ec147a386407d3ea0bfb194d873b3c43298c362202fe640cd742"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/69",
+      "lite:sha256": "d58af32a87a7e01d81b3da65a70c698f25122e69c5017455a027ac9a10152812"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/70",
+      "lite:sha256": "43e14d250fd35c1ea59e98b5dc8ff997b2ec1288ecac6d54979bab66f501989b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/71",
+      "lite:sha256": "e02c54176856b510d86a751a72863e0a5c7222a3f9b9547d3ce244971f48f8ae"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/72",
+      "lite:sha256": "c6eda3144fb16778696ecde68b54fb78c870517c42cbea96ed1cef7e4dcdd5a1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/73",
+      "lite:sha256": "f4fb54a3a70dae3f4f19c8697dbf5a223593f9c7ddbda4684d07e846dbab062a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/74",
+      "lite:sha256": "f746c21c6ef6e7ea86b0c50b801c7cf7cfa7414ba89f5cbc0906f509509a6c12"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/75",
+      "lite:sha256": "4db3c919c2536901f4dc29062497709b972b2f676f743aafdf50ced7670a0a41"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/76",
+      "lite:sha256": "a5579b5229b30cc6d6a3ad9ea098d2a0a32af24cc75966033d7b0b7bf1324a11"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/77",
+      "lite:sha256": "b899ca457f1161750df0ba679bac588385b8f8bb77c75cd1ee71a1c1b780ebe2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/78",
+      "lite:sha256": "8697b0f431f08321dad2caccdef01317656609a2dcc9dd98506701f20ecb591e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/79",
+      "lite:sha256": "cf40e2ffcafb2d40b8d790ae362e20b942a532de04fa21f14b5ece739ced2665"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/80",
+      "lite:sha256": "263b48b8ad9e8fcdfc3ced9fc4c720e547cae9ad1451f11713a7e81627c575b1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/81",
+      "lite:sha256": "2b2e2f805f0a762791f6a18ea1cfc6735986b1bd3636df9931ee02fcbcbb622e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/82",
+      "lite:sha256": "6192e887716d6fbb4d0564f55b9dcbd1fb18321fbcfa8e1bd857ea3f03b2c14f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/83",
+      "lite:sha256": "fbb91efea1e41e4f9997fe5816ac668b95915fcf1744570b494c799ef1187ca1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/84",
+      "lite:sha256": "1ccc69afdacc9e626eb0c7eedc7e0347a9dcc47558b0401cbf62f44fa7e2578a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/85",
+      "lite:sha256": "1c5c96251da96fe043ed3eb73609d405e12d1d7de9bb55e33ea2c665b8259492"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/86",
+      "lite:sha256": "6dbe2c32196c1fd1fcacc0cc766ce61fe9606aff8aaa3f0df83a71d2e60869b8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/87",
+      "lite:sha256": "8aa086160642fe0b3c43c1430be8d93b4c9de795fd0327b5ff374203dcace1f8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/88",
+      "lite:sha256": "b67c50122427bd08b8fa798f035222bca00b25601781c02b469bb6f58112a5cf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89",
+      "lite:sha256": "3b7547723339796ac21153c9225ab40d9643f5cce98f74623d92222f53ff8b65"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/90",
+      "lite:sha256": "ded34f88578a6ac679404528c4fdbd7d7f415324316986d8bd0f30d4da7aebae"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/91",
+      "lite:sha256": "ab287c8336c33d5c6ae5d51d3943fdc61daf720538befe6bbcab731afbd3a3f3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/92",
+      "lite:sha256": "cb2171d46b321755c3dbddce2c960cd4a7896a016b0c8e3b6be01485214f766c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/93",
+      "lite:sha256": "921c04542c3dc1a5a4030092df6734fc709ce3677f286725eec3579a3ee13f9d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/94",
+      "lite:sha256": "c71176377866c47b1979fdfc2b54b8a066f18a6f0db71751d092bc32340bd6d7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/95",
+      "lite:sha256": "38488a98ab3d2d19ac886c4527cf93bb4d58be73e0f397c732a51049c466ad13"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/96",
+      "lite:sha256": "e28d92cc6a354b135fcf26a64656162030f08d05b637b02bedb733b2554c6397"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/97",
+      "lite:sha256": "ce3467b3ea3a3ee2d0c5e36fe803afd72e4a66376ec2d6b214d9ed494a7eef4a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/98",
+      "lite:sha256": "6e4334152745ba97e9ede7e5b39591ecb717ff743dcdd0a51c985b2ef149d6a1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/99",
+      "lite:sha256": "315a4ed77bac8118f12d6b2ba9f406a7f4abd90bc953067f3cdacec27e5c8409"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/100",
+      "lite:sha256": "1c396148c2a67fb4a7769c001307c48180d0b75617dbad439f675c91393644b5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/101",
+      "lite:sha256": "6e962940218f6d8005d83ad43273f64944f761a24f1e9b5cdc9aff9b8829293f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/102",
+      "lite:sha256": "9afa65090cf3583d47187f4a08d450018538457ec4a411e7795b6227d50c5fef"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/103",
+      "lite:sha256": "957f3362b3a171929c9095bbfa8156c6f46488df04699d9e080ea918143cab38"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/104",
+      "lite:sha256": "15fa24b52c09bceb0ff5c8b95ce1dcf301387baee0d23b39125054a03b09aa86"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/105",
+      "lite:sha256": "a2fbcd6569db423ef7bb0826d43a1198c845e228522608d1da47218c9235b472"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/106",
+      "lite:sha256": "c23c5ee49ecb424cb04d1c9bbad450c06263bdd562a5fea75aa1c7d95d171fcc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/107",
+      "lite:sha256": "b63712f16911cd75f4ef8029b4216b255504ca11268347ee37a957a0fd60e1cf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108",
+      "lite:sha256": "92a25efa0830cf13cd2cb578c4f834cc8f51b2f1e1129400b368ea6187da7559"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/109",
+      "lite:sha256": "b484062810604c4da7b637c9a2bfe7ee9400c4b55b728fab888f56d40a1682f7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/110",
+      "lite:sha256": "ade755134d0877822b32fad3f106aebb376e41326b89fdd071b81322ae0f3bc7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/111",
+      "lite:sha256": "0c420e6bba0266024770d032ae873c741c257a6d0288b9b61be7cdaf6bea0dcb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/112",
+      "lite:sha256": "bfaea6bba6b924e0bce92c352cec17a38fef8a3ef83dc8d6ae4dbef6272ebe1f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/113",
+      "lite:sha256": "39b20aa41612c86caf5c24441eb73b8cf020f95bd33e31a4958d205ca743e81a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/114",
+      "lite:sha256": "3e51e89e0b35ae3440af1d11e71eab0336e4cbb021ad77de9eeb54eddee8fe09"
+    }
+  ]
+}

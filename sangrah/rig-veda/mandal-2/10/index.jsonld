@@ -1,0 +1,122 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-2/10",
+  "url": "https://www.siva.sh/rig-veda/mandal-2/10",
+  "lite:kind": "chapter",
+  "position": 10,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-2"
+  },
+  "lite:totalVerses": 6,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-2/10/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-2/10/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "जो॒हूत्रो॑ अ॒ग्निः प्र॑थ॒मः पि॒तेवे॒ळस्प॒दे मनु॑षा॒ यत्समि॑द्धः । श्रियं॒ वसा॑नो अ॒मृतो॒ विचे॑ता मर्मृ॒जेन्य॑: श्रव॒स्य१॒॑: स वा॒जी ॥ जोहूत्रो अग्निः प्रथमः पितेवेळस्पदे मनुषा यत्समिद्धः । श्रियं वसानो अमृतो विचेता मर्मृजेन्यः श्रवस्यः स वाजी ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The adorable Agni, the first (of the gods) and their nourisher when kindled by man upon the altar; he who is clothed in radiance, is immortal, discriminating, food-bestowing, powerful; he is to be worshipped."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-2/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-2/10/2",
+      "url": "https://www.siva.sh/rig-veda/mandal-2/10/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "श्रू॒या अ॒ग्निश्चि॒त्रभा॑नु॒र्हवं॑ मे॒ विश्वा॑भिर्गी॒र्भिर॒मृतो॒ विचे॑ताः । श्या॒वा रथं॑ वहतो॒ रोहि॑ता वो॒तारु॒षाह॑ चक्रे॒ विभृ॑त्रः ॥ श्रूया अग्निश्चित्रभानुर्हवं मे विश्वाभिर्गीर्भिरमृतो विचेताः । श्यावा रथं वहतो रोहिता वोतारुषाह चक्रे विभृत्रः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May Agni, who is immortal, of manifold wisdom, and wonderful splendour, hear my invocation, (preferred) with all laudations; tawny, or red, or purple horses draw his car; he has been borne in various directions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-2/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-2/10/3",
+      "url": "https://www.siva.sh/rig-veda/mandal-2/10/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "उ॒त्ता॒नाया॑मजनय॒न्त्सुषू॑तं॒ भुव॑द॒ग्निः पु॑रु॒पेशा॑सु॒ गर्भ॑: । शिरि॑णायां चिद॒क्तुना॒ महो॑भि॒रप॑रीवृतो वसति॒ प्रचे॑ताः ॥ उत्तानायामजनयन्त्सुषूतं भुवदग्निः पुरुपेशासु गर्भः । शिरिणायां चिदक्तुना महोभिरपरीवृतो वसति प्रचेताः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "They have genitive rated (Agni) when soundly sleeping on his upturned (couch); that Agni who is an embryo in many (vegetable) forms, and who, (rendered manifest) by the oblations, abides conscious in the night, unenveloped by darkness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-2/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-2/10/4",
+      "url": "https://www.siva.sh/rig-veda/mandal-2/10/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "जिघ॑र्म्य॒ग्निं ह॒विषा॑ घृ॒तेन॑ प्रतिक्षि॒यन्तं॒ भुव॑नानि॒ विश्वा॑ । पृ॒थुं ति॑र॒श्चा वय॑सा बृ॒हन्तं॒ व्यचि॑ष्ठ॒मन्नै॑ रभ॒सं दृशा॑नम् ॥ जिघर्म्यग्निं हविषा घृतेन प्रतिक्षियन्तं भुवनानि विश्वा । पृथुं तिरश्चा वयसा बृहन्तं व्यचिष्ठमन्नै रभसं दृशानम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I offer oblations with butter to Agni, who spreads through all regions, vast, expanding, with all-comprehending form, nourished (with sacrificial) food, powerful, conspicuous."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-2/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-2/10/5",
+      "url": "https://www.siva.sh/rig-veda/mandal-2/10/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "आ वि॒श्वत॑: प्र॒त्यञ्चं॑ जिघर्म्यर॒क्षसा॒ मन॑सा॒ तज्जु॑षेत । मर्य॑श्रीः स्पृह॒यद्व॑र्णो अ॒ग्निर्नाभि॒मृशे॑ त॒न्वा॒३॒॑ जर्भु॑राणः ॥ आ विश्वतः प्रत्यञ्चं जिघर्म्यरक्षसा मनसा तज्जुषेत । मर्यश्रीः स्पृहयद्वर्णो अग्निर्नाभिमृशे तन्वा जर्भुराणः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I offer oblations to Agni, who is present at all (sacrifices); may he accept (them), offered with an unhesitating mind, (to him) who is the refuge of man, endowed with any form that may be desired, blazing with a radiance (that it is) not (possible) to endure."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-2/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-2/10/6",
+      "url": "https://www.siva.sh/rig-veda/mandal-2/10/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "ज्ञे॒या भा॒गं स॑हसा॒नो वरे॑ण॒ त्वादू॑तासो मनु॒वद्व॑देम । अनू॑नम॒ग्निं जु॒ह्वा॑ वच॒स्या म॑धु॒पृचं॑ धन॒सा जो॑हवीमि ॥ ज्ञेया भागं सहसानो वरेण त्वादूतासो मनुवद्वदेम । अनूनमग्निं जुह्वा वचस्या मधुपृचं धनसा जोहवीमि ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Overpowering (your foes) with lustre, may you recognize your portion; may we, having you for our messenger, recite (praise) like Manu; desiring wealth, I offer oblation with the sacrificial ladle and with praises, to that entire Agni, who rewards (the worshipper) with the sweet (fruit) of the sacrifice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-2/10"
+      }
+    }
+  ]
+}

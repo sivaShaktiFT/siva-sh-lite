@@ -1,0 +1,74 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/taittiriya-upanishad/3",
+  "url": "https://www.siva.sh/taittiriya-upanishad/3",
+  "lite:kind": "chapter",
+  "position": 3,
+  "name": "Bhṛguvallī",
+  "alternativeHeadline": "भृगुवल्ली",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/taittiriya-upanishad"
+  },
+  "lite:totalSections": 10,
+  "lite:totalVerses": 49,
+  "lite:chapterType": "sectioned",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/1",
+      "lite:sha256": "b0def1f1c5169d82f83a8439e03e2db6bbee0cd5357a115516e1d5caedeed782"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/2",
+      "lite:sha256": "1b7c5962a507762fc449734d95508dd98f71b4f83c524b340ee11c05c295375d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/3",
+      "lite:sha256": "61e758a51c98c45a57d65873fb5fd06e66980fb7481e3a276595a29c3f7dd100"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/4",
+      "lite:sha256": "5f9e1276f1256a9ad8695ccbe157a9b2fa7c0fb766ae5f4b52418de80229d2c0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/5",
+      "lite:sha256": "265563f77af0c79923ca571b5ef7c0394092c525b0b35e12a0f6c100136f9407"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/6",
+      "lite:sha256": "84cff698e75e0bd1ed2ccd16d271a6fb234af986e95ec8e25270439162948df8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/7",
+      "lite:sha256": "b29dbf76adc34a5bf6b2adf89ead3787c29863c4c9dd96724ecbc353a6d88d06"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/8",
+      "lite:sha256": "9b224c43c62a3b83b84eb1b181577f783dfa12d7c10684c85e5f1433afe883f9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/9",
+      "lite:sha256": "6ef0976fafd0db0576bfa2c264658692e901f81fa74250dfabc869eb4ab780e4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/10",
+      "lite:sha256": "4ba768c7bd3157a2a6374ae7682924b6e231bdb0608625140c7e2ad94d739608"
+    }
+  ]
+}

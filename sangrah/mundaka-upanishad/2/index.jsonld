@@ -1,0 +1,32 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/mundaka-upanishad/2",
+  "url": "https://www.siva.sh/mundaka-upanishad/2",
+  "lite:kind": "chapter",
+  "position": 2,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/mundaka-upanishad"
+  },
+  "lite:totalSections": 2,
+  "lite:totalVerses": 22,
+  "lite:chapterType": "sectioned",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mundaka-upanishad/2/1",
+      "lite:sha256": "9f13284b9e28cdb6a88a9ec83d80817e9a09af0818fb9ece55de3b3551726183"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mundaka-upanishad/2/2",
+      "lite:sha256": "a97c18ef4edb772d8483729ac06cfad6bb26b2caf1df52250b467e995c43002e"
+    }
+  ]
+}

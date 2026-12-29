@@ -1,0 +1,583 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48",
+  "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48",
+  "lite:kind": "chapter",
+  "position": 48,
+  "name": "Symptoms and Treatment of thirst (Trishna)",
+  "alternativeHeadline": "तृष्णाप्रतिषेधाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra"
+  },
+  "lite:totalVerses": 33,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/1",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातस्तृष्णाप्रतिषेधमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the chapter which deals with the (symptoms and) medical treatment of thirst."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/2",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus spoke Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/3",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "सततं यः पिबेद्वारि न तृप्तिमधिगच्छति | पुनः काङ्क्षति तोयं च तं तृष्णार्दितमादिशेत् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who constantly drinks water but does not attain satisfaction, and again craves for water, should be regarded as afflicted by thirst (Trishna)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/4",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "सङ्क्षोभशोकश्रममद्यपानाद्रूक्षाम्लशुष्कोष्णकटूपयोगात् | धातुक्षयाल्लङ्घनसूर्यतापात् पित्तं च वातश्च भृशं प्रवृद्धौ ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to factors like excessive exercise, grief, fatigue, alcohol consumption, the use of dry, sour, hot, and pungent foods, depletion of the bodily tissues, fasting, and exposure to the sun, both Pitta and Vayu become highly aggravated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/5",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "स्रोतांसि सन्दूषयतः समेतौ यान्यम्बुवाहीनि शरीरिणां हि | स्रोतःस्वपांवाहिषु दूषितेषु जायेत तृष्णाऽतिबला  ततस्तु ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the channels carrying water in the body get polluted due to the factors mentioned above, the water-carrying channels become obstructed, leading to an extremely intense thirst (Trishna) due to the disturbance of these channels."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/6",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": " तिस्रः स्मृतास्ताः क्षतजा चतुर्थी क्षयात्तथाऽन्याऽऽमसमुद्भवा च | स्यात् सप्तमी भक्तनिमित्तजा तु निबोध  लिङ्गान्यनुपूर्वशस्तु ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The seven types of thirst are classified as follows: the first three types arise from the disturbances of the three doshas (Vata, Pitta, and Kapha), the fourth type is due to injury (Kshataja), the fifth is caused by the depletion of vital fluids (Kshayaja), the sixth type results from indigestion (Amja), and the seventh type arises from dietary errors (Annaja). Each type has its specific symptoms, which are to be understood in sequence."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/7",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "ताल्वोष्ठकण्ठास्यविशोषदाहाः  सन्तापमोहभ्रमविप्रलापाः | पूर्वाणि रूपाणि भवन्ति तासामुत्पत्तिकालेषु विशेषतस्तु ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The premonitory symptoms of thirst include dryness and burning sensations in the palate, lips, throat, and mouth. These are accompanied by heat, confusion, dizziness, and delirium. These symptoms appear primarily during the onset of the condition, especially at the initial stages."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/8",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "शुष्कास्यता मारुतसम्भवायां तोदस्तथा शङ्खशिरःसु  चापि | स्रोतोनिरोधो विरसं च वक्त्रं शीताभिरद्भिश्च विवृद्धिमेति ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms of thirst caused by Vata (Vataja Thirst) include dryness and roughness in the mouth, lips, and throat, with a tingling or burning sensation. There is also an obstruction of the water-carrying channels in the body, leading to a bad taste in the mouth. The condition may worsen with the consumption of cold water, leading to an aggravation of the symptoms. These manifestations are further accompanied by a feeling of heaviness, discomfort, and sometimes delirium."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/9",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "मूर्च्छाप्रलापारुचिवक्त्रशोषाः पीतेक्षणत्वं प्रततश्च दाहः | शीताभिकाङ्क्षा मुखतिक्तता च पित्तात्मिकायां परिधूपनं च ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In Pittaja Thirst, the symptoms include fainting, delirium, excessive thirst, dryness of the mouth, lips, and throat, along with a sensation of heat throughout the body. The patient experiences a bitter taste in the mouth and a desire for coldness, often accompanied by yellowing of the eyes, nausea, and loss of appetite. There is also a burning sensation throughout the body, and the person may crave cold substances to relieve the discomfort. The condition is marked by a strong desire for cooling treatments, such as the use of cooling herbs or cold applications."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/10",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "कफावृताभ्यामनिलानलाभ्यां कफोऽपि शुष्कः प्रकरोति तृष्णाम्  | निद्रा गुरुत्वं मधुरास्यता च तयाऽर्दितः  शुष्यति चातिमात्रम् ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In Kaphaja Thirst, the symptoms include excessive dryness in the mouth and throat, a heavy feeling in the body, and extreme thirst. The individual may also experience a sensation of sleepiness, along with a craving for sweet or fatty substances. The person afflicted with this type of thirst may feel increasingly weak and emaciated, and may suffer from a general sense of lethargy or heaviness. This condition arises due to the obstruction caused by excess Kapha, which dries up the water-carrying channels in the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/11",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "कण्ठोपलेपो मुखपिच्छिलत्वं शीतज्वरश्छर्दिररोचकश्च | कफात्मिकायां गुरुगात्रता च शाखासु शोफस्त्वविपाक एव | एतानि रूपाणि भवन्ति तस्यां तयाऽर्दितः काङ्क्षति नाति चाम्भः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In Kaphaja Thirst, the symptoms include a coating on the throat, a sticky mouth, cold fever, vomiting, and a lack of appetite. The person may also experience a heavy feeling in the body, swelling in the limbs, and a general sluggishness or heaviness in the tissues. These signs are due to the aggravation of Kapha, leading to obstruction and the drying up of the water-carrying channels in the body. As a result, the individual suffering from this condition desires water but is unable to quench the thirst."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/12",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "क्षतस्य रुक्शोणितनिर्गमाभ्यां तृष्णा चतुर्थी क्षतजा मता  तु | तयाऽभिभूतस्य निशादिनानि गच्छन्ति दुःखं पिबतोऽपि तोयम् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kshataja Thirst, which arises due to pain or the discharge of blood from a wound, is characterized by intense thirst. Even if the person drinks water, they continue to experience discomfort. The individual afflicted by this type of thirst suffers greatly, and their condition persists despite drinking water. The thirst is particularly aggravated by the loss of vital fluids from the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/13",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "रसक्षयाद्या  क्षयजा मता सा तयाऽर्दितः शुष्यति दह्यते च | अत्यर्थमाकाङ्क्षति चापि तोयं तां सन्निपातादिति केचिदाहुः ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kshayaja Thirst, which results from the depletion of the vital fluid (Rasa), is marked by extreme dryness and burning sensation in the body. The individual afflicted by this type of thirst experiences intense thirst despite drinking water, as they continue to feel dry and dehydrated. Some authorities believe that this thirst arises from the combined action of the deranged doshas, leading to the condition worsening due to depletion of the vital fluids."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/14",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "रसक्षयोक्तानि च लक्षणानि तस्यामशेषेण भिषग्व्यवस्येत् |  त्रिदोषलिङ्गाऽऽमसमुद्भवा च हृच्छूलनिष्ठीवनसादयुक्ता ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms of Kshayaja Thirst, which is caused by the depletion of the vital fluid (Rasa), are entirely defined by the physician. These include signs associated with all three doshas—Vata, Pitta, and Kapha—along with the presence of indigestion (Ama). Specific symptoms include pain in the heart, restlessness, and the feeling of emptiness or lack of nourishment despite consuming food or water. These signs are crucial in diagnosing this condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/15",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "स्निग्धं तथाऽम्लं लवणं च भुक्तं गुर्वन्नमेवातितृषां  करोति |  क्षीणं विचित्तं बधिरं तृषार्तं विवर्जयेन्निर्गतजिह्वमाशु ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Food that is oily, sour, and salty, when consumed in excess, causes excessive thirst. The person afflicted with thirst who is weak, has impaired mental function, is deaf, and experiences the condition of thirst in its intense form should avoid such foods. These individuals also suffer from a rapidly drying tongue."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/16",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "तृष्णाभिवृद्धावुदरे च पूर्णे तं वामयेन्मागधिकोदकेन | विलोभनं  चात्र हितं विधेयं स्याद्दाडिमाम्रातकमातुलुङ्गैः ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the thirst has intensified and the abdomen is full, it should be treated with a decoction of Magadhi (a type of water or herb) and water. For alleviating this condition, the combination of pomegranate, mango, and matulunga (a sour fruit) is considered beneficial."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/17",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "तिस्रः  प्रयोगैरिह सन्निवार्याः शीतैश्च सम्यग्रसवीर्यजातैः |  गण्डूषमम्लैर्विरसे च वक्त्रे कुर्याच्छुभैरामलकस्य चूर्णैः ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Three treatments should be used to counteract this condition. These treatments involve the application of cooling agents and medicines that possess full potency. Gargling with sour and astringent substances, as well as using a powder of Amalaka (Indian gooseberry) in the mouth, is beneficial for this condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/18",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "सुवर्णरूप्यादिभिरग्नितप्तैर्लोष्टैः कृतं वा सिकतादिभिर्वा  | जलं सुखोष्णं शमयेत्तु तृष्णां सशर्करं क्षौद्रयुतं हिमं वा ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Water that is heated with gold, silver, or similar substances, or water prepared with clay or other similar materials, should be used to alleviate thirst. The water should be pleasant and lukewarm, mixed with sugar, honey, or a cooling substance, and even cold water can be used to reduce thirst effectively."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/19",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "पञ्चाङ्गिकाः पञ्चगणा य उक्तास्तेष्वम्बु  सिद्धं प्रथमे गणे वा | पिबेत् सुखोष्णं मनुजोऽचिरेण  तृषो विमुच्येत हि वातजायाः ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Water prepared with the five parts (Panchangika) and five groups of ingredients (Panchagana), when taken in the first group, should be consumed warm and pleasant. By drinking it, a person will soon be freed from thirst caused by the deranged Vata dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/20",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": " पित्तघ्नवर्गैस्तु कृतः कषायः सशर्करः क्षौद्रयुतः सुशीतः | पीतस्तृषां पित्तकृतां निहन्ति क्षीरं शृतं वाऽप्यथ जीवनीयैः ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A decoction prepared with Pitta-subduing herbs, mixed with sugar and honey and kept cool, when consumed, eliminates thirst caused by the Pitta dosha. Additionally, milk that is boiled with Jivaniya herbs or the same decoction may also alleviate thirst."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/21",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "बिल्वाढकीकन्यकपञ्चमूलीदर्भेषु  सिद्धं कफजां निहन्ति | हितं भवेच्छर्दनमेव चात्र तप्तेन निम्बप्रसवोदकेन ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A decoction prepared with Vilva, Adhaki, Kantaka-Panca-mula, and Darbha herbs effectively combats thirst caused by the Kapha dosha. Inducing vomiting with warm water infused with Nimba is also beneficial in such cases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/22",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "सर्वासु तृष्णास्वथवाऽपि पैत्तं कुर्याद्विधिं तेन  हि ता न सन्ति |  पर्यागतोदुम्बरजो रसस्तु सशर्करस्तत्क्वथितोदकं वा ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In all types of thirst, including those caused by Pitta, the treatment should be performed accordingly. A decoction made from Udumvara fruit, mixed with sugar and taken in its warm form, can also be effective in alleviating thirst."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/23",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "वर्गस्य सिद्धस्य च सारिवादेः पातव्यमम्भः शिशिरं तृषार्तैः |  कशेरुशृङ्गाटकपद्ममोचबिसेक्षुसिद्धं  क्षतजां निहन्ति ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A decoction made from Kashheru, Shringataka, Padma, Moca, and Sakeshu, when prepared with the appropriate medicinal ingredients, effectively relieves thirst caused by injuries (Kshataja). This treatment helps in alleviating the symptoms of thirst due to such conditions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/24",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "लाजोत्पलोशीरकुचन्दनानि दत्त्वा प्रवाते निशि वासयेत्तु | तदुत्तमं तोयमुदारगन्धि सितायुतं क्षौद्रयुतं वदन्ति  ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By giving a mixture of Lajotpla, Ushira, Kucandana, and allowing it to be exposed to the wind at night, one should prepare an excellent water with a fine fragrance. This water, which is white and mixed with sugar, is considered effective for treating thirst according to the medical texts."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/25",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "द्राक्षाप्रगाढं च हिताय वैद्यस्तृष्णार्दितेभ्यो वितरेन्नरेभ्यः |  ससारिवादौ तृणपञ्चमूले तथोत्पलादौ प्रथमे  गणे च ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should distribute a potent preparation of grapes (Draaksapragadha) for the benefit of those suffering from intense thirst. This preparation should be mixed with the herbs of the Sarivadi group, along with the five roots of grasses (Trina Panchamule), and also with the drugs from the Utpaladi group. This should be given in the first dosage form to the patients."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/26",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "कुर्यात् कषायं च यथेरितेन ... |  ... मधूकपुष्पादिषु चापरेषु | राजादनक्षीरिकपीतनेषु षट् पानकान्यत्र हितानि च स्युः ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should prepare a decoction as previously described, and it should also include the Madhuka flowers and other similar herbs. Six different kinds of drinks (panakas), prepared with ingredients such as Rajadana, Kshirika, and others, are also beneficial in such cases and can be prescribed as necessary. These remedies are useful in treating thirst, providing relief to the afflicted."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/27",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "सतुण्डिकेराण्यथवा पिबेत्तु पिष्टानि कार्पाससमुद्भवानि |  क्षतोद्भवां रुग्विनिवारणेन जयेद्रसानामसृजश्च पानैः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should drink a mixture made from the fruits of Tundikeri (wild cotton) or from the paste of cotton seeds. This drink, prepared with these ingredients, is effective in alleviating thirst that arises from wounds or injury. It helps in purifying the bodily fluids and provides relief from the symptoms of thirst caused by such conditions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/28",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "क्षयोत्थितां क्षीरघृतं निहन्यान्मांसोदकं वा मधुकोदकं वा |  आमोद्भवां बिल्ववचायुतैस्तु जयेत् कषायैरथ दीपनीयैः  ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thirst arising from depletion (Kshayaja) can be cured by drinking a mixture of milk and clarified butter, or meat soup or honeyed water. The addition of Bilva (Aegle marmelos) and Vacha (Acorus calamus) helps in the therapeutic effect. These drinks, combined with appropriate decoctions, are effective in alleviating thirst and restoring balance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/29",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "आम्रातभल्लातबलायुतानि पिबेत् कषायाण्यथ दीपनानि |  गुर्वन्नजातां वमनैर्जयेच्च क्षयादृते सर्वकृतां च तृष्णाम् ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The thirst arising from depletion (Kshayaja) can be cured by drinking decoctions made from Amra (mango), Bhallata (Ballota), and Bala (Sida cordifolia). These should be combined with digestives and heavy tonics. Vomiting induced by these preparations can also help alleviate excessive thirst, especially when it is caused by the depletion of bodily fluids."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/30",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": " श्रमोद्भवां मांसरसो निहन्ति गुडोदकं वाऽप्यथवाऽपि मन्थः |  भक्तोपरोधात्तृषितो यवागूमुष्णां पिबेन्मन्थमथो हिमं च ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thirst arising from fatigue (Shramodbhava) can be alleviated by drinking meat soups (Mamsarasa), or alternatively, by consuming water with jaggery (Gudodaka) or even a warm barley drink (Mantha). If the thirst is caused by obstruction during digestion, drinking warm barley soup or even cold water with cooling properties (Hima) can be beneficial."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/31",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": " या स्नेहपीतस्य भवेच्च तृष्णा तत्रोष्णमम्भः प्रपिबेन्मनुष्यः |  मद्योद्भवामर्धजलं निहन्ति मद्यं तृषां याऽपि च मद्यपस्य ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thirst arising from the consumption of fatty substances (Snehapita) can be alleviated by drinking warm water. Thirst caused by the consumption of alcohol (Madyodbhava) can be relieved by drinking half-diluted water (Ardhajal). Alcohol itself also relieves thirst in individuals who suffer from excessive thirst due to its effects."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/32",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "तृष्णोद्भवां  हन्ति जलं सुशीतं सशर्करं सेक्षुरसं तथाऽम्भः |  स्वैः स्वैः कषायैर्वमनानि तासां तथा ज्वरोक्तानि च पाचनानि ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Water that is cool, sweetened with sugar, and mixed with certain herbal infusions (like Sekshura) helps to alleviate thirst. Vomiting should be induced using various decoctions specific to the type of thirst, and digestive remedies should also be applied, especially in cases where fever is present."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/33",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "लेपावगाहौ परिषेचनानि कुर्यात्तथा शीतगृहाणि चापि | संशोधनं क्षीररसौ घृतानि सर्वासु लेहान्मधुरान् हिमांश्च ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Applications of ointments, baths, and sprays should be used, and cold rooms should be provided for the patient. Rejuvenating therapies involving milk, buttermilk, and clarified butter are beneficial for all types of thirst, as they are sweet and cooling in nature."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48"
+      }
+    }
+  ]
+}

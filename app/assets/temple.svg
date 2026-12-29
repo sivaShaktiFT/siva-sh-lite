@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-176 0 1136 360" fill="none" stroke="#ad754d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  <title>Kashi Vishwanath temple architectural linework</title>
+  <desc>A tall clustered shikhara with a trident and flag, a ribbed dome, a smaller spire, and a pillared temple courtyard.</desc>
+  <!-- The canvas is centred on the ribbed dome at x=392, with room for the full courtyard. -->
+  <!-- Original simplified elevation. Reference: https://shrikashivishwanath.org/frontend/images/khashi-temple.png -->
+  <g opacity=".7">
+    <path d="M52 346h856M100 339h768M144 332h680M168 325h632"/>
+    <path d="M174 279h116m-124 8h132M180 287v38m12-38v38m70-38v38m12-38v38M192 311c0-15 12-20 35-27 23 7 35 12 35 27"/>
+    <!-- Smaller neighbouring shikhara. -->
+    <path d="M188 279c0-63 15-111 42-153h20c27 42 42 90 42 153M200 279c0-57 13-107 34-153m46 153c0-57-13-107-34-153M216 275c1-56 9-103 22-149m26 149c-1-56-9-103-22-149M240 126v147"/>
+    <path d="M191 248h98M196 220h88M204 190h72M216 158h48M184 273h112v6H184z"/>
+    <ellipse cx="240" cy="123" rx="16" ry="4"/>
+    <path d="M228 117h24l-5-7h-14zM236 110v-6h8v6M240 104V92m-4 7h8"/>
+    <path d="M204 269c0-16 4-27 10-37 6 10 10 21 10 37m32 0c0-16 4-27 10-37 6 10 10 21 10 37"/>
+  </g>
+  <!-- Broad ribbed dome and its lotus crown. -->
+  <path d="M310 240c-16-31-6-59 26-76 20-11 41-14 50-27h12c9 13 30 16 50 27 32 17 42 45 26 76"/>
+  <path d="M326 240c-15-43 12-77 62-103M350 242c-12-43 5-79 40-105M377 243c-5-39 0-79 14-106M407 243c5-39 0-79-14-106M434 242c12-43-5-79-40-105M458 240c15-43-12-77-62-103"/>
+  <ellipse cx="392" cy="240" rx="82" ry="7"/>
+  <path d="M310 240v14c24 12 140 12 164 0v-14M306 257h172v9H306zM318 267v22m148-22v22"/>
+  <path d="M320 242q7-24 14 0m2 1q7-24 14 0m2 1q7-24 14 0m2 1q7-24 14 0m2 0q8-25 16 0m2 0q7-24 14 0m2-1q7-24 14 0m2-1q7-24 14 0m2-1q7-24 14 0"/>
+  <path d="M369 144l10-17h26l10 17M379 127l7-6h12l7 6M385 121v-7h14v7M392 114v-8m-5 3h10"/>
+  <ellipse cx="392" cy="102" rx="5" ry="4"/>
+  <path d="M392 98v-9"/>
+  <!-- Principal clustered shikhara, miniature spires, amalaka and kalash. -->
+  <path d="M514 269c-1-75 16-139 51-197h26c35 58 52 122 51 197M526 268c0-73 15-137 44-196m60 196c0-73-15-137-44-196M547 261c1-68 10-130 27-189m35 189c-1-68-10-130-27-189M570 253l7-181m9 181-7-181"/>
+  <path d="M556 87h44M549 108h58M540 133h76M532 158h92M524 185h108M519 212h118M513 268h130v8H513zM508 276h140v8H508z"/>
+  <path d="M560 254c0-31 6-57 18-77 12 20 18 46 18 77M567 254c0-29 4-53 11-77m11 77c0-29-4-53-11-77M556 254h44v6h-44zM572 174h12m-6 0v-8"/>
+  <path d="M524 262c0-24 5-45 13-61 8 16 13 37 13 61M530 262l7-61 7 61M520 262h34v6h-34zM533 198h8m-4 0v-7M606 262c0-24 5-45 13-61 8 16 13 37 13 61M612 262l7-61 7 61M602 262h34v6h-34zM615 198h8m-4 0v-7"/>
+  <ellipse cx="578" cy="69" rx="21" ry="5"/>
+  <path d="M559 64h38M563 58h30l-7-8h-16zM573 50v-8h10v8M578 42v-8M569 59v9m6-9v10m6-10v10m6-10v9"/>
+  <ellipse cx="578" cy="31" rx="6" ry="4"/>
+  <path d="M578 27V8m-8 2v7q0 7 8 7t8-7v-7M578 8l-3 5m3-5 3 5M600 68V15l37 10-37 10"/>
+  <!-- Recessed sanctuary door and carved pilasters. -->
+  <path d="M520 284v41m116-41v41M552 325v-20c0-10 11-16 26-24 15 8 26 14 26 24v20M559 325v-20c0-6 8-12 19-18 11 6 19 12 19 18v20M532 291v27m8-27v27m76-27v27m8-27v27M528 292h16m68 0h16M528 318h16m68 0h16"/>
+  <!-- Low courtyard colonnade. -->
+  <g opacity=".7">
+    <path d="M292 289h220v8H292zM300 297v28m12-28v28m54-28v28m12-28v28m54-28v28m12-28v28m54-28v28m12-28v28M312 315q27-29 54 0m12 0q27-29 54 0m12 0q27-29 54 0"/>
+    <path d="M648 281h140l12 8H648M648 289h152v8H648M660 297v28m12-28v28m46-28v28m12-28v28m46-28v28m12-28v28M672 315q23-27 46 0m12 0q23-27 46 0M666 273h106l16 8M687 273v-8m64 8v-8"/>
+  </g>
+</svg>

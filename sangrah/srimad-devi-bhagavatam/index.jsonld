@@ -1,0 +1,72 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "BookSeries",
+  "@id": "https://www.siva.sh/srimad-devi-bhagavatam",
+  "url": "https://www.siva.sh/srimad-devi-bhagavatam",
+  "lite:kind": "epic",
+  "name": "Srimad Devi Bhagavatam",
+  "alternativeHeadline": "श्रीमद्देवीभागवतम्",
+  "lite:totalBooks": 12,
+  "hasPart": [
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-1",
+      "lite:sha256": "f3dc8be4aab4afae37e11b0aa66b609d2c72e8f7432cc357a3c492df3f1bc3fc"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-2",
+      "lite:sha256": "bc37b487ab73ea502dfed1bdebfacb652f559521df7fbe2cebf8eb9f9de86dd3"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-3",
+      "lite:sha256": "223a78b2045777c65fab9333cd69cceb934c074892f043fb967af0f8a49f136e"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-4",
+      "lite:sha256": "9765c8947662a40b2ce02889bbb8e951d62506c40a199da00b2b64d82a5398df"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-5",
+      "lite:sha256": "4533bab07a084db53b97c5a6eebb7abfa353a8e7701bf3545316ef40e57bf3df"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6",
+      "lite:sha256": "786bb54c8fa23223ce30bfdbdc4e97e3c908fed8358e50e7d9b8f37b0b422cec"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-7",
+      "lite:sha256": "025da269f4410467899318ccb999bfca5f895c950743a6775d1681f14066e724"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-8",
+      "lite:sha256": "ae897761f37e9648b955896f82c0dfcd7e99b110ea1b35a4f6a5adb8940f3336"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9",
+      "lite:sha256": "0acb51bbb7c03fecff8024fe9f93926cd3cce64410eeccee94366d96278a58f3"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-10",
+      "lite:sha256": "46eac99a4710562ae5fbcac5c7faaeb9cba215b668aa90105f22f0a3bc2b9500"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-11",
+      "lite:sha256": "4ac3ed242126e00b6d5f5161fb7e04299037b02c3bcb3a84d98d6823343dbd01"
+    }
+  ]
+}

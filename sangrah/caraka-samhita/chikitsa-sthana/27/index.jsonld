@@ -1,0 +1,1093 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27",
+  "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27",
+  "lite:kind": "chapter",
+  "position": 27,
+  "name": "Urustambha Chikitsa (Management of Urustambha (Diseases of thigh and hip))",
+  "alternativeHeadline": "ऊरुस्तम्भचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 62,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/1",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथात ऊरुस्तम्भचिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter \"Urustambha chiktsa (Management of diseases of thigh and hip). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/2",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इति ह स्माह भगवानात्रेयः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Atreya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/3",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "श्रिया परमया ब्राह्मया परया च तपःश्रिया |  अहीनं चन्द्रसूर्याभ्यां सुमेरुमिव पर्वतम् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Agnivesha’s query] Once Agnivesha asked about a doubt to the mentor Lord Punarvasu, who was having infallible intellect of true knowledge and penance, who was like the Sumeru mountain with unblemished like sun and moon "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/4",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "धीधृतिस्मृतिविज्ञानज्ञानकीर्तिक्षमालयम् |  अग्निवेशो गुरुं काले संशयं परिपृष्टवान् ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " and was abode of wisdom, self realization, memory, glory and patience."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/5",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "भगवन् पञ्च कर्माणि समस्तानि पृथक् तथा |  निर्दिष्टान्यामयनां हि सर्वेषामेव भेषजम् ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Oh Lord, all the five therapies (Panchakarma) are explained together as well as separately as therapeutic measure for all the diseases. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/6",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "दोषजोऽस्त्यामयः कश्चिद्यस्य तानि भिषग्वर! |  न स्युः शक्तानि शमने साध्यस्य क्रियया सतः ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Is there any curable disease caused by dosha for the cure of which these five therapies are contraindicated?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/7",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "अस्त्यूरुस्तम्भ इत्युक्ते गुरुणा तस्य कारणम् |  सलिङ्गभेषजं भूयः पृष्टस्तेनाब्रवीद्गुरुः ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Atreya’s reply] To the above mentioned doubt of Agnivesha, the preceptor replied “The disease named urusthambha is there for which Panchakarma is contraindicated. Agnivesha again enquired about the etiology, symptoms and treatment of this ailment. The Preceptor again replied."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/8",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "स्निग्धोष्णलघुशीतानि जीर्णाजीर्णे समश्नतः | द्रवशुष्कदधिक्षीरग्राम्यानूपौदकामिषैः ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Etiopathology] •\tIntake of foods of contradictory properties like snigdha(unctuous), ushna(hot), laghu(light to digest), sheeta(cold), drava(liquid), shushka(dry) food (altogether or alternating) when the previous food is partially digested only or completely digested. •\tIntake of food having opposite qualities like yogurt and milk, meat of animals which are gramya (from urban area), anupa (marshy places) and audaka (aquatic)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/9",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "पिष्टव्यापन्नमद्यातिदिवास्वप्नप्रजागरैः | लङ्घनाध्यशनायासभयवेगविधारणैः ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "•\tIntake of pastries and denatured alcohol. •\tExcessive daytime sleep and awakening during night. Excessive fasting or taking food while the previous meal has not been digested. •\tOver exertion, continuous fear, suppression of urges"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/10",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "स्नेहाच्चामं चितं कोष्ठे वातादीन्मेदसा सह | रुद्ध्वाऽऽशु गौरवादूरू यात्यधोगैः सिरादिभिः ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "•\tDue to excess unctuousness, accumulation of ama in koshtha takes place. •\tDue to above mentioned causes and due to ama, vitiation of tridosha takes place."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/11",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "पूरयन् सक्थिजङ्घोरु दोषो मेदोबलोत्कटः | अविधेयपरिस्पन्दं जनयत्यल्पविक्रमम् ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "•\tAma with deranged medas obstructs prakupita tridosha and due to heaviness, they move downward through siras to reach lower limbs. Dosha, get accentuated by the strength of themeda dhatu to fill calves and thighs of the lower limbs causing involuntary movements and immobility."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/12",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "महासरसि गम्भीरे पूर्णेऽम्बु स्तिमितं यथा | तिष्ठति स्थिरमक्षोभ्यं तद्वदूरुगतः कफः ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The kapha filled lower limbs become like a lake which is large, deep and fully filled with water which remains, still, stable and undisturbed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/13",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "गौरवायाससङ्कोचदाहरुक्सुप्तिकम्पनैः | भेदस्फुरणतोदैश्च युक्तो देहं निहन्त्यसून् ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This disease when gets associated with heaviness, strain, contracture, burning sensation, pain, numbness, tremor, splitting, twitching and pricking types of pain, then it becomes lethal."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/14",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "ऊरू श्लेष्मा समेदस्को वातपित्तेऽभिभूय तु | स्तम्भयेत्स्थैर्यशैत्याभ्यामूरुस्तम्भस्ततस्तु सः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kapha with its sthira(stable) and sheeta (cold) properties associated with meda dhatusubdues vata and pitta and causes immobility of uru (thighs). Hence the disease is termed as urusthambha. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/15",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "प्राग्रूपं ध्याननिद्रातिस्तैमित्यारोचकज्वराः | लोमहर्षश्च छर्दिश्च जङ्घोर्वोः सदनं तथा ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Prodromal symptoms] Thinking or concentrating on something, excessive sleep, indolence (decreased emotion), anorexia, fever, horripilation, vomiting and reduced movements of calves and thighs (due to loss of strength) are the prodromal symptoms of urusthambha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/16",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "वातशङ्किभिरज्ञानात्तस्य स्यात् स्नेहनात् पुनः | पादयोः सदनं सुप्तिः कृच्छ्रादुद्धरणं तथा ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Contraindication of snehana (oleation therapy)]  If oleation therapy is administered due to misunderstanding, that this disease as vata disorder or due to ignorance, it results in loss of strength in legs, loss of sensation in the legs and difficulty in raising the legs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/17",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "जङ्घोरुग्लानिरत्यर्थं शश्वच्चादाहवेदना | पदं च व्यथते न्यस्तं शीतस्पर्शं न वेत्ति च ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Clinical features]  •\tExcessive fatigue of calf muscles and thighs, •\tConstant pain with slight burning sensation, •\tPain in feet on stepping on the ground, •\tInsensitivity to cold touch,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/18",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "संस्थाने पीडने गत्यां चालने चाप्यनीश्वरः | अन्यनेयौ हि सम्भग्नावूरू पादौ च मन्यते ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "•\tLoss of muscle power on standing, resisting the movement, walking and on moving the lower limbs, •\tUnable to move the upper and lower parts of the lower limbs due to the feeling that they are fractured."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/19",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "यदा दाहार्तितोदार्तो वेपनः पुरुषो भवेत् | ऊरुस्तम्भस्तदा हन्यात् साधयेदन्यथा नवम् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Prognosis] If the patient develops burning sensation, pricking pain and tremors, urusthambha is fatal. If such symptoms are absent and is of recent origin, then it is curable."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/20",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "तस्य न स्नेहनं कार्यं न बस्तिर्न विरेचनम् | न चैव वमनं यस्मात्तन्निबोधत कारणम् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Contraindications of Panchakarma]  The reason for which oleation, enema, purgation and emesis are contraindicated in urusthambha is being explained for your understanding."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/21",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "वृद्धये श्लेष्मणो नित्यं स्नेहनं बस्तिकर्म च | तत्स्थस्योद्धरणे चैव न समर्थं विरेचनम् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Oleation and enema therapies always aggravate kapha. Purgation is ineffective to remove kapha localized there (in the thighs). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/22",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "वृद्धये श्लेष्मणो नित्यं स्नेहनं बस्तिकर्म च | तत्स्थस्योद्धरणे चैव न समर्थं विरेचनम् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Kapha reaching its own place (amashaya) and pitta can be easily removed by emesis. Both these dosha lodged in amashaya can be eliminated by purgation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/23",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "पक्वाशयस्थाः सर्वेऽपि बस्तिभिर्मूलनिर्जयात् | शक्या न त्वाममेदोभ्यां स्तब्धा जङ्घोरुसंस्थिता ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When lodged in pakvashaya, all the three dosha could be fully removed by enema therapy. But in urusthambha since pathognomonic doshas are stagnant due to amatva (metabolic defect) and obstructed by fat, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/24",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "वातस्थाने हि तच्छैत्याद्द्वयोः स्तम्भाच्च तद्गताः | न शक्याः सुखमुद्धर्तुं जलं निम्नादिव स्थलात् ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "since kapha is lodged in the abode of vata, which is of sheeta guna and since vata and kapha are immobile, it is not easy to remove them just as it is difficult to remove stagnant water from a ditch."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/25",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "तस्य संशमनं नित्यं क्षपणं शोषणं तथा | युक्त्यपेक्षी भिषक् कुर्यादधिकत्वात्कफामयोः ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Principles of management] Since kapha and ama are conspicuous in the pathogenesis of urustambha, the physician should constantly judiciously administer therapies for their samshamana (pacification), kshapana (reduction) and shoshana(drying up by absorption)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/26",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "सदा रूक्षोपचाराय यवश्यामाककोद्रवान् | शाकैरलवणैर्दद्याज्जलतैलोपसाधितैः ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient of urustambha should be constantly given rukshana (drying up therapies to facilitate absorption of liquid metabolites from circulation and tissues) with yava (barley), shyamaka (millet), and kodrava along with vegetables cooked with water and oil, but without adding salt."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/27",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "सुनिषण्णकनिम्बार्कवेत्रारग्वधपल्लवैः | वायसीवास्तुकैरन्यैस्तिक्तैश्च कुलकादिभिः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Leaves of sunishannaka, nimba, arka, vetra, aragwadha, vaayasi, vaastuka and bitter vegetables like kulaka (karavellaka) aid rukshana."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/28",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "क्षारारिष्टप्रयोगाश्च हरीतक्यास्तथैव च | मधूदकस्य पिप्पल्या ऊरुस्तम्भविनाशनाः ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Administration of alkali (kshaara) preparations, arishta (medicated wines), haritaki, water added with honey and pippali cures urustambha (immobility of thighs)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/29",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "समङ्गां शाल्मलीं बिल्वं मधुना सह ना पिबेत् | तथा श्रीवेष्टकोदीच्यदेवदारुनतान्यपि ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Various formulations] The patient suffering from urusthambha should take samanga, shalmali and bilwa along with honey.  The patient may also be given shriveshtaka, udichya, devadaru, nata,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/30",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "चन्दनं धातकीं कुष्ठं तालीसं नलदं तथा | मुस्तं हरीतकीं लोध्रं पद्मकं तिक्तरोहिणीम् ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "chandana, dhataki, kushtha, talisa, nalada (along with honey).  The following five recipes cure urusthambha (immobility of thighs): •\tMusta, haritaki, lodhra, padmaka and tikta-rohini"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/31",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "देवदारु हरिद्रे द्वे वचां कटुकरोहिणीम् | पिप्पलीं पिप्पलीमूलं सरलं देवदारु च ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "•\tDevadaru, haridra, daruharidra, vacha, katukarohini •\tPippali, pippalimula, sarala, devadaru"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/32",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "चव्यं चित्रकमूलानि देवदारु हरीतकीम् | भल्लातकं समूलां च पिप्पलीं पञ्च तान् पिबेत् ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "•\tChavya, root of chitraka, devadaru and haritaki •\tBhallataka, pippalimula and pippali"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/33",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "सक्षौद्रानर्धश्लोकोक्तान् कल्कानूरुग्रहापहान् | शार्ङ्गेष्टां मदनं दन्तीं वत्सकस्य फलं वचाम् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All the above mentioned recipes in the form of a paste (kalkaas) are to be taken along with honey. [Powder formulations]  The patient suffering from urusthambha should take the following recipes.  Sharngeshta (gunja), madana, danti, fruits (seeds) of vatsaka,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/34",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "मूर्वामारग्वधं पाठां करञ्जं कुलकं तथा | पिबेन्मधुयुतं तुल्यं चूर्णं वा वारिणाऽऽप्लुतम् ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "vacha, murva, aragwadha, paatha, karanja and kulaka (karavellaka) – all these ingredients taken in equal quantities should be made into a powder. This should be taken along with honey added with water. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/35",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "सक्षौद्रं दधिमण्डैर्वाऽप्यूरुस्तम्भविनाशनम् | मूर्वामतिविषां कुष्ठं चित्रकं कटुरोहिणीम् ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Alternatively, this powder may be added with honey and sour-whey, and taken Murvadi-yoga: In the above-mentioned manner, the powder of murva, ativisha, kushtha, chitraka and katurohini may be taken."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/36",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "पूर्ववद्गुग्गुलुं मूत्रे रात्रिस्थितमथापि वा | स्वर्णक्षीरीमतिविषां मुस्तं तेजोवतीं वचाम् ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Guggulu should be soaked overnight in cow’s urine and taken."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/37",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "सुराह्वं चित्रकं कुष्ठं पाठां कटुकरोहिणीम् | लेहयेन्मधुना चूर्णं सक्षौद्रं वा जलाप्लुतम् ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Swarnakshiryadi yoga: The powder of swarnakshiri, ativisha, musta, tejovati, vacha, surahwa, chitraka, kushdha, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/38",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "फलीं व्याघ्रनखं हेम पिबेद्वा मधुसंयुतम् | त्रिफलां पिप्पलीं मुस्तं चव्यं कटुकरोहिणीम् ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "padha and katukarohini. It should be taken in the form of linctus made by adding honey. Alternatively, the powder may be mixed with water and honey and taken. The powder of phali (nyagrodha), vyaghra – nagha and hema (nagakeshara) may be taken by the patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/39",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "लिह्याद्वा मधुना चूर्णमूरुस्तम्भार्दितो नरः | अपतर्पणजश्चेत् स्याद्दोषः सन्तर्पयेद्धि तम् ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The powder of triphala, pippali, musta, chavya and katuka-rohini may be made to a linctus and taken.  [Treatment of consequence of apatarpana]  If the disease urusthambha is caused by apatarpana, then the patient should be appropriately given santarpana therapy "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/40",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "युक्त्या जाङ्गलजैर्मांसैः पुराणैश्चैव शालिभिः | रूक्षणाद्वातकोपश्चेन्निद्रानाशार्तिपूर्वकः ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "consisting of the meat of animals inhabiting in jangala desha (The land with shrubs and small trees) and old shali rice.  If because (of excessive use) of rukshana therapies, vata gets aggravated causing insomnia and pain, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/41",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "स्नेहस्वेदक्रमस्तत्र कार्यो वातामयापहः | पीलुपर्णी पयस्या च रास्ना गोक्षुरको वचा ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "then the patient should be given oleation and fomentation therapies for the alleviation of the ailments caused by vata.  [Piluparnyadi taila]  Oil should be cooked by adding piluparni, payasya, raasna, gokshuraka,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/42",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "सरलागुरुपाठाश्च तैलमेभिर्विपाचयेत् | सक्षौद्रं प्रसृतं तस्मादञ्जलिं वाऽपि ना पिबेत् ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "vacha, sarala, agaru and paadha. One prasarta or one anjali of this medicated oil should be taken by adding honey (One fourth in quantity of the medicated oil)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/43",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "कुष्ठश्रीवेष्टकोदीच्यसरलं दारु केशरम् | अजगन्धाऽश्वगन्धा च तैलं तैः सार्षपं पचेत् ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Kushthadi taila] Mustard oil should be cooked by adding kushtha, shreeveshtaka, udichya, sarala, devadaru, kesara, ajagandha and ashwagandha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/44",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "सक्षौद्रं मात्रया तच्चाप्यूरुस्तम्भार्दितः पिबेत् | (रौक्ष्यान्मुक्त ऊरुस्तम्भात्ततश्च स विमुच्यते ) ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient suffering from urusthambha should take this medicated oil in appropriate quantity by adding honey. This recipe makes the patient free from rukshana (kevala-vata prakopaja symptoms) leading to the cure of urusthambha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/45",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "द्वे पले सैन्धवात् पञ्च शुण्ठ्या ग्रन्थिकचित्रकात् | द्वे द्वे भल्लातकास्थीनि विंशतिर्द्वे तथाऽऽढके ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Saindhavadi taila] ne prastha (768 grams) of oil should be cooked by adding two palas (one pala = 48 grams) of saindhava, five palas of shunthi, two palas of granthika, two palas of chitraka, 20 fruits of bhallahaka and two adhakas of aranala. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/46",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "आरनालात् पचेत् प्रस्थं तैलस्यैतैरपत्यदम् | गृध्रस्यूरुग्रहार्शोर्तिसर्ववातविकारनुत् ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Intake of this medicated oil helps in the conception of the offspring. It cures gridhrasi, urugraha, arshas, pain and all types of diseases caused by the aggravated vata."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/47",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "पलाभ्यां पिप्पलीमूलनागरादष्टकट्वरः | तैलप्रस्थः समो दध्ना गृध्रस्यूरुग्रहापहः ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One prastha of oil (768 grams) should be cooked by adding two palas (96 grams) of pippalimoola and nagara taken together, 8 prasthas of katvara (butter milk) and one prastha of yogurt. This medicated oil cures gridhrasi (sciatica) and urustambha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/48",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "इत्याभ्यन्तरमुद्दिष्टमूरुस्तम्भस्य भेषजम् | श्लेष्मणः क्षपणं त्वन्यद्बाह्यं शृणु चिकित्सितम् ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[External applications] In the above mentioned verses (no.s 25-47), the recipes to be used internally for the cure of urusthambha are briefly described."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/49",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "वल्मीकमृत्तिका मूलं करञ्जस्य फलं त्वचम् | इष्टकानां ततश्चूर्णैः कुर्यादुत्सादनं भृशम् ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hereafter recipes to be administered externally for the diminution of kapha' will be described which you may hear. •\tThe mud of ant-hill, the root, fruits and barks of karanja and bricks should be made to a powder. This should be used for utsaadana (therapeutic massage with mixture of powder and unctuous substance) frequently."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/50",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "मूलैर्वाऽप्यश्वगन्धाया मूलैरर्कस्य वा भिषक् | पिचुमर्दस्य वा मूलैरथवा देवदारुणाः ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "• Alternatively, the physician should administer this utsaadana therapy with the help of the root of ashwagandha, arka, pichumarda or devadaru. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/51",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "क्षौद्रसर्षपवल्मीकमृत्तिकासंयुतैर्भिषक् | गाढमुत्सादनं कुर्यादूरुस्तम्भे प्रलेपनम् ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": ". Any one of these drugs may be mixed with honey, sarshapa and mud of ant-hill before being used as thick utsaadana or pralepana. •\tA wise physician may also apply the paste of danti, dravanti, surasa and sarshapa for the cure of urustambha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/52",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "दन्तीद्रवन्तीसुरसासर्षपैश्चापि बुद्धिमान् | तर्कारीशिग्रुसुरसाविश्ववत्सकनिम्बजैः ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "•\tThe warm decoction prepared by boiling water with the leaves, roots and fruits of tarkari, shigru, surasa, vishwa, vatsaka and nimba dhaara (pouring continuously) may be done over the affected part."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/53",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "पत्रमूलफलैस्तोयं शृतमुष्णं च सेचनम् | पिष्टं तु सर्षपं मूत्रेऽध्युषितं स्यात् प्रलेपनम् ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "•\tMustard should be made to a paste by triturating with cow’s urine kept overnight and used for external application."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/54",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "वत्सकः सुरसं कुष्ठं गन्धास्तुम्बुरुशिग्रुकौ | हिंस्रार्कमूलवल्मीकमृत्तिकाः सकुठेरकाः ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "•\tVatska, surasa, kushtha, aromatic drugs like aguru, tumburu, shigru, himstra, root of arka , Mud of ant-hill and kudheraka should be made to a paste by adding yogurt and rock salt."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/55",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "दधिसैन्धवसंयुक्तं कार्यमेतैः प्रलेपनम् | (ऊरुस्तम्भविनाशाय भिषजा जानता क्रमम्) ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A physician conversant with the line of treatment should administer this paste as external application for the cure of urustambha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/56",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "श्योनाकं खदिरं बिल्वं बृहत्यौ सरलासनौ | शोभाञ्जनकतर्कारीश्वदंष्ट्रासुरसार्जकान् ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shyonaka, khadira, bilwa, brihati, kantakari, sarala, asana, shobhanjana, tarkari, shwadamshtra, surasa, arjaka, agnimantha and karanja should be boiled in water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/57",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "अग्निमन्थकरञ्जौ च जलेनोत्क्वाथ्य सेचयेत् | प्रलेपो मूत्रपिष्टैर्वाऽप्यूरुस्तम्भनिवारणः ||५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "•\tThis decoction is to be used for dhaara (pouring continuously) on the affected part. •\tThe above mentioned drugs may be made into a paste by triturating them with cow’s urine and applied externally for the cure of urusthambha ."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/58",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "कफक्षयार्थं शक्येषु व्यायामेष्वनुयोजयेत् | स्थलान्याक्रामयेत् कल्यं शर्कराः सिकतास्तथा ||५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Beneficial diet and lifestyle in kapha vitiation]  •\tTo alleviate kapha, the able-bodied patients should be engaged in physical exercise and they should be made to walk over the ground covered with gravels and sand in the morning."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/59",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "प्रतारयेत् प्रतिस्रोतो नदीं शीतजलां शिवाम् | सरश्च विमलं शीतं स्थिरतोयं पुनः पुनः ||५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "•\tThe patient should be made to swim often against the current of river with cold water but harmless. He may also be advised swimming frequently in a pond having clean, cold and stable water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/60",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "तथा विशुष्केऽस्य कफे शान्तिमूरुग्रहो व्रजेत् | श्लेष्मणः क्षपणं यत् स्यान्न च मारुतमावहेत् ||६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All the therapeutic measures which alleviate kapha but do not aggravate vata should always be employed for the treatment of urustambha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/61",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "तत् सर्वं सर्वदा कार्यमूरुस्तम्भस्य भेषजम् | शरीरं बलमग्निं च कार्यैषा रक्षता क्रिया ||६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These therapeutic measures should be administered while protecting the subject’s physical strength and power of metabolism."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/62",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "तत्र श्लोकः-  हेतुः प्राग्रूपलिङ्गानि कर्मायोग्यत्वकारणम् | द्विविधं भेषजं चोक्तमूरुस्तम्भचिकित्सिते ||६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Summary] In this chapter on the treatment of urustambha, the following topics are discussed. Etiology, premonitory signs and symptoms, signs and symptoms, therapeutic measures which are ineffective and causes to substantiate their futility and two categories of therapeutic measures (viz. internal and external)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/63",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृतेऽप्राप्ते दृढबलसम्पूरिते चिकित्सास्थाने ऊरुस्तम्भचिकित्सितं नाम सप्तविंशोऽध्यायः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus ends the chapter on management of urustambha written by Agnivesha, redacted by Charaka and completed by Dridhabala."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27"
+      }
+    }
+  ]
+}

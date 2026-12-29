@@ -1,0 +1,190 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-4/42",
+  "url": "https://www.siva.sh/rig-veda/mandal-4/42",
+  "lite:kind": "chapter",
+  "position": 42,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-4"
+  },
+  "lite:totalVerses": 10,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-4/42/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-4/42/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "मम॑ द्वि॒ता रा॒ष्ट्रं क्ष॒त्रिय॑स्य वि॒श्वायो॒र्विश्वे॑ अ॒मृता॒ यथा॑ नः । क्रतुं॑ सचन्ते॒ वरु॑णस्य दे॒वा राजा॑मि कृ॒ष्टेरु॑प॒मस्य॑ व॒व्रेः ॥ मम द्विता राष्ट्रं क्षत्रियस्य विश्वायोर्विश्वे अमृता यथा नः । क्रतुं सचन्ते वरुणस्य देवा राजामि कृष्टेरुपमस्य वव्रेः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Twofold is my empire, that of the whole kṣatriya race, and all the immortals are ours; the gods associate me with the acts of Varuṇa; I rule over (those) of the proximate form of man."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-4/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-4/42/2",
+      "url": "https://www.siva.sh/rig-veda/mandal-4/42/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "अ॒हं राजा॒ वरु॑णो॒ मह्यं॒ तान्य॑सु॒र्या॑णि प्रथ॒मा धा॑रयन्त । क्रतुं॑ सचन्ते॒ वरु॑णस्य दे॒वा राजा॑मि कृ॒ष्टेरु॑प॒मस्य॑ व॒व्रेः ॥ अहं राजा वरुणो मह्यं तान्यसुर्याणि प्रथमा धारयन्त । क्रतुं सचन्ते वरुणस्य देवा राजामि कृष्टेरुपमस्य वव्रेः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I am the king Varuṇa; on me (the gods) bestow those principal energies (that are) destructive of the asuras; (they) associate me with the worship of Varuṇa; I rule over (the nets) of the proximate form of man."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-4/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-4/42/3",
+      "url": "https://www.siva.sh/rig-veda/mandal-4/42/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "  अ॒हमिन्द्रो॒ वरु॑ण॒स्ते म॑हि॒त्वोर्वी ग॑भी॒रे रज॑सी सु॒मेके॑ । त्वष्टे॑व॒ विश्वा॒ भुव॑नानि वि॒द्वान्त्समै॑रयं॒ रोद॑सी धा॒रयं॑ च ॥ अहमिन्द्रो वरुणस्ते महित्वोर्वी गभीरे रजसी सुमेके । त्वष्टेव विश्वा भुवनानि विद्वान्त्समैरयं रोदसी धारयं च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I am Indra, I am Varuṇa, I am those two in greatness; (I am) the vast, profound, beautiful, heaven and earth; intelligent, I give Tvaṣṭā-like animation to all beings; I uphold earth and heaven."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-4/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-4/42/4",
+      "url": "https://www.siva.sh/rig-veda/mandal-4/42/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अ॒हम॒पो अ॑पिन्वमु॒क्षमा॑णा धा॒रयं॒ दिवं॒ सद॑न ऋ॒तस्य॑ । ऋ॒तेन॑ पु॒त्रो अदि॑तेॠ॒तावो॒त त्रि॒धातु॑ प्रथय॒द्वि भूम॑ ॥ अहमपो अपिन्वमुक्षमाणा धारयं दिवं सदन ऋतस्य । ऋतेन पुत्रो अदितेॠतावोत त्रिधातु प्रथयद्वि भूम ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I have distributed the moisture-shedding waters; I have upheld the sky as the abode of the water; by the water I have become the preserver of the water, the son of Aditi, illustrating the threefold elementary space."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-4/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-4/42/5",
+      "url": "https://www.siva.sh/rig-veda/mandal-4/42/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "मां नर॒: स्वश्वा॑ वा॒जय॑न्तो॒ मां वृ॒ताः स॒मर॑णे हवन्ते । कृ॒णोम्या॒जिं म॒घवा॒हमिन्द्र॒ इय॑र्मि रे॒णुम॒भिभू॑त्योजाः ॥ मां नरः स्वश्वा वाजयन्तो मां वृताः समरणे हवन्ते । कृणोम्याजिं मघवाहमिन्द्र इयर्मि रेणुमभिभूत्योजाः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Warriors well mounted, ardent for contest invoke me; selected (combatants invoke) me in battle; I, the affluent Indra, instrumental gate the conflict, and, endowed with victorious prowess, I raise up the dust (in the battle)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-4/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-4/42/6",
+      "url": "https://www.siva.sh/rig-veda/mandal-4/42/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "अ॒हं ता विश्वा॑ चकरं॒ नकि॑र्मा॒ दैव्यं॒ सहो॑ वरते॒ अप्र॑तीतम् । यन्मा॒ सोमा॑सो म॒मद॒न्यदु॒क्थोभे भ॑येते॒ रज॑सी अपा॒रे ॥ अहं ता विश्वा चकरं नकिर्मा दैव्यं सहो वरते अप्रतीतम् । यन्मा सोमासो ममदन्यदुक्थोभे भयेते रजसी अपारे ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I have done all these (deeds); no one resists my divine, unsurpassed vigour; and when the Soma juices, when sacred songs, exhilarate me, then the unbounded heaven and earth are both alarmed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-4/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-4/42/7",
+      "url": "https://www.siva.sh/rig-veda/mandal-4/42/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "वि॒दुष्टे॒ विश्वा॒ भुव॑नानि॒ तस्य॒ ता प्र ब्र॑वीषि॒ वरु॑णाय वेधः । त्वं वृ॒त्राणि॑ शृण्विषे जघ॒न्वान्त्वं वृ॒ताँ अ॑रिणा इन्द्र॒ सिन्धू॑न् ॥ विदुष्टे विश्वा भुवनानि तस्य ता प्र ब्रवीषि वरुणाय वेधः । त्वं वृत्राणि शृण्विषे जघन्वान्त्वं वृताँ अरिणा इन्द्र सिन्धून् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All beings recognize you (Varuṇa), and your, worshipper, address these (encomiums) to Varuṇa; you, Indra, are renowned as slaying Vṛtra; you have set the obstructed rivers free to flow."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-4/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-4/42/8",
+      "url": "https://www.siva.sh/rig-veda/mandal-4/42/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "अ॒स्माक॒मत्र॑ पि॒तर॒स्त आ॑सन्त्स॒प्त ऋष॑यो दौर्ग॒हे ब॒ध्यमा॑ने । त आय॑जन्त त्र॒सद॑स्युमस्या॒ इन्द्रं॒ न वृ॑त्र॒तुर॑मर्धदे॒वम् ॥ अस्माकमत्र पितरस्त आसन्त्सप्त ऋषयो दौर्गहे बध्यमाने । त आयजन्त त्रसदस्युमस्या इन्द्रं न वृत्रतुरमर्धदेवम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The seven ṛṣis were the protectors of this our (kingdom) when the son of Durgaha was in bonds; performing worship they obtained for (his queen) from the favour of Indra and Varuṇa, Trasadasyu, like Indra the slayer of foes, dwelling near the gods."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-4/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-4/42/9",
+      "url": "https://www.siva.sh/rig-veda/mandal-4/42/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "पु॒रु॒कुत्सा॑नी॒ हि वा॒मदा॑शद्ध॒व्येभि॑रिन्द्रावरुणा॒ नमो॑भिः । अथा॒ राजा॑नं त्र॒सद॑स्युमस्या वृत्र॒हणं॑ ददथुरर्धदे॒वम् ॥ पुरुकुत्सानी हि वामदाशद्धव्येभिरिन्द्रावरुणा नमोभिः । अथा राजानं त्रसदस्युमस्या वृत्रहणं ददथुरर्धदेवम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The wife of Purukutsa propitiated you two, Indra and Varuṇa, with oblations and prostrations, and therefore you gave her the king Trasadasyu, the slayer of foes dwelling near the gods."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-4/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-4/42/10",
+      "url": "https://www.siva.sh/rig-veda/mandal-4/42/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "रा॒या व॒यं स॑स॒वांसो॑ मदेम ह॒व्येन॑ दे॒वा यव॑सेन॒ गाव॑: । तां धे॒नुमि॑न्द्रावरुणा यु॒वं नो॑ वि॒श्वाहा॑ धत्त॒मन॑पस्फुरन्तीम् ॥ राया वयं ससवांसो मदेम हव्येन देवा यवसेन गावः । तां धेनुमिन्द्रावरुणा युवं नो विश्वाहा धत्तमनपस्फुरन्तीम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May we, glorifying you both, be delighted by riches; may the gods be plural ased by oblations, the cows by pasture; and do you, Indra and Varuṇa, daily grant us that same cow, (riches) free from any imperfection."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-4/42"
+      }
+    }
+  ]
+}

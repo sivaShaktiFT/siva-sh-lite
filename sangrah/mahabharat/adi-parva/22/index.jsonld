@@ -1,0 +1,105 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/mahabharat/adi-parva/22",
+  "url": "https://www.siva.sh/mahabharat/adi-parva/22",
+  "lite:kind": "chapter",
+  "position": 22,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/mahabharat/adi-parva"
+  },
+  "lite:totalVerses": 5,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/22/1",
+      "url": "https://www.siva.sh/mahabharat/adi-parva/22/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "सू]       एवं सतुतस तदा कद्र्वा भगवान हरिवाहनः       नीलजीमूतसंघातैर वयॊम सर्वं समावृणॊत ।। १-२२-१ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'Sauti said, 'And then Indra, the king of gods, having the best of horses for his bearer, thus adored by Kadru, covered the entire firmament with masses of blue clouds.' ।। 1-22-1 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/adi-parva/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/22/2",
+      "url": "https://www.siva.sh/mahabharat/adi-parva/22/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "ते मेघा मुमुचुस तॊयं परभूतं विद्युद उज्ज्वलाः       परस्परम इवात्यर्थं गर्जन्तः सततं दिवि ।। १-२२-२ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'And he commanded the clouds, saying, Pour ye, your vivifying and blessed drops!' And those clouds, luminous with lightning, and incessantly roaring against each other in the welkin, poured abundant water.' ।। 1-22-2 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/adi-parva/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/22/3",
+      "url": "https://www.siva.sh/mahabharat/adi-parva/22/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "संघातितम इवाकाशं जलदैः सुमहाद्भुतैः       सृजद्भिर अतुलं तॊयम अजस्रं सुमहारवैः ।। १-२२-३ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'And the sky, in consequence of those wonderful and terribly-roaring clouds that were incessantly begetting vast quantities of water, looked as if the end of Yuga had come.' ।। 1-22-3 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/adi-parva/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/22/4",
+      "url": "https://www.siva.sh/mahabharat/adi-parva/22/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "संप्रनृत्तम इवाकाशं धारॊर्मिभिर अनेकशः       मेघस्तनित निर्घॊषम अम्बरं समपद्यत ।। १-२२-४ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'And in consequence of the myriads of waves caused in the falling torrents, the deep roar of the clouds, the flashes of lightning, the violence of the wind, and the general agitation, the sky looked as if dancing in madness.' ।। 1-22-4 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/adi-parva/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/22/5",
+      "url": "https://www.siva.sh/mahabharat/adi-parva/22/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "नागानाम उत्तमॊ हर्शस तदा वर्षति वासवे       आपूर्यत मही चापि सलिलेन समन्ततः ।। १-२२-५ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'And upon Indra's causing that downpour, the Nagas became exceedingly delighted. And the Earth was filled with water all around. And the cool, clear water reached even the nether regions. And there were countless waves of water all over the Earth.' ।। 1-22-5 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/adi-parva/22"
+      }
+    }
+  ]
+}

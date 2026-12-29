@@ -1,0 +1,65 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/caraka-samhita/vimana-sthana",
+  "url": "https://www.siva.sh/caraka-samhita/vimana-sthana",
+  "lite:kind": "book",
+  "position": 3,
+  "name": "Section on specific medical principles (Vimana Sthana)",
+  "alternativeHeadline": "विमानस्थानम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/caraka-samhita"
+  },
+  "lite:totalChapters": 8,
+  "lite:totalVerses": 355,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/vimana-sthana/1",
+      "lite:sha256": "3d5dcd201dceb9feb073b4b228f53200dd7f6a03cec7c88cc1cbb92a5160296a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/vimana-sthana/2",
+      "lite:sha256": "85f8066de26f7b7c98324588324541399d3f6c95e2e3e35aa5d074b2388f27f4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/vimana-sthana/3",
+      "lite:sha256": "0bc37d9ebe7bb85a6e7a22ff400fc6ecb09c6bda628ad14142fea299f65e2049"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/vimana-sthana/4",
+      "lite:sha256": "f4a72e581378fd2bb034a008acb46a264e95e92627473d73d55bff66154edea9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/vimana-sthana/5",
+      "lite:sha256": "0abb0a2c299b5b29c0b63ce15c6423910bc9b171f13f126f80206d9323fbd722"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/vimana-sthana/6",
+      "lite:sha256": "74e8e158846c5bc80fb47098d218c74262c5f006b741f044f464ed7c991963c0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/vimana-sthana/7",
+      "lite:sha256": "ee420029308b9c08c298a4962f234e27bf87a1432e53626a12eb148fd9f04448"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/vimana-sthana/8",
+      "lite:sha256": "0650bbb5173e887aa88ca2eac1ab004326dbeb93d31d906061c573e52b7312e2"
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44",
+  "url": "https://www.siva.sh/mahabharat/udyoga-parva/44",
+  "lite:kind": "chapter",
+  "position": 44,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/mahabharat/udyoga-parva"
+  },
+  "lite:totalVerses": 24,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/1",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "धृतराष्ट्र उवाच । सनत्सुजात यदिमां परार्थां ब्राह्मीं वाचं प्रवदसि विश्वरूपाम् । परां हि कामेषु सुदुर्लभां कथां तद्ब्रूहि मे वाक्यमेतत्कुमार ||५-४४-१|| ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dhṛtarāṣṭra said: O Sanatsujāta, if you are to expound this Brahmic speech—universal in form and oriented to the highest end—then tell me that teaching, O youth; for such a supreme discourse is exceedingly difficult to obtain amid worldly desires."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/2",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "सनत्सुजात उवाच । नैतद्ब्रह्म त्वरमाणेन लभ्यं यन्मां पृच्छस्यभिहृष्यस्यतीव । अव्यक्तविद्यामभिधास्ये पुराणीं बुद्ध्या च तेषां ब्रह्मचर्येण सिद्धाम्॥५-४४-२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sanatsujāta said: This Brahman is not attained by one who is in haste, though you question me with intense eagerness. I shall expound the ancient, unmanifest knowledge, realized by the intellect (buddhi) and perfected through disciplined brahmacarya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/3",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "धृतराष्ट्र उवाच । अव्यक्तविद्यामिति यत्सनातनीं ब्रवीषि त्वं ब्रह्मचर्येण सिद्धाम् । अनारभ्या वसतीहार्य काले कथं ब्राह्मण्यममृतत्वं लभेत॥५-४४-३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dhṛtarāṣṭra said: You speak of an eternal “unmanifest knowledge,” perfected through brahmacarya. Without undertaking the prescribed discipline—especially at a time when one should be living in regulated studentship—how could one attain the brahminical state and immortality?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/4",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "सनत्सुजात उवाच । येऽस्मिंल्लोके विजयन्तीह कामान्ब्राह्मीं स्थितिमनुतितिक्षमाणाः । त आत्मानं निर्हरन्तीह देहान्मुञ्जादिषीकामिव सत्त्वसंस्थाः॥५-४४-४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sanatsujāta said: Those who, in this world, overcome desire and patiently abide in the brahminical state—steadfast in clarity—draw forth the self from the body here, as one draws a reed from muñja-grass."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/5",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "शरीरमेतौ कुरुतः पिता माता च भारत । आचार्यशास्ता या जातिः सा सत्या साजरामरा॥५-४४-५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Bhārata, father and mother produce this body. But the birth that comes from the teacher as instructor is the true birth—unaging and undying."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/6",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "आचार्ययोनिमिह ये प्रविश्य भूत्वा गर्भं ब्रह्मचर्यं चरन्ति । इहैव ते शास्त्रकारा भवन्ति प्रहाय देहं परमं यान्ति योगम्॥५-४४-६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who here enter the teacher’s ‘womb’—becoming, as it were, an embryo—and practice brahmacarya: they become authorities on śāstra in this very life; and, abandoning the body, they attain the highest yoga."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/7",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "य आवृणोत्यवितथेन कर्णावृतं कुर्वन्नमृतं संप्रयच्छन् । तं मन्येत पितरं मातरं च तस्मै न द्रुह्येत्कृतमस्य जानन्॥५-४४-७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who, by truthful instruction, removes the covering from the ears and bestows what leads to deathlessness—one should regard that person as both father and mother; knowing the good done for oneself, one should not be hostile toward them."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/8",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "गुरुं शिष्यो नित्यमभिमन्यमानः स्वाध्यायमिच्छेच्छुचिरप्रमत्तः । मानं न कुर्यान्न दधीत रोषमेष प्रथमो ब्रह्मचर्यस्य पादः॥५-४४-८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A student, ever holding the teacher in high reverence, should pursue self-study—pure and vigilant. One should not foster pride and should not retain anger; this is said to be the first “foot” of brahmacarya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/9",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "आचार्यस्य प्रियं कुर्यात्प्राणैरपि धनैरपि । कर्मणा मनसा वाचा द्वितीयः पाद उच्यते ।। ५-४४-९ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should do what is dear to the preceptor even with one's very life and wealth, in action, thought, and speech—this is declared to be the second quarter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/10",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "समा गुरौ यथा वृत्तिर्गुरुपत्न्यां तथा भवेत् । यथोक्तकारी प्रियकृत्तृतीयः पाद उच्यते॥५-४४-१०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As one’s conduct is toward the teacher, so should it be toward the teacher’s wife as well. Acting in accordance with what is instructed and doing what is beneficial—this is called the third “foot” of brahmacarya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/11",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "नाचार्यायेहोपकृत्वा प्रवादं प्राज्ञः कुर्वीत नैतदहं करोमि । इतीव मन्येत न भाषयेत स वै चतुर्थो ब्रह्मचर्यस्य पादः॥५-४४-११॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even after rendering service to the teacher, a wise person should not engage in disparaging talk, thinking, “I did this,” nor should one voice such claims. This is indeed the fourth “foot” of brahmacarya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/12",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "एवं वसन्तं यदुपप्लवेद्धनमाचार्याय तदनुप्रयच्छेत् । सतां वृत्तिं बहुगुणामेवमेति गुरोः पुत्रे भवति च वृत्तिरेषा॥५-४४-१२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Living in this way, whatever wealth accrues should thereafter be offered to the teacher. Thus one attains the many-virtued conduct of the righteous; and this becomes the proper livelihood and discipline for the teacher’s son—that is, the student dwelling in the guru’s household."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/13",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "एवं वसन्सर्वतो वर्धतीह बहून्पुत्रांल्लभते च प्रतिष्ठाम् । वर्षन्ति चास्मै प्रदिशो दिशश्च वसन्त्यस्मिन्ब्रह्मचर्ये जनाश्च॥५-४४-१३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Living thus, one prospers here in every way, gains many sons, and also attains social standing. The quarters and directions are said to ‘rain’ benefits upon him, and people dwell with him and support him when he abides in brahmacarya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/14",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "एतेन ब्रह्मचर्येण देवा देवत्वमाप्नुवन् । ऋषयश्च महाभागा ब्रह्मलोकं मनीषिणः ।। ५-४४-१४ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By this very brahmacarya did the gods attain godhood, and the exalted, wise seers attained the world of Brahmā."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/15",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "गन्धर्वाणामनेनैव रूपमप्सरसामभूत् । एतेन ब्रह्मचर्येण सूर्यो अह्नाय जायते॥५-४४-१५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Through this very discipline, the Gandharvas obtained beauty and the Apsarases their form; through this brahmacarya the Sun is born for the day, and the cosmic order is sustained."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/16",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "य आशयेत्पाटयेच्चापि राजन्सर्वं शरीरं तपसा तप्यमानः । एतेनासौ बाल्यमत्येति विद्वान्मृत्युं तथा रोधयत्यन्तकाले॥५-४४-१६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O King, one who lies upon the ground and subjects the entire body to austerity—disciplined by tapas—by this the wise pass beyond childishness; and at the final time they restrain death, meeting it with mastery rather than confusion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/17",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "अन्तवन्तः क्षत्रिय ते जयन्ति लोकाञ्जनाः कर्मणा निर्मितेन । ब्रह्मैव विद्वांस्तेन अभ्येति सर्वं नान्यः पन्था अयनाय विद्यते॥५-४४-१७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Kṣatriya, people conquer worlds that are finite, fashioned by action. But the knower attains Brahman itself through that (knowledge and discipline); there is no other path for that attainment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/18",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "धृतराष्ट्र उवाच । आभाति शुक्लमिव लोहितमिव अथो कृष्णमथाञ्जनं काद्रवं वा । तद्ब्राह्मणः पश्यति योऽत्र विद्वान्कथंरूपं तदमृतमक्षरं पदम्॥५-४४-१८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dhṛtarāṣṭra said: ‘It appears as though white, as though red, or else black—like collyrium, or dark-brown. What form has that deathless, imperishable state which the wise brāhmaṇa perceives here?’"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/19",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "सनत्सुजात उवाच । नाभाति शुक्लमिव लोहितमिव अथो कृष्णमायसमर्कवर्णम् । न पृथिव्यां तिष्ठति नान्तरिक्षे नैतत्समुद्रे सलिलं बिभर्ति॥५-४४-१९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sanatsujāta said: ‘It does not appear as white, nor as red, nor as black—nor as iron-like, nor sun-colored. It does not stand upon the earth, nor in the mid-space; nor does the ocean bear it as water.’"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/20",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "न तारकासु न च विद्युदाश्रितं न चाभ्रेषु दृश्यते रूपमस्य । न चापि वायौ न च देवतासु न तच्चन्द्रे दृश्यते नोत सूर्ये॥५-४४-२०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Its form is not seen among the stars, nor as residing in lightning, nor in clouds. Nor is it seen in the wind, nor among the deities; it is not seen in the moon, nor in the sun."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/21",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "नैवर्क्षु तन्न यजुःषु नाप्यथर्वसु न चैव दृश्यत्यमलेषु सामसु । रथंतरे बार्हते चापि राजन्महाव्रते नैव दृश्येद्ध्रुवं तत्॥५-४४-२१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That reality is not seen in the Ṛk hymns, nor in the Yajus formulas, nor in the Atharvan texts; nor indeed is it seen in the pure Sāman chants. O King, even in the Rathantara and Bārhata melodies, and in the Mahāvrata rite, that fixed ultimate principle is not seen as an object."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/22",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "अपारणीयं तमसः परस्तात्तदन्तकोऽप्येति विनाशकाले । अणीयरूपं क्षुरधारया तन्महच्च रूपं त्वपि पर्वतेभ्यः॥५-४४-२२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is beyond crossing, set beyond darkness; even Death reaches it at the time of dissolution. It is subtler than the edge of a razor, and yet its vastness is greater even than mountains."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/23",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "सा प्रतिष्ठा तदमृतं लोकास्तद्ब्रह्म तद्यशः । भूतानि जज्ञिरे तस्मात्प्रलयं यान्ति तत्र च॥५-४४-२३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That is the foundation; that is the deathless; that is the worlds; that is Brahman; that is glory. From that beings arise, and into that they proceed at dissolution."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44/24",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/44/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "अनामयं तन्महदुद्यतं यशो वाचो विकारान्कवयो वदन्ति । तस्मिञ्जगत्सर्वमिदं प्रतिष्ठितं ये तद्विदुरमृतास्ते भवन्ति॥५-४४-२४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That is free from affliction; poets speak of it as great, exalted glory, and as the transformations of speech. In it this entire world is established; those who know that become deathless."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/44"
+      }
+    }
+  ]
+}

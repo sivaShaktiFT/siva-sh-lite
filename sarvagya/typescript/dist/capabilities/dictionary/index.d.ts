@@ -1,0 +1,14 @@
+export type { DictionaryField, DictionarySortField, Entry } from "../../protocol.js";
+export { Dictionary } from "../../index.js";
+export { SynsetIndex } from "../../synset-index.js";
+export type { Synset, SynsetCategory, SynsetEvidence, SynsetHit, SynsetInventory, SynsetLink } from "../../synset-index.js";
+export { AttestedReader } from "../../attested-reader.js";
+export type { AttestedForm } from "../../attested-reader.js";
+export { lostAttestedPair } from "../../attested-pairs.js";
+export { attestedGaps } from "../../attested-gaps.js";
+export type { GapFill, GapReading } from "../../attested-gaps.js";
+export { compoundGaps } from "../../compound-gaps.js";
+export { prefixedGaps, prefixWords, projectPrefixes } from "../../prefix-words.js";
+export type { PrefixedReading, PrefixProjection, PrefixWord } from "../../prefix-words.js";
+export declare const dictionary: import("../operation.js").Capability<"dictionary">;
+export declare const lookup: import("../operation.js").Capability<"dictionary_lookup">;

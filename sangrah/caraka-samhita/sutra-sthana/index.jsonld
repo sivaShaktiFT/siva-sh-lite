@@ -1,0 +1,175 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana",
+  "url": "https://www.siva.sh/caraka-samhita/sutra-sthana",
+  "lite:kind": "book",
+  "position": 1,
+  "name": "Fundamental Principles (Sutra Sthana)",
+  "alternativeHeadline": "सूत्रस्थानम् ",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/caraka-samhita"
+  },
+  "lite:totalChapters": 30,
+  "lite:totalVerses": 1952,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/1",
+      "lite:sha256": "8349ca9d34075860f3f738718c64e64fa027262b2c968e5a3c7346bc4659c6dc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/2",
+      "lite:sha256": "5dacfe7825cbffc9feb65d11e0853bf115cc9c23606450ca7e4247ca32797e3a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/3",
+      "lite:sha256": "a041ee40094f09b888a344f18f45f71ef0c6c1287523d711e4cc9063c391997a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/4",
+      "lite:sha256": "332cd093d448ee16ce89dc5f7a932cd865d0a8d7bb07f8698517f9af03629faf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/5",
+      "lite:sha256": "8d8d49d68515bd7adf05a9070af22ada8cf625a7cafce14eab5305dd4663ae66"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/6",
+      "lite:sha256": "cca153a39a1a3e6893aea1bc7f549fddb0bff79bed1f469f5a699ef5a32128e7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/7",
+      "lite:sha256": "10ec4f9d9ccc8000f63b6442d59995505b5705db07c48be81126ba6c793726df"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/8",
+      "lite:sha256": "2d2996bd567136714e178f66c142f1704acc082f47d53c1ad344af8a4f55d203"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/9",
+      "lite:sha256": "6f5948ec848be496b79bdd0f498d7713d2a08cbe9bf1259c52515bcf8fd63bf2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/10",
+      "lite:sha256": "eca991b7b327ee7f5c86e0b36cac302533331ba60411d48a9319a9994b3a838e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/11",
+      "lite:sha256": "8498ea9e30a3ebaa559d4f11a89b55136e31b872840cb9c37766adb7fd3fd484"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/12",
+      "lite:sha256": "5401572b1a6fc4f9a55c8a0cb5e4c072b0f6a602cb684f71034bb2ef800d6866"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/13",
+      "lite:sha256": "5759b8b5e44eefa7f12d985007cf823d2ae03b88ffc384c8ada5a450ef7c5ea8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/14",
+      "lite:sha256": "a421d8e7845236afafe2b4b44d834b3bb818a08bd51f7bd76a3192238517f7c4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/15",
+      "lite:sha256": "54b8610755d7f58d5fa6a0c936cb36c024e8a3cab5092427b55648d957dfdd78"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/16",
+      "lite:sha256": "23cfeac5e1e868e4c20d76f8ef3b8db52b5f410b172f56b7894e768c2f47efd7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/17",
+      "lite:sha256": "f30ab76deda4236257926300bbcb926f7fec335f620c51d40e97643a8d863edc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/18",
+      "lite:sha256": "90524af8df57a6cec312cded716a4a2b2ef303471158729af62e1d50bee99661"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/19",
+      "lite:sha256": "7d36e033e2cd51aaa17c5b641f0945ca5d007517cf4c570ef2b32b93882aa3ab"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/20",
+      "lite:sha256": "53f9d26a84836c905dc1228e150a236e562d5422b667011be6a0bd3a321aa347"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/21",
+      "lite:sha256": "d7061f1ef8c13e95a071c2066700323ad2b4ec7ad8ee1214724b05b216ad037c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22",
+      "lite:sha256": "0d53231af48efd042f1b05d26e271162b4bb5e66176f3b1d88682389ce0135c5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23",
+      "lite:sha256": "b65f388052522586a2a7e84ddd59c3427ba9c6127cc399dcb6bba4ed839e7b71"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/24",
+      "lite:sha256": "9b0ad864c4902401f2273f8036f1d77d96257217eaa5b62bee19c838f859d354"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/25",
+      "lite:sha256": "0b3fa69695e70f5a5eb7aebaf5955811322aedc2ab44c57b8df29c51cc08e848"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26",
+      "lite:sha256": "cd28707e6e786dc9201988f3ff081e9d44d313e87f472a87996b4dfe5ddcd04a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/27",
+      "lite:sha256": "c540bfebcc0c27a346a678847787be42d1cb9315d65fef25defd1867a06b66d9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/28",
+      "lite:sha256": "ee069b820a27331fe8ca8fe1cfabc85e699731aadb0f9162c79061e4fd9a42cd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/29",
+      "lite:sha256": "3997f8ffe5cd61808d7546430cdaaa385144aa189a0a44cc4d951eaf22d64f12"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/30",
+      "lite:sha256": "5ecb19d5753162f7cb28295a02be8a1f475d64756d9c47022a44deb82b2d3368"
+    }
+  ]
+}

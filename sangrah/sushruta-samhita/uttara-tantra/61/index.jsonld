@@ -1,0 +1,719 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61",
+  "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61",
+  "lite:kind": "chapter",
+  "position": 61,
+  "name": "Symptoms and Treatment of Epilepsy (Apasmara)",
+  "alternativeHeadline": "अपस्मारप्रतिषेधाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra"
+  },
+  "lite:totalVerses": 41,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/1",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातोऽपस्मारप्रतिषेधमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the chapter which deals with the (symptoms and) medical treatment of Apasmara (Epilepsy)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/2",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/3",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "स्मृतिर्भूतार्थविज्ञानमपश्च परिवर्जने | अपस्मार इति प्रोक्तस्ततोऽयं व्याधिरन्तकृत् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The word “Smriti” signifies the faculty of past sense-perceptions and (the prefix) “Apa” denotes the privation (of any object or attribute). Hence, this disease (in which an individual loses the faculty of past cognitions) is termed Apasmara (Epilepsy) and it turns fatal."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/4",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "मिथ्यातियोगेन्द्रियार्थकर्मणामभिसेवनात् | विरुद्धमलिनाहारविहारकुपितैर्मलैः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By excessive, improper, or erroneous engagement of the senses with their objects and actions, and through the consumption of incompatible, impure, or unwholesome food and behavior, the bodily Doshas (humors) become aggravated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/5",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "वेगनिग्रहशीलानामहिताशुचिभोजिनाम् | रजस्तमोभिभूतानां गच्छतां च रजस्वलाम् ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In individuals who suppress natural urges, consume harmful and impure food, or are dominated by Rajas and Tamas (mental disturbances), and in those who approach a menstruating woman, the Doshas (bodily humors) become aggravated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/6",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "तथा कामभयोद्वेगक्रोधशोकादिभिर्भृशम् | चेतस्यभिहते पुंसामपस्मारोऽभिजायते ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly, excessive indulgence in desires, fear, anxiety, anger, and grief severely disturbs the mind in individuals, leading to the manifestation of epilepsy (Apasmara)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/7",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": " हृत्कम्पः शून्यता स्वेदो ध्यानं मूर्च्छा प्रमूढता | निद्रानाशश्च तस्मिंस्तु भविष्यति भवन्त्यथ ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Palpitations of the heart, a sense of emptiness, sweating, pensiveness, fainting, mental confusion, and insomnia are the symptoms that typically precede an episode of epilepsy (Apasmara)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/8",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "सञ्ज्ञावहेषु स्रोतःसु दोषव्याप्तेषु मानवः | रजस्तमःपरीतेषु मूढो भ्रान्तेन चेतसा ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the sense-carrying channels (Srotas) are overwhelmed by the aggravated Doshas, and the mind is dominated by Rajas and Tamas, the person becomes deluded and confused in consciousness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/9",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "विक्षिपन् हस्तपादं च विजिह्मभ्रूर्विलोचनः | दन्तान् खादन् वमन् फेनं विवृताक्षः पतेत् क्षितौ ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Throwing about his hands and feet, with distorted eyebrows and eyes, grinding his teeth, foaming at the mouth, and with wide-open eyes, he falls to the ground."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/10",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "अल्पकालान्तरं चापि पुनः सञ्ज्ञां लभेत सः | सोऽपस्मार इति प्रोक्तः... |  ... स च दृष्टश्चतुर्विधः ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After a short interval, he regains consciousness. This condition is termed Apasmara (epilepsy), and it is observed to be of four types."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/11",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "वातपित्तकफैर्नॄणां चतुर्थः सन्निपाततः |  वेपमानो दशन् दन्तान् श्वसन् फेनं वमन्नपि ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Caused by Vata, Pitta, and Kapha, as well as a fourth type arising from their combined derangement (Sannipataja), the patient trembles, gnashes their teeth, breathes heavily, and even vomits foam."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/12",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "यो ब्रूयाद्विकृतं सत्त्वं कृष्णं मामनुधावति | ततो मे चित्तनाशः स्यात् सोऽपस्मारोऽनिलात्मकः ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who speaks of the altered (or disturbed) nature of the mind, blackened and chasing after me, his mind shall be destroyed. This type of Apasmara is known as Anilatmaka (originating from the deranged Vata or wind)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/13",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "तृट्तापस्वेदमूर्च्छार्तो धुन्वन्नङ्गानि विह्वलः | यो ब्रूयाद्विकृतं सत्त्वं पीतं मामनुधावति ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person who speaks of the altered nature of the mind, who is suffering from heat, perspiration, and fainting, and who is agitated, running after me while speaking of the disturbed state of the mind, will experience the destruction of their own mental faculties."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/14",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "ततो मे चित्तनाशः स्यात् स पित्तभव उच्यते |  शीतहृल्लासनिद्रार्तः पतन् भूमौ वमन् कफम् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then my mind would be destroyed, and such a person is said to suffer from Pitta-related issues. He will experience coldness, restlessness, and disturbed sleep, falling to the ground, vomiting mucus, and experiencing the aggravation of Kapha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/15",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "यो ब्रूयाद्विकृतं सत्त्वं शुक्लं मामनुधावति | ततो मे चित्तनाशः स्यात् सोऽपस्मारः कफात्मकः ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If someone says that a white altered being is chasing me, then my mind would be destroyed, and such a person is said to suffer from a Kapha-related type of Apasmara."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/16",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "हृदि तोदस्तृडुत्क्लेदस्त्रिष्वप्येतेषु सङ्ख्यया |  प्रलापः कूजनं क्लेशः प्रत्येकं तु भवेदिह ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the heart, there is a sensation of pain, tension, and discomfort, which occurs in these three types of Apasmara, as described numerically. In each case, there is delirium, moaning, and suffering."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/17",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "सर्वलिङ्गसमवायः सर्वदोषप्रकोपजे |  अनिमित्तागमाद्व्याधेर्गमनादकृतेऽपि च ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The disease, Apasmara, manifests with all its symptoms in a state where all the characteristics are combined and the doshas are aggravated. It may also occur spontaneously, without any apparent cause, and even without external factors contributing to its onset."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/18",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "आगमाच्चाप्यपस्मारं वदन्त्यन्ये न दोषजम् |  क्रमोपयोगाद्दोषाणां क्षणिकत्वात्तथैव च ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some other authorities claim that Apasmara is not caused by the doshas but rather arises from an unknown origin. They suggest that it may be due to a sequence of events, with the doshas being temporarily aggravated and causing the condition to appear suddenly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/19",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "आगमाद्वैश्वरूप्याच्च स तु निर्वर्ण्यते बुधैः | देवे वर्षत्यपि यथा भूमौ बीजानि कानिचित् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But it is explained by the wise, based on scriptures and its different manifestations, just as certain seeds sprout on the earth when it receives the divine rain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/20",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "शरदि प्रतिरोहन्ति तथा व्याधिसमुद्भवः | स्थायिनः केचिदल्पेन कालेनाभिप्रवर्धिताः ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Just as some diseases arise during the autumn, so also certain conditions of the disease gradually worsen in a short period of time."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/21",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "दर्शयन्ति विकारांस्तु विश्वरूपान्निसर्गतः | अपस्मारो महाव्याधिस्तस्माद्दोषज एव तु ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "They show various forms of changes, arising naturally, as the universal manifestations of the disease. Apasmara is thus a great disease, and is caused by the imbalance of the doshas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/22",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "तस्य कार्यो विधिः सर्वो य उन्मादेषु वक्ष्यते | पुराणसर्पिषः पानमभ्यङ्गश्चैव पूजितः ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment for this (Apasmara) is the same as for insanity, as will be described. It includes the drinking of clarified butter, anointing with oils, and regular worship."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/23",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "उपयोगो ग्रहोक्तानां योगानां तु विशेषतः | ततः सिध्यन्ति ते सर्वे योगैरन्यैश्च साधयेत् | शिग्रुकट्वङ्गकिण्वाहिनिम्बत्वग्रससाधितम् ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The use of remedies prescribed by the Grahas (celestial beings) and specific yogic practices is especially beneficial. By using these methods, all forms of Apasmara can be successfully treated. This includes the application of oil cooked with Shigru, Katvanga, Kinna, Nimba, and other ingredients as described."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/24",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "चतुर्गुणे गवां मूत्रे तैलमभ्यञ्जने हितम् |  गोधानकुलनागानां पृषतर्क्षगवामपि ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The oil cooked with four times the quantity of cow's urine is beneficial for external application (as an unguent). It is particularly effective when prepared with the urine of cows, bulls, and the animals like the Naga (serpent), Prishataka (elephant), or the wild boar."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/25",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "पित्तेषु सिद्धं तैलं च पानाभ्यङ्गेषु पूजितम् |२५|  तीक्ष्णैरुभयतोभागैः शिरश्चापि विशोधयेत् ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The oil, when cooked with Pitta-aggravating ingredients, is beneficial for both internal consumption and external application (as an unguent). It is especially useful for purifying the head when applied with sharp (pungent) ingredients on both the head and the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/26",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "पूजां रुद्रस्य कुर्वीत तद्गणानां च नित्यशः |  वातिकं बस्तिभिश्चापि पैत्तिकं तु विरेचनैः ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should regularly perform worship of Rudra and his attendants. For the Vata-type of Apasmara, enemas should be administered, and for the Pitta-type, purgatives should be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/27",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "कफजं वमनैर्धीमानपस्मारमुपाचरेत् |  कुलत्थयवकोलानि शणबीजं पलङ्कषाम् ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of Kaphaja Apasmara, emetics should be used. The treatment includes the use of Kulattha, Yava, Kola, Shana seeds, and Palankasha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/28",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "जटिलां पञ्चमूल्यौ द्वे पथ्यां चोत्क्वाथ्य यत्नतः | बस्तमूत्रयुतं सर्पिः पचेत्तद्वातिके हितम् ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of Vataja Apasmara, a decoction of five roots (Panchamula) along with two Pathya (beneficial) herbs should be prepared carefully. This should then be mixed with a medicinal oil (Siddha Ghrita) cooked with urine and used for enema treatment, which is beneficial for the Vataja type of Apasmara."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/29",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "काकोल्यादिप्रतीवापं सिद्धं च प्रथमे गणे | पयोमधुसितायुक्तं घृतं तत् पैत्तिके हितम् ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For the Pittaja type of Apasmara, clarified butter (Ghrita) cooked with the decoction of the first group of herbs (like Kakolyadi) and mixed with milk and honey is beneficial. This preparation is particularly useful in treating the Pittaja form of the disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/30",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": " कृष्णावचामुस्तकाद्यैर्युक्तमारग्वधादिके | पक्वं च मूत्रवर्गे तु श्लेष्मापस्मारिणे हितम् ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For the Kaphaja type of Apasmara, clarified butter (Ghrita) cooked with the herbs of the Mustakadi group, mixed with the decoction of Aragvadhadi and other similar herbs, and combined with the five kinds of animal urine, is beneficial for treating this condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/31",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "सुरद्रुमवचाकुष्ठसिद्धार्थव्योषहिङ्गुभिः | मञ्जिष्ठारजनीयुग्मसमङ्गात्रिफलाम्बुदैः ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For treating epilepsy, clarified butter cooked with ingredients such as Suradruma (a type of medicinal tree), Vaca (Acorus calamus), Kushta (Saussurea costus), Siddhartha, Vyosha, Hingul (asafoetida), Manjistha (Rubia cordifolia), Rajani, and Triphala, along with the use of Ambuda (water), is beneficial."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/32",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "करञ्जबीजशैरीषगिरिकर्णीहुताशनैः | सिद्धं सिद्धार्थकं नाम सर्पिर्मूत्रचतुर्गुणम् ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clarified butter, known as Siddharthaka, is prepared using ingredients such as Karanja seeds, Shirish, Girikarnika (a plant), and Hutashana (Citraka), along with cow's urine in four times the amount. This preparation is beneficial for treating epilepsy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/33",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "कृमिकुष्ठगरश्वासबलासविषमज्वरान् | सर्वभूतग्रहोन्मादानपस्मारांश्च नाशयेत् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This Siddharthaka clarified butter is effective in curing conditions such as worms, skin diseases (Kushtha), asthma, weakness, irregular fever, possession by spirits, madness, and epilepsy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/34",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "दशमूलेन्द्रवृक्षत्वङ्मूर्वाभार्गीफलत्रिकैः | शम्पाकश्रेयसीसप्तपर्णापामार्गफल्गुभिः ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This clarified butter, prepared with the decoction of Dasha-mula, Indra-vriksha, Murva, Bhargi fruits, and the three herbs—Shampaka, Shreyasi, Saptaparna, and Apamarga fruits—proves beneficial for treating various conditions, including epilepsy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/35",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "शृतैः कल्कैश्च भूनिम्बपूतीकव्योषचित्रकैः | त्रिवृत्पाठानिशायुग्मसारिवाद्वयपौष्करैः ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This clarified butter, prepared with the pastes of Bhu-nimba, Pootika, Vyosha, Citraka, Trivrit, Patha, and the combination of Sariva, the two types of Haridra, and Pushkara, is beneficial for treating conditions like epilepsy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/36",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "कटुकायासदन्त्युग्रानीलिनीक्रिमिशत्रुभिः | सर्पिरेभिश्च गोक्षीरदधिमूत्रशकृद्रसैः ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This clarified butter, prepared with the pastes of bitter, sharp, and intense substances like Kutukaya, Sadantya, Ugra, Nilini, Krimi, Shatrubhi, and mixed with cow's milk, curd, urine, and the juices of medicinal herbs, is effective in treating epilepsy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/37",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "साधितं पञ्चगव्याख्यं सर्वापस्मारभूतनुत् | चातुर्थकक्षयश्वासानुन्मादांश्च नियच्छति ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The clarified butter known as Panchagavya, when prepared, cures all types of epilepsy, expels evil spirits, and controls conditions like intermittent fever, asthma, and madness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/38",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "भार्गीशृते पचेत् क्षीरे शालितण्डुलपायसम् | त्र्यहं शुद्धाय तं भोक्तुं वराहायोपकल्पयेत् ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The milk, when prepared with Bhargi (a medicinal herb), should be used to cook a porridge made with Shali rice. This preparation, when consumed by a boar kept fasting for three days, should be considered pure for use after three days."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/39",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "ज्ञात्वा च मधुरीभूतं तं विशस्यान्नमुद्धरेत् | त्रीन् भागांस्तस्य चूर्णस्य किण्वभागेन संसृजेत् ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having known that it has turned sweet, one should remove it from the stomach. Three parts of the powder of that (preparation) should be mixed with one part of the sediment of wine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/40",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "मण्डोदकार्थे देयश्च भार्गीक्वाथः सुशीतलः | शुद्धे कुम्भे निदध्याच्च सम्भारं तं सुरां ततः ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For the purpose of treating the digestive issues, a cool decoction of Bhargi should be given. It should be placed in a clean pot, and then the mixture should be allowed to ferment. Afterward, the wine (Sura) should be prepared from it."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/41",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "जातगन्धां जातरसां पाययेदातुरं भिषक् |  सिरां विध्येदथ प्राप्तां मङ्गल्यानि च धारयेत् ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should give the patient a drink made from a substance with a pleasant aroma and taste. Then, he should perform a therapeutic procedure by making an incision in the vein (to draw blood). Additionally, auspicious materials should be applied or worn to the patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61"
+      }
+    }
+  ]
+}

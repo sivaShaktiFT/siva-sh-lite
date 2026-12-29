@@ -1,0 +1,391 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/vimshika",
+  "url": "https://www.siva.sh/vimshika",
+  "lite:kind": "hymn",
+  "name": "Viṁśikā",
+  "alternativeHeadline": "विंशिका",
+  "lite:totalVerses": 22,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/1",
+      "url": "https://www.siva.sh/vimshika/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "विज्ञप्तिमात्रम् एवेदम् असदर्थावभासनात् ।\nयद्वत् तैमिरकस्यासत्केशोण्डूकादिदर्शनम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This [world] is just Manifestation-Only,\nbecause of the appearance of non-existent external objects,\nas in the case of the seeing of nonexistent hair-nets and the like\nby one with an eye disease."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/2",
+      "url": "https://www.siva.sh/vimshika/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "न देशकालनियमः सन्तानानियमो न च ।\nन च कृत्यक्रिया युक्ता विज्ञप्तिर् यदि नार्थतः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If manifestation does not [arise] from an external object,\nit is not reasonable that there be restriction as to time and place,\nnor nonrestriction as to personal continuum,\nnor causal efficacy."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/3",
+      "url": "https://www.siva.sh/vimshika/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "देशादिनियमः सिद्धः स्वप्नवत् प्रेतवत् पुनः ।\nसन्तानानियमः सर्व्वैः पूयनद्यादिदर्शने ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Restriction as to place and so on is proved,\nas with dreams.\nMoreover, nonrestriction to personal continuum [is proved] as with hungry ghosts,\nin their all seeing the river of pus and so on."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/4",
+      "url": "https://www.siva.sh/vimshika/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "स्वप्नोपघातवत् कृत्यक्रिया नरकवत् पुनः ।\nसर्व्वन् नरकपालादिदर्शने तैश् च बाधने ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Causal efficacy [is proved] as in ejaculation in a dream.\nAnd again as with hell all [four aspects are proved],\nin the seeing of the hell guardians and so on,\nand in being tortured by them."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/5",
+      "url": "https://www.siva.sh/vimshika/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "तिरश्चां सम्भवः स्वर्ग्गे यथा न नरके तथा ।\nन प्रेतानां यतस् तज्जन् दुःखन् नानुभवन्ति ते ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Animals are not born in hell\nas they are in heaven,\nnor are hungry ghosts,\nsince they do not experience the suffering produced there."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/6",
+      "url": "https://www.siva.sh/vimshika/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "यदि तत्कर्म्मभिस् तत्र भूतानां सम्भवस् तथा ।\nइष्यते परिणामश् च किं विज्ञानस्य नेष्यते ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If you accept that gross material elements arise there\nin this fashion through the karmic deeds of those [beings],\nand [you accept their] transformation,\nwhy do you not accept [the transformation] of cognition?"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/7",
+      "url": "https://www.siva.sh/vimshika/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "कर्म्मणो वासनान्यत्र फलम् अन्यत्र कल्प्यते ।\nतत्रैव नेष्यते यत्र वासना किन् नु कारणं ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The perfuming of the karmic deed\nyou imagine to be elsewhere than the result;\nWhat is the reason you do not accept [that\nthe result is] in precisely the same location where the perfuming [takes place]?"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/8",
+      "url": "https://www.siva.sh/vimshika/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "रूपाद्यायतनास्तित्वन् तद्विनेयजनम् प्रति ।\nअभिप्रायवशाद् उक्तम् उपपादुकसत्ववत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The existence of the sense-fields of material form and the rest\nwere spoken of [by the Blessed One] with a special intention\ndirected toward the individual to be guided by that [teaching],\nas [in the case of the mention of] beings born by spontaneous generation."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/9",
+      "url": "https://www.siva.sh/vimshika/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "यतः स्वबीजाद् विज्ञप्तिर् यदाभासा प्रवर्त्तते ।\nद्विविधायतनत्वेन ते तस्या मुनिर् अब्रवीत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A manifestation arises from its own proper seed,\nhaving an appearance corresponding to that [external object].\nThe Sage spoke of the two [seed and appearance]\nas the dual sense field of that [manifestation]."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/10",
+      "url": "https://www.siva.sh/vimshika/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "तथा पुद्गलनैरात्म्यप्रवेशो ह्य् अन्यथा पुनः ।\nदेशना धर्म्मनैरात्म्यप्रवेशः कल्पितात्मना ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For in this way there is understanding of the selflessness of persons.\nMoreover, teaching in another way\nleads to the understanding of the selflessness\nof the elemental factors of existence in terms of an imagined self."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/11",
+      "url": "https://www.siva.sh/vimshika/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "न तद् एकं न चानेकं विषयः परमाणुशः ।\nन च ते संहता यस्मात् परमाणुर् न सिध्यति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That [sense-field of form and the rest] is not a unitary\nnor atomically plural sense object,\nneither are those [atoms] compounded,\nsince the atom [itself] is not proved."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/12",
+      "url": "https://www.siva.sh/vimshika/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "षट्केन युगपद्योगात् परमाणोः षडंशता ।\nषण्णां समानदेशत्वात् पिण्डः स्याद् अणुमात्रकः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Because [either] in the simultaneous conjunction with a group of six [other atoms],\nthe atom [would have to] have six parts.\n[Or] because, the six being in a common location,\nthe cluster would be the extent of a [single] atom."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/13",
+      "url": "https://www.siva.sh/vimshika/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "परमाणोर् असंयोगे तत्संघाते ऽस्ति कस्य सः ।\nन चानवयवत्वेन तत्संयोगो न सिध्यति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Given that there is no conjunction of atoms,\nwhat is [conjoining] when those [atoms] are compounded?\nBut it is also not due to their partlessness\nthat the conjunction of those [atoms] is not proved."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/14",
+      "url": "https://www.siva.sh/vimshika/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "दिग्भागभेदो यस्यास्ति तस्यैकत्वं न युज्यते ।\nछायावृती कथं वान्यो न पिण्डश् चेन् न तस्य ते ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is not reasonable that something with spatial differentiation be singular.\nOr how is there shadow and obstruction?\nIf the cluster is not other [than the atoms],\nthe two [shadow and obstruction] would not be [properties] of that [cluster]."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/15",
+      "url": "https://www.siva.sh/vimshika/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "एकत्वे न क्रमेणेतिर् युगपन् न ग्रहाग्रहौ ।\nविच्छिन्नानेकवृत्तिश् च सूक्ष्मानीक्षा च नो भवेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If [the sense object] were singular,\nthere would be no gradual motion,\nno simultaneous apprehension and non-apprehension,\nnor divided multiple existence, nor the invisible microscopic."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/16",
+      "url": "https://www.siva.sh/vimshika/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "प्रत्यक्षबुद्धिः स्वप्नादौ यथा सा च यदा तदा ।\nन सो ऽर्थो दृश्यते तस्य प्रत्यक्षत्वं कथं मतं ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The idea that there is direct perception [of the external object takes place] as in a dream and so on.\nAdditionally, that external object is not seen [at the moment]\nwhen one has [the idea that there is direct perception of an external object];\n[so] how can you consider that [the external object] is directly perceived?"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/17",
+      "url": "https://www.siva.sh/vimshika/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "उक्तं यथा तदाभासा विज्ञप्तिः स्मरणन् ततः ।\nस्वप्नदृग्विषयाभावन् नाप्रबुद्धो वगच्छति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As I discussed, manifestation has the appearance of that [external object].\nRecollection [comes] from that.\nOne who is not awake does not understand\nthe non-existence of a sense-object seen in a dream."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/18",
+      "url": "https://www.siva.sh/vimshika/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "अन्योन्याधिपतित्वेन विज्ञप्तिनियमो मिथः ।\nमिद्धेनोपहतं चित्तं स्वप्ने तेनासमं फलं ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mutual shaping of manifestation is due to\ntheir influence on each other.\nWhen one dreams, the mind is overpowered by sloth;\nthus the result is not the same."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/19",
+      "url": "https://www.siva.sh/vimshika/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "मरणं परविज्ञप्तिविशेषाद् विक्रिया यथा ।\nस्मृतिलोपादिकान्येषां पिशाचादिमनोवशात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Death is a transformation due to a particular manifestation\nof another, just as the transformation\nof memory loss and the like of others\nis due to the mental force of demons and so on."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/20",
+      "url": "https://www.siva.sh/vimshika/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "कथम् वा दण्डकारण्यशून्यत्वम् ऋषिकोपतः ।\nमनोदण्डो महावद्यः कथं वा तेन सिध्यति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Otherwise, how did the Daṇḍaka forest become emptied by the sages’ anger?\nOr how does that prove mental violence is a great violation?"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/21",
+      "url": "https://www.siva.sh/vimshika/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "परचित्तविदां ज्ञानम् अयथार्थं कथं यथा ।\nस्वचित्तज्ञानम् अज्ञानाद् यथा बुद्धस्य गोचरः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "How is the knowledge of those who know other minds inconsistent with reality?\n[Reply:] It is as with knowledge of one’s own mind.\nBecause one does not know [other minds or even one’s own]\nin the way that [such knowing of minds] is the scope of a Buddha."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/vimshika/22",
+      "url": "https://www.siva.sh/vimshika/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "विज्ञप्तिमात्रतासिद्धिः स्वशक्तिसदृशी मया ।\nकृतेयं सर्व्वथा सा तु न चिन्त्या बुद्धगोचरः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I have composed this proof of [the World as] Manifestation-Only according to my ability,\nbut that [fact that the World is nothing but Manifestation-Only]\nis not conceivable in its entirety.\nIt is the scope of the buddhas."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/vimshika"
+      }
+    }
+  ]
+}

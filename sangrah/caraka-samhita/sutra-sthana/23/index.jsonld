@@ -1,0 +1,702 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23",
+  "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23",
+  "lite:kind": "chapter",
+  "position": 23,
+  "name": "Santarpaniya Adhyaya (Over-nutrition, under-nutrition and its disorders)",
+  "alternativeHeadline": "सन्तर्पणीयोऽध्यायः ",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 40,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/1",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः सन्तर्पणीयमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter \"Santarpaniya\" (Over-nutrition, under-nutrition and its disorders). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/2",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इति ह स्माह भगवानात्रेयः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Atreya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/3",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "सन्तर्पयति यः स्निग्धैर्मधुरैर्गुरुपिच्छिलैः|  नवान्नैर्नवमद्यैश्च मांसैश्चानूपवारिजैः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Causes of santarpana induced diseases]  Excessive consumption of unctuous, sweet, heavy to digest and slimy food, new grains (especially new rice), new wine, flesh of animals living in marshy area or born in water, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/4",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "गोरसैर्गौडिकैश्चान्नैः पैष्टिकैश्चातिमात्रशः|  चेष्टाद्वेषी दिवास्वप्नशय्यासनसुखे रतः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "cow’s milk and its products, and those prepared with sugar or molasses, varieties of cakes lead to santarpana. Those who indulge in sedentary, inactive lifestyles and sleep during the day are prone to santarpaniya vyadhis (i.e. santarpana induced diseases)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/5",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "रोगास्तस्योपजायन्ते सन्तर्पणनिमित्तजाः| प्रमेहपिडकाकोठकण्डूपाण्ड्वामयज्वराः ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[List of santarpana induced diseases]  Due to above mentioned causative factors, if the effects of santarpana are not treated properly, one suffers from various diseases"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/6",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "कुष्ठान्यामप्रदोषाश्च मूत्रकृच्छ्रमरोचकः|  तन्द्रा क्लैब्यमतिस्थौल्यमालस्यं गुरुगात्रता ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "such as obstinate urinary disorders including diabetes, carbuncles, urticaria, itching, pandu (anaemia), amaja diseases (i.e., due to formation of ama), jwara,obstinate skin diseases, diseases secondary to vitiation of ama, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/7",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "इन्द्रियस्रोतसां लेपो बुद्धेर्मोहः प्रमीलकः|  शोफाश्चैवंविधाश्चान्ये शीघ्रमप्रतिकुर्वतः ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "dysuria, anorexia or appetite related complaints, tandra (drowsiness/sleepiness), klaibya (erectile and sexual dysfunctions), obesity, laziness, heaviness of the body, adhesion or blockages in the channels as well as sense organs, delusion, various types of edema, and such of other diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/8",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "शस्तमुल्लेखनं तत्र विरेको रक्तमोक्षणम्|  व्यायामश्चोपवासश्च धूमाश्च स्वेदनानि च ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Management of santarpana-induced diseases]  Santarpaniya vyadhis and their complications should be managed by ullekhana(therapeutic emesis), virechana (therapeutic purgation), raktamokshana(blood-letting), specific exercises, therapeutic fasting, dhooma (hot fomentation with smoke of medicinal plants), and swedana(sudation). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/9",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "सक्षौद्रश्चाभयाप्राशः प्रायो रूक्षान्नसेवनम्|  चूर्णप्रदेहा ये चोक्ताः कण्डूकोठविनाशनाः ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Formulations made up of haritaki(Terminalia Chebula), such as agastyaharitaki mixed with honey, habituating with ruksha food (i.e., without using unctuous substances like oil, ghee etc.), those powders and poultice described in treatment of pruritus and urticaria (mentioned in the third chapter of this section) are advised. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/10",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "त्रिफलारग्वधं पाठां सप्तपर्णं सवत्सकम्|  मुस्तं समदनं निम्बं जलेनोत्क्वथितं पिबेत् ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The decoction of triphala (amalaki (Emblica officinalis), bibhitaki (Terminalia bellirica), and haritaki (Terminalia chebula)), aragvadha (Cassia fistula), patha (Cissampelos pareira), saptaparna (Alstonia scholaris), vatsaka (Holarrhena antidysenterica), musta (Cyperus rotundus), madana (Randia dumetorum) and nimba (Azadirachta indica), mixed together and boiled in water, is advised for consumption regularly. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/11",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "तेन मेहादयो यान्ति नाशमभ्यस्यतो ध्रुवम्|  मात्राकालप्रयुक्तेन सन्तर्पणसमुत्थिताः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By regular use of this decoction, in the right dose and at the right time, santarpaniya vyadhi like madhumeha and other diseases can be controlled properly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/12",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "मुस्तमारग्वधः पाठा त्रिफला देवदारु च|  श्वदंष्ट्रा खदिरो निम्बो हरिद्रे त्वक्च वत्सकात् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All santarpaniya diseases can be cured, if the juices (decoction) of musta, aaragvadha, paatha, triphala, devadaru (Cedrus deodara), shvadamshtra (Trinbulus terrestris), khadira (Acacia catechu Wild), nimba, haridra (Curcuma longa), daruharidra (Berberis aristata) and the bark of vatsaka (Holarrhena anti-dysenterica) are consumed every morning (depending upon the dominant dosha in the disease)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/13",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "रसमेषां यथादोषं प्रातः प्रातः पिबन्नरः|  सन्तर्पणकृतैः सर्वैर्व्याधिभिः सम्प्रमुच्यते ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the above herbs are used in a powdered form for udvartana with or without massage or the decoction of the above herbs are used for medicinal bath "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/14",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "एभिश्चोद्वर्तनोद्धर्षस्नानयोगोपयोजितैः|  त्वग्दोषाः प्रशमं यान्ति तथा स्नेहोपसंहितैः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or if the oil made up of above drugs is used for body application it relieves all the skin disorders caused due to santarpaniya vyadhis."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/15",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "कुष्ठं गोमेदको हिङ्गु क्रौञ्चास्थि त्र्यूषणं वचा|  वृषकैले श्वदंष्ट्रा च खराह्वा चाश्मभेदकः ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kustha (Saussurea lappa), gomedaka (onyx), hingu (Ferula narthex), bones of the krauncha bird (Ardea Jaculator, demoiselle crane), sunthi (Zingiber officinalis), pippali (Piper longum), maricha (Piper nigrum), vacha (Acorus calamus), vasa (Adhatoda vasica Nees), ela (Elettaria cardamoum), gokshura (Tribulus terrestris), kharahva (Trachyspermum roxburghianum), and ashmabheda (Bergenia ligulata – crushed and mixed with buttermilk,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/16",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "तक्रेण दधिमण्डेन बदराम्लरसेन वा|  मूत्रकृच्छ्रं प्रमेहं च पीतमेतद्व्यपोहति ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " whey and the juice of a sour variant of badara (Zizyphus jujuba) are used to treat mutrakruchchra (dysuria) and prameha (obstinate urinary disorders including diabetes mellitus characterized by excess frequency of micturition)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/17",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "तक्राभयाप्रयोगैश्च त्रिफलायास्तथैव च|  अरिष्टानां प्रयोगैश्च यान्ति मेहादयः शमम् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Haritaki (Terminalia chebula) with butter milk, triphala (Terminalia chebula, Terminalia belerica Roxb. And Emblica officinalis Gaertn.) and arishta (different types of medicinal alcoholic preparations) are prescribed for the treatment of obstinate urinary disorders including diabetes mellitus and such other diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/18",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "त्र्यूषणं त्रिफला क्षौद्रं क्रिमिघ्नमजमोदकः|  मन्थोऽयं सक्तवस्तैलं हितो लोहोदकाप्लुतः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mantha (thin gruel) prepared of trikatu (Zingiber officinale, Piper longum, and Piper nigrum), triphala (Terminalia chebula, Terminalia belerica Roxb., and Emblica officinalis Gaertn.), honey, vidanga (Embelia ribes Burm f.), ajamoda (Trachy-spermum roxburghianum), roasted wheat flour or coarse ground meal, oil and the decoction of agaru (Aquilari agallocha Roxb.) help to cure the diseases due to over-nourishment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/19",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "व्योषं विडङ्गं शिग्रूणि त्रिफलां कटुरोहिणीम्|  बृहत्यौ द्वे हरिद्रे द्वे पाठामतिविषां स्थिराम् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Trikatu (Zingiber officianel,Piper langum and Piper nigrum), vidanga (Embelia ribes), varieties of shigru (Moringa olefera), triphala, katurohini (Picrorhiza kurroa), brihati (Solanum indicum), kantakari (Solanum xanthocarpum), haridra (Curcuma longa), daaruharidra (Berberis aristata D.C.), two varieties of patha (Cissampelos pareira), ativisha (Aconitum heterophyllum), shalaparni (Desmodium gangeticum),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/20",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "हिङ्गु केबुकमूलानि यवानीधान्यचित्रकान्|  सौवर्चलमजाजीं च हपुषां चेति चूर्णयेत् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "hingu (Ferula narthex), root of kebuka (Costus speciosus), yavani (Trachyspermum ammi), dhanya (Coriandrum sativum), citraka (Plumbago Zeylanica), sonchal salt, ajaji (Cuminum cyminum), and hapusha (Juniperus communis)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/21",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "चूर्णतैलघृतक्षौद्रभागाः स्युर्मानतः समाः|  सक्तूनां षोडशगुणो भागः सन्तर्पणं पिबेत् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "– all the above herbs powdered and mixed with equal quantities of oil, ghee and honey, added with sixteen times its volume of sattu (roasted corn flour) and water are used to prepare a formulation for indications (mentioned in the following verse.)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/22",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "प्रयोगादस्य शाम्यन्ति रोगाः सन्तर्पणोत्थिताः|  प्रमेहा मूढवाताश्च कुष्ठान्यर्शांसि कामलाः ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Indications] The above preparation is useful in the treatment of obstinate urinary disorders including diabetes mellitus, mudhavata (sluggishness of the bowels), obstinate skin diseases including leprosy, piles,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/23",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "प्लीहा पाण्ड्वामयः शोफो मूत्रकृच्छ्रमरोचकः|  हृद्रोगो राजयक्ष्मा च कासः श्वासो गलग्रहः ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " piles, jaundice-like hepatobiliary diseases, diseases of the spleen, anemia-like hematological disorders, edema, dysuria, anorexia, heart disease, tuberculosis-like immune-compromised conditions, cough, respiratory disorders, spasmodic obstruction of the throat, parasitic infestation, grahani (digestive disorders),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/24",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "क्रिमयो ग्रहणीदोषाः श्वैत्र्यं स्थौल्यमतीव च|  नराणां दीप्यते चाग्निः स्मृतिर्बुद्धिश्च वर्धते ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "vitiligo and morbid obesity caused by overnutrition. This also stimulates the power of digestion and enhances memory and intellect. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/25",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "व्यायामनित्यो जीर्णाशी यवगोधूमभोजनः|  सन्तर्पणकृतैर्दोषैः स्थौल्यं मुक्त्वा विमुच्यते ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Regular exercise, intake of food only after complete digestion of the previous meal, and regular consumption of barley and wheat are some of the ways for management of obesity and diseases due to overnutrition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/26",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "उक्तं सन्तर्पणोत्थानामपतर्पणमौषधम्| वक्ष्यन्ते सौषधाश्चोर्ध्वमपतर्पणजा गदाः ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the next verses, formulations and regimen required for the management of malnourishment has been described.  [Diseases due to apatarpana(under-nutrition) and their treatment]  Emaciation of the body, reduction in the power of digestion, strength, complexion,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/27",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "देहाग्निबलवर्णौजःशुक्रमांसपरिक्षयः|  ज्वरः कासानुबन्धश्च पार्श्वशूलमरोचकः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " ojas (vital essence of body related with immunity and general strength), semen and muscle tissue, jwara (continuous fever and cough like condition), pain in chest and flanks,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/28",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "श्रोत्रदौर्बल्यमुन्मादः प्रलापो हृदयव्यथा|  विण्मूत्रसङ्ग्रहः शूलं जङ्घोरुत्रिकसंश्रयम् ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " anorexia, weakness in the power of hearing sounds, psychosis, delirium, pain in cardiac region, accumulation of stool and urine, pain in calf, thigh and lumber regions, cracking pain in fingers, bones and joints,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/29",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "पर्वास्थिसन्धिभेदश्च ये चान्ये वातजा गदाः|  ऊर्ध्ववातादयः सर्वे जायन्ते तेऽपतर्पणात् ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and such other diseases due to the vitiation of vata(such as urdhava vata upward movement of vata), etc. are caused due to improper nutrition and starvation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/30",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "तेषां सन्तर्पणं तज्ज्ञैः पुनराख्यातमौषधम्|  यत्तदात्वे समर्थं स्यादभ्यासे वा तदिष्यते  ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Management of diseases due to undernutrition]  For the treatment of such ailments, therapies that nourish instantly need to be administered regularly and for a long period of time."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/31",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "सद्यःक्षीणो हि सद्यो वै तर्पणेनोपचीयते|  नर्ते सन्तर्पणाभ्यासाच्चिरक्षीणस्तु पुष्यति ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person suffering from acute and drastic weight-loss should be treated with a regimen that nourishes instantly, but one suffering from a chronic type of emaciation requires long term consumption of nourishments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/32",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "देहाग्निदोषभैषज्यमात्राकालानुवर्तिना|  कार्यमत्वरमाणेन भेषजं चिरदुर्बले ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some of the critical factors for deciding a course of treatment of emaciation in chronic patients include: body constitution, power of digestion, predominant dosha, form of medicine, dose, and season and time of administration (of the therapy). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/33",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "हिता मांसरसास्तस्मै पयांसि च घृतानि च|  स्नानानि बस्तयोऽभ्यङ्गास्तर्पणास्तर्पणाश्च ये ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For this purpose, (of santarpana), soups made out of flesh, milk, various ghee preparations (clarified butter), along with activities such as bath, oil massage, and medicated enema (processed with santarpana medicines) are advocated for nourishment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/34",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "ज्वरकासप्रसक्तानां कृशानां मूत्रकृच्छ्रिणाम्|  तृष्यतामूर्ध्ववातानां वक्ष्यन्ते तर्पणा हिताः ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For these patients suffering from continuous jwara (fever like conditions), cough, emaciation, dysuria, thirst and upward movement of vata, the following nourishing drinks are prescribed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/35",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "शर्करापिप्पलीतैलघृतक्षौद्रैः समांशकैः|  सक्तुद्विगुणितो वृष्यस्तेषां मन्थः प्रशस्यते ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mantha (thin gruel) prepared from sugar, pippali (Pipper longum), oil, ghee, and honey - in equal quantities added with double the quantity of saktu (roasted corn flour) is considered an aphrodisiac and is useful in such conditions (as mentioned in above verse)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/36",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "सक्तवो मदिरा क्षौद्रं शर्करा चेति तर्पणम्|  पिबेन्मारुतविण्मूत्रकफपित्तानुलोमनम् ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Saktu (roasted corn flour/ coarse ground meal) with madira (wine), honey and sugar are refreshing and shall be consumed for the elimination of flatus (obstructed vata), faeces, urine, kapha and pitta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/37",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "फाणितं सक्तवः सर्पिर्दधिमण्डोऽम्लकाञ्जिकम्|  तर्पणं मूत्रकृच्छ्रघ्नमुदावर्तहरं पिबेत् ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A nourishing drink prepared of phanita (inspissated juice of the sugar cane and other plants), saktu (coarse ground meal/ roased corn flour), ghee, whey, and sour gruel nourishes and should be consumed for the treatment of dysuria and udavarta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/38",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "मन्थः खर्जूरमृद्वीकावृक्षाम्लाम्लीकदाडिमैः|  परूषकैः सामलकैर्युक्तो मद्यविकारनुत् ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mantha (thin guel) prepared from date-palm, dry grapes, vrikshamla (Garcinia indica Ehois), amlika (Tamarindus indica), dadima (Punica granatum), parushaka (Crewia asiatica), and amalaki (Emblica officinalis Gaertn.), are useful for management of disorders caused due to excess consumption of alcohol."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/39",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "स्वादुरम्लो जलकृतः सस्नेहो रूक्ष एव वा|  सद्यः सन्तर्पणो मन्थः स्थैर्यवर्णबलप्रदः ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sweet and sour mantha prepared from water with or without unctuous substances refreshes instantly and gives stability, good complexion and strength."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/40",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/23/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "तत्र श्लोकः-  सन्तर्पणोत्था ये रोगा रोगा ये चापतर्पणात्|  सन्तर्पणीये तेऽध्याये सौषधाः परिकीर्तिताः ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Summary] Diseases caused due to overnutrition and undernutrition, along with their treatment, have been described in this chapter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/23"
+      }
+    }
+  ]
+}

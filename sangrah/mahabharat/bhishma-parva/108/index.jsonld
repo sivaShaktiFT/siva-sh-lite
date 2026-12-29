@@ -1,0 +1,717 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108",
+  "url": "https://www.siva.sh/mahabharat/bhishma-parva/108",
+  "lite:kind": "chapter",
+  "position": 108,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/mahabharat/bhishma-parva"
+  },
+  "lite:totalVerses": 41,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/1",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "संजय उवाच । अथ वीरो महेष्वासो मत्तवारणविक्रमः । समादाय महच्चापं मत्तवारणवारणम्||६-१०८-१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sañjaya said: Then the heroic great archer, with the might of an intoxicated elephant, took up a massive bow, able to check even an intoxicated elephant."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/2",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "विधुन्वानो धनुः श्रेष्ठं द्रावयाणो महारथान् । पृतनां पाण्डवेयानां पातयानो महारथः॥६-१०८-२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shaking his excellent bow and driving back the great chariot-warriors, that mahāratha threw the Pāṇḍava host into disarray."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/3",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "निमित्तानि निमित्तज्ञः सर्वतो वीक्ष्य वीर्यवान् । प्रतपन्तमनीकानि द्रोणः पुत्रमभाषत॥६-१०८-३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Perceiving omens on every side, the valorous Droṇa—skilled in reading signs—addressed his son, as the battle-formations blazed with intensity."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/4",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अयं स दिवसस्तात यत्र पार्थो महारथः । जिघांसुः समरे भीष्मं परं यत्नं करिष्यति॥६-१०८-४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“This is that day, my son, on which Pārtha, the great chariot-warrior, intending to bring down Bhīṣma in the engagement, will exert his utmost effort.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/5",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "उत्पतन्ति हि मे बाणा धनुः प्रस्फुरतीव मे । योगमस्त्राणि गच्छन्ति क्रूरे मे वर्तते मतिः॥६-१०८-५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“My arrows seem to leap forth, and my bow appears to quiver. The weapons come readily to my command, and my mind is set upon severe measures.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/6",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "दिक्षु शान्तासु घोराणि व्याहरन्ति मृगद्विजाः । नीचैर्गृध्रा निलीयन्ते भारतानां चमूं प्रति॥६-१०८-६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Though the quarters are calm, beasts and birds utter harsh cries; vultures settle low, facing the Bhāratas’ army.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/7",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "नष्टप्रभ इवादित्यः सर्वतो लोहिता दिशः । रसते व्यथते भूमिरनुष्टनति वाहनम्॥६-१०८-७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The sun seemed as though its radiance had failed; the quarters on every side were crimson. The earth roared and trembled, and the mounts gave forth cries of distress."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/8",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "कङ्का गृध्रा बलाकाश्च व्याहरन्ति मुहुर्मुहुः । शिवाश्चाशिवनिर्घोषा वेदयन्त्यो महद्भयम्॥६-१०८-८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Herons, vultures, and cranes cried out again and again. And jackals, with inauspicious calls, proclaimed a great fear."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/9",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "पपात महती चोल्का मध्येनादित्यमण्डलात् । सकबन्धश्च परिघो भानुमावृत्य तिष्ठति॥६-१०८-९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A great meteor fell from the midst of the solar disc. And a ring like a halo, with a distinct band, stood there covering the sun."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/10",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "परिवेषस्तथा घोरश्चन्द्रभास्करयोरभूत् । वेदयानो भयं घोरं राज्ञां देहावकर्तनम् ।। ६-१०८-१० ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'A dreadful halo (pariveṣaḥ) has likewise formed around both the moon and the sun, foretelling appalling peril and the wholesale slaughter of kings (rājñāṃ dehāvakartanam).'"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/11",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "देवतायतनस्थाश्च कौरवेन्द्रस्य देवताः । कम्पन्ते च हसन्ते च नृत्यन्ति च रुदन्ति च॥६-१०८-११॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The deities associated with the Kuru ruler, abiding in their shrines, were seen to tremble, to laugh, to dance, and to weep."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/12",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "अपसव्यं ग्रहाश्चक्रुरलक्ष्माणं निशाकरम् । अवाक्शिराश्च भगवानुदतिष्ठत चन्द्रमाः॥६-१०८-१२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The planets moved in a leftward, inauspicious course, making the moon an ill omen; and the revered Chandra rose as though inverted."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/13",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "वपूंषि च नरेन्द्राणां विगतानीव लक्षये । धार्तराष्ट्रस्य सैन्येषु न च भ्राजन्ति दंशिताः॥६-१०८-१३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I behold the bodies of the kings as though their vigor has departed; and among Dhṛtarāṣṭra’s forces, even the armored warriors do not appear radiant."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/14",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "सेनयोरुभयोश्चैव समन्ताच्छ्रूयते महान् । पाञ्चजन्यस्य निर्घोषो गाण्डीवस्य च निस्वनः॥६-१०८-१४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From all sides, among both armies, a great sound was heard—the thunder of Pāñcajanya and the reverberation of Gāṇḍīva."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/15",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "ध्रुवमास्थाय बीभत्सुरुत्तमास्त्राणि संयुगे । अपास्यान्यान्रणे योधानभ्यस्यति पितामहम्॥६-१०८-१५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having taken a firm resolve, Bībhatsu (Arjuna) will employ the highest weapons in the engagement; setting aside other combatants in the field, he will concentrate upon Pitāmaha (Bhīṣma)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/16",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "हृष्यन्ति रोमकूपानि सीदतीव च मे मनः । चिन्तयित्वा महाबाहो भीष्मार्जुनसमागमम्॥६-१०८-१६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "My hair stands on end, and yet my mind seems to sink, O mighty-armed one, when I contemplate the encounter between Bhīṣma and Arjuna."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/17",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "तं चैव निकृतिप्रज्ञं पाञ्चाल्यं पापचेतसम् । पुरस्कृत्य रणे पार्थो भीष्मस्यायोधनं गतः॥६-१०८-१७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And setting that Pāñcāla in the forefront—one of cunning resolve and sinful intent—Pārtha (Arjuna) advanced in battle toward Bhīṣma’s fighting-ground."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/18",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "अब्रवीच्च पुरा भीष्मो नाहं हन्यां शिखण्डिनम् । स्त्री ह्येषा विहिता धात्रा दैवाच्च स पुनः पुमान्॥६-१०८-१८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And Bhīṣma had said earlier: “I would not strike Śikhaṇḍin. For the Creator ordained this one as a woman; and by fate, that same one later became a man again.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/19",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "अमङ्गल्यध्वजश्चैव याज्ञसेनिर्महारथः । न चामङ्गलकेतोः स प्रहरेदापगासुतः॥६-१०८-१९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And that great chariot-warrior, Yājñaseni, bearing an inauspicious banner, did not strike at the one whose standard was inauspicious—Āpagāsuta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/20",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "एतद्विचिन्तयानस्य प्रज्ञा सीदति मे भृशम् । अद्यैव तु रणे पार्थः कुरुवृद्धमुपाद्रवत्॥६-१०८-२०॥\n\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As I reflect upon this, my understanding fails me utterly. For this very day, in battle, Pārtha rushed against the Kuru elder, Bhīṣma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/21",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "युधिष्ठिरस्य च क्रोधो भीष्मार्जुनसमागमः । मम चास्त्राभिसंरम्भः प्रजानामशुभं ध्रुवम्॥६-१०८-२१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Yudhiṣṭhira’s anger, the encounter of Bhīṣma and Arjuna, and my own fierce arming for war—upon the people, misfortune is surely fixed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/22",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "मनस्वी बलवाञ्शूरः कृतास्त्रो दृढविक्रमः । दूरपाती दृढेषुश्च निमित्तज्ञश्च पाण्डवः॥६-१०८-२२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That Pāṇḍava is high-minded and strong—a hero trained in weapons and steadfast in valor. He strikes from afar; his arrows are firm and unerring, and he is skilled in reading omens and signs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/23",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "अजेयः समरे चैव देवैरपि सवासवैः । बलवान्बुद्धिमांश्चैव जितक्लेशो युधां वरः॥६-१०८-२३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Unconquerable in battle—even by the gods together with Indra—he is mighty and wise, one who has mastered hardship, the foremost among warriors."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/24",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "विजयी च रणे नित्यं भैरवास्त्रश्च पाण्डवः । तस्य मार्गं परिहरन्द्रुतं गच्छ यतव्रतम्॥६-१०८-२४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“The Pāṇḍava is ever victorious in battle, and he bears the Bhairava weapon. Avoid his line of advance; go quickly—O you of restrained vows.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/25",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "पश्य चैतन्महाबाहो वैशसं समुपस्थितम् । हेमचित्राणि शूराणां महान्ति च शुभानि च॥६-१०८-२५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Behold, O mighty-armed one, this slaughter that has arisen. Behold also the heroes’ weapons—great and beautiful—adorned with gold."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/26",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "कवचान्यवदीर्यन्ते शरैः संनतपर्वभिः । छिद्यन्ते च ध्वजाग्राणि तोमराणि धनूंषि च॥६-१०८-२६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With arrows whose joints are well-forged and bent, armors are torn apart; and the tips of banners are cut down—along with javelins and bows as well."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/27",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "प्रासाश्च विमलास्तीक्ष्णाः शक्त्यश्च कनकोज्ज्वलाः । वैजयन्त्यश्च नागानां संक्रुद्धेन किरीटिना॥६-१०८-२७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Lances—bright and keen—together with javelins gleaming like gold, and the vaijayantī standards of the elephants, were being forcefully seized and turned aside by the enraged Kirīṭin (Arjuna)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/28",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "नायं संरक्षितुं कालः प्राणान्पुत्रोपजीविभिः । याहि स्वर्गं पुरस्कृत्य यशसे विजयाय च॥६-१०८-२८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is not the time to preserve one’s life through those who depend on their sons for support. Go forward, setting heaven before you—also for renown and for victory."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/29",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "हयनागरथावर्तां महाघोरां सुदुस्तराम् । रथेन संग्रामनदीं तरत्येष कपिध्वजः॥६-१०८-२९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This Kapidhvaja (Arjuna) is crossing, by his chariot, the river of battle—whose whirlpools are horses, elephants, and chariots—terrifying and hard to ford."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/30",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "ब्रह्मण्यता दमो दानं तपश्च चरितं महत् । इहैव दृश्यते राज्ञो भ्राता यस्य धनंजयः॥६-१०८-३०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Reverence for brahminical learning, self-restraint, generosity, ascetic discipline, and lofty conduct—these are seen here in the king whose brother is Dhanaṃjaya (Arjuna)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/31",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "भीमसेनश्च बलवान्माद्रीपुत्रौ च पाण्डवौ । वासुदेवश्च वार्ष्णेयो यस्य नाथो व्यवस्थितः॥६-१०८-३१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bhīmasena the mighty, the two Pāṇḍavas born of Mādrī, and Vāsudeva of the Vṛṣṇi line—such steadfast support stands firmly aligned with him."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/32",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "तस्यैष मन्युप्रभवो धार्तराष्ट्रस्य दुर्मतेः । तपोदग्धशरीरस्य कोपो दहति भारतान्॥६-१०८-३२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This wrath—born of resentment—of the ill-judging son of Dhṛtarāṣṭra, whose body seems seared by austerity, is consuming the Bhāratas, the Kuru line, in its effects."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/33",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "एष संदृश्यते पार्थो वासुदेवव्यपाश्रयः । दारयन्सर्वसैन्यानि धार्तराष्ट्राणि सर्वशः॥६-१०८-३३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Here is Pārtha, relying upon Vāsudeva; on every side he is steadily breaking through the Dhārtarāṣṭra forces."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/34",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "एतदालोक्यते सैन्यं क्षोभ्यमाणं किरीटिना । महोर्मिनद्धं सुमहत्तिमिनेव नदीमुखम्॥६-१०८-३४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This army is seen to be thrown into agitation by Kirīṭin, like the mouth of a vast river thick with great waves, disturbed by a mighty fish."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/35",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "हाहाकिलकिलाशब्दाः श्रूयन्ते च चमूमुखे । याहि पाञ्चालदायादमहं यास्ये युधिष्ठिरम्॥६-१०८-३५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "At the front of the host, cries of alarm and tumult are heard. Go, O heir of the Pāñcālas; I will go to Yudhiṣṭhira."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/36",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "दुर्लभं ह्यन्तरं राज्ञो व्यूहस्यामिततेजसः । समुद्रकुक्षिप्रतिमं सर्वतोऽतिरथैः स्थितैः॥६-१०८-३६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Indeed, it is hard to find an opening into the king’s formation, of immeasurable might; it is like the belly of the ocean, with elite chariot-warriors (mahārathas) stationed on every side."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/37",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "सात्यकिश्चाभिमन्युश्च धृष्टद्युम्नवृकोदरौ । परिरक्षन्ति राजानं यमौ च मनुजेश्वरम्॥६-१०८-३७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sātyaki and Abhimanyu, together with Dhṛṣṭadyumna and Vṛkodara (Bhīma), and the twin sons (Nakula and Sahadeva), are guarding the king—the lord of men."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/38",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "उपेन्द्रसदृशः श्यामो महाशाल इवोद्गतः । एष गच्छत्यनीकानि द्वितीय इव फल्गुनः॥६-१०८-३८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dark-hued and resembling Upendra (Viṣṇu), rising like a great śāla tree, he advances through the divisions—like a second Phalguna (Arjuna)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/39",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "उत्तमास्त्राणि चादत्स्व गृहीत्वान्यन्महद्धनुः । पार्श्वतो याहि राजानं युध्यस्व च वृकोदरम्॥६-१०८-३९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Take up the superior weapons, and grasping another great bow, proceed at the king’s side; and engage Vṛkodara (Bhīma) in combat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/40",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "को हि नेच्छेत्प्रियं पुत्रं जीवन्तं शाश्वतीः समाः । क्षत्रधर्मं पुरस्कृत्य ततस्त्वा विनियुज्महे॥६-१०८-४०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For who would not wish a beloved son to live for enduring years? Yet, placing kṣatriya-duty foremost, therefore we assign you to this task."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108/41",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/108/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "एष चापि रणे भीष्मो दहते वै महाचमूम् । युद्धे सुसदृशस्तात यमस्य वरुणस्य च॥६-१०८-४१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And Bhīṣma, in the engagement, is decisively overwhelming the great host; in battle, dear one, he appears comparable to Yama and to Varuṇa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/108"
+      }
+    }
+  ]
+}

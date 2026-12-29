@@ -1,0 +1,384 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/mahabharat/sabha-parva",
+  "url": "https://www.siva.sh/mahabharat/sabha-parva",
+  "lite:kind": "book",
+  "position": 2,
+  "name": "The Book of the Assembly Hall",
+  "alternativeHeadline": "सभा पर्व",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/mahabharat"
+  },
+  "lite:totalChapters": 72,
+  "lite:chapterLabel": "उप-पर्व",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/1",
+      "lite:sha256": "75f34e8743c0e0d3835f446882b35adefbcce7a40120bdb31373e56cf675d47a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/2",
+      "lite:sha256": "e61f25974779f60993b8df4f4de24d140d943a04bc6d5037b3048699771cc1a8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/3",
+      "lite:sha256": "0631d6805406a465db0e7de8588eaafc5de5b55030742d94147b3b5fe16b3239"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/4",
+      "lite:sha256": "b7b192ad1bf00e4870125c185bb1990c3408c92f31a7521f4566e350861f6601"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/5",
+      "lite:sha256": "a334b8e354e5e757b8e0ab76153197f2efe284446e33976094cd3c0f3c164aed"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/6",
+      "lite:sha256": "fc245405a63f9f267d7e77ad51fb8187bbe8e63ac7ebdd7fe957658cef0dcc7c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/7",
+      "lite:sha256": "6d2b8acab0e93ce5d12109a0aae555bd23a893f8f3459337a0e8bc4f17e06e59"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/8",
+      "lite:sha256": "2608039c1eac4e431a1f9dfb93096726ab7bc8837526735bc20a7ff507717716"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/9",
+      "lite:sha256": "4c2a2b98669a6ca82058b9909763146068a059ae3982268dc237ce14a135a8bd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/10",
+      "lite:sha256": "605f57a00253364ed1f1886098269ac10864ab259e0d9d11398c0ab37fbc7fe9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/11",
+      "lite:sha256": "3287d5ec9e7f3e07bfe7cd78ef4e333fee2869d0d361cd5c717ce32260469038"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/12",
+      "lite:sha256": "56ae77887f009350bd97a35cbbac36c6151d81082455c418b7d228f5b718f106"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/13",
+      "lite:sha256": "38bfc778f4b172ce3476ef75f18dfd45c51f522da8fdd2c3a234543e11f3d926"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/14",
+      "lite:sha256": "48b2e2eced6a458838b9c51ba60150c0c6e121320843f226738ddd829b767196"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/15",
+      "lite:sha256": "cef8f4a23baca126c53770960b71927da31db5d86b6819a7aacc0edffccc5a42"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/16",
+      "lite:sha256": "6094a6da526e43d72bd48e069359761b3c7e217d9ae739890f55eea044646afb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/17",
+      "lite:sha256": "da49b2f39c9e85df42938aea1735aecb8b4e7bd1e0bab340ac15b80471916dfc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/18",
+      "lite:sha256": "426582d0d3c54342363e54ad69834efecc07d7907fb567a0f106c2564d89b8c6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/19",
+      "lite:sha256": "131e8419f28547db68b0e06dc03a7e34eb5e31959ae3702e1f38ae7471e8b1bd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/20",
+      "lite:sha256": "5fac5376780d18cb82eb51c337f2d05bbbf87fa929a8a36ebff94401d3a7ab80"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/21",
+      "lite:sha256": "1b8177ed1ecc02dcea8ae47f6eb321796c6502c324ad68d2ea43007820654af2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/22",
+      "lite:sha256": "26dddf7774a41ed4c767a4ea36d454012dae5064ee3e9815936e767d37a4becb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/23",
+      "lite:sha256": "b50e9ded25d225a422e5165ff53e49c98e799868c36aa409a57d8ff14ef916ba"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/24",
+      "lite:sha256": "212207d799fbe9fd9e5370d9a00b989c456bedf778c4d14f65ed2c91c3851028"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/25",
+      "lite:sha256": "03a271e187e3cba5db439feb76d9fce033358aca21343f78d301905e1c28d8d8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/26",
+      "lite:sha256": "788cc249aac3e723eee42f0fb6e28bea783bbb4d6cd33f5e00dff7a2c4e4db77"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/27",
+      "lite:sha256": "4d1d6912a26c0008732cea7460586c0c89edcd5e822bf7db6908bf44f20b0787"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/28",
+      "lite:sha256": "040a920216e9fd04803a435341675cc094f3130757d9d69b82d03f68bf9249cb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/29",
+      "lite:sha256": "12c6d4ee85e44b8b8f366411058088d1cabb7d55250a3a8b0bd24d78207a8da5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/30",
+      "lite:sha256": "1ada38e5c8a3dd9da8b7e4c71e4603e4e8bf3719bde2f5729372cba3ad666d24"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/31",
+      "lite:sha256": "59f46ff3842cc339da67d407804da19f61904b0ad773a6d0aedb1d70b6ad3639"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/32",
+      "lite:sha256": "5251db4844567a43d46493240df8910a95154bad6ac330b674550ee3749d4c87"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/33",
+      "lite:sha256": "a6543fcaf5b4eb68b7f29c830d20cbb2c33647d52f6391de0928831aa6ddda05"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/34",
+      "lite:sha256": "5eb193b0819bcdf85b748b05d9527762bbfc48ed3a5367900d20be8717ffbfbc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/35",
+      "lite:sha256": "c89f10344424684a4ae8d01d490a9e68b98113c7ee6bf8b13902a669e6bd55d5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/36",
+      "lite:sha256": "2331e8473a68eb8966984a51345ce007473a1c106665e3c3b3a82130212da54a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/37",
+      "lite:sha256": "8c66f81d0c23a304a62147ea5ff67adcb53c0e6cc07f539180b4d3ff540bb564"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/38",
+      "lite:sha256": "754f97bb08fc805fbba98647a9cfd768fed8b965bfc7213c5b651c1ae59c129a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/39",
+      "lite:sha256": "9305009d3bd4f59a1febceb7d47c8e08386df43821acfdecc82e4f8dc0b659b6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/40",
+      "lite:sha256": "a7ac947da5db1eef6e14bf2ceba1dd829a3381446dbc9ebc2314c7b094639437"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/41",
+      "lite:sha256": "b2c7360e6ac45825ab2dfb43d088fd2d34610114502291f49dda600cb652b0f4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/42",
+      "lite:sha256": "7d163f9a2cf62922846a47061bfaee791cd73b40d7f59af95b197432588627cb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/43",
+      "lite:sha256": "d908a7e76463feb7658b564eea2124a57d4f2d5219c6cf66ac9f072b1afc0b5c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/44",
+      "lite:sha256": "8f137913b54412ae3310ebebf5ce25c1062b346bda1452c08f5b1f167b3e3eb2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/45",
+      "lite:sha256": "3d9a8f3734c47e8ed2cb96e40233a48efd2161c98163dea65e9739ff91102903"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/46",
+      "lite:sha256": "8cb64fad3e723d942b233886fa7ede5d3d78c5c6be5d2af0d35de97546e46421"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/47",
+      "lite:sha256": "60b5068d8fdca19499853d1ba2731baddc1756ef813da18836e19a9713bab73a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/48",
+      "lite:sha256": "58a9fb10d8f550e03e64ea56ee5027916e69236c95703e49a74cc33200018b42"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/49",
+      "lite:sha256": "fbe4497cb74c35b819a52eec4fd4feaab9f022082aa08225068756ab10dc30d4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/50",
+      "lite:sha256": "aa02a51403373f506377ef7fc4a610b9bbd1ba231b85e3ba12a5fd6a7c56a9d9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/51",
+      "lite:sha256": "964740dce7d898792c022e1da5131bba8dce574d16ec8a794bc14915bf0dc564"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/52",
+      "lite:sha256": "37325e653ba1c2f61ccafa9cbb670c54ce1a7e47e0ee4ec6f2238ba356dcdd64"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/53",
+      "lite:sha256": "785cd4bf72b43a3533def1786e33e6f876e88a81c8df59e5f179aa1463d0d341"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/54",
+      "lite:sha256": "f026c8fdd1567b26e4abc1012f92aca8b56829decc548fc51c7725726c1bbe76"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/55",
+      "lite:sha256": "a8f6f137d05217fed70f3ca994631601b7be0d9ce3d991bdcebbfa6ad1692043"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/56",
+      "lite:sha256": "add6b7d83459946e4cf0634bac36f6693ad062a1ae6ebb1c66f2b4a9cfe11e34"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/57",
+      "lite:sha256": "6e8eb25c738054af44b741bb46d2103cbaedd7e937b2d6e7e96a2d351652ab77"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/58",
+      "lite:sha256": "17048419b7056fe6d3d3056c582226f139fc345d47de16aa17f128f2d4be971b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/59",
+      "lite:sha256": "ec100d7ba0b7f0dd0a5674b099792b3ac05bf0255af823149872e0aa0137e619"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/60",
+      "lite:sha256": "996eab2fbdec15ab0f01d65b32a051feeda190799f84ef59499321b306ae8834"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/61",
+      "lite:sha256": "8c4bf51914f7f2b0e3c189472baa5ee0ed02ee0a52dffa83e28fd9abdf43fcad"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/62",
+      "lite:sha256": "e647ffe5bff384db8d47f403e6156a4023159034d83caa30618710aa97ce87e9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/63",
+      "lite:sha256": "1fac040854694a76a61b60fcd4aeaf6bab925a7bb7f0788e1894240cbd46408a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/64",
+      "lite:sha256": "9fe6c851a410f545ed7368a4edaa93f8086e7545adb1c833abb98dab5ba19bb5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/65",
+      "lite:sha256": "7ed4865733b5e22edd5f8681f6754dfcc546132da0b2ffe982e427ddb0624aa8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/66",
+      "lite:sha256": "84fabdd745f983010e927ebd493f82546a07ae5cec2a49f0774e5ebf80f88ef4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/67",
+      "lite:sha256": "098b2877d68c854858998ad3032ba7b6272dd0be9742340455aed39bd9273790"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/68",
+      "lite:sha256": "548c9f1ef41df89707428b226f8aa11a9e39758edb964f25403fe62bdb30f25f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/69",
+      "lite:sha256": "7f8ca381da46545e77fa630c9cf7c2658490f0893db2475a7984766a4a68acff"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/70",
+      "lite:sha256": "394c4ffba5ca2e88cc57318f6fc8ad0f2d0b0bd1f6317a66513ab0d53f2dcb7b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/71",
+      "lite:sha256": "b9c1b2dd26114040f81e9c291c9ca6c7c9eadbd6ea09c15e8d430600f085c8be"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/sabha-parva/72",
+      "lite:sha256": "d8b0606cb9058fe04a99b3efc25c99ebaaaad12270227f7fc9957ee86be322cc"
+    }
+  ]
+}

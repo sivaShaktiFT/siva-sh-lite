@@ -1,0 +1,1892 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4",
+  "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4",
+  "lite:kind": "chapter",
+  "position": 4,
+  "name": "Raktapitta Chikitsa (Management of Raktapitta (Bleeding Disorders))",
+  "alternativeHeadline": " रक्तपित्तचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 111,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/1",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो रक्तपित्तचिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter \"Raktapitta Chikitsa\"(Management of bleeding disorders)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/2",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इति ह स्माह भगवानात्रेयः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Atreya. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/3",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "विहरन्तं जितात्मानं पञ्चगङ्गे पुनर्वसुम्| प्रणम्योवाच निर्मोहमग्निवेशोऽग्निवर्चसम् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Agnivesha’s query] Agnivesha bowed to Punarvasu Atreya who is devoid of confusion, having fire-like brilliance(sharp intellect) and self-control while he was making stroll in the panchaganga region, and said, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/4",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "भगवन् रक्तपित्तस्य हेतुरुक्तः सलक्षणः| वक्तव्यं यत् परं तस्य वक्तुमर्हसि तद्गुरो ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“O Lord! the etiology along with symptoms of haemorrhagic disorders has already been said, now you may tell me the further points, O my teacher!"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/5",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "गुरुरुवाच-  महागदं महावेगमग्निवच्छीघ्रकारि च| हेतुलक्षणविच्छीघ्रं रक्तपित्तमुपाचरेत् ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Atreya Punarvasu’s reply] The teacher said-  The physician knowing causes and symptoms should quickly manage the case of haemorrhagic disorders which is an acute dreadful disease, having more severity and quick-acting like fire. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/6",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "तस्योष्णं तीक्ष्णमम्लं च कटूनि लवणानि च| घर्मश्चान्नविदाहश्च हेतुः पूर्वं निदर्शितः ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " The etiology of the same has already been said earlier such as intake of hot, sharp, sour, pungent and salty substances in excess, exposure to the sun and foods that cause burning sensations."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/7",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "तैर्हेतुभिः समुत्क्लिष्टं पित्तं रक्तं प्रपद्यते| तद्योनित्वात् प्रपन्नं च वर्धतेतत् प्रदूषयत् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Pathogenesis] Pitta aggravated by these causes vitiates rakta. Due to similarity in constitution (of rakta and pitta), the pathogenesis develops furthermore to vitiate rakta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/8",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "तस्योष्मणा द्रवो धातुर्धातोर्धातोः प्रसिच्यते| स्विद्यतस्तेन संवृद्धिं भूयस्तदधिगच्छति ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to heat of pitta, the fluid portion from all the fomented dhatus oozes out, which additionally leads to aggravation of rakta and pitta. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/9",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "संयोगाद्दूषणात्तत्तु सामान्याद्गन्धवर्णयोः| रक्तस्य पित्तमाख्यातं रक्तपित्तं मनीषिभिः ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Derivation] Because of conjunction with, similarity in causes of vitiation, odor, color and origin, the disease is called rakta-pitta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/10",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "प्लीहानं च यकृच्चैव तदधिष्ठाय वर्तते| स्रोतांसि रक्तवाहीनि तन्मूलानि हि देहिनाम् ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Origin of disease] The pitta (raktapitta) stays located in spleen and liver, because in persons the blood vessels originate from them."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/11",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "सान्द्रं सपाण्डु सस्नेहं पिच्छिलं च कफान्वितम्| श्यावारुणं सफेनं च तनु रूक्षं च वातिकम् ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Characteristics of dosha vitiation]  Viscous, pale, unctuous and slimy (in blood coming out) indicates affliction by kapha. Blackish, reddish, frothy, thin and roughness in blood indicates affliction by vata. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/12",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "रक्तपित्तं कषायाभं कृष्णं गोमूत्रसन्निभम्| मेचकागारधूमाभमञ्जनाभं च पैत्तिकम् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That having ochre-like, black, cow-urine-like, shining black, smoky and collerium-like color indicates pitta affliction.   Due to combination of two doshas the symptoms of the concerned ones are combined. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/13",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "संसृष्टलिङ्गं संसर्गात्त्रिलिङ्गं सान्निपातिकम्| एकदोषानुगं साध्यं द्विदोषं याप्यमुच्यते ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Raktapitta caused by sannipata has symptoms of all the three doshas. [Prognosis]  Raktapitta associated with one dosha is curable; that with two doshas is palliable while that caused by three doshas is incurable."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/14",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "यत्त्रिदोषमसाध्यं तन्मन्दाग्नेरतिवेगवत्|व्याधिभिः क्षीणदेहस्य वृद्धस्यानश्नतश्च यत् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is also incurable if it is severely forceful and invading the person who has poor digestion, is emaciated due to diseases, old and under-nourished. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/15",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "गतिरूर्ध्वमधश्चैव रक्तपित्तस्य दर्शिता| ऊर्ध्वा सप्तविधद्वारा द्विद्वारा त्वधरा गतिः ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Gati (direction of flow) and prognosis] Movement of raktapitta is directed upwards and downwards, the former through seven orifices and the latter through two orifices. There are seven orifices in head and two below. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/16",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "सप्त च्छिद्राणि शिरसि द्वे चाधः,साध्यमूर्ध्वगम्| याप्यं त्वधोगं, मार्गौ तु साध्यं प्रपद्यते ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That coming from upper passages is curable, the one coming downwards is palliable and that which comes both ways is incurable."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/17",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "यदा तु सर्वच्छिद्रेभ्यो रोमकूपेभ्य एव तामसङ्ख्येयां गतिं तस्याहुरान्तिकीम् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When it flows out from all the orifices including the hair follicles it is known as with innumerable movements which is fatal."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/18",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "यच्चोभयाभ्यां मार्गाभ्यामतिमात्रं प्रवर्तते| तुल्यं कुणपगन्धेन रक्तं कृष्णमतीव च ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Raktapitta passing out excessively through both the passages, having corpselike smell, exceedingly red or black,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/19",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "संसृष्टं कफवाताभ्यां कण्ठे सज्जति चापि यत्| यच्चाप्युपद्रवैः सर्वैर्यथोक्तैः समभिद्रुतम् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " associated with kapha and vata, adhering in throat, having all the complications mentioned earlier,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/20",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "हारिद्रनीलहरितताम्रैर्वर्णैरुपद्रुतम्| क्षीणस्य कासमानस्य यच्च न सिध्यति ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "possessing deep yellow, blue, green or coppery color and is in emaciated and coughing patient is incurable."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/21",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "यद्विदोषानुगं यद्वा शान्तं शान्तं प्रकुप्यति| मार्गान्मार्गं चरेद्यद्वा याप्यं पित्तमसृक् चतत् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That raktapitta is palliable which is associated with two doshas, which aggravates again and again after subsiding and shifts from one passage to another. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/22",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "एकमार्गं बलवतो नातिवेगं नवोत्थितम्| रक्तपित्तं काले साध्यं स्यान्निरुपद्रवम् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Characteristics of curable raktapitta]  Raktapitta which has only one passage, is in the strong person, not very forceful, with recent onset, in favorable season (early winter and winter) and without complication is curable. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/23",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "स्निग्धोष्णमुष्णरूक्षं च रक्तपित्तस्य कारणम्| अधोगस्योत्तरं प्रायः, पूर्वं स्यादूर्ध्वगस्य तु ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Raktapitta is caused by food having predominantly unctuous-hot and rough-hot properties. The former often gives rise to the upward movement and the latter to the downward movement of raktapitta. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/24",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "ऊर्ध्वगं कफसंसृष्टमधोगं मारुतानुगम्| द्विमार्गं कफवाताभ्यामुभाभ्यामनुबध्यते ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " The upward movement in raktapitta is associated with kapha, the downward one with vata and that from both the passages is associated with both kapha and vata."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/25",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "अक्षीणबलमांसस्य रक्तपित्तं यदश्नतः| तद्दोषदुष्टमुत्क्लिष्टं नादौ स्तम्भनमर्हति ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Consequneces of styptic therapy in rakta-pitta]  Stambhana (styptic therapy) should not be given at first in hemorrhagic disorders having excessive impurities, aggravated doshas and in a person who is not emaciated and weak and originated from excess nourishment. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/26",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "गलग्रहं पूतिनस्यं मूर्च्छायमरुचिं ज्वरम्| गुल्मं प्लीहानमानाहं किलासंकृच्छ्रमूत्रताम् ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If checked at the very start, it produces throat congestion, fetid smell from the nose, fainting, anorexia, fever, gulma, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/27",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "कुष्ठान्यर्शांसि वीसर्पं वर्णनाशं भगन्दरम्| बुद्धीन्द्रियोपरोधं च कुर्यात् स्तम्भितमादितः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "spleen enlargement, hardness of bowels, leucoderma, dysuria, skin disorders, piles, erysipelas, loss of complexion, fistula-in-ano, obstruction to intellect and senses."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/28",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "तस्मादुपेक्ष्यं बलिनो बलदोषविचारिणा | रक्तपित्तं प्रथमतप्रवृद्धंसिद्धिमिच्छता ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hence for successful management, one should at first ignore (should not give styptic therapy) the hemorrhagic disorder after assessing the strength and condition or morbidity in a strong patient. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/29",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "प्रायेण हि समुत्क्लिष्टमामदोषाच्छरीरिणाम्| वृद्धिं प्रयातिपित्तासृक्तस्मात्तल्लङ्घ्यमादितः ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mostly the raktapitta is aggravated by amadosha, hence patient should be managed with lightening measures. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/30",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "मार्गौ दोषानुबन्धं च निदानं प्रसमीक्ष्य च| लङ्घनं रक्तपित्तादौ तर्पणं वा प्रयोजयेत् ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should apply in the beginning of raktapitta, lightening or nourishing measure according to passage, association of dosha and etiology. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/31",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "ह्रीबेरचन्दनोशीरमुस्तपर्पटकैः शृतम्| केवलं शृतशीतं वा दद्यात्तोयं पिपासवे ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Nourishment regimen] The patient who feels thirsty should be given water boiled with hribera, chandana, ushira, musta and parpataka or only cooled boiled water. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/32",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "ऊर्ध्वगे तर्पणं पूर्वं पेयां पूर्वमधोगते| कालसात्म्यानुबन्धज्ञो दद्यात् प्रकृतिकल्पवित् ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One having knowledge of constitution and preparation should prescribe saturating drink in upward movement of raktapitta and liquid gruel in the downward one considering time, suitability and association of doshas. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/33",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "जलं खर्जूरमृद्वीकामधूकैः सपरूषकैः| शृतशीतं प्रयोक्तव्यं तर्पणार्थे सशर्करम् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For saturation, water boiled with kharjura (date), mridvika (fruit), madhuka (dry flowers) and parushaka (fruit) and cooled along with sugar."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/34",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "तर्पणं सघृतक्षौद्रं लाजचूर्णैः प्रदापयेत्| ऊर्ध्वगं रक्तपित्तं तत् पीतं काले व्यपोहति ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Powder of parched paddy mixed with ghee and honey makes a good saturating preparation which, if taken timely, alleviates the upward movement of raktapitta. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/35",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "मन्दाग्नेरम्लसात्म्याय तत् साम्लमपि कल्पयेत्| दाडिमामलकैर्विद्वानम्लार्थंचानुदापयेत् ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The saturating preparation may be soured with pomegranates and amalaka fruits in persons having poor digestion and suited to sour things."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/36",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "शालिषष्टिकनीवारकोरदूषप्रशान्तिकाः| श्यामाकश्च प्रियङ्गुश्च भोजनं रक्तपित्तिनाम् ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Diet advised in raktapitta] The patients of raktapitta should take meal consisting of the cereals of shali, shashtika, nivara, koradusha, prashantika, shyamaka and priyangu. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/37",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "मुद्गा मसूराश्चणकाः समकुष्ठाढकीफलाः| प्रशस्ताः सूपयूषार्थे कल्पिता रक्तपित्तिनाम् ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For them gram, lentils, green grams, makustha (kidney beans), and adhaki are recommended for the pulse-soup."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/38",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "पटोलनिम्बवेत्राग्रप्लक्षवेतसपल्लवाः| किराततिक्तकं शाकं गण्डीरः सकठिल्लकः ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The vegetables useful in raktapitta are patola, nimba, tip of vetra, tender leaves of plaksha and vetasa, kiratatikta, gandira and kathillaka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/39",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "कोविदारस्य पुष्पाणि काश्मर्यस्याथ शाल्मलेः| अन्नपानविधौ शाकंयच्चान्यद्रक्तपित्तनुत् ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The flowers of kovidara, kashmarya and shalmali are also used and "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/40",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "शाकार्थं शाकसात्म्यानां तच्छस्तं रक्तपित्तिनाम्| स्विन्नं वा सर्पिषा भृष्टं यूषवद्वा विपाचितम् ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "vegetable should be prepared by boiling or frying with ghee or like soup and given to the vegetarian patients."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/41",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "पारावतान् कपोतांश्च लावान् रक्ताक्षवर्तकान्| शशान् कपिञ्जलानेणान् हरिणान्कालपुच्छकान् ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The flesh of dove, pigeon, common quail, raktaksha (crane), vartaka (a quail), grey partridge, ena, harina and kalapucchaka (species of deer) are wholesome in raktapitta. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/42",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "रक्तपित्ते हितान् विद्याद्रसांस्तेषां प्रयोजयेत्| ईषदम्लाननम्लान् वा घृतभृष्टान् सशर्करान् ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Their soup is used in sour or in-soured form, fried with ghee and added sugar."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/43",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "कफानुगे यूषशाकं दद्याद्वातानुगे रसम्| रक्तपित्ते यवागूनामतः कल्पः प्रवक्ष्यते ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " In (raktapitta) associated with kapha vegetable soup and in that with vata meat-soup is prescribed. Now for raktapitta, preparations of gruel will be described. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/44",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "पद्मोत्पलानां किञ्जल्कः पृश्निपर्णी यङ्गुकाः| जले साध्या रसे तस्मिन् पेया स्याद्रक्तपित्तिनाम् ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Medicated gruels in raktapitta] The stamens of lotus and water lily, prashniparni and priyangu grains should be boiled in water. In the same decoction liquid gruel should be prepared for the patients of raktapitta. Gruel may also be prepared in the decoction of"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/46",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "धातकीधन्वयासाम्बुबिल्वानां वा रसे शृता| मसूरपृश्निपर्ण्योर्वा स्थिरामुद्गरसेऽथ वा ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3.\tDhataki, dhanvayasa, hrivera and bilwa, 4.\tMasura and prashniparni or shalaparni and mudga,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/47",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "रसे हरेणुकानां वा सघृते सबलारसे| सिद्धाः पारावतादीनां रसे वा स्युः पृथक्पृथक् ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "5.\tHarenuka mixed with ghee, 6.\tBala, 7.\tThe meat-soup of dove etc."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/48",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "इत्युक्ता रक्तपित्तघ्न्यः शीताः समधुशर्कराः| यवाग्वः कल्पना चैषा कार्या मांसरसेष्वपि ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These are the gruels useful in raktapitta and should be taken cooled and added with honey and sugar. Such preparations may also be made in meat-soups."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/49",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "शशः सवास्तुकः शस्तो विबन्धे रक्तपित्तिनाम्| वातोल्बणे तित्तिरिः स्यादुदुम्बररसे शृतः ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the patient of raktapitta if there is constipation due to aggravated vata, the following preparations are useful: 1.\trabbit cooked with vastuka, 2.\tpartridge cooked in decoction of udumbara,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/50",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "मयूरः प्लक्षनिर्यूहे न्यग्रोधस्य च कुक्कुटः| रसे बिल्वोत्पलादीनांवर्तकक्रकरौ हितौ ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3.\tpeacock cooked in decoction of plaksha, 4.\tfowl cooked in decoction of nygrodha,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/51",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "तृष्यते तिक्तकैः सिद्धं तृष्णाघ्नं वा फलोदकम्| सिद्धं विदारिगन्धाद्यैरथवाशृतशीतलम् ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "5.\tvartaka and krakara cooked in decoction of bilwa, utpala etc. In the condition of thirst, water boiled with bitter or thirst-alleviating fruit-juice, or water boiled with the drugs of the vidarigandhadi group or simply water boiled and cooled is prescribed. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/52",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "ज्ञात्वा दोषावनुबलौ बलमाहारमेव च| जलं पिपासवे दद्याद्विसर्गादल्पशोऽपि वा ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Water should be given to the thirsty patient up to complete satisfaction of thirst or in small quantity considering the associated doshas, strength as well as diet (of the patient). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/53",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "निदानं रक्तपित्तस्य यत्किञ्चित् सम्प्रकाशितम्| जीवितारोग्यकामैस्तन्न सेव्यं रक्तपित्तिभिः ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whatever etiological factors of raktapitta are mentioned should be avoided by those patients, if they want to survive and to be free from the disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/54",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "इत्यन्नपानं निर्दिष्टं क्रमशो रक्तपित्तनुत्| वक्ष्यते बहुदोषाणां कार्यं बलवतां च यत् ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Thus, the diet allevating raktapitta has been described in order.   [Indication of purification therapy]  Now the management of strong patients having plenty of doshas will be explained further:"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/55",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "अक्षीणबलमांसस्य यस्य सन्तर्पणोत्थितम्| बहुदोषं बलवतो रक्तपित्तं शरीरिणः ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Raktapitta, due to excess nutrition in a strong patient with aggravated doshas, who do not have emaciation, debility and complications,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/56",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "काले संशोधनार्हस्य तद्धरेन्निरुपद्रवम्| विरेचनेनोर्ध्वभागमधोगं वमनेन च ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "should be treated with purification therapy by purgation in upward type and emesis in lower movement of raktapitta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/57",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "त्रिवृतामभयां प्राज्ञःफलान्यारग्वधस्य वा| त्रायमाणां गवाक्ष्या वा मूलमामलकानि वा ||५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Purgation should be administered with (the decoction) of trivrita, haritaki, fruit of aragavadha, trayamana, indrayana (roots) or amalaka (fruits) mixed with plenty of honey and sugar. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/58",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "विरेचनं प्रयुञ्जीत प्रभूतमधुशर्करम्| रसः शस्यते तेषां रक्तपित्ते विशेषतः ||५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Their decoction is efficacious particularly in raktapitta.  In the downward raktapitta madanaphala mixed with"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/59",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "वमनं मदनोन्मिश्रो मन्थः सक्षौद्रशर्करः| सशर्करं वा सलिलमिक्षूणां रस एव वा ||५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "1.\tmantha (churned beverage) also having honey and sugar, or 2.\twater added with sugar or 3.\tsugarcane juice, or "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/60",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "वत्सकस्य फलं मुस्तं मदनं मधुकं मधु| अधोवहे रक्तपित्ते वमनं परमुच्यते ||६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " indrayava, musta, madana, madhuka and honey – all mixed together make an excellent emetic."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/61",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "ऊर्ध्वगे शुद्धकोष्ठस्य तर्पणादिः क्रमो हितः| अधोगते यवाग्वादिर्न चेत्स्यान्मारुतोबली ||६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After purification, in the case of upward type, the dietetic regimen starts with saturating drink while in that of downward type, it starts with gruel subjected to the condition that vata is not dominant. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/62",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "बलमांसपरिक्षीणं शोकभाराध्वकर्शितम्| ज्वलनादित्यसन्तप्तमन्यैर्वा क्षीणमामयैः ||६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Pacification therapy] The patient of raktapitta who is not fit for emesis or purgation such as one debilitated, emaciated by excess grief, weight lifting or walking, exposed to heat of the fire or the sun, or emaciated by other diseases, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/63",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "गर्भिणीं स्थविरं बालं रूक्षाल्पप्रमिताशिनम्| अवम्यमविरेच्यं वा यं पश्येद्रक्तपित्तिनम् ||६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "pregnant, old, child, taking rough, little and measured diet or "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/64",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "शोषेण सानुबन्धं वा तस्य संशमनी या| शस्यते रक्तपित्तस्य परं साऽथ प्रवक्ष्यते ||६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "associated with phthisis should be treated with pacificatory treatment which is mentioned hereafter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/65",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "अटरूषकमृद्वीकापथ्याक्वाथः सशर्करः| मधुमिश्रः श्वासकासरक्तपित्तनिबर्हणः ||६५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Decoction of vasa, mridwika and haritaki added with sugar and honey alleviates dyspnea, cough and hemorrhagic disorder."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/66",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "अटरूषकनिर्यूहे प्रियङ्गुं मृत्तिकाञ्जने| विनीयलोध्रं क्षौद्रं च रक्तपित्तहरं पिबेत् ||६६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Decoction of vasa after mixing priyangu, mruttika(mud), collyrium, lodhra and honey in the same should be taken in raktapitta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/67",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "पद्मकं पद्मकिञ्जल्कं दूर्वां वास्तूकमुत्पलम्| नागपुष्पं च लोध्रं च तेनैव विधिना पिबेत् ||६७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the same way, padmaka, lotus stamens, durva, vastuka, utpala, nagakeshara and lodhra should be taken."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/68",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "प्रपौण्डरीकं मधुकं मधु चाश्वशकृद्रसे| यवासभृङ्गरजसोर्मूलं वा गोशकृद्रसे ||६८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Parpaundarika, madhuka and honey dissolved in the liquefied horse's feces or the roots of yavasa or bhringaraja dissolved in liquefied cow-dung should be taken with rice water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/69",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "विनीय रक्तपित्तघ्नं पेयं स्यात्तण्डुलाम्बुना| युक्तं वा मघुसर्पिर्भ्यां लिह्याद्गोश्वशकृद्रसम् ||६९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This alleviates hemorrhagic disorder. Or the solution of cow-dung and horse-dung mixed with honey and ghee be taken."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/70",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "खदिरस्य प्रियङ्गूणां कोविदारस्य शाल्मलेः| पुष्पचूर्णानि मधुना लिह्यान्ना रक्तपित्तिकः ||७०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient suffering from hemorrhagic disorder should take powder of the flowers of khadira, priyangu, kovidara and shalmali mixed with honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/71",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/71",
+      "position": 71,
+      "inLanguage": "sa",
+      "text": "शृङ्गाटकानां लाजानां मुस्तखर्जूरयोरपि| लिह्याच्चूर्णानि मधुना पद्मानां केशरस्य च ||७१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Powders or shrangataka parched paddy, musta, kharjura and lotus stamens should be taken with honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/72",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/72",
+      "position": 72,
+      "inLanguage": "sa",
+      "text": "धन्वजानामसृग्लिह्यान्मधुना मृगपक्षिणाम्| सक्षौद्रं ग्रथिते रक्ते लिह्यात् पारावतं शकृत् ||७२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Blood of the wild animals and birds should be taken with honey. If the blood is clotted, one should take excrement of pigeon with honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/73",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/73",
+      "position": 73,
+      "inLanguage": "sa",
+      "text": "उशीरकालीयकलोध्रपद्मकप्रियङ्गुकाकट्फलशङ्खगैरिकाः| पृथक् पृथक् चन्दनतुल्यभागिकाःशर्करास्तण्डुलधावनाप्लुताः ||७३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ushira, kaliyaka, lodhra, padmaka, priyangu, katphala, conch and ochre-each taken separately with equal part of sandal along with sugar and dissolved in rice water alleviate quickly internal haemorhage, fainting, thirst and burning sensation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/74",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/74",
+      "position": 74,
+      "inLanguage": "sa",
+      "text": "रक्तं सपित्तं तमकं पिपासां दाहं च पीताः शमयन्ति सद्यः| किराततिक्तं क्रमुकं समुस्तं कमलोत्पले च ||७४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kiratatikta, kramuka, musta, prapaundarika, kamala, utpala, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/75",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/75",
+      "position": 75,
+      "inLanguage": "sa",
+      "text": "ह्रीबेरमूलानि पटोलपत्रं दुरालभा पर्पटको मृणालम्| धनञ्जयोदुम्बरवेतसत्वङ्न्यग्रोधशालेययवासकत्वक् ||७५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "hribera (root), patola (leaves), duralabha, parpataka, lotus stalk, bark of arjuna, udumbara, vetasa, nyagrodha, shaileya and yavashaka;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/76",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/76",
+      "position": 76,
+      "inLanguage": "sa",
+      "text": "तुगालतावेतसतण्डुलीयंससारिवंमोचरसः समङ्गा| पृथक् पृथक् चन्दनयोजितानि तेनैव कल्पेन हितानि तत्र ||७६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "tuga, lata (durva), vetasa tanduliya, sariva, mocharasa and lajjalu – each separately mixed with sandal may be administered as above. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/77",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/77",
+      "position": 77,
+      "inLanguage": "sa",
+      "text": "निशिस्थिता वा स्वरसीकृता वा कल्कीकृतावा मृदिताः शृता वा| एते समस्ता गणशः पृथग्वा रक्तं सपित्तं शमयन्ति योगाः ||७७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " They collectively as group or separately used in the form of cold infusion, juice, paste, hot infusion or decoction check the hemorrhagic disorder."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/78",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/78",
+      "position": 78,
+      "inLanguage": "sa",
+      "text": "मुद्गाः सलाजाःसयवाः कृष्णाः सोशीरमुस्ताःसह चन्दनेन| बलाजले पर्युषिताः कषाया रक्तं सपित्तं शमयन्त्युदीर्णम् ||७८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Green gram, parched paddy, pippali, ushira, musta and chandana are kept for the whole night in water boiled with bala. This pacifies even the aggravated raktapitta. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/79",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/79",
+      "position": 79,
+      "inLanguage": "sa",
+      "text": "वैदूर्यमुक्तामणिगैरिकाणां मृच्छङ्खहेमामलकोदकानाम्| मधूदकस्येक्षुरसस्य चैव पानाच्छमं गच्छति रक्तपित्तम् ||७९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hemorrhagic disorder gets alleviated by the use of water in contact with vaidurya (cat's eye), pearls, gems, ochre, earth, conch, nagakeshara and amalaka; honey-water and sugar cane juice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/80",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/80",
+      "position": 80,
+      "inLanguage": "sa",
+      "text": "उशीरपद्मोत्पलचन्दनानां पक्वस्य लोष्टस्य च यः प्रसादः सशर्करः क्षौद्रयुतः सुशीतो रक्तातियोगप्रशमाय देयः ||८०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clear water kept with ushira, lotus, water lily, sandal and cooked earthen cold (or brick) well-cooled and mixed with sugar and honey should be administered to check excessive bleeding."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/81",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/81",
+      "position": 81,
+      "inLanguage": "sa",
+      "text": "प्रियङ्गुकाचन्दनलोध्रसारिवामधूकमुस्ताभयधातकीजलम्| समृत्प्रसादं सह यष्टिकाम्बुना सशर्करं रक्तनिबर्हणं परम् ||८१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Water kept with priyangu, chandana, lodhra, sariva, madhuka, musta, ushira and dhataki, or water kept with brick, or shashtika rice water added with sugar is an excellent haemostatic. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/82",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/82",
+      "position": 82,
+      "inLanguage": "sa",
+      "text": "कषाययोगैर्विविधैर्यथोक्तैर्दीप्तेऽनले श्लेष्मणि निर्जिते च| यद्रक्तपित्तं प्रशमं न याति तत्रानिलःस्यादनु तत्र कार्यम् ||८२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The hemorrhagic disorder which does not get pacified by the said various extracts after digestive fire being kindled and kapha being overcome, there may be association of vayu which should be treated thereafter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/83",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/83",
+      "position": 83,
+      "inLanguage": "sa",
+      "text": "छागं पयः स्यात् परमं प्रयोगे गव्यं शृतं पञ्चगुणे जले वा| सशर्करं माक्षिकसम्प्रयुक्तं विदारिगन्धादिगणैः शृतं वा ||८३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Goat milk is the excellent remedy for that. Cow milk boiled with:  1. five times water along with sugar and honey or 2. the drugs of vidarigandhadi group or"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/84",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/84",
+      "position": 84,
+      "inLanguage": "sa",
+      "text": "द्राक्षाशृतं नागरकैःशृतं वा बलाशृतं गोक्षुरकैः शृतं वा| सजीवकं सर्षभकं ससर्पिः पयः प्रयोज्यं सितया शृतं वा ||८४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3.\tdraksha or 4.\tnagaraka (musta) or 5.\tbala or 6.\tgokshuraka or 7.\tjivaka and rishabhaka added with ghee and sugar. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/85",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/85",
+      "position": 85,
+      "inLanguage": "sa",
+      "text": "शतावरीगोक्षुरकैः शृतं वा शृतं पयो वाऽप्यथ पर्णिनीभिः| रक्तं निहन्त्याशु विशेषतस्तु यन्मूत्रमार्गात् सरुजं याति ||८५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Treatment of hematuria] Milk boiled with shatavari and gokshura, or the four leaved herbs (mudgaparni, mashaparni, shalaparni and prashniparni), check the hemorrhage quickly particularly that from urinary passage and with pain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/86",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/86",
+      "position": 86,
+      "inLanguage": "sa",
+      "text": "विशेषतो विट्पथसम्प्रवृत्ते पयो मतं मोचरसेन सिद्धम्| वटावरोहैर्वटशुङ्गकैर्वा ह्रीबेरनीलोत्पलनागरैर्वा ||८६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Treatment of per rectal bleeding] Particularly in haemorrhage from rectum milk boiled with mocharasa, or hanging roots or leaf-buds of vata or hribera, nilotpala and nagara (musta) should be taken.  "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/87",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/87",
+      "position": 87,
+      "inLanguage": "sa",
+      "text": "कषाययोगान् पयसा पुरा वा पीत्वाऽनु चाद्यात् पयसैव शालीन्| कषाययोगैरथवा विपक्वमेतैः पिबेत् सर्पिरतिस्रवे च ||८७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After taking the medicinal extracts with milk the patient should take ghee cooked with these extracts. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/88",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/88",
+      "position": 88,
+      "inLanguage": "sa",
+      "text": "वासां सशाखां सपलाशमूलां कृत्वा कषायं कुसुमानि चास्याः| प्रदाय कल्कं विपचेद्घृतं तत् सक्षौद्रमाश्वेवनिहन्ति रक्तम् ||८८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Vasa ghee] Vasa along with branches, leaves and root should be boiled and made into decoction. Ghee should be cooked with this decoction putting vasa flowers as paste. This (vasa) ghrita taken with honey checks the hemorrhage quickly (thus the name, vasa ghrita)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/89",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/89",
+      "position": 89,
+      "inLanguage": "sa",
+      "text": "पलाशवृन्तस्वरसेन सिद्धं तस्यैव कल्केन मधुद्रवेण| लिह्याद्घृतं वत्सककल्कसिद्धं तद्वत् समङ्गोत्पललोध्रसिद्धम् ||८९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ghrita cooked with: 1.\tthe juice of the stamens of the palasha (flowers) along with the paste of the same liquefied with honey, 2.\tthe paste of kutaja, 3.\tsamanga (lajjalu), utpala and lodhra,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/90",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/90",
+      "position": 90,
+      "inLanguage": "sa",
+      "text": "स्यात्त्रायमाणाविधिरेष एव सोदुम्बरे चैव पटोलपत्रे | सर्पींषि पित्तज्वरनाशनानि सर्वाणि शस्तानि च रक्तपित्ते ||९०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "4.\ttrayamana, 5.\tudumbara and 6.\tpatola leaves are efficacious in paittika fever and all are commended for use in hemorrhagic disorder. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/91",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/91",
+      "position": 91,
+      "inLanguage": "sa",
+      "text": "अभ्यङ्गयोगाः परिषेचनानि सेकावगाहाः शयनानि वेश्म| शीतो विधिर्बस्तिविधानमग्र्यं पित्तज्वरे यत् प्रशमाय दिष्टम् ||९१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[External applications] All measures which are prescribed for the treatment of pattika fever such as massage, sprinkling, baths, beds, room/coverings, cooling methods or enema should be applied in hemorrhagic disorder considering the season and dose."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/92",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/92",
+      "position": 92,
+      "inLanguage": "sa",
+      "text": "तद्रक्तपित्ते निखिलेन कार्यं कालं च मात्रां च पुरा समीक्ष्य| सर्पिर्गुडा ये च हिताः क्षतेभ्यस्ते रक्तपित्तं शमयन्ति सद्यः ||९२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sarpirguda (the formulation of jaggery and ghee) prescribed for the patients of kshata (chest injury) control the hemorrhagic disorder quickly. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/93",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/93",
+      "position": 93,
+      "inLanguage": "sa",
+      "text": "कफानुबन्धे रुधिरे सपित्ते कण्ठागते स्याद्ग्रथिते प्रयोगः| युक्तस्य युक्त्यामधुसर्पिषोश्च क्षारस्य चैवोत्पलनालजस्य ||९३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Treatment of raktapitta with associated kapha]  In case of raktapitta if there is association of kapha and blood reaching the throat is adherent, alkali of the stalk of water lily mixed with honey and ghee should be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/94",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/94",
+      "position": 94,
+      "inLanguage": "sa",
+      "text": "मृणालपद्मोत्पलकेशराणां तथा पलाशस्य तथा प्रियङ्गोः| तथा मधूकस्य तथाऽसनस्य क्षाराः प्रयोज्या विधिनैव तेन ||९४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the same way, alkali of lotus stalk, lotus, water lily, nagakeshara, palasha, priyangu, madhuka and asana should be used. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/95",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/95",
+      "position": 95,
+      "inLanguage": "sa",
+      "text": "शतावरीदाडिमतिन्तिडीकं काकोलिमेदे मधुकं विदारीम्| पिष्ट्वा च मूलं फलपूरकस्य घृतं पचेत् क्षीरचतुर्गुणं ज्ञः ||९५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Shatavaryadi ghee] Ghee should be cooked with shatavari, dadima, tintidika, kakoli, meda, madhuka and vidari along with the paste of the root of bijapura adding four times milk. This ghrita alleviates cough, fever, hardness of bowels, constipation, pain and hemorrhagic disorder."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/96",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/96",
+      "position": 96,
+      "inLanguage": "sa",
+      "text": "कासज्वरानाहविबन्धशूलं तद्रक्तपित्तं च घृतं निहन्यात्| यत् पञ्चमूलैरथ पञ्चभिर्वा सिद्धं घृतं तच्च तदर्थकारि ||९६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ghee cooked with drugs of five groups of five roots each( described in Rasayana chapter) has the same effect. (This is shatavaryadi ghrita). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/97",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/97",
+      "position": 97,
+      "inLanguage": "sa",
+      "text": "कषाययोगा य इहोपदिष्टास्ते चावपीडे भिषजा प्रयोज्याः| घ्राणात् प्रवृत्तं रुधिरं सपित्तं यदा भवेन्निःसृतदुष्टदोषम् ||९७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Treatment of nasal bleeding] The hemorrhagic disorder coming out of the nose should be treated with the above decoctive drugs in the form of avapida (nasal errhines with juice) when the vitiated doshas are eliminated, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/98",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/98",
+      "position": 98,
+      "inLanguage": "sa",
+      "text": "रक्ते प्रदुष्टे ह्यवपीडबन्धे दुष्टप्रतिश्यायशिरोविकाराः| रक्तं सपूयं कुणपश्चगन्धः स्याद् घ्राणनाशः कृमयश्चदुष्टाः ||९८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "otherwise if the affected rakta is checked by juice-snuffing it produces obstinate coryza, head diseases, blood with pus and corpse-like smell, loss of smell sensation and maggots."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/99",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/99",
+      "position": 99,
+      "inLanguage": "sa",
+      "text": "नीलोत्पलं गैरिकशङ्खयुक्तं सचन्दनं स्यात्तु सिताजलेन| नस्यं तथाऽऽम्रास्थिरसः समङ्गा सधातकीमोचरसः सलोध्रः ||९९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this condition snuffing with: 1.\tnilotpala, ochre, conch, sandal along with sugar water, 2.\tjuice of mango-seed, lajjalu, dhataki, mocharasa and lodhra,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/100",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/100",
+      "position": 100,
+      "inLanguage": "sa",
+      "text": "द्राक्षारसस्येक्षुरसस्य नस्यं क्षीरस्य दूर्वास्वरसस्य चैव| यवासमूलानि पलाण्डुमूलं नस्यं तथा दाडिमपुष्पतोयम् ||१००||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3.\tgrape juice, 4.\tsugarcane juice, 5.\tmilk, 6.\tjuice of durva, 7.\tyavasa roots, 8.\tpalandu (bulbs), 9.\tjuice of pomegranate flowers,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/101",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/101",
+      "position": 101,
+      "inLanguage": "sa",
+      "text": "प्रियालतैलं मधुकं पयश्च सिद्धं घृतं माहिषमाजिकं वा| आम्रास्थिपूर्वैः पयसा च नस्यं ससारिवैः स्यात् कमलोत्पलैश्च ||१०१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "10.\tpriyala taila or buffalo's or goat's ghee cooked with madhuka and milk, 11.\tmango seed, lajjatu, dhataki, mocarasa and lodhra along with milk, 12.\tsariva, kamala and utpala with milk. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/102",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/102",
+      "position": 102,
+      "inLanguage": "sa",
+      "text": "भद्रश्रियं लोहितचन्दनं च प्रपौण्डरीकं कमलोत्पले च| उशीरवानीरजलं मृणालं सहस्रवीर्या मधुकं पयस्या ||१०२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bhadrashriya, red sandal, prapaundarika, kamala, utpala, ushira, vanira, hribera, mrinala, bigger shatavari, madhuka, payasya,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/103",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/103",
+      "position": 103,
+      "inLanguage": "sa",
+      "text": "शालीक्षुमूलानि यवासगुन्द्रामूलं नलानां कुशकाशयोश्च| कुचन्दनं शैवलमप्यनन्ता कालानुसार्या तृणमूलमृद्धिः ||१०३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "roots of shali, ikshu, yavasa, gundra, nala, kusha, kuchandana, shaivala, ananta, seasonal grass roots (of cold season),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/104",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/104",
+      "position": 104,
+      "inLanguage": "sa",
+      "text": "मूलापुष्पाणि च वारिजानां प्रलेपनं पुष्करिणीमृदश्च| उदुम्बराश्वत्थमधूकलोध्राः कषायवृक्षाः शिशिराश्च सर्वे ||१०४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "riddhi, roots and flowers of aquatic plants, local application of mud from pond, udumbara, ashwattha, madhuka, lodhra and other astringent and cold plants –"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/105",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/105",
+      "position": 105,
+      "inLanguage": "sa",
+      "text": "प्रदेहकल्पे परिषेचने च तथाऽवगाहे घृततैलसिद्धौ| रक्तस्य पित्तस्य च शान्तिमिच्छन् भद्रश्रियादीनि भिषक् प्रयुञ्ज्यात् ||१०५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " the physician desiring allevation of raktapitta should use the drugs of the (above) bhadrashriyadi group in anointing, sprinkling, bath and preparation of ghee and oil."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/106",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/106",
+      "position": 106,
+      "inLanguage": "sa",
+      "text": "धारागृहं भूमिगृहं सुशीतं वनं च रम्यं जलवातशीतम्| वैदूर्यमुक्तामणिभाजनानास्पर्शाश्च दाहे शिशिराम्बुशीताः ||१०६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Quiet cool water chamber, underground chamber, beautiful park cooled with watery air, contact of utensils made of vaidurya, pearls, gems cooled with cold water –"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/107",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/107",
+      "position": 107,
+      "inLanguage": "sa",
+      "text": "पत्राणि पुष्पाणि च वारिजानां क्षौमं च शीतं कदलीदलानि| प्रच्छादनार्थं शयनासनानां पद्मोत्पलानां च दलाः प्रशस्ताः ||१०७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "these are used in case of burning sensation. Moreover, the beds and chairs be covered with leaves and flowers of aquatic plants, cold silk cloth, banana leaves and leaves of lotus and water lily. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/108",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/108",
+      "position": 108,
+      "inLanguage": "sa",
+      "text": "प्रियङ्गुकाचन्दनरूषितानां स्पर्शाः प्रियाणां च वराङ्गनानाम्| दाहे प्रशस्ताः सजलाः सुशीताः पद्मोत्पलानां च कलापवाताः ||१०८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Touch of the charming women anointed with priyangu and chandana, and moist and cool breezes from lotus and water lily are commended for use in burning sensation. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/109",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/109",
+      "position": 109,
+      "inLanguage": "sa",
+      "text": "सरिद्ध्रदानां हिमवद्दरीणां चन्द्रोदयानां कमलाकराणाम्| मनोऽनुकूलाः शिशिराश्च सर्वाः कथाः सरक्तं शमयन्ति पित्तम् ||१०९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Visit of rivers and lakes, glaciers, ponds having water lily and lotus flowers, shishira (winter) season, favorite and soothing narratives pacify raktapitta. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/110",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/110",
+      "position": 110,
+      "inLanguage": "sa",
+      "text": "तत्र श्लोकौ-  हेतुं वृद्धिं सञ्ज्ञां स्थानं लिङ्गंपृथक् प्रदुष्टस्य| मार्गौ साध्यमसाध्यं याप्यं कार्यक्रमं चैव ||११०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Summary] Now the summing up verse –  Etiology, aggravation, definition, location, symptoms, passages, curability, incurability and maintainability principle of treatment,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/111",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4/111",
+      "position": 111,
+      "inLanguage": "sa",
+      "text": "पानान्नमिष्टमेव च वर्ज्यं संशोधनं च शमनं च| गुरुरुक्तवान्यथावच्चिकित्सिते रक्तपित्तस्य ||१११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "diet indicated and contraindicated, purification and pacification measures, all this described by the teacher shall be applied for treatment of raktapitta (hemorrhagic disorder). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4"
+      }
+    }
+  ]
+}

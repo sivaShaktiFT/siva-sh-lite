@@ -1,0 +1,48 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "BookSeries",
+  "@id": "https://www.siva.sh/astanga-hrudaya",
+  "url": "https://www.siva.sh/astanga-hrudaya",
+  "lite:kind": "epic",
+  "name": "Astanga Hrudaya",
+  "alternativeHeadline": "अष्टाङ्गहृदयम्",
+  "lite:totalBooks": 6,
+  "lite:totalVerses": 7339,
+  "hasPart": [
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana",
+      "lite:sha256": "0c0b8d6e40c2a9a0cea0d8d853ecae6035ca5d888d15ac1ccc13aa08d1ae630c"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sharira-sthana",
+      "lite:sha256": "812f2b7e10b3e9462e3ef8b1aa4e3f9da4a1b82e58c85d74eee7155eca5c5e62"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana",
+      "lite:sha256": "e4fae3d944f92619f07d95fd3616a6c9732dbf064a870f352f70b5ec71ea3d7e"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana",
+      "lite:sha256": "e155ae1bca55cd6d7d67d7a64ce4e4160b3f578d5598c82bc20c47e4127ff25f"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/astanga-hrudaya/kalpa-siddhi-sthana",
+      "lite:sha256": "a76ba3ab1a519e28246707b0bc670ec61f36e57a251a9320ccfad514ab2c7a0a"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana",
+      "lite:sha256": "7fb54c012103ba2711c026dee7312ed5c404e04e0005727f786ee218d7503d91"
+    }
+  ]
+}

@@ -1,0 +1,404 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita",
+  "url": "https://www.siva.sh/siva-purana/vayaviya-samhita",
+  "lite:kind": "book",
+  "position": 7,
+  "name": "Vāyavīya saṃhitā ",
+  "alternativeHeadline": "वायवीय संहिता",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/siva-purana"
+  },
+  "lite:totalChapters": 76,
+  "lite:chapterLabel": "अध्यायः",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/1",
+      "lite:sha256": "ac3d574f7a5544ac428d1beb4eddf4afee0053452386d5d58e956a143bc5a18a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/2",
+      "lite:sha256": "8d6aa858905674795f52248d0125dbc81fb5afd74621c38d6f8b8a5f573bbc46"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/3",
+      "lite:sha256": "572002f140aa87e05056d4142cd563b46c81716650e3ddab8bf8ce82521c3733"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/4",
+      "lite:sha256": "0b38f93f54d2c83a88631ba6e2b0ffa2a419bf31609b12536d342cef48ba3b2a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/5",
+      "lite:sha256": "81a91273fbd7593fe91fd23980932828c2e751d03889c86bdbcc592642b982ef"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/6",
+      "lite:sha256": "843b22ee6e54a90091784e3968db4f38aba287e84f604b7696c8d424be3f44b6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/7",
+      "lite:sha256": "df3e824a89713e9522f1d684a289ef3336136b97ace57f5c872336d1b5d84d97"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/8",
+      "lite:sha256": "bfe6e7e09ae0a58d82d714f3a26efaf532b47900dc3502455a10c885bb4c2a7a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/9",
+      "lite:sha256": "b609a199e8c66f6b25bdd2d9ba5a82eb0b40126229b01b1131573c31e5621c77"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/10",
+      "lite:sha256": "ccd71f3b46a6739fd82e3a5fad6581cfe0bfdc42ce4a4defdc24b2ea0b8a0311"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/11",
+      "lite:sha256": "346619c6bb3f1a6c5f4ea2ffbbd9c66410d1c1fea123427965c713e099a8211c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/12",
+      "lite:sha256": "28f0fde499864208b39d4c23da20a09fcad2ff780386356cb9f8ae18fa2309de"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/13",
+      "lite:sha256": "e078cf3bf89d20ae40d399a100490bdc840f109f59310d8f2a3093aadb413e8e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/14",
+      "lite:sha256": "721bea32731803b127cffcf979616db48e6b704b52e7702d29a7c2d1ddcb23ac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/15",
+      "lite:sha256": "5a47949e625b492555f308273da23d5d603f59b2c357402b76751c6424b083d6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/16",
+      "lite:sha256": "1cda1f5da08d4b0ac2dc6799cef358072c5fd63d54cb53f61c1762b88d1a5a6a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/17",
+      "lite:sha256": "cdef6ac818325989cae71dbdd6dc24aebcfe68084a18bdbfb536b719fec31875"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/18",
+      "lite:sha256": "fcd5f00ff5d9574731b7aaed301214ad2d50a05b4d63f428e31446b15d538bb8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/19",
+      "lite:sha256": "5999366632f34b802818a0fd380bb884a2d995c774fc9684f9063db4cddd52a9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/20",
+      "lite:sha256": "cf1f0ebf91a64d55e2300a71016bd902dfc1ab18a8af31450950709349c07bdf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/21",
+      "lite:sha256": "236c052164070f2275511ce6280338d6b4162df4cbbcc8c0a6f73629f879f1d1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/22",
+      "lite:sha256": "bb2073523fd941fdc9cf70109858c0fffac93bcd73dc18caa219810fc6c27973"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/23",
+      "lite:sha256": "d1605453e071f15dd8ca11eb7cd5499ddbe65fe3f9217687e38e57153cecebbf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/24",
+      "lite:sha256": "dae6100f5e21a6188f4c5705ae3da6c700130b77df734f296372d6abf21bdaf3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/25",
+      "lite:sha256": "0d9576c89299ed222c2fce27839750f5e03ae8e4d09e593f89dceb8e57ce0215"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/26",
+      "lite:sha256": "c9ff546d214d36b7c41f5d050f14d9b8aee4c54923da0e2633962b54bf0ba754"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/27",
+      "lite:sha256": "f981c1ab73e53432fe76113d81658d27ad5a31de3ccff8ec9c041583f16e2509"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/28",
+      "lite:sha256": "4fbada4d0eea13649bc35c181ed227a43b7740a8c27628c12c32dbcfdc10fc92"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/29",
+      "lite:sha256": "ce35b22ad3603b93fca4e0a2830e0e1f2c970866d1c5f98e9b8ae006005113e7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/30",
+      "lite:sha256": "e256177a27ff53465cf69366f1ace0a0baee304d60f5d0bbe1969f77d27041ec"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/31",
+      "lite:sha256": "96e93f7583296abdffa14f0e35898ac4f9c1899821f0fcb3b3db08ca3566f431"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/32",
+      "lite:sha256": "be2e2d4feea264fbff7678d736b2a7a3c98b0fdfd64a9a70c121979da5236ffc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/33",
+      "lite:sha256": "3aca32cdc9862f6918f9234627d96ac55291a546638f86cb31c190c09fd3051e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/34",
+      "lite:sha256": "6ecc4d08dc68dbfd4f52a1cf9e290d83f924214f7c51e3e1e20bd5fbed1d1946"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/35",
+      "lite:sha256": "80c0ba2c6ec1adc11e2b54e8acd1db1d309ee14ec641bd809cf3c3dc12629c58"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/36",
+      "lite:sha256": "a4fa6acf5b16edaf3b134f37dfc6d1eecba9736946a434ce5eadefb586a10b38"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/37",
+      "lite:sha256": "6e43617c6ca6b8b349b6adb509aa77f70aa1a98446610c0e97252bbce413e599"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/38",
+      "lite:sha256": "c4ffb27bb636f9f0edb9e3afc9c3c6b2edab1361881c82b61e772473b7eeb71b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/39",
+      "lite:sha256": "1e37b4146c28504cb6a0166d264d4940c0f33d8b9e00f6b8ea798a29349e86e0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/40",
+      "lite:sha256": "f91b22750567dd89e48b8ea59b4aa0876a8be92ade3e81b9a082fc2a2b8d89d9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/41",
+      "lite:sha256": "3b14d75ca9ec084c55e917f3f2244d78ff08b89124f196c4e94d170254baf653"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/42",
+      "lite:sha256": "7c6a26e4b7c01007df161af0f782106819c9af11e0883db4aff485907af0e9d7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/43",
+      "lite:sha256": "50ee9502b1073ab6c665c81e78dc888ab3c1b242597a4006801aed3311e669e0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/44",
+      "lite:sha256": "fa404b83e50048aa7d33f1f2a1f300f55d745688372b82ee700448053b1f3a99"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/45",
+      "lite:sha256": "97751b452800b2df2a29f31a0706f25170332e51d6a240a97ac851d6aa3a1cd8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/46",
+      "lite:sha256": "df631ac92f3ba27969034ec49ee5afb5d07c3f842a40c17f8107c3b7dbdc084b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/47",
+      "lite:sha256": "b07cb5b0f9010c5cfd3e45b3a03f3bcfb36baac34a13d327368789b80e2ec3f7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/48",
+      "lite:sha256": "3f94ac9dc1453670db277c1bd5f0e8dba5e1e7c781c6ed3d7f2d39d5fba22012"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/49",
+      "lite:sha256": "50a90494c01f4f4d84937247a9455a5f435458a94a21c33ac821a29d976aac35"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/50",
+      "lite:sha256": "ed9f9945d208bfcb69ddac4ba4e61303dfc5ba6e578c8b8a1173cfb09e5fded8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/51",
+      "lite:sha256": "04f6e5db92f3fe5ce7fca0328c2ab51fa857addf7a7c1a323c9347bcebf6a5ef"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/52",
+      "lite:sha256": "d828a858b5d3051e5af2719003caaecae523aa2eebea6ed5bcda5e91e9e68cc5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/53",
+      "lite:sha256": "1dbefac3c839a15dc8cdacdb864ce3ece900f1c8630bcd8161ac5c0764df004e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/54",
+      "lite:sha256": "78304a8bcecd324caa9ced6d0e546f6e4c883057e1a3101d4a867a6262729785"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/55",
+      "lite:sha256": "8e10cbb70c3a557b100ff5ae7ec9dbcbd9f95fc02e602513a2e16e0b4f80660e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/56",
+      "lite:sha256": "b70e220c6d65c46760e6fc566b812d2191f76aa8b3e694253b9779a997f4d391"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/57",
+      "lite:sha256": "1c953749b5fbe82e6c0cb85618eaa57ab0a432a85664dfd2b07a74dd107b4b14"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/58",
+      "lite:sha256": "5ba29794da7e743324eb57a02d94688277b0d88d8b4c52566b044b6d7fd30778"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/59",
+      "lite:sha256": "d54ed25dca0dc7b95fb011edd8e44048e7a8ef2334eb45960bccfd27691c2a45"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/60",
+      "lite:sha256": "6aceff4d60a7c1d8eb528f70965065ea68906a72c2b7f5713062769c66d2af4d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/61",
+      "lite:sha256": "ddd6550bbaffe03433e20463d2edae4c8e309518f688b8fe79df55019660e3a4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/62",
+      "lite:sha256": "59a6ca462fff8f9ef7a5f23e9930a63da256c1b4b38c72f270074f4028179b3c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/63",
+      "lite:sha256": "6edcdb0be5b291e298d73d27faad056ab9fbf40bc4fae8e66f39ca449ebbbeeb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/64",
+      "lite:sha256": "822b293ac71f974f6b6a6124cfa3f89fb3b857da6e2bc16c1ffd9eb6253b29f1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/65",
+      "lite:sha256": "09679ecd27618e8c0f8fc35808a1029e88ed87541d8e5ac76b9dc344d222ef11"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/66",
+      "lite:sha256": "3db1c26eff52c455e5c4a28e868da9e6193e7812aaad8019d3406ea9d4b157c1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/67",
+      "lite:sha256": "215ed79463eb03d3bd3a68ef399ffe369bc9b51366e920c866ac22643a312bbd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/68",
+      "lite:sha256": "b9c98d388ccffb27abb7c07c3f19cd64e0666b0da6e92d92abc9e45f9c4bf0cc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/69",
+      "lite:sha256": "9cc4fc29de9d6abe471c8dce8bca97bed44ac4983bed696f659d10cc9f4b0908"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/70",
+      "lite:sha256": "ce11926c45b00392cab80b013822c8d9bae457d5420b843046fad51d6e1d8726"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/71",
+      "lite:sha256": "dfd2516f1bac6f36f7729cf68c9c0d00763364a1cd77253b7733aba9f2fc6ed3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/72",
+      "lite:sha256": "1b3b6ccab56d49a55f417d5ad39a69f4c5427d1a11b608417ec0b3fb52131597"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/73",
+      "lite:sha256": "355104b4d825493b26003039231800c670a2c972436bcc17c36fb87abd580568"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/74",
+      "lite:sha256": "6943f20bc4f92542922d6b33b6d09faeecc88ee9b80784fbd4d4754bb1ff2f50"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/75",
+      "lite:sha256": "624bea9fc092d2547ee225f41aea11ada4ee4d22e877c9f3343c925b7391681d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita/76",
+      "lite:sha256": "5ccf3edda18bf494e2949d387a0655669fbdf54465512b28b361d6b32e7a2135"
+    }
+  ]
+}

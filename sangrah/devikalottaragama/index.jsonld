@@ -1,0 +1,952 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/devikalottaragama",
+  "url": "https://www.siva.sh/devikalottaragama",
+  "lite:kind": "hymn",
+  "name": "Devīkālottarāgama",
+  "alternativeHeadline": "देवीकालोत्तरागम",
+  "lite:totalVerses": 84,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/1",
+      "url": "https://www.siva.sh/devikalottaragama/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "सर्वेषामपि मुक्त्यर्थं मुक्तिमार्गस्य दर्शनम्\nदेवेश ज्ञानमाचारं कृपया कथयस्व मे",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Lord of all celestial beings! I yearn to know that path of supreme wisdom and the code of conduct by adopting which one can get liberation, so that all humanity may attain salvation. I request you to enlighten me on them, out of your grace."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/2",
+      "url": "https://www.siva.sh/devikalottaragama/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "ज्ञानाचारौ वरारोहे कथयामि तवाधुना\nप्रविशन्ति यतो मोक्षं ज्ञानिनो ध्वस्तकल्मषम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Queen among women! So that everyone may attain knowledge, I shall clearly explain to you today the highest knowledge and the discipline to be followed by which discerning seekers will attain liberation, which is free from any blemish and is difficult to describe."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/4",
+      "url": "https://www.siva.sh/devikalottaragama/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अतो हि निर्भयो विद्वान् निःशङ्को विगतस्पृहः\nज्ञानोत्साहपरो भूयात् श्रद्दद्धानो निराकुलः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore cast aside all fears [on following this path] and shed all doubts. Giving up attachment or desire for anything, be ardent in seeking the ultimate knowledge with whole-hearted devotion and with a clear mind [without any trace of confusion]."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/5",
+      "url": "https://www.siva.sh/devikalottaragama/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "निर्ममः करुणोपेतः सर्वभूताभयप्रदः\nभजेत् कालोत्तरं देवि मुमुक्षुर्योगतत्परः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Claiming nothing as 'mine', filled with compassion, giving protection to all living beings so that no creature fears you, yearning for liberation, absorbed in yoga [union of jiva and Para, fusion of individual self with the universal Self], study this work Devikalottara and follow wholeheartedly and steadfastly the single path shown therein."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/10",
+      "url": "https://www.siva.sh/devikalottaragama/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "चित्ते चलति संसारो निश्चलो मोक्ष एव तु\nतस्माच्चित्तं स्थिरं कुर्यात् प्रज्ञया परया बुधः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the mind moves even a little, that is samsara [worldly bondage]; when the mind abides firmly and motionlessly [in the state of Self], that is mukti [liberation]. This is certain. Therefore know that the wise man must hold his mind firm by supreme Self-awareness."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/11",
+      "url": "https://www.siva.sh/devikalottaragama/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "एकान्तिकं सुखं यत्र तथाइवात्यन्तिकं भवेत्\nनिष्कर्मणि परे तत्त्वे को न रज्येत पण्डितः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The happiness attained in this aloneness is the highest, boundless bliss. Which learned person will not revel in that Supreme Reality, in which there is absolutely no action? Tell me."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/12",
+      "url": "https://www.siva.sh/devikalottaragama/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "निवृत्तो विषयज्ञानात् निष्कलज्ञानतत्परः\nअनिच्छन्नपि मेधावी लभते मोक्षमक्षयम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Being rid of the worldly knowledge, the great hero who has acquired pure wisdom, in which there are no sense-objects, and which is all pervading and without any form, will attain immutable moksha without fail, even though he may have no desire to attain liberation."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/16",
+      "url": "https://www.siva.sh/devikalottaragama/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "चक्राणि नाडयः पद्मदेवताबीजमण्डलम्\nरूपमित्यादिकं किञ्चिद् ध्येयं नैव कदाचन",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Instead of following this direct path, do not ever contemplate even in the least upon chakras [located in six adharas, centres in the body], nadis [subtle nerves that produce the ten divine sounds such as Pranava], the deities associated with the lotus seats [in the adhara chakras, beginning with Vinayaka], the mantraksharas [potent sound syllables for the worship of these deities] and the diverse mandala murtis [the God-aspects, starting from those controlling the sun, Surya Mandala, the moon, Chandra Mandala, and fire, Agni Mandala]."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/18",
+      "url": "https://www.siva.sh/devikalottaragama/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "नात्र पूजा नमस्कारो न जपो ध्यानमेव च\nकेवलं ज्ञानमित्युक्तं वेदितव्यं न किञ्चन",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There is no room for performing puja [worship of deities], namaskaram [paying homage like prostration], japa [incantation], dhyana [contemplation] and so on. Hear from me that the highest truth acclaimed in the Vedas, can be known only through jnana; hence, there is absolutely no need to know anything outside of oneself."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/20",
+      "url": "https://www.siva.sh/devikalottaragama/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "नात्र किञ्चिद्बहिर्नान्तं न मध्यं नाप्यधः क्वचित्\nसर्वाकारं निराकारं स्वसंवेद्यं विराजते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Unite with that one totality which is all-pervasive, which has no inside or outside, which is bereft of all [concept of] directions such as above, below and in between, which assumes all the forms in creation and yet is itself formless, which can be known only by itself, and which is self-luminous."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/21",
+      "url": "https://www.siva.sh/devikalottaragama/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "यद्यदालोक्य यो जन्तुः कुरुते कर्मसञ्चयम्\nतद्गतिर्जायते यस्मान् निरालोकं तु चिन्तयेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "People perform their actions having their own aims in mind, and they accordingly reap the consequences of their actions by attaining those aims. Therefore do not engage in such actions, which are not free from flaws [leading to bondage]. Turn the attention completely away from external objects and concentrate only upon that [the Self] which cannot be seen."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/22",
+      "url": "https://www.siva.sh/devikalottaragama/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "हेतुर्नास्ति फलं नास्ति नास्ति कर्म स्वभावतः\nअसद्भूतमिदं सर्वं नास्ति लोको न लौकिकः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In our natural state, actions, cause and result of such actions, and all the various other theories propounded [in the scriptures] do not exist. In fact, even the diverse world does not exist. As such even the worldly individual who is attached to [the various attractions of] the world is also non-existent."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/23",
+      "url": "https://www.siva.sh/devikalottaragama/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "निरालम्बमिदं सर्वं निरालम्बप्रकाशितम्\nनिरालम्बमिदं कृत्वा निरालम्बो भविष्यति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This entire universe is nothing but the niralamba [the reality which exists without any support]. Further, it shines being illumined by the niralamba. The yogi [with his mind turned inward] merges with this whole one with it by making every object in this world one with it. Know this."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/24",
+      "url": "https://www.siva.sh/devikalottaragama/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "व्योमाकारं महाशून्यं व्यापकं यो न भावयेत्\nसंसारी स भवेल्लोके बीजकोशक्रिमिर्यथा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If any person does not meditate on this great all-pervading void, which is the space of consciousness [chit-akasa], he will be a samsari [a worldly individual] for ever in bondage to worldly attachments, like the silkworm in its self-made cocoon. Understand this."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/25",
+      "url": "https://www.siva.sh/devikalottaragama/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "ज्ञानोत्पत्तिनिमित्तं तु क्रियाश्चर्याः प्रकीर्तिताः\nयोगं सालम्बनं त्यक्त्वा निष्प्रपञ्चं विचिन्तयेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Good actions and good conduct have been prescribed only to guide the seeker towards the path of acquiring knowledge. Therefore, giving up even salamba yoga* in which an object [such as a mantra or a form of God] is meditated upon in the mind, stay steadfast in your real state [sahaja swarupa], where the outside world is not perceived."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/27",
+      "url": "https://www.siva.sh/devikalottaragama/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "विषये लोलुपं चित्तं मर्कटादपि चञ्चलम्\nसर्वशून्यपदे स्थित्वा ततो निर्वाणमेष्यति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mind, hankering after things of the world, is more restless than a monkey. If one controls it from wandering after external things and holds it in the void of non-matter one will attain liberation directly."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/29",
+      "url": "https://www.siva.sh/devikalottaragama/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "आकाशमिव सर्वं तु सबाह्याभ्यन्तरं प्रिये\nपरानन्दमरूपं तु पश्यन्नानन्दभाग्भवेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This complete wholeness pervades inside and outside all creations like ether, merging with them, and is itself formless. Dear, those who are submerged in this supreme bliss become that supreme bliss themselves. See, how wonderful!"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/30",
+      "url": "https://www.siva.sh/devikalottaragama/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "निरिन्धनो यथा वह्निः स्वयमेव प्रशाम्यति\nग्राह्याभावान्मनस्तद्वत् स्वयमेव प्रलीयते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The expanding mind will attain peace, becoming still of its own accord, if it is deprived of something to hold on, just as fire gets extinguished gradually if not fed with fuel."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/31",
+      "url": "https://www.siva.sh/devikalottaragama/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "मोहिका मूर्च्छिका माया स्वप्नश्चेति चतुर्विधः\nसुषुप्तिर्जागृतिश्चैव सर्वमेतत् परित्यजेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "You must realise that the four states of infatuation, delusion, swoon [due to shock] and dreaming, as also sleeping and waking, are all to be dispelled."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/34",
+      "url": "https://www.siva.sh/devikalottaragama/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "यदा स्थिरं भवेच्चित्तं चालयन्न कथंचन\nन किञ्चिच्चिन्तयेत् तत्र स्थिरमेव तु कारयेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When once the mind becomes steady, it should not be disturbed in any way. There is no need to think even in the least of anything else, entertaining any doubts. Fixing the mind firmly in that state [of self-awareness], keep it still."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/35",
+      "url": "https://www.siva.sh/devikalottaragama/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "आश्रयालम्बनं चित्तं तद्वत् कुर्यान्निराश्रयम्\nचञ्चलं निश्चलं कुर्यात् निश्चलं न तु चालयेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Make the mind, which always clings to some support [attaching itself to sense-objects], devoid of all such supports. Making the mind, which is restless in clinging to external supports, motionless, do not disturb that tranquillity even a little."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/37",
+      "url": "https://www.siva.sh/devikalottaragama/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "तदेव जन्मसाफल्यं पाण्डित्यमिदमेव हि\nचलद्वायुसमं चित्तं निश्चलं ध्रियते हि यत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When one adopts the practice [sadhana] by means of which one's mind, which is restless like the wind, is made still perpetually, then the purpose of taking birth as a human being is fulfilled. That is also the mark of a true scholar."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/38",
+      "url": "https://www.siva.sh/devikalottaragama/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "नैवोर्ध्वं धारयेच्चित्तं न मध्यं नाप्यधः क्वचित्\nअन्तर्भावविनिर्मुक्तं सदा कुर्यान्निराश्रयम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Do not practise meditation by fixing the mind on the six adhara chakras, the ones that are up or down or in the middle, or anywhere else. Giving up all such meditations, make the mind always devoid of any support [either inside or outside]."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/39",
+      "url": "https://www.siva.sh/devikalottaragama/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "निद्रायां बोधयेच्चित्तं विक्षिप्तं शमयेत् पुनः\nपक्षद्वयपरित्यागे सम्प्राप्ते नैव चालयेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the mind falls asleep, awaken it. Then if it starts wandering, make it quiet. If you reach the state where there is neither sleep nor movement of mind, stay still in that, the natural [real] state."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/41",
+      "url": "https://www.siva.sh/devikalottaragama/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "सर्वालम्बनशून्यं च धारयित्वा मनो हृदि\nयज्ज्ञानं जायते स्पष्टं तदभ्यासपरो भवेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dispelling all attachments completely, and fixing that mind in the heart firmly, persist in your practice always in order to strengthen the awareness, which then shines forth with great effulgence and clarity."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/43",
+      "url": "https://www.siva.sh/devikalottaragama/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "देवा देव्यस्तथा चान्ये धर्माधर्मौ च तत्फलम्\nआश्रयाश्रयिविज्ञानं संसारस्य च बन्धनम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Gods and goddesses, merits, demerits and their fruits, which are likewise anya [other than oneself], objects of attachment and the knowledge of those objects — all these will lead one to bondage in mighty samsara."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/44",
+      "url": "https://www.siva.sh/devikalottaragama/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "आश्रयो द्वन्द्वमित्युक्तं द्वन्द्वत्यागात् परोदयः\nजीवन्मुक्तस्तदा योगी देहत्यागाद् विमुच्यते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All objects of attachments are said to be pairs of opposites [happiness and misery, good and bad, profit and loss, victory and defeat, and so on]. When one rises above those pairs of opposites, one realises the Supreme. Such a yogi is a jivanmukta, liberated from bondage. On discarding the body, he becomes a videhamukta."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/45",
+      "url": "https://www.siva.sh/devikalottaragama/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "वैराग्येण वपुस्त्यागो न वै कार्यो मनीषिणा\nआरम्भतः क्रियानाशे स्वयमेव विपत्स्यते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A wise man should not give up the body out of aversion to it. Know that when once the prarabdha karma [result of accumulated actions] which was responsible for the creation of the body ceases, the bodily burden will automatically fall off."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/46",
+      "url": "https://www.siva.sh/devikalottaragama/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "हृत्सरोजे ह्यहंरूपा या चितिर्निर्मलाचला\nअहङ्कारपरित्यागात् सा चितिर्मोक्षदायिनी",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The consciousness which shines as ‘I’ in the Heart-lotus is pure [flawless] and perfectly steady [without a trace of movement]. By destroying the ego, which rises [from that consciousness], that consciousness itself bestows the supreme joy of liberation. Be sure about it."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/47",
+      "url": "https://www.siva.sh/devikalottaragama/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "सर्वोपाधिविनिर्मुक्तं चिद्रूपं यन्निरन्तरम्\nतच्छिवो ऽहमिति ध्यात्वा सर्वासक्तिं विसर्जयेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With great devotion meditating constantly that “I am that Siva the form of the one consciousness that is always unsullied by any adjunct,” dispel all your attachments."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/48",
+      "url": "https://www.siva.sh/devikalottaragama/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "देशजात्यादिसम्बद्धान् वर्णाश्रमसमन्वितान्\nभावानेतान् परित्यज्य स्वभावं भावयेद्बुधः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Giving up all notions about country, caste, blemishless community, asrama [status as a bachelor, family man, ascetic or one who has renounced the world] and associated matters, hold on to and practise always meditation upon the Self, your own natural state."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/49",
+      "url": "https://www.siva.sh/devikalottaragama/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "अहमेको न मे कश्चिन् नाहमन्यस्य कस्यचित्\nन तं पश्यामि यस्याहं तं न पश्यामि यो मम",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I alone am. No one belongs to me; nor do I belong to anyone else. I can see no one who can call me his; neither can I see anyone who is mine. I am all alone."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/51",
+      "url": "https://www.siva.sh/devikalottaragama/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "अशरीरं यदात्मानं पश्यति ज्ञानचक्षुषा\nतदा भवति शान्तात्मा सर्वतो विगतस्पृहः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The day one is able to see oneself with his inner eye as not the body, all his desires vanish, and he experiences perfect peace."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/52",
+      "url": "https://www.siva.sh/devikalottaragama/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "यो ऽसौ सर्वेषु शास्त्रेषु पठ्यते ह्यज ईश्वरः\nअकायो निर्गुणो ह्यात्मा सो ऽहमस्मि न संशयः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who is described in the scriptures as the unborn and Lord, I am He, the Atman [self], who is for ever without form or qualities. There is absolutely no doubt about it."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/53",
+      "url": "https://www.siva.sh/devikalottaragama/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "विज्ञाप्तिमात्रो हि सदा विशुद्धः सर्वत्र यस्मात्सततं विमुक्तः\nनादेयहेयो ह्यहमप्रतर्क्यस् तस्मात्सदा ब्रह्ममयो विशोकः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I am pure Awareness, immaculate, perfectly liberated; and for ever present everywhere. I am indeterminable. No one can grasp me or leave me. I am free from sorrow. I am always brahma-mayam [of the nature of Brahman]."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/55",
+      "url": "https://www.siva.sh/devikalottaragama/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "ईशो ऽहमेवास्य चराचरस्य पिता च माता च पितामहश्च\nध्यानं समास्थाय पदं चतुर्थं ध्यायन्ति मामेव विमुक्तिकामाः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thinking, “I am the Lord of all creations, moving or stationary, I remain as father, mother and father’s father for the universe”, aspirants for mukti contemplate with concentration and ardour only upon Me, who am that great Turiya state [the substratum of the waking, dream and sleep states]."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/57",
+      "url": "https://www.siva.sh/devikalottaragama/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "तपोभिरुग्रैर्विविधैश्च दानैर् मामेव सर्वे प्रतिपूजयन्ति\nभूतानि चाहं स्थिरजङ्गमानि यावन्ति चान्यान्यहमेव तानि",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By many kinds of rare austerities and charities, everyone worships only Me. Know that this vast creation, moving and stationary, and all objects, are nothing but Me, the Infinite One."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/58",
+      "url": "https://www.siva.sh/devikalottaragama/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "न स्थूलसूक्ष्मो न च शून्यरूपो ज्ञानैकरूपो जगदेकबन्धुः\nनिरन्तरो निर्मल ईश्वरो ऽहं स्वप्नाद्यवस्थाच्युतिनिष्प्रपञ्चः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I am not the gross body, nor am I the subtle body. I am also not the causal body. I am the kinsman of the universe. I am the One who is of the nature of transcendental knowledge. I am moreover the eternal One, the Lord, the taintless One, the One who is devoid of the state [of waking, dream and sleep], the One who is devoid of the universe."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/60",
+      "url": "https://www.siva.sh/devikalottaragama/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "सनातनं ब्रह्म निरन्तरं यत् पदे पदे सो ऽहमिति प्रपश्येत्\nयो भावतस्तिष्ठति निष्प्रकम्पः स ब्रह्मभूतो ऽमृततामुपैति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Repeatedly see thus: “I am He, the eternal, omnipresent Reality which is Brahman.” Meditating thus for a long time, whoever abides imperturbably will become the Supreme Brahman, thereby attaining immortality."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/61",
+      "url": "https://www.siva.sh/devikalottaragama/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "ज्ञानमेवं वरारोहे कथितं मोक्षसिद्धये\nआचारं कथ्यमानं तु साम्प्रतं शृणु तं मया",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having thus explained the nature of knowledge to enable everyone to attain liberation, which is always available, I shall now proceed to describe the conduct to be adopted by seekers. Noble Lady, listen to them calmly."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/62",
+      "url": "https://www.siva.sh/devikalottaragama/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "न स्नानं न जपः पूजा होमो नैव च साधनम्\nअग्निकार्यादिकार्यं च नैतस्यास्ति महेश्वरि",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Queen among women! Know that bathing in holy waters, repeating holy names or words [mantras], performing daily homa [sacred offering in specially prepared fire], worship, other oblations in lustrous fire, or any other means [sadhana] to be followed after great study, are never required for him [the earnest aspirant seeking liberation]."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/63",
+      "url": "https://www.siva.sh/devikalottaragama/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "नियमो ऽपि न तस्यास्ति क्षेत्रपीठे च सेवनम्\nनार्चनं पितृकार्यादि तीर्थयात्रा व्रतानि च",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Niyamas [strict rules of conduct such as what to eat, when to eat, how to eat, what to wear, where to sit and so on], worship of deities in sacred places, namaarchanas [worship of deities by reciting sacred names], pitru-karmas [oblations etc. carried out for the sake of forefathers to help them reach a high state], pilgrimage to holy places which have come forth on earth, and observance of great vows, are all not for him [the earnest aspirant], if considered deeply."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/64",
+      "url": "https://www.siva.sh/devikalottaragama/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "धर्माधर्मफलं नास्ति न तिथिर्लौकिकक्रिया\nसन्त्यजेत्सर्वकर्माणि लोकाचारं च सर्वशः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He does not reap the fruit of actions, good or bad. Important dates and special observances zealously followed by the world are not for him. Give up all actions and all kinds of worldly codes of conduct."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/65",
+      "url": "https://www.siva.sh/devikalottaragama/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "समयाचारनिःशेषान् कृत्यजातं तु बन्धनम्\nसंकल्पं च विकल्पं च ये चान्ये कुलधर्मिकाः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Renounce completely all religious edicts and disciplines. Since all kinds of action result in bondage, give up all action-plans, mental conflicts, and attachment to one's caste-duties."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/66",
+      "url": "https://www.siva.sh/devikalottaragama/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "सिद्धीश्च विविधाकाराः पातालादि रसायनम्\nप्रत्यक्षेणापि लभ्येरन् नैव गृह्णीत साधकः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even if the aspirant acquires many kinds of supernatural powers and magical powers such as visualising what is buried underneath the earth, and can demonstrate them before the world, he should give up mental attachment to them."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/67",
+      "url": "https://www.siva.sh/devikalottaragama/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "सर्वे ते पशुबन्धाः स्युर् अधोमार्गप्रदायकाः\nएतैर्नास्ति परा मुक्तिश् चिद्रूपं व्यापकं विना",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All these [powers] are only bondages to the individual soul. Further they drag one to follow a low path. The supreme joy of liberation does not lie in any of them, but only in the Infinite Consciousness."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/68",
+      "url": "https://www.siva.sh/devikalottaragama/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "येन केन विशेषेण सर्वावस्थो ऽपि योगधृक्\nक्षेत्रपीठे च सन्देहाद् वर्जयेद्यदि कौतुकम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One must engage unfailingly in yoga [the practice of Self-abidance] in all conditions, without allowing any special event to affect one adversely. If, due to doubts, delusion arises in the form of attraction to worship in holy places and temples [on account of past practices and vasanas], reject it immediately."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/69",
+      "url": "https://www.siva.sh/devikalottaragama/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "कृमिकीटपतङ्गाश्च तथा देवि वनस्पतीन्\nन नाशयेद् बुधो जीवान् परमार्थमतिर्यतः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Listen to me, Lady! Know that only the wise man who never does anything which leads to the destruction of any form of life, such as insects, worms, birds or plants, is a person who is seeking true knowledge."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/70",
+      "url": "https://www.siva.sh/devikalottaragama/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "न मूलोत्पाटनं कुर्यात् पत्त्रच्छेदं विवर्जयेत्\nभूतपीडां न कुर्वीत पुष्पाणां च निकृन्तनम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He [the true aspirant] should not pull out tender roots [of fragrant plants, which is often done for worship]; he should not even pluck the leaves; he should not harm any living thing out of anger; he should not heartlessly pluck even flowers."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/71",
+      "url": "https://www.siva.sh/devikalottaragama/71",
+      "position": 71,
+      "inLanguage": "sa",
+      "text": "स्वयंपतितपुष्पैस्तु कर्तव्यं शिवपूजनम्\nमारणोच्चाटनादीनि विद्वेषस्तम्भने तथा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He should worship Lord Siva using only flowers that have fallen naturally. He should not indulge in vile practices such as marana [causing destruction through the use of certain mantras] uchadana [driving one out with the force of mantras], vidveshana [causing mutual hatred between friends], the well-known sthambana [freezing one's capabilities], causing fever, putting into action evil spirits, causing agitation, wrongly taking control of others, attracting and infatuating others, and so on. Abandon the worship of stones, wooden objects and similar articles."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/72",
+      "url": "https://www.siva.sh/devikalottaragama/72",
+      "position": 72,
+      "inLanguage": "sa",
+      "text": "ज्वरभूतग्रहावेशवश्याकर्षणमोहनम्\nन कुर्यात् क्षुद्रकर्माणि काष्ठपाषाणपूजनम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He should worship Lord Siva using only flowers that have fallen naturally. He should not indulge in vile practices such as marana [causing destruction through the use of certain mantras] uchadana [driving one out with the force of mantras], vidveshana [causing mutual hatred between friends], the well-known sthambana [freezing one's capabilities], causing fever, putting into action evil spirits, causing agitation, wrongly taking control of others, attracting and infatuating others, and so on. Abandon the worship of stones, wooden objects and similar articles."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/77",
+      "url": "https://www.siva.sh/devikalottaragama/77",
+      "position": 77,
+      "inLanguage": "sa",
+      "text": "ईर्ष्यां पैशुन्यदम्भे च रागं मात्सर्यमेव च\nकामक्रोधौ भयं शोकं त्यजेत्सर्वं शनैः शनैः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Gradually and completely get rid of jealousy, slander, pomp, passion, consequent hatred, desire, anger, fear and sorrow."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/78",
+      "url": "https://www.siva.sh/devikalottaragama/78",
+      "position": 78,
+      "inLanguage": "sa",
+      "text": "सर्वद्वन्द्वविनिर्मुक्तः सन्ततं जनवर्जितः\nअनेनैव शरीरेण सर्वज्ञः सन् प्रकाशते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If a man is free from all the pairs of opposites and always lives in solitude [established in himself alone], he gains perfect wisdom even while in the present body and shines forth with great effulgence. Know this."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/80",
+      "url": "https://www.siva.sh/devikalottaragama/80",
+      "position": 80,
+      "inLanguage": "sa",
+      "text": "अणिमादिगुणावाप्तिर् जायतां वा न जायताम्\nतथापि मुच्यते देही पतिं विज्ञाय निर्मलम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Know that the pure flawless person will experience that blemishless Lord [the Supreme Brahman] and positively attain Liberation whether he gets attended by the supernatural powers or not."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devikalottaragama/81",
+      "url": "https://www.siva.sh/devikalottaragama/81",
+      "position": 81,
+      "inLanguage": "sa",
+      "text": "पञ्चभूतात्मको देहः शिवस्तत्रैव तिष्ठति\nशिवाद्यवनिपर्यन्तो लोको ऽयं शङ्करात्मकः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The body is a form constituted of the five elements [earth, water, fire, air and ether]. The one all-pervading Siva is also nicely seated there. Hence the entire universe, right from the indivisible all-pervading Sivam [the highest and most abstract tattva or principle] to this world, is the form of Sankara."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devikalottaragama"
+      }
+    }
+  ]
+}

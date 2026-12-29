@@ -1,0 +1,787 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45",
+  "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45",
+  "lite:kind": "chapter",
+  "position": 45,
+  "name": "Symptoms and Treatment of Hemorrhage (Rakta-pitta)",
+  "alternativeHeadline": " रक्तपित्तप्रतिषेधाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra"
+  },
+  "lite:totalVerses": 45,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/1",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो रक्तपित्तप्रतिषेधं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the Chapter which deals with the symptoms and) medical treatment of Hemorrhage."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/2",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/3",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "क्रोधशोकभयायासविरुद्धान्नातपानलान् | कट्वम्ललवणक्षारतीक्ष्णोष्णातिविदाहिनः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Excessive indulgence in grief, fear, anger, physical exertion, and exposure to the sun, as well as consumption of pungent, sour, salty, alkaline, sharp, hot, or fiery foods and drinks, can aggravate the condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/4",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "नित्यमभ्यसतो दुष्टो रसः पित्तं प्रकोपयेत् | विदग्धं स्वगुणैः पित्तं विदहत्याशु शोणितम् ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The constantly aggravated chyle (Rasa) increases Pitta, which, when disturbed, causes the Pitta to burn its own essence, rapidly affecting the blood (Shonita)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/5",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "ततः प्रवर्तते रक्तमूर्ध्वं चाधो द्विधाऽपि वा  आमाशयाद्व्रजेदूर्ध्वमधः पक्वाशयाद्व्रजेत् ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, the blood may flow upwards from the stomach (Amashaya) or downwards from the intestines (Pakvashaya), or it may flow through both in a dual manner."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/6",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "विदग्धयोर्द्वयोश्चापि  द्विधाभागं  प्रवर्तते | केचित् सयकृतः प्लीह्नः प्रवदन्त्यसृजो गतिम् ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of both the liver and the spleen being affected, the blood may flow in two distinct directions. Some say that the blood moves towards the spleen and liver, causing an abnormal flow of blood."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/7",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": " ऊर्ध्वं साध्यमधोयाप्यमसाध्यं युगपद्गतम् |  सदनं शीतकामित्वं कण्ठधूमायनं वमिः ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The blood that flows upwards is treatable, while the blood that flows downwards is considered difficult to cure. When the blood flows simultaneously in both directions, it leads to symptoms such as a sensation of coldness, a desire for cool things, a choking feeling in the throat, coughing, and vomiting."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/8",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "लोहगन्धिश्च निःश्वासो भवत्यस्मिन् भविष्यति |  बाह्यासृग्लक्षणैस्तस्य सङ्ख्यादोषोच्छ्रितीर्विदुः ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this condition, there will be a smell of iron and difficulty in breathing. The external symptoms of this condition, such as the characteristics of blood and the involvement of the doshas, are understood and classified based on the nature of the discharge and the symptoms present."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/9",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "दौर्बल्यश्वासकासज्वरवमथुमदास्तन्द्रितादाहमूर्च्छा भुक्ते चान्ने विदाहस्त्वधृतिरपि सदा हृद्यतुल्या च पीडा | तृष्णा कण्ठस्य भेदः शिरसि च दवनं  पूतिनिष्ठीवनं च द्वेषो भक्तेऽविपाको विरतिरपि रते रक्तपित्तोपसर्गाः ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms of Rakta-Pitta (hemorrhage) include weakness, difficulty in breathing, cough, fever, vomiting, excessive thirst, and a sense of burning. There may also be feelings of fatigue, fainting, and a constant burning sensation in the body. The person may experience digestive disturbances, such as indigestion or a lack of appetite. There will also be pain and discomfort in the throat, head, and chest, along with a feeling of aversion to food and an impaired sense of taste. These signs indicate the presence of an aggravation of the Pitta dosha, which causes the symptoms associated with Rakta-Pitta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/10",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": " मांसप्रक्षालनाभं क्वथितमिव च यत् कर्दमाम्भोनिभं वा मेदःपूयास्रकल्पं  यकृदिव यदि वा पक्वजम्बूफलाभम् | यत् कृष्णं यच्च नीलं भृशमतिकुणपं यत्र चोक्ता विकारास्तद्वर्ज्यं रक्तपित्तं सुरपतिधनुषा यच्च तुल्यं विभाति ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The ejected blood in Rakta-Pitta resembles various forms of impurities and abnormal fluids, such as the washings of meat, like a decoction of drugs, or it may appear like turbid water or fat. It can also resemble the excretion from the liver, or look like a ripe Jambu fruit, which is dark or blackish. The blood may be seen as either very dark or blue, or have a foul odor, or may resemble a mixture of different colors similar to a rainbow. Such blood, along with the associated symptoms, is considered an indication of a severe or incurable case of Rakta-Pitta, and such characteristics should be avoided."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/11",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "नादौ सङ्ग्राह्यमुद्रिक्तं यदसृग्बलिनोऽश्नतः | तत् पाण्डुग्रहणीकुष्ठप्लीहगुल्मज्वरावहम् ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The blood that is collected or absorbed from the body and is associated with any of the following conditions—paleness (Pandu), anemia (Grahani), skin diseases (Kushta), spleen enlargement (Pleeha), tumors (Gulma), or fever (Jwara)—is considered to be of a harmful nature. This type of blood, when consumed or when it finds an outlet, can lead to aggravation of these conditions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/12",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "अधःप्रवृत्तं वमनैरूर्ध्वगं च विरेचनैः | जयेदन्यतरद्वाऽपि क्षीणस्य शमनैरसृक् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the blood moves downward, it is treated with emetics, and when it moves upward, it is treated with purgatives. In either case, if the patient is weak, soothing remedies should be used to calm the blood. Both treatments help in controlling the discharge of blood."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/13",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "अतिप्रवृद्धदोषस्य पूर्वं लोहितपित्तिनः | अक्षीणबलमांसाग्नेः कर्तव्यमपतर्पणम् ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases where the doshas (bodily humors) have excessively increased, especially in individuals with aggravated red bile (lohitapittina) and weakened strength, muscle tone, or digestive fire (agni), it is important to first perform fasting (apatarpana). This helps in reducing the excess doshas and restores balance before proceeding with further treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/14",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "लङ्घितस्य ततः पेयां विदध्यात् स्वल्पतण्डुलाम् | रसयूषौ प्रदातव्यौ सुराभिस्नेहसंस्कृतौ | तर्पणं पाचनं लेहान् सर्पींषि विविधानि च ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After fasting (langhita), the patient should be given a light diet such as a small quantity of rice (tandula) along with medicinal liquids. The liquid should be prepared with substances like wine (sura) and fats (sneh), which are beneficial for nourishment and rejuvenation. Additionally, therapeutic measures like tarpana (nourishing treatments), pachana (digestive treatments), and various lehans (medicinal pastes) and sarpinis (ghee preparations) should be used to promote healing and restore balance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/15",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": " द्रक्षामधुककाश्मर्यसितायुक्तं विरेचनम् | यष्टीमधुकयुक्तं च सक्षौद्रं वमनं हितम् ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A purgative preparation should be made using a combination of draksha (grapes), madhuka (licorice), and kashmarya, which is beneficial for the patient. Similarly, for vomiting (vaman), a mixture of yashtimadhu (licorice) and honey should be used as it is also considered helpful."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/16",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "पयांसि शीतानि रसाश्च जाङ्गलाः सतीनयूषाश्च सशालिषष्टिकाः | पटोलशेलूसुनिषण्णयूथिकावटातिमुक्ताङ्कुरसिन्दुवारजम् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The recommended diets include cold beverages (payansi), jungle herbs (rasas), and various medicinal drinks like those prepared with Shali rice and Shashtika grains. Also suggested are tender leaves of Patola, Shelu, Sunishanna, Yuthika, Atimukta, and sprouts of Vata, along with Sindhuvara (Nirgundi) to be used as pot-herbs and cooked with clarified butter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/17",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "हितं च शाकं घृतसंस्कृतं सदा तथैव धात्रीफलदाडिमान्वितम् | रसाश्च पारावतशङ्खकूर्मजास्तथा यवाग्वो विहिता घृतोत्तराः ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The beneficial vegetables (shaka) should be prepared with clarified butter. It is also recommended to include the fruits of Dhatri (Indian gooseberry) and Pomegranate in the diet. Additionally, various medicinal drinks, including those prepared with the essence of Paravata (a plant), Shankha (conch), Kūrma (tortoise), and those containing barley and other grains, should be used. These drinks should be mixed with clarified butter for improved therapeutic effect."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/18",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "सन्तानिकाश्चोत्पलवर्गसाधिते क्षीरे प्रशस्ता मधुशर्करोत्तराः | हिमाः प्रदेहा मधुरा गणाश्च ये घृतानि पथ्यानि रक्तपित्तिनाम् ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The beneficial preparations for those suffering from Rakta-pitta include milk that is enriched with the essence of lotuses (Utpala) and other similar herbs. These should be sweetened with honey and sugar. Additionally, cooling substances (hima) and medicinal pastes (gana) that are sweet in nature and mixed with clarified butter are considered ideal for the treatment of Rakta-pitta. These remedies help in pacifying the excess Pitta and alleviating its symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/19",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "मधूकशोभाञ्जनकोविदारजैः प्रियङ्गुकायाः कुसुमैश्च चूर्णितैः | भिषग्विदध्याच्चतुरः समाक्षिकान् हिताय लेहानसृजः प्रशान्तये ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should prepare a beneficial medicinal powder by mixing the flowers of Madhuka (Madhuca), Shobhanjana, Kovidara, and Priyangu. This mixture, when ground into a fine powder, should be given to the patient to be licked, as it helps in calming and treating the symptoms of Rakta-pitta. This remedy aids in soothing the aggravated doshas and alleviating the excessive bleeding associated with the condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/20",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "लिह्याच्च दूर्वावटजांश्च पल्लवान् मधुद्वितीयान् सितकर्णिकस्य  च | हितं च खर्जूरफलं समाक्षिकं फलानि चान्यान्यपि तद्गुणान्यथ ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should lick a mixture of the tender leaves of Durva (Cynodon dactylon), Vata (Ficus), and Palala (a type of herb), along with Madhuka, Shobhanjana, and Sitakarnika. Additionally, dates, Khajura fruits, and other similar beneficial fruits should be included in the treatment. These remedies help in balancing the doshas, specifically addressing the symptoms of Rakta-pitta and promoting healing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/21",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "रक्तातिसारप्रोक्तांश्च योगानत्रापि योजयेत् |  शुद्धेक्षुकाण्डमापोथ्य नवे कुम्भे हिमाम्भसा ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should also employ the yogas (medicinal preparations) mentioned for treating blood-dysentery (Rakta-atisara). These should be combined with the fresh sugarcane root and the water of new clay pitchers, which have been cooled with ice or cold water. This combination helps in controlling the excessive bleeding and alleviating the symptoms of Rakta-pitta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/22",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "योजायित्वा क्षिपेद्रात्रावाकाशे सोत्पलं तु तत् | प्रातः स्रुतं क्षौद्रयुतं पिबेच्छोणितपित्तवान् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mixture should be prepared and kept overnight in an open space. In the morning, it should be strained and consumed, mixed with honey. This preparation is beneficial for those suffering from Rakta-pitta (hemorrhage or blood disorders)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/23",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": " पिबेच्छीतकषायं वा जम्ब्वाम्रार्जुनसम्भवम् | उदुम्बरफलं पिष्ट्वा पिबेत्तद्रसमेव वा ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should drink either a decoction of the coconut or a mixture made from the juice of Jambu, Amra, or Arjuna. Alternatively, the juice of Udumbara fruit should be consumed after it has been crushed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/24",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "त्रपुषीमूलकल्कं वा सक्षौद्रं तण्डुलाम्बुना | पिबेदक्षसमं कल्कं यष्टीमधुकमेव वा ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should drink a paste of Trapushi root mixed with honey and rice-water, or a paste made from Aksasa (a type of herb) mixed with honey, or a paste of Yastimadhu (Licorice) with the same ingredients."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/25",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "चन्दनं मधुकं रोध्रमेवमेव समं पिबेत् | करञ्जबीजमेवं वा सिताक्षौद्रयुतं पिबेत् ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should drink a mixture of Chandana (Sandalwood), Madhuka (Licorice), and Rodhra in equal proportions, or a preparation made from Karanja seeds mixed with sugar and honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/26",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "मज्जानमिङ्गुदयस्यैवं पिबेन्मधुकसंयुतम् | सुखोष्णं लवणं बीजं कारञ्जं दधिमस्तुना ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should drink a mixture of the marrow of Ingudi (a type of tree), combined with Madhuka (Licorice), along with warm, salty water, Karanja seeds, and yogurt."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/27",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "पिबेद्वाऽपि त्र्यहं मर्त्यो रक्तपित्ताभिपीडितः | रक्तपित्तहराः शस्ताः षडेते योगसत्तमाः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person suffering from blood-related disorders (Raktapitta) should drink these remedies for three days. The six most excellent remedies (yogas) mentioned here are effective in alleviating the condition of Raktapitta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/28",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "पथ्याश्चैवावपीडेषु घ्राणतः प्रस्रुतेऽसृजि |  अतिनिस्रुतरक्तो वा क्षौद्रयुक्तं पिबेदसृक् | यकृद्वा भक्षयेदाजमामं पित्तसमायुतम् ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of blood disorders, when there is excessive bleeding or when blood flows excessively from the nose or any other orifice, the patient should drink blood mixed with sugar. Alternatively, the patient can consume meat, such as lamb, mixed with bile, which helps balance the Pitta dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/29",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "पलाशवृक्षस्वरसे विपक्वं सर्पिः पिबेत् क्षौद्रयुतं सुशीतम् | वनस्पतीनां स्वरसैः कृतं वा सशर्करं क्षीरघृतं पिबेद्वा ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient suffering from blood-related disorders should drink clarified butter mixed with sugar and the juice of the Palasha tree. Alternatively, they can consume milk or clarified butter mixed with juices of other plants, sweetened with sugar, as these are beneficial for cooling and balancing the Pitta dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/30",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "द्राक्षामुशीराण्यथ पद्मकं सिता पृथक्पलांशान्युदके समावपेत् | स्थितं निशां तद्रुधिरामयं जयेत् पीतं पयो वाऽम्बुसमं हिताशिनः ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person suffering from blood-related issues should consume a mixture of grapes, Ushira (Vetiver), Padmaka, white mustard, and other ingredients, separately or combined with water. If this mixture is consumed at night, it helps in overcoming the blood disorders. Drinking water or milk with this mixture is beneficial for those who are on a proper diet."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/31",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "तुरङ्गवर्चःस्वरसं समाक्षिकं पिबेत् सिताक्षौद्रयुतं वृषस्य वा | लिहेत्तथा वास्तुकबीजचूर्णं क्षौद्रान्वितं तण्डुलसाह्वयं वा ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person affected by blood disorders should consume the juice of the horse's liver, mixed with white sugar and possibly with the juice of a bull. Alternatively, they can lick a mixture of architectural seed powder, combined with sugar or with rice flour."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/32",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "लिह्याच्च लाजाञ्जनचूर्णमेकमेवं सिताक्षौद्रयुतां तुगाख्याम् | द्राक्षां सितां तिक्तकरोहिणीं च हिमाम्बुना वा मधुकेन युक्ताम् ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person should lick a powder of rice bran and black gram, mixed with white sugar. Alternatively, they can take dried grapes, white sugar, and bitter gourd combined with cold water or honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/33",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "पथ्यामहिंस्रां रजनीं घृतं च लिह्यात्तथा शोणितपित्तरोगी |  वासाकषायोत्पलमृत्प्रियङ्गुरोध्राञ्जनाम्भोरुहकेशराणि ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient suffering from blood-related disorders (like blood diseases or pitta) should lick medicinal substances such as non-violent nightshade, ghee, the decoction of Vasa (Adhatoda vasica), the nectar of lotus, the fruit of the Priyangu (Callicarpa macrophylla), and the flowers of the Rudra (Calotropis) and the hair of the water lily."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/34",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "पीत्वा सिताक्षौद्रयुतानि जह्यात् पित्तासृजो वेगमुदीर्णमाशु |  गायत्रिजम्ब्वर्जुनकोविदारशिरीषरोध्राशनशाल्मलीनाम् ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Drinking liquids mixed with sugar and honey, the patient suffering from pitta-related disorders should promptly alleviate the flow of blood caused by the intense heat. The remedies include the use of Gayatri, Jambava, Arjuna, Kovidara, Shirish, Rudra, and Ashana Shalmali, as well as the associated medicines."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/35",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "पुष्पाणि शिग्रोश्च विचूर्ण्य लेहो मध्वन्वितः शोणितपित्तरोगे |  सक्षौद्रमिन्दीवरभस्मवारि करञ्जबीजं मधुसर्पिषी  च ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The flowers and the roots should be crushed into a paste and mixed with honey, and this mixture is beneficial for treating blood disorders and pitta-related diseases. It should be combined with honey, sugar, and other ingredients such as Karanja seeds, and applied with clarified butter (ghee) or other oils."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/36",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "जम्ब्वर्जुनाम्रक्वथितं च तोयं घ्नन्ति त्रयः पित्तमसृक् च योगाः |  मूलानि पुष्पाणि च मातुलुङ्ग्याः पिष्ट्वा पिबेत्तण्डुलधावनेन ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The decoction of Jamun, Arjuna, and Mango, when taken, eliminates the three types of pitta and blood disorders. The roots, flowers, and the fruit of the Matulunga (bitter orange) should be ground and consumed with water or rice water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/37",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "घ्राणप्रवृत्ते जलमाशु देयं सशर्करं नासिकया पयो वा |  द्राक्षारसं क्षीरघृतं पिबेद्वा सशर्करं चेक्षुरसं हिमं वा ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When there is a nasal discharge, water mixed with sugar or milk should be given for inhalation through the nose. Alternatively, the juice of grapes, milk, or ghee mixed with sugar, or the juice of sugarcane mixed with ice, should be consumed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/38",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "शीतोपचारं मधुरं च कुर्याद्विशेषतः शोणितपित्तरोगे |  द्राक्षाघृतक्षौद्रसितायुतेन विदारिगन्धादिविपाचितेन ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Special treatment for a sweet and cooling effect should be performed in cases of blood disorders and bile-related diseases. This includes the use of ghee, sugar, and grape juice, mixed with Vidari (Indian Kudzu), and other substances having a cooling and beneficial effect.Special treatment for a sweet and cooling effect should be performed in cases of blood disorders and bile-related diseases. This includes the use of ghee, sugar, and grape juice, mixed with Vidari (Indian Kudzu), and other substances having a cooling and beneficial effect.Special treatment for a sweet and cooling effect should be performed in cases of blood disorders and bile-related diseases. This includes the use of ghee, sugar, and grape juice, mixed with Vidari (Indian Kudzu), and other substances having a cooling and beneficial effect.Special treatment for a sweet and cooling effect should be performed in cases of blood disorders and bile-related diseases. This includes the use of ghee, sugar, and grape juice, mixed with Vidari (Indian Kudzu), and other substances having a cooling and beneficial effect.Special treatment for a sweet and cooling effect should be performed in cases of blood disorders and bile-related diseases. This includes the use of ghee, sugar, and grape juice, mixed with Vidari (Indian Kudzu), and other substances having a cooling and beneficial effect.Special treatment for a sweet and cooling effect should be performed in cases of blood disorders and bile-related diseases. This includes the use of ghee, sugar, and grape juice, mixed with Vidari (Indian Kudzu), and other substances having a cooling and beneficial effect."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/39",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "क्षीरेण चास्थापनमग्र्यमुक्तं हितं घृतं चाप्यनुवासनार्थम् |  प्रियङ्गुरोध्राञ्जनगैरिकोत्पलैः सुवर्णकालीयकरक्तचन्दनैः ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The primary treatment involves the application of milk for healing, followed by the use of ghee for lubrication. Additionally, a mixture of Priyangu, Oud (Agarwood), camphor, Gairika (Red Sandalwood), lotus, golden-colored and red sandalwood should be used for further treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/40",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "सिताश्वगन्धाम्बुदयष्टिकाह्वयैर्मृणालसौगन्धिकतुल्यपेषितैः | निरूह्य चैनं पयसा समाक्षिकैर्घृतप्लुतैः शीतजलावसेचितम् ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mixture should be made from white Ashvagandha, fragrant water lilies, and similar fragrant substances. After preparing the paste, it should be applied with milk mixed with medicinal herbs, and then covered with ghee and cold water for treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/41",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "क्षीरौदनं भुक्तमथानुवासयेद्घृतेन यष्टीमधुसाधितेन च | अधोवहं शोणितमेष नाशयेत्तथाऽतिसारं रुधिरस्य दुस्तरम् ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After consuming milk rice, one should follow it with a treatment using ghee mixed with licorice and honey. This helps to eliminate the downward flow of blood and also alleviates severe diarrhea associated with blood disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/42",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "विरेकयोगे त्वति चैव शस्यते... |  ... वाम्यश्च रक्ते विजिते बलान्वितः ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of purgation therapy, when the balance is restored, it is beneficial for the body. The disorder caused by the blood (as in blood-purging or related issues) is subdued, and when the forces are controlled, there is strength and vigor."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/43",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": " एवंविधा उत्तरबस्तयश्च मूत्राशयस्थे रुधिरे विधेयाः |  प्रवृत्तरक्तेषु च पायुजेषु कुर्याद्विधानं खलु रक्तपैत्तम् ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, in cases involving the bladder and the blood (related to disorders of the urinary system and blood), the treatment should be carefully prescribed. When the blood begins to flow, and in conditions related to bile, the method should be followed to address blood disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/44",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "विधिश्चासृग्दरेऽप्येष स्त्रीणां कार्यो विजानता | शस्त्रकर्मणि रक्तं च यस्यातीव प्रवर्तते ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment should be known for cases where there is excessive bleeding, particularly in women. In situations where blood flows excessively, especially during surgical procedures, it is essential to understand how to manage the blood flow effectively."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/45",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "त्रयाणामपि दोषाणां शोणितेऽपि च सर्वशः | लिङ्गान्यालोक्य कर्तव्यं चिकित्सितमनन्तरम् ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For all three doshas (Vata, Pitta, and Kapha), and in cases of blood disorders, one must observe the symptoms and then proceed with the appropriate treatment accordingly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45"
+      }
+    }
+  ]
+}

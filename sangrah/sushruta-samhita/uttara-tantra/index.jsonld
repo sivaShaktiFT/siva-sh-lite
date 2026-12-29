@@ -1,0 +1,352 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra",
+  "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra",
+  "lite:kind": "book",
+  "position": 6,
+  "name": "Uttara Tantra",
+  "alternativeHeadline": "उत्तरतन्त्रम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/sushruta-samhita"
+  },
+  "lite:totalChapters": 66,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/1",
+      "lite:sha256": "64eb89fd601b589c5f908188e540f0256f10086d3101f70f94775a0ebde45d60"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/2",
+      "lite:sha256": "26bb3cefca6e293855f30db7a17141d71ccc24037921286524501dbd57c7b2ce"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/3",
+      "lite:sha256": "6876b354e1256d60416b374602f9a44ee88925a9165b4f3c79de8d9f3cea9e56"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/4",
+      "lite:sha256": "27a3c800bdb986d715160cec0a060b54e6258d1bd9477ca47f70f04de279eff8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/5",
+      "lite:sha256": "86bb08aaad01cec23485a360f5bbf6487b84aa547c37a0b1f3a05986bf91e81e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/6",
+      "lite:sha256": "9e2a67781c2e56fdf03efe1bb11d7fb1bfc58e623bfb5825e5e971f1b74747f0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/7",
+      "lite:sha256": "bacc6e9e95a51b854a8109843da7b0cff8d4524819b8709801249f2d1e2b8336"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/8",
+      "lite:sha256": "b61597fc2080e7358adf691562d8495067ab16635d8580dabfb0d7b4fcb7c89d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/9",
+      "lite:sha256": "e7ca4c4ec8b68bcf88f734252283ffb991768dc4dc18368e618beb0704af6b17"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/10",
+      "lite:sha256": "675437852c38ccbf5bae4f4061ad4e714b80bdd55d4c85c6becc1921431faca0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/11",
+      "lite:sha256": "37dac59e1abd1da3937a1b8045694937df0c7a82aed91ff433b122aea2ed9f33"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/12",
+      "lite:sha256": "7a2c7bb60a1b317141d5b919818d710a1206591c19ccb6dc3cf3dcbb65e18b39"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/13",
+      "lite:sha256": "9339c7b4ebf1ec102f98c02e2898852c66f99f935df112500328de2ddc84ee64"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/14",
+      "lite:sha256": "91a05a4792059c95b8022775a684305856df2bb3e4a7b0b59467a473e5dcfaf7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/15",
+      "lite:sha256": "a70d0bfac0f723072688312693c0d6c1148bcf274c717cd524f9f9461e3961f2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/16",
+      "lite:sha256": "a419cf85b50f4a8b42efa26e28f27de8ea196fa01a77155e27af7bfccc22a83f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/17",
+      "lite:sha256": "11c202d5c83ba33ed7697efd8e86e2379c86cc0070c8e27a83501be986ffa5b1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/18",
+      "lite:sha256": "1894a92edd8a6eab1bcc97654e5332bc214d7e8b18abeb1b37c5e333ce2bfaa6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/19",
+      "lite:sha256": "dedd53814f5006cf322881d635ca38cd894ba617dabe33f0bc1046b7a8c250bb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/20",
+      "lite:sha256": "758cb4fe4958f78ebc7879ed48c627459e70989107e703a4b5247b1d7393965d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/21",
+      "lite:sha256": "f1787d9a30be8c6a5089d5b6dd47c647a2dbd2c239a97dc95b3d7c9e6a5eae25"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/22",
+      "lite:sha256": "6f01ce9a3a5a851434d2c65f89d76baff64e503a94f1719c6ad5a2b49a4510cb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/23",
+      "lite:sha256": "1e244dcd03c18dc63173088ca2a4516e34cb6d0d43eb7496b9fc8178eb2c40fa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/24",
+      "lite:sha256": "5a27b9ef7fa7e75d360fd4380ede133e0d7d5feb95525bdcf0ef60fc22b26b91"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/25",
+      "lite:sha256": "dce9c87ec162e9dc2f884c37019e3120f2839429cc6464b720359e2753391a9b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/26",
+      "lite:sha256": "270910439c88a1d26fea15d24f878bed4ea9fbe8f7ff35b7699f4a6755477d31"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/27",
+      "lite:sha256": "7a0d619a30442ac249b7896448d361dd357a10cad764f2b84771a2ce2a93c74f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/28",
+      "lite:sha256": "8907c36c226928f044282af55371e6365dcab28708c02fe020fbeb5b798d4680"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/29",
+      "lite:sha256": "5470451d9a1f8af797403d382f8c0cee2b79f1c09315a6378563493c276021a5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/30",
+      "lite:sha256": "34ddf8ca21749fca0ca19524c837bbe75345f57409d141407f7aa9b58208c875"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/31",
+      "lite:sha256": "288a2d7af71a978b696292d8e6e6677d6c3110a84bb647b309c9410a5883a4e9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/32",
+      "lite:sha256": "f6ccbf3a8d74ea47ce6436f96b42565b77e20b554c8fa1279731bf0654acfad9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/33",
+      "lite:sha256": "fe1ddb6d4ac7ee57ba967ee01e6c0dc8a27e98abfec2a349e936e31dfcbacdac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/34",
+      "lite:sha256": "4602280f554b444bcdc21bc66cc369733f00052b140a1874d021293fe0183c1d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/35",
+      "lite:sha256": "373ff91a3a78d0011d9f42e9566a92acb989e87dd95c777a3f9cacb9bf7817b9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/36",
+      "lite:sha256": "55e41c37938b242a53ec6749cbdafabefe93fdd907d3b225db65c1a8b3bff849"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/37",
+      "lite:sha256": "bb318aef4895a2f20342c135accf693dff2e6ab28b0846044f496ba3b185f06b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/38",
+      "lite:sha256": "bd4e886c14c6412b6c4c7c02d3aeaaf73bd9b0658c765ed9296e2f86d69ab405"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/39",
+      "lite:sha256": "4ad3d729e77367a577096667a7a9295be41b1ceea338fb9255e2a4924abc3121"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/40",
+      "lite:sha256": "06a6423123e7345916a74fc038ae61dd01178ba1586a5dbc92b15ac92a80d87d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41",
+      "lite:sha256": "d967e9ce0556391e0cd5262ecb00dc8dba7532e797fe45137eb57a39cb806b51"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/42",
+      "lite:sha256": "34201e9810839af96d2ffc22ad93793fa8e31b6debc8ef1aa0b42532df1a9af6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43",
+      "lite:sha256": "2afa456bf73112c8062e93f1a20574cdb3a07e6bcc4755cc62a645b2a27705ac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/44",
+      "lite:sha256": "23da68be5a949083fb93a89f0218de81988b11407d808b0bff91dd000ec728ef"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/45",
+      "lite:sha256": "e3e9d926ecccd3a78cb2104f49e0ef7b91fa256798e3b310f5011d0b46c2ded8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46",
+      "lite:sha256": "7ffedc28d9ea03ca5ceaefdb66ff4b6442f87fc3830ce134087afbc5c43ea2ca"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/47",
+      "lite:sha256": "7f51ec2faa4f903e22f9505ef57f0ee7da78ab1b3e11e6a548bb5ba696fa38fe"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/48",
+      "lite:sha256": "563180dda59864ccfd46bab473ccec57b6d6778b8bc526c8c76f7678285fa2ca"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49",
+      "lite:sha256": "4a25b9252ffb92421550887c76811425383527ccd17e5fad36e3cfe850e16536"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50",
+      "lite:sha256": "b1ec4820b4bca21265860a4a965e5533a4babfdd52e45f3f99d97968d936fde4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51",
+      "lite:sha256": "894667d90f3848506914068b45f5752ca847fbc48a7e09c988b60387681b8c9d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52",
+      "lite:sha256": "1c6e1adb30887ff0e5ace2ff4738c4956dc0e62f6ae8bd86f17d5095e77c2029"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/53",
+      "lite:sha256": "25a0df0cf9729db067b056d7cbdda367f0b0bcca03feae4948b5a48d3f5830f3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54",
+      "lite:sha256": "9a2da97cb06b2f859eeeb601b224f49bca16c0b8720f8c762051dbc223b37aa6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/55",
+      "lite:sha256": "55fa8cccbc2567ad98c4affd79e0144a7f413d4bc8da45e890b478465891017b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/56",
+      "lite:sha256": "35bbfb1687b3c8145863151a15440b7430801e34f75f5f42be40069141dcf757"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/57",
+      "lite:sha256": "2f4c53aaf27a224f14cd20ee038bd030be0b4502bd3ada00d79414032922fdad"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/58",
+      "lite:sha256": "88085e20e684b7f7ab48462665ca4797a3a692c3f65b92b5ae608c551c499b2b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/59",
+      "lite:sha256": "a2ae25f430b9bfad9f8f58752c4c3ef64ab635a5f42cbbd2dbcae5d222f0a61a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/60",
+      "lite:sha256": "89099b064943a6f5babd1c560a8c96e5530db12a84bdf27f9f2e148c05c0c90a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/61",
+      "lite:sha256": "7a3ff1abe2559629682702b2c04638eaf72be4a33cb45b5078bee18594b0b077"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62",
+      "lite:sha256": "1b82d3afdb077bd50a42a857d08fdd4b681bdeb20e457e915fdd74c65c1af641"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/63",
+      "lite:sha256": "e3421d0b782847d448208429377ed798e57d67e7407cfda96ae9a87adda338c9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/64",
+      "lite:sha256": "8a405fee895effa81077a847c8c5f6ad169ed25c66e525575a1db56add2ad17d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/65",
+      "lite:sha256": "e7f9caaeac8921c3a077aa2e134d5f937f1ecbf3de66b2fa9ebc579878f30cb8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/66",
+      "lite:sha256": "7a70fe5d5c6edbdaa54bd4ccbc6ddf3b17eaaee0c7f017c5b258db71f321c1de"
+    }
+  ]
+}

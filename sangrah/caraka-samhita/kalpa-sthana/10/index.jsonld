@@ -1,0 +1,396 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10",
+  "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10",
+  "lite:kind": "chapter",
+  "position": 10,
+  "name": "Sudha Kalpa Adhyaya (Pharmaceutical preparations of Sudha) ",
+  "alternativeHeadline": "सुधाकल्पः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana"
+  },
+  "lite:totalVerses": 22,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/1",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः सुधाकल्पं व्याख्यास्यामः||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter \"Sudha Kalpa\" (Pharmaceutical preparations of Sudha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/2",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इति ह स्माह भगवानात्रेयः||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Ateya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/3",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "विरेचनानां सर्वेषां सुधा तीक्ष्णतमा मता|  सङ्घातं हि भिनत्त्याशु दोषाणां कष्टविभ्रमा||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Purgative effects of Sudha] Guna (qualities): Tikshnatama(strongest/drastic), among all purgative drugs snuhi is the drastic purgative. It disintegrates the accumulated impurities quickly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/4",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "तस्मान्नैषा मृदौ कोष्ठे प्रयोक्तव्या कदाचन|  न दोषनिचये चाल्पे सति मार्गपरिक्रमे ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Limitations/contraindications: •\tto person with mridukoshta (laxed bowel). •\tWhen there is less accumulation of doshas, •\tNot preferably used when other purgative drugs bring out the desired purgation. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/5",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "पाण्डुरोगोदरे गुल्मे कुष्ठे दूषीविषार्दिते|  श्वयथौ मधुमेहे च दोषविभ्रान्तचेतसि||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Therapeutic indications of snuhi] In diseases – pandu (anaemia), udara (obstinate abdominal diseases including ascitis), gulma (tumor), kushtha (skin diseases), shotha (edema), madhumeha (obstinate urinary disorder), unmada (insanity), dooshivisha (poisoning caused by artificially made toxic ingredients)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/6",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "रोगैरेवंविधैर्ग्रस्तं ज्ञात्वा सप्राणमातुरम्|  प्रयोजयेन्महावृक्षं सम्यक् स ह्यवचारितः||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In these conditions sudha can be administered if the individual is strong. The properly administered sudha can expel out the excessively accumulated morbid doshas immediately."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/7",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "सद्यो हरति दोषाणां महान्तमपि सञ्चयम् द्विविधः स मतोऽल्पैश्च बहुभिश्चैव कण्टकैः||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Varieties and synonyms of snuhi]  Snuhi is of two types: 1.\tThat which has numerous thorns and 2.\tThe other one being with less number of thorns. But, both have sharp thorns. One with numerous thorns is considered as the best among the two."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/8",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "सुतीक्ष्णैः कण्टकैरल्पैः प्रवरो बहुकण्टकः|  स नाम्ना स्नुग्गुडा नन्दा सुधा निस्त्रिंशपत्रकः||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Snuk (stem is rounded), guda (stem is rounded), nanda (one which brings about happiness), sudha (latex is being white in color)  Nistrimsha patraka (sword like sharp edged leaves) are the different names of snuhi. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/9",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "तौ विपाट्याहरेत् क्षीरं शस्त्रेण मतिमान् भिषक्|  द्विवर्षं वा त्रिवर्षं वा शिशिरान्ते विशेषतः||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Method of collection] •\tIncise the plants which are two-three years old and mature, with a sharp instrument. •\tCollect the milky latex. •\tThe collection is done at the end of the winter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/10",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "बिल्वादीनां बृहत्या वा कण्टकार्यास्तथैकशः|  कषायेण समांशं तं कृत्वाऽङ्गारेषु शोषयेत्||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Purification of snuhi latex] •\tKashaya of bilvadi panchamoola (bilva, agnimantha, shyonaka, patala, gambhari) with brihati/kantakari is prepared. •\tTo this equal quantity of sudha kshira (latex) is added. •\tAnd this is heated over pan till it gets dry. •\tFrom this paste, pills of size of kola (Approximately 6 gms) is prepared."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/11",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "ततः कोलसमां मात्रां पिबेत् सौवीरकेण वा|  तुषोदकेन कोलानां रसेनामलकस्य वा||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Preparations of sudha: Pills of sudha;  Procedure:  Milk of sudha mixed with equal quantity of decoction of bilvadi panchamula, brihati or kantakari. This is then dried in a pan. From the paste the pills ranging 1 kola(Approx. 6gms) is made.; Anupana:  1.\tWith sauviraka (sour vinegar) 2.\tTushodaka(sour fermented liquid prepared of husked paddy etc) 3.\tJuice of kola(jujube fruit) 4.\tJuice of amalaki 5.\tSura(alcohol) 6.\tDadhimanda(whey) 7.\tJuice of matulunga"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/12",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "सुरया दधिमण्डेन मातुलुङ्गरसेन वा|  सातलां काञ्चनक्षीरीं श्यामादीनि कटुत्रिकम् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These pills should be taken along with either of following immunity-enhancing agents for purging. [Preparations of sudha pills] "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/13",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "यथोपपत्ति सप्ताहं सुधाक्षीरेण भावयेत्| कोलमात्रां घृतेनातः पिबेन्मांसरसेन वा||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Preparations of sudha: Sudha pills;  Procedure:  saptala, swarnaksheeri, shyama etc(trivrita, chaturangula, tilvaka, mahavriksha, saptala, shankini, danti and dravanti), shunthi, maricha, pippali – are made into powder. This powder should be triturated with the latex of sudha for one week. This paste is rolled into pills of the size of kola pramana(Approximately 6 gms). These pills can be given with either ghee or meat soup.; Anupana: With ghee and with meat soup;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/14",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "त्र्यूषणं त्रिफलां दन्तीं चित्रकं त्रिवृतां तथा|  स्नुक्क्षीरभावितं सम्यग्विदध्याद्गुडपानकम्||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Various preparations of sudha] Recipe of Snuhi in the form of Syrup (Gudapanaka): Preparations of Sudha: Sudha panaka/guda panaka;  Procedure:  Snuhi ksheera is impregnated with the powders of shunthi, pippali, maricha, haritaki, vibhitaki, amalaki, danti, trivrit and chitraka;  Anupana:  With jaggery is given in the form of syrup;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/15",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "त्रिवृतारग्वधं दन्तीं शङ्खिनीं सप्तलां समम्|   गोमूत्रे रजनीं कृत्वा शोषयेदातपे ततः||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Preparations of Sudha: Sudha powder on a garland;  Procedure : Trivrita, aragwadha, danti, shankhini and saptala should be taken in equal quantity and made into powder. This should be triturated with cow’s urine in the night and dried in the sun. ----"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/16",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "सप्ताहं भावयित्वैवं स्नुक्क्षीरेणापरं पुनः|  सप्ताहं भावयेच्छुष्कं ततस्तेनापि भावितम्||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Procedure : This process should be repeated for seven days.  This recipe should again be triturated with milky latex of snuhi for seven days. Thus prepared churna should be sprinkled on aromatic garland or water soaked with this powder is impregnated on upper garment.Thus medicated garland/ upper garment may be worn by person of royal descent or person who has laxed bowel. ----"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/17",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "गन्धमाल्यं तदाघ्राय प्रावृत्य पटमेव च|  सुखमाशु विरिच्यन्ते मृदुकोष्ठा नराधिपाः||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Procedure: :By the smell of garland or of upper garment individual will get purgation easily and quickly.; Anupana: For mridu koshta (laxed bowel) to persons"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/18",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "श्यामात्रिवृत्कषायेण स्नुक्क्षीरघृतफाणितैः|  लेहं पक्त्वा विरेकार्थं लेहयेन्मात्रया नरम्||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Sudha lehya (linctus)]  Snuhi leha:Preparations of Sudha: Sudha lehya; Procedure: In kashaya of shyama trivritaAdd snuhi ksheera, ghrita and phanita. This mixture is cooked till it attains the consistency of avaleha ;\tAnupana"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/19",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "पाययेत्तु सुधाक्षीरं यूषैर्मांसरसैर्घृतैः|  भाविताञ्छुष्कमत्स्यान् वा मांसं वा भक्षयेन्नरः||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Recipe of sudha to be taken with yusha(vegetable soup): Preparations of Sudha : Snuhi ksheera with yusha (veg soup);\tProcedure :Milky latex of snuhi is taken;\tAnupana : 1.\tWith yusha (veg soup) 2.\tWith meat soup (mamsa rasa) 3.\tWith ghrita (ghee); Preparations of Sudha :Sudha ksheera;\tProcedure :Bhavana is to be given to dry fish (shushka matsya), dry meat (shushka mamsa);\tAnupana : 1.\tdry fish (shushka matsya) 2.\tdry meat (shushka mamsa)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/20",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "क्षीरेणामलकैः सर्पिश्चतुरङ्गुलवत् पचेत्|  सुरां वा कारयेत् क्षीरे घृतं वा पूर्ववत् पचेत्||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Milky latex may also be used to prepare ghee as told in Chaturangula Kalpa Adhyaya. Preparations of Sudha :Sudha ghrita;\tProcedure :Snuhi ksheera boiled with milk. The cream is then used to make ghee.;\tAnupana :With juice of amalaki; Preparations of Sudha :Sudha sura;\tProcedure :Powders of Shunthi, pippali, maricha, haritaki, amalaki, danti chitraka and trivrita are mixed with latex of snuhi. From this sura is prepared;\t"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/21",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "तत्र श्लोकौ-  सौवीरकादिभिः सप्त सर्पिषा च रसेन च| पानकं घ्रेयलेहौ च योगा यूषादिभिस्त्रयः||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Summary] In brief to sum up: In this chapter, twenty recipes of mahavriksha (sudha) have been told which are as follows: 1.\tPills with souviraka 2.\tPills with tushodaka 3.\tPills with juice of kola (jujube fruit) 4.\tPills with juice of amalaki 5.\tPills with sura 6.\tPills with dadhimanda 7.\tPills with juice of matulunga 8.\tPills with ghee 9.\tPills with meat soup 10.\tIn the form of panaka"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/22",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "द्वौ शुष्कमत्स्यमांसाभ्यां सुरैका द्वे च सर्पिषी| महावृक्षस्य योगास्ते विंशतिः समुदाहृताः||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "11.\tAs inhalation 12.\tIn the form of lehya 13.\tWith vegetable soup 14.\tWith meat soup 15.\tWith dry fish 16.\tWith dry meat 17.\tAs a form of sura 18.\tKsheera of snuhi with ghee 19.\tGhrita with juice of amalaki 20.\tGhrita with kashaya of dashamoola, kulattha, yava, shyamadi. Thus, ends the 10th Chapter of Kalpa Sthana which deals with “Pharmaceutics of mahavriksha” in Agnivesha’s work which is redacted by Charaka supplemented by Dridhabala.\t"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10"
+      }
+    }
+  ]
+}

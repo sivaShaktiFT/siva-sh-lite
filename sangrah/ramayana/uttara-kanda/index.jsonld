@@ -1,0 +1,580 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/ramayana/uttara-kanda",
+  "url": "https://www.siva.sh/ramayana/uttara-kanda",
+  "lite:kind": "book",
+  "position": 7,
+  "name": "Uttara Kanda",
+  "alternativeHeadline": "उत्तरकाण्ड",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/ramayana"
+  },
+  "lite:totalChapters": 111,
+  "lite:totalVerses": 3381,
+  "lite:chapterLabel": "सर्ग",
+  "lite:verseLabel": "श्लोक ",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/1",
+      "lite:sha256": "8020469083e322733ef0f3ed417d0964765e63904b8c8e782e980dee86a6e987"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/2",
+      "lite:sha256": "eb54fc2e933aab228ad2084a491b102c583d24e386811ca89b5586a9a918506d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/3",
+      "lite:sha256": "4468eb191031b4f9db25c8617618657c53da26286ea7b53b80ed92ac1e78a5f8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/4",
+      "lite:sha256": "907c2f5cc229e8dcbdb3402f599e25549480f906ce828377af7801732f8e20b3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/5",
+      "lite:sha256": "0a514041c59e5d9fe9d95b83d61d051a874170a5a8848329a0ac66651642cb36"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/6",
+      "lite:sha256": "35f030f81dab6d8081c9656a3d509bf4fef59f6bc3f5c36e41f88566237e55c1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/7",
+      "lite:sha256": "a64faccbb66d9998ca5157ea47e151bfa44ddac0c37eeb725e9c26d0fd6f52ac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/8",
+      "lite:sha256": "e0c474f8dd9c86145aa10ca5d4703a2e1cfd575e532002c6b09f32967e458ea5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/9",
+      "lite:sha256": "ec17d32e07b0a885f29b7f196827a5947bbd54b2f6283315cee056f3ed29168e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/10",
+      "lite:sha256": "44494aedfba5acaa4c9197cca56c52281b3947d6ab11bb86dd4b7fedcb9f190a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/11",
+      "lite:sha256": "46907ad23756f3e6e80f83e75041ff4ea78aa89c19006337fdcaa56c2fc1f43a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/12",
+      "lite:sha256": "e988992b77e3dc52473f49a3be1d10387a63f9b187602d864c32cd0efa0456cf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/13",
+      "lite:sha256": "0b0a5b9f16d08f8f4d4b80b74c65f679bb6f3df0251322d1dbdd391a83a63610"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/14",
+      "lite:sha256": "f0af67809e5c962a9a34e8e33a4d1729070222d56c7828711f6abc36dc97ccd1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/15",
+      "lite:sha256": "667426d8fbc05190901613723f48215c873fa810205e9f229b45c9724ba73691"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/16",
+      "lite:sha256": "7d4e12b9eb3cfe4bb6e31450ff9284d5cae4387fa28da529d2e876669f2fe4aa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/17",
+      "lite:sha256": "63ce6d0659aaab8c961412cc363a95b3b4b7f14c2ba91c41bd85044a605367d4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/18",
+      "lite:sha256": "4a41d8d5ebdca65d2dd03b2d43eadf4dc3175913e1909aac82f00770487ddc90"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/19",
+      "lite:sha256": "22b41c93197b0cc706cfc9aefd942811e50fe753b4d9f6f22acdc6fc4b3d1440"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/20",
+      "lite:sha256": "6a7f1d8ca13f09ce4bfe83db1049c86f289c52f41fb33efaddc1527bf2014ba4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/21",
+      "lite:sha256": "99b79d8e9a6671294cf03d283c56c9b7dd94391e00ac3987cb6c94307c70bc5f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/22",
+      "lite:sha256": "426927605f1a5fd5918686f1312a7c1e5ff42985e7a9d82ba9545b6b5d147dae"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/23",
+      "lite:sha256": "4c77477c557b045ef1052caaaa5328b1fe814b5e044eca2967a5319bb7998a3d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/24",
+      "lite:sha256": "b0081e114c3946fdcacf795b84177a1a7a750bad41499d9024ae16d3f1be731e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/25",
+      "lite:sha256": "852970d338d45ed4219a8f822dee388b4f3cdf790ef0ad12edc05fae0ff216ff"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/26",
+      "lite:sha256": "439cab7dc5b7503888b802be299d3ffcc58df6f2fe0531dc88fafa1074393ee7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/27",
+      "lite:sha256": "06a924de6f1e287cf28287fd2cd944f9cb72cfe900ee12144922388d099ec127"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/28",
+      "lite:sha256": "1845fc6c667190c73a605fcfffaa942be19154f7ff4a6f318e31fa14b5347a4f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/29",
+      "lite:sha256": "e6de8cba7925b35988a45ffcf0b084f2db5082d8b8f7003a6be5f8765b104a26"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/30",
+      "lite:sha256": "ddcf357479947796d883f4d9bce53368a86d37936c3d00f406ff2ec7edfc3ac1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/31",
+      "lite:sha256": "19f58743ac2f6c7dd6efb2136680c081614b37b18938fc7a99fbd55f4738cf10"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/32",
+      "lite:sha256": "e3784f1242cdc827771b3d4a15af3722fefa581e11688db9c71a71081bf92a4e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/33",
+      "lite:sha256": "690276000710eadcec8a43861f0c98faffae36c65e719c89f297fada93b4ddf2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/34",
+      "lite:sha256": "be72dc56ab036c541fdc3cd0d2c5efb4cd9ee7370209661f3667466e1e9bd4e7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/35",
+      "lite:sha256": "d25f4d9b8f58703fdf893a2fe6de38b3423f2f4f5928ccc2f0b7424f9bf3848c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/36",
+      "lite:sha256": "ea643cdd190a25d80efdbc358177e855650dc03a306b9948434a420359813f4a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/37",
+      "lite:sha256": "7bc91fbd933bc332f6f62ac0b93f6b58564d91a38428727b07f97f1b69ae9ca7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/38",
+      "lite:sha256": "77814bf42af8eb56d8ec7f0f10d5af4e0402706d702fb7590851249da3ab632f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/39",
+      "lite:sha256": "c2b1b273efef56557b55766ec4901ea10501b5087dfba4fb66adcc672daffbb2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/40",
+      "lite:sha256": "26260d36922cd1ae952287c5443d2992b4f8761a312f64b0a7e66cf0f80ff51b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/41",
+      "lite:sha256": "98be399f6dce3bd8bd117416b36c4a2af3fd3a9d62bd25d8a27d38fc8f1093b9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/42",
+      "lite:sha256": "22a3db5f4d9e67d1024887d8ad8e48fb5bfad2f4e2b189a049192b01cc2b8c28"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/43",
+      "lite:sha256": "24c5c065740fb6d8263a41871690caa065b1df3d1999787b6abd8abcc68f9c75"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/44",
+      "lite:sha256": "5a4deaefa9d4b7bc7c37bbdd5736f03cd873413074f7719cc025b58ff6c72c24"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/45",
+      "lite:sha256": "6049450c8c0a3081f4bd033813f1f0cea47dfc480c5989f2e0c3d701baa00f7c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/46",
+      "lite:sha256": "7cb7b2886d6cd7916de27e8d9290a93ec1785a542791e2f0416ca811f69b2d7e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/47",
+      "lite:sha256": "d37c49d921fdf957d743cc1aeedf52f09d7723554ea20c615fe97fa91dc0645a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/48",
+      "lite:sha256": "09e7a4d4efcd32e8dde8a388e258f9b13e4786e012829d5646bfedb954caf224"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/49",
+      "lite:sha256": "ae2ca3ec8793d36c0e0b7189a1894c2300930d0dc29e022c8e05aebd81588923"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/50",
+      "lite:sha256": "f265db3571432b7cd2aba3d52a70ddb143bca184f732d73ba3073f33af6e3439"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/51",
+      "lite:sha256": "3d9ffd06f4eedeef88d78ffb22f69c0c7a208166cd3bb8cbf601abb122443152"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/52",
+      "lite:sha256": "3cdc7bb1f77bc4be3dea3150370831a344261cda8a684f13fa1027cad8268c47"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/53",
+      "lite:sha256": "a268b86ab45bddf58fc4e9154d83acf55e41ef4dc484e98181b46cd5e50e1572"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/54",
+      "lite:sha256": "32c4ded8e72202026d2cf817cbbdde4f9a826ffa43e7b1103d4850fb5319dd19"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/55",
+      "lite:sha256": "cdfc4b380039af9d54664da99b8cd74a57006a0ee317feeaa4d01b6ae10d0edf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/56",
+      "lite:sha256": "e22c3d15822e51fea1a8301863afdd837df0b67954ef54dfdef372ffc0adc3b2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/57",
+      "lite:sha256": "6739f653ab9155881e3845bc08367f35f86ec4ee3055e82c36a4fa958ea956ef"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/58",
+      "lite:sha256": "1f38717ac42b7c3a1ededa2bbd8deb37c54fbdbcf43b9b0f101064a367378dfb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/59",
+      "lite:sha256": "39a3649a9aee271373b1474bcf1f5da372fc529888c0a51eda1119a19cce09e8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/60",
+      "lite:sha256": "f550ce930ecc349bb1c4576c88f0078337630b527aac0644d0829ca1f93e6d96"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/61",
+      "lite:sha256": "a8e8963546064c66de99e644a1bd03727d8c7020c9cd3df371af8c9d01a3f427"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/62",
+      "lite:sha256": "a1c1ce115b2599317e83e590b00f536de860328fb98e3db4d80d249bc0319309"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/63",
+      "lite:sha256": "980b843771e373357506b403caf392f2aae934649e4d640d4064216e02ac1ea1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/64",
+      "lite:sha256": "d9033b7d813081812db0677d963143bdc914803c8aed53bc25310f64cc28e975"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/65",
+      "lite:sha256": "71ff3696e20ed7e9545ee43d494c7762b08906611c94034cb1765063dba4e52b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/66",
+      "lite:sha256": "6cac5779eecab4ccd63231c2d0a2a992c43de7551fba88733f41896a353301f4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/67",
+      "lite:sha256": "11501d7d6c07639cdf2d331c63c2a5fb97784d27696998fbd13ee264dca16e90"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/68",
+      "lite:sha256": "11346bb010f4851d216a44e5d8b52fdfc351f0c20f53a7961f1109374d1794ef"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/69",
+      "lite:sha256": "7040db87526f7be274f767241a801172618986db6b9b70c490c9282903cb35f0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/70",
+      "lite:sha256": "dfd26210aca39706d63a0de4292d7165cc5c29f648f3b698782f7c246129c6f3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/71",
+      "lite:sha256": "431a081d279794a534a0dfae7c90cf74cebc76b4f5ad25f1c272977836cd72c8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/72",
+      "lite:sha256": "825d6441ab975206d44524dd5e8819c746008433511ed713399d98cee4e65ece"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/73",
+      "lite:sha256": "dd4137f8aae7f469687374b4042cd35002e9d86836b7b04756129dd514aa5ee3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/74",
+      "lite:sha256": "7d4f6ffa09323d1334925e95fb351282b502ee1fd124af442f94f79a2b421196"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/75",
+      "lite:sha256": "9b58f1c48817716415a394a09118aceacd62768b7d12ec5d82182460b7f9f5eb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/76",
+      "lite:sha256": "0c5393fee24e06ada893025db152ae45a6618c453a464327c09ddf34f668b854"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/77",
+      "lite:sha256": "18b3327cf56a0024bebb07bb90b908b0f951ec12450ffeacc5c70d1b796e2f7a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/78",
+      "lite:sha256": "a9d26f300c0772882948294edff5fe6f8a83220001be74208a920193bd0561b7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/79",
+      "lite:sha256": "20b4fc336c06a512cf1471cf1afecbd415def93dff00a07bcaad55b1bff2665a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/80",
+      "lite:sha256": "d1d20641eb362ba5d249a8e92db2da3f877978de07966ccb00d8702168320642"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/81",
+      "lite:sha256": "8be6e99d7ee063be09eba6ad2a9de4840f9df67376667e18fb03691f9055cb9e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/82",
+      "lite:sha256": "c04fcad65b54169e6d706de9300851e6ab55f85dc319794f64d9726cbd9f4b51"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/83",
+      "lite:sha256": "e31b91986e915cc0c8df4f637d59efef6f8c0a7ffba5f17194bdbf7ac09f06c8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/84",
+      "lite:sha256": "dd580e045209dc293a30234f1cb468db1619da97b0a788dc68a348010ebb2f1d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/85",
+      "lite:sha256": "bcf32eb714e8a54428c3ec60cf26afbb7af726e92488262df406c468806304ce"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/86",
+      "lite:sha256": "9956bd5ed664579808e12502a997e4c3f3898041678cb8dbea5fc00e3bba0a87"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/87",
+      "lite:sha256": "8f82d7c245c63060cf6fd470d994e5d69503bddbdf0d662fd7ea88e6a29a91a4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/88",
+      "lite:sha256": "cee26a0731d4fdcfda3d07dbe399319dc8821b2ecc2580e2fcac4d732a63d32a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/89",
+      "lite:sha256": "ed1736579d2694c1ca29d2c463b9ff597931a69c131407bb6974d70ec710fe31"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/90",
+      "lite:sha256": "efed5fc83c56f2cf00ac16e869e7c6f787c0380979a46c613ef756e4018d90af"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/91",
+      "lite:sha256": "f68a1d8e8f7a1d759be8621c4f08d9c35d1444e7acf8eb242f15dfba63268590"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/92",
+      "lite:sha256": "788df50d306b0053a0fe1e0303359d59a7ffcdbdedea4ee1cc1ed45678b1c351"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/93",
+      "lite:sha256": "adc1009c62c1d5db32a349475eecc5d7d35590ed481f83d3fc2b32c2020e644f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/94",
+      "lite:sha256": "80f27535415678928f79aecc822bbf1bc12d0123e059fad3620ae1121871b507"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/95",
+      "lite:sha256": "4cd6d0657457465ac68fb7a02092cbda3fc6382862de4eb30de740273bf5ca19"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/96",
+      "lite:sha256": "3f7078d63498bac387e18bf40dbe003dc570bdd96ae7ef2ea3edd9244ec08d19"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/97",
+      "lite:sha256": "d3ca5de45a62c10c2d1f377ac9622b36ed6f49e96ed3357d3bc08873d8f56d4e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/98",
+      "lite:sha256": "a4129f5ec87cc53230f82b59b5da3b3882a9b9e6f62d36c95572a47f403495f2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/99",
+      "lite:sha256": "445140b1a39abe3d02f44cdb22120fd330ea226901cc8fec3d71a5f1c1ccafb8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/100",
+      "lite:sha256": "dd30bb915b402187a34e6b08fcef3974b42c9a1d15063c19902d8678e7f26259"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/101",
+      "lite:sha256": "35f6bb488910256624f15ad44a796aac8cb0bab2b3d6df9ff2a50cfc5da2aa18"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/102",
+      "lite:sha256": "c2628dc7c162639b5b76cd4ec221a814c6b8fa958fba58ce681b9717076532e3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/103",
+      "lite:sha256": "ef58b37186b746819671883cfafb65c0a0c5152021fd952139d40270135af6b7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/104",
+      "lite:sha256": "fe01df1afe05e9987227ed09c226c8c262ffe184e332223fa924832637e50538"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/105",
+      "lite:sha256": "1df0816a74f97a910c003d330da1cad1f490829c189295585b2b0212cb2d14a6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/106",
+      "lite:sha256": "081de4f47799001b73e4ba6037eba525f0d7ef0ada3336a47de6542e0da5bd08"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/107",
+      "lite:sha256": "fe871c91fbbdd7a02f6dc7f098f3661cceafc538461a6d28d5e55d88df5dc5d7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/108",
+      "lite:sha256": "5416190553dee8b54a39f5e770cdfaae14befffc3debf7e8cb6ed0a57441d118"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/109",
+      "lite:sha256": "19181085d9ddd4ca3938c09b02afb16d986b07a1fcd4e64b04f8f5c24b1db279"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/110",
+      "lite:sha256": "7f19ecae6500d129d4f07c12762cf64f6df52d3b749c7977d7b32507346951a2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/uttara-kanda/111",
+      "lite:sha256": "c7758d538f5a8b62139ed42a80dca3bbdc81feee69fc3993215bc26517da729e"
+    }
+  ]
+}

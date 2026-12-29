@@ -1,0 +1,84 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/taittiriya-upanishad/1",
+  "url": "https://www.siva.sh/taittiriya-upanishad/1",
+  "lite:kind": "chapter",
+  "position": 1,
+  "name": "Śikṣāvallī",
+  "alternativeHeadline": "शिक्षावल्ली",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/taittiriya-upanishad"
+  },
+  "lite:totalSections": 12,
+  "lite:totalVerses": 61,
+  "lite:chapterType": "sectioned",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/1",
+      "lite:sha256": "c7dd92249dc1b4d2685bdb22490207e923845aa94e382055be5f8bd7a1ee2976"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/2",
+      "lite:sha256": "4b77d9413877b65abb91976a01a60ec45c2f212b3979e9b30274581ab35e6d80"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/3",
+      "lite:sha256": "b464137915fa8ccc76058d293280e4701cfadc8849c011f9f99517583ff1ef6e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/4",
+      "lite:sha256": "b013d3fd4330a2cc15fad223775a66e0dae0a22dc0d44fe0fc079c9b73f80afc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/5",
+      "lite:sha256": "d987bd98a444778de03868eee14b58d3d9ce75eec702dacf77662c8410314fbc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/6",
+      "lite:sha256": "0197b900c268d7ab8c73578a2d04faa508b3d5d5fd559c237a9fe3d7b219caa3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/7",
+      "lite:sha256": "4956a1e3ff07d451a4a4779f2569920ccfbda734c3d56bbc402d6e540a1e0197"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/8",
+      "lite:sha256": "c04f850ef8d11dc5246d47d7b863455118048625fdf6d3ccf6e8e91b274e5c8e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/9",
+      "lite:sha256": "082a9cf8eaa528ee6a67afb4d7dc5b2a6d4214812ef9524f7cdd32f7866bab16"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/10",
+      "lite:sha256": "e2368b81e0ab128a32d2393f2e419e63c94a1378ca13456737129d9cc91bbed3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/11",
+      "lite:sha256": "8a5c3dea0b5a46b675e58f55310eda9fcf8fabe6f42e582d5d7e26ae3e3fadbc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/12",
+      "lite:sha256": "f2b52e44276324630a9ada859ca7bc179a2b646efa7bd09d9b502483cdc97685"
+    }
+  ]
+}

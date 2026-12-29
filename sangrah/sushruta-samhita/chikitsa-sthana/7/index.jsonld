@@ -1,0 +1,668 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7",
+  "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7",
+  "lite:kind": "chapter",
+  "position": 7,
+  "name": " The medical treatment of urinary conditions",
+  "alternativeHeadline": "अश्मरीचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 38,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/1",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": " अथातोऽश्मरीचिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the medical treatment of urinary calculus (Ashmari)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/2",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/3",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अश्मरी दारुणो व्याधिरन्तकप्रतिमो मतः | औषधैस्तरुणः साध्यः प्रवृद्धश्छेदमर्हति ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ashmari (urinary calculus) is a severe disease, akin to death itself. A case of recent origin (acute) can be treated with medicines, while a chronic one requires surgical intervention."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/4",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "तस्य पूर्वेषु रूपेषु स्नेहादिक्रम इष्यते | तेनास्यापचयं यान्ति व्याधेर्मूलान्यशेषतः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the earlier stages of this disease, the use of anointing and other treatments is recommended, as it helps in the complete reduction of the root causes of the disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/5",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "पाषाणभेदो वसुको वशिराश्मन्तकौ तथा | शतावरी श्वदंष्ट्रा च बृहती कण्टकारिका ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pashanabheda, Vasuka, Vashira, Ashmantaka, as well as Shatavari, Shvadamstra, Vrihati, and Kantakarika."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/6",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "कपोतवङ्काऽऽर्तगलः कच्चकोशीरकुब्जकाः  | वृक्षादनी भल्लुकश्च वरुणः शाकजं फलम् ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kapotavanka, Artagala, Kachchaka, Ushira, Vrikshadani, Bhalluka, and Varuna, as well as the fruits of Shaka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/7",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "यवाः कुलत्थाः कोलानि कतकस्य फलानि च | ऊषकादिप्रतीवापमेषां क्वाथैर्घृतं कृतम् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Barley, Kulattha, Kola, and the fruits of Kataka; these should be prepared with a decoction of Ushakadi and clarified butter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/8",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "भिनत्ति वातसम्भूतामश्मरीं क्षिप्रमेव तु |  क्षारान् यवागूर्यूषांश्च कषायाणि पयांसि च ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It quickly destroys the urinary calculus formed from the deranged Vata; thus, one should use alkaline substances, Yavagu (gruel), decoctions, and milk."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/9",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "भोजनानि च कुर्वीत वर्गेऽस्मिन् वातनाशने |  कुशः काशः सरो गुन्द्रा इत्कटो मोरटोऽश्मभित् ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should prepare food in this category to pacify Vata. The herbs Kusha, Kasha, Sara, Gundra, Itkata, and Morata are effective against urinary calculus."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/10",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "वरी विदारी वाराही शालिमूलत्रिकण्टकम् | भल्लूकः पाटला पाठा पत्तूरोऽथ कुरुण्टिका ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The herbs Vidari, Varahi, Shalimula, Trikantaka, Bhalluka, Patala, Patha, Pattura, and Kuruntika are also beneficial."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/11",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "पुनर्नवा शिरीषश्च क्वथितास्तेषु साधितम् | घृतं शिलाजमधुकबीजैरिन्दीवरस्य च ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Punarnava and Shirisha, when decocted, yield a medicinal ghee prepared with Shilajatu, Madhuka seeds, and the juice of Indivara."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/12",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "त्रपुसैर्वारुकादीनां बीजैश्चावापितं शुभम् | भिनत्ति पित्तसम्भूतामश्मरीं क्षिप्रमेव तु ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The beneficial ghee made from the seeds of Trapusha, Varuka, and others quickly disintegrates the Pittaja Ashmari (urinary calculus)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/13",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "क्षारान् यवागूर्यूषांश्च कषायाणि पयांसि च | भोजनानि च कुर्वीत वर्गेऽस्मिन् पित्तनाशने ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should prepare foods and drinks that include alkaline substances, Yavagu (gruel), soups, and milk in this category to subdue Pitta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/14",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "गणो वरुणकादिस्तु गुग्गुल्वेलाहरेणवः | कुष्ठभद्रादिमरिचचित्रकैः ससुराह्वयैः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The group of Varunaka, Guggulu, and Vela-hara, along with Kushta, Bhadradi, and other varieties of Maricha (pepper), should also be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/15",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "एतैः सिद्धमजासर्पिरूषकादिगणेन च | भिनत्ति कफसम्भूतामश्मरीं क्षिप्रमेव तु ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With the help of these, along with the Siddha (prepared) Ajā-sarpira and the Uṣakādi group, it quickly breaks down the urinary calculus caused by Kapha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/16",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "क्षारान् यवागूर्यूषांश्च कषायाणि पयांसि च | भोजनानि च कुर्वीत वर्गेऽस्मिन् कफनाशने ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should consume alkaline substances, barley gruels, soups, decoctions, milk, and food items from this category to alleviate Kapha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/17",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "पिचुकाङ्कोलकतकशाकेन्दीवरजैः फलैः | चूर्णितैः सगुडं तोयं शर्कराशमनं पिबेत् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should drink water mixed with powdered fruits of pichuka, ankola, kataka, shak, and indīvara along with jaggery, which helps alleviate symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/18",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "क्रौञ्चोष्ट्ररासभास्थीनि श्वदंष्ट्रा तालमूलिका  | अजमोदा कदम्बस्य मूलं नागरमेव च ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bones of krauncha (curlew), camel, donkey, along with shvadanstra, talamulika, ajamoda, the root of kadamba, and nagara should be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/19",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "पीतानि शर्करां भिन्द्युः सुरयोष्णोदकेन वा |  त्रिकण्टकस्य बीजानां चूर्णं माक्षिकसंयुतम् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Yellow myrobalan fruits can break down stones, especially when taken with fermented liquor or hot water. Powder of trikantaka seeds mixed with honey is also effective."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/20",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "अविक्षीरेण सप्ताहमश्मरीभेदनं पिबेत् |  द्रव्याणां तु घृतोक्तानां क्षारोऽविमूत्रगालितः ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should drink sheep's milk for a week to break the stone. Alkaline solutions of the substances mentioned in the ghee preparation should be filtered through sheep's urine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/21",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "ग्राम्यसत्त्वशकृत्क्षारैः संयुक्तः साधितः शनैः | तत्रोषकादिरावापः कार्यस्त्रिकटुकान्वितः ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The alkaline solution mixed with the ashes of village animals, cooked slowly, should be added with Ushira and other herbs, along with Trikatu."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/22",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "एष क्षारोऽश्मरीं गुल्मं शर्करां च भिनत्त्यपि |  तिलापामार्गकदलीपलाशयवकल्कजः ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This alkaline substance can crush urinary calculi and sugar, as well as the paste of tilā, pāmar̥ga, banana, and the bark of the palāśa tree."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/23",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "क्षारः पेयोऽविमूत्रेण शर्करानाशनः परः |  पाटलाकरवीराणां क्षारमेवं समाचरेत् ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The alkaline substance prepared with milk and urine, superior to sugar, should be prepared in such a manner using the alkali of pātala and karavīra."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/24",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": " श्वदंष्ट्रायष्टिकाब्राह्मीकल्कं वाऽक्षसमं पिबेत् |  सहैडकाख्यौ पेयौ वा शोभाञ्जनकमार्कवौ ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One may drink a paste of shvadanstra, yashtika, and brahmi, weighing an aksha. Alternatively, one may drink preparations of edaka, shobhāñjana, and arka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/25",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": " कपोतवङ्कामूलं वा पिबेदम्लैः सुरादिभिः | तत्सिद्धं वा पिबेत् क्षीरं वेदनाभिरुपद्रुतः ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One may drink the root of kapotavanka with sour substances like sura (fermented liquor), or consume milk prepared with it, when afflicted with pain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/26",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "हरीतक्यादिसिद्धं वा वर्षाभूसिद्धमेव वा |  सर्वथैवोपयोज्यः स्याद्गणो वीरतरादिकः ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Alternatively, one may use milk prepared with haritaki or vṛṣābhū. In all cases, the use of the combination of potent herbs like vīratara is recommended."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/27",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": " घृतैः क्षारैः कषायैश्च क्षीरैः सोत्तरबस्तिभिः | यदि नोपशमं गच्छेच्छेदस्तत्रोत्तरो  विधिः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If relief is not attained through the use of medicated ghee, alkalies, decoctions, milk, and enemas, then surgery is the next step in treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/28",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "कुशलस्यापि वैद्यस्य यतः सिद्धिरिहाध्रुवा | उपक्रमो जघन्योऽयमतः सम्परिकीर्तितः ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even for a skilled physician, success in this case is uncertain, which is why this surgical procedure is mentioned as a last resort."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/29",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "अक्रियायां ध्रुवो मृत्युः क्रियायां संशयो भवेत् | तस्मादापृच्छ्य कर्तव्यमीश्वरं साधुकारिणा ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Inaction will surely lead to death, while action involves uncertainty. Therefore, a wise physician should seek guidance from the divine before proceeding."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/30",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "अथ रोगान्वितमुपस्निग्धमपकृष्टदोषमीषत्कर्शितमभ्यक्तस्विन्नशरीरं  भुक्तवन्तं कृतबलिमङ्गलस्वस्तिवाचनमग्रोपहरणीयोक्तेन विधानेनोपकल्पितसम्भारमाश्वास्य, ततो बलवन्तमविक्लवमाजानुसमे फलके प्रागुपविष्टान्यपुरुषस्योत्सङ्गे निषण्णपूर्वकायमुत्तानमुन्नतकटीकं वस्त्राधारकोपविष्टं सङ्कुचितजानुकूर्परमितरेण सहावबद्धं सूत्रेण शाटकैर्वा, ततः स्वभ्यक्तनाभिप्रदेशस्य वामपार्श्वं विमृद्य मुष्टिनाऽवपीडयेदधोनाभेर्यावदश्मर्यधः प्रपन्नेति, ततः स्नेहाभ्यक्ते क्लृप्तनखे वामहस्तप्रदेशिनीमध्यमे अङ्गुल्यौ पायौ प्रणिधायानुसेवनीमासाद्य प्रयत्नबलाभ्यां पायुमेढ्रान्तरमानीय, निर्व्यलीकमनायतमविषमं च बस्तिं सन्निवेश्य, भृशमुत्पीडयेदङ्गुलिभ्यां यथा ग्रन्थिरिवोन्नतं शल्यं भवति ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, comforting the patient afflicted with disease, who has been weakened by the consumption of food, drained of doshas, and whose body is slightly emaciated, and who has a perspiring body, one should assure them by providing a well-prepared offering with a prayer for auspiciousness. After that, with strength and assurance, the patient should be seated firmly on a mat, with their body upright, knees bent, and clothing properly arranged. The limbs should be firmly bound with a thread or cloth. Then, with a firm grip, the physician should press the left side of the abdomen, below the navel, with their fist, while the patient is bending forward, until they feel the sensation of stones in the abdomen. Next, applying gentle pressure to the middle of the left foot with the left hand, one should take hold of the foot and pull it gradually, while applying steady force to the lower abdomen until it is filled and firm, as if creating a knot."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/31",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "स चेद्गृहीतशल्ये तु विवृताक्षो विचेतनः | हतवल्लम्बशीर्षश्च निर्विकारो मृतोपमः ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the patient, while being operated on, has his eyes wide open and is unconscious, with a hanging head and is as motionless as a dead person, then he is in a critical state."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/32",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "न तस्य निर्हरेच्छल्यं निर्हरेत्तु म्रियेत सः | विना त्वेतेषु रूपेषु निर्हर्तुं प्रयतेत  वै ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should not remove the surgical instrument from him; otherwise, he will die. Without these specific conditions, one should strive to extract it."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/33",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "ततः सव्ये पार्श्वे सेवनीं यवमात्रेण मुक्त्वाऽवचारयेच्छस्त्रमश्मरीप्रमाणं, दक्षिणतो वा क्रियासौकर्यहेतोरित्येके, यथा सा न भिद्यते चूर्ण्यते वा तथा प्रयतेत, चूर्णमल्पमप्यवस्थितं हि पुनः परिवृद्धिमेति, तस्मात् समस्तामग्रवक्रेणाददीत; स्त्रीणां तु बस्तिपार्श्वगतो गर्भाशयः सन्निकृष्टः, तस्मात्तासामुत्सङ्गवच्छस्त्रं  पातयेत्, अतोऽन्यथा खल्वासां मूत्रस्रावी व्रणो भवेत्, पुरुषस्य वा मूत्रप्रसेकक्षणनान्मूत्रक्षरणम्; अश्मरीव्रणादृते  भिन्नबस्तिरेकधाऽपि न भवति, द्विधा भिन्नबस्तिराश्मरिको न सिध्यति, अश्मरीव्रणनिमित्तमेकधाभिन्नबस्तिर्जीवति  ,क्रियाभ्यासाच्छास्त्रविहितच्छेदान्निः - स्यन्दपरिवृद्धत्वाच्च शल्यस्येति | उद्धृतशल्यं तूष्णोदकद्रोण्यामवगाह्य स्वेदयेत्, तथा हि बस्तिरसृजा न पूर्यते; पूर्णे वा क्षीरवृक्षकषायं पुष्पनेत्रेण विदध्यात् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, after releasing the instrument by a barley grain in the left side, he should inspect it according to the evidence of the stone. Some say that this is done to ensure the effectiveness of the procedure; hence, it should not break or grind. Even a small powder, if established, can increase again; therefore, it should be provided with the entire anterior curvature.   In women, the uterus is adjacent to the bladder, so the instrument should be dropped at that point; otherwise, it may cause a wound that leads to urinary leakage. For a man, the extraction of the urinary instrument can lead to urinary discharge, unless there is a stone wound. Even if there is a single broken bladder, it is not effective. A single bladder cannot be successfully treated if there is a stone wound; the single bladder caused by the stone wound will live. Due to the practice of the procedure, the instrument should be cut as prescribed; for it increases with the action of the surgeon.  The extracted instrument should be immersed in warm water; otherwise, the bladder may not be filled. If full, it should be treated with milk, decoction of herbs, and flower nectar.Then, after releasing the instrument by a barley grain in the left side, he should inspect it according to the evidence of the stone. Some say that this is done to ensure the effectiveness of the procedure; hence, it should not break or grind. Even a small powder, if established, can increase again; therefore, it should be provided with the entire anterior curvature.   In women, the uterus is adjacent to the bladder, so the instrument should be dropped at that point; otherwise, it may cause a wound that leads to urinary leakage. For a man, the extraction of the urinary instrument can lead to urinary discharge, unless there is a stone wound. Even if there is a single broken bladder, it is not effective. A single bladder cannot be successfully treated if there is a stone wound; the single bladder caused by the stone wound will live. Due to the practice of the procedure, the instrument should be cut as prescribed; for it increases with the action of the surgeon.  The extracted instrument should be immersed in warm water; otherwise, the bladder may not be filled. If full, it should be treated with milk, decoction of herbs, and flower nectar."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/34",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "भवति चात्र- क्षीरवृक्षकषायस्तु पुष्पनेत्रेण योजितः | निर्हरेदश्मरीं तूर्णं रक्तं बस्तिगतं च यत् ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Here it is said:  The decoction of milk tree, when mixed with flower nectar, should be used to quickly extract the stone that is present in the bladder, along with the blood."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/35",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "मूत्रमार्गविशोधनार्थं चास्मै गुडसौहित्यं वितरेत्; उद्धृत्य चैनं मधुघृताभ्यक्तव्रणं मूत्रविशोधनद्रव्यसिद्धामुष्णां सघृतां यवागूं पाययेतोभयकालं त्रिरात्रं; त्रिरात्रादूर्ध्वं गुडप्रगाढेन पयसा मृद्वोदनमल्पं भोजयेद्दशरात्रं (मूत्रासृग्विशुद्ध्यर्थं व्रणक्लेदनार्थं च), दशरात्रादूर्ध्वं फलाम्लैर्जाङ्गलरसैरुपाचरेत्; ततो दशरात्रं चैनमप्रमत्तः स्वेदयेत् स्नेहेन द्रवस्वेदेन वा; क्षीरवृक्षकषायेण चास्य व्रणं प्रक्षालयेत्; रोध्रमधुकमञ्जिष्ठाप्रपौण्डरीककल्कैर्व्रणं प्रतिग्राहयेत्; एतेष्वेव हरिद्रायुतेषु तैलं घृतं वा विपक्वं व्रणाभ्यञ्जनमिति; स्त्यानशोणितं चोत्तरबस्तिभिरुपाचरेत्; सप्तरात्राच्च स्वमार्गमप्रतिपद्यमाने मूत्रे व्रणं यथोक्तेन विधिना दहेदग्निना, स्वमार्गप्रतिपन्ने चोत्तरबस्त्यास्थापनानुवासनैरुपाचरेन्मधुरकषायैरिति; यदृच्छया वा मूत्रमार्गप्रतिपन्नामन्तरासक्तां शुक्राश्मरीं शर्करां वा स्रोतसाऽपहरेत्, एवं चाशक्ये विदार्य नाडीं शस्त्रेण बडिशेनोद्धरेत् | रूढव्रणश्चाङ्गनाश्वनगनागरथद्रुमान् नारोहेत वर्षं, नाप्सु प्लवेत, भुञ्जीत वा गुरु ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For cleansing the urinary tract, administer a mixture with jaggery. After extracting the stone, apply honey and ghee to the wound and give warm barley gruel (yavagu) processed with urine-cleansing medicines and ghee, twice daily for three nights. After three days, provide soft food with thickened milk and jaggery for ten days to help cleanse the blood and keep the wound moist. After ten days, treat with sour fruits and the broth of wild animals. Then for another ten days, apply oil or liquid fomentation (snehana), and wash the wound with decoction of Kshiravriksas (milky trees). Apply a paste of lodhra, licorice, manjistha, and prapaundarik to the wound. Oil or ghee, cooked with these herbs and turmeric, should be applied as a wound ointment. Treat stagnant blood with Uttarbasti (a specialized enema treatment). If after seven days the urinary path is not restored, cauterize the wound as per the prescribed method. Once the urinary path is restored, follow up with Uttarbasti, decoctions, and enemas using sweet and astringent medicines. If by chance, any semen-stone (shukrashmari) or gravel (sharkara) gets obstructed in the urinary tract, remove it surgically or by cutting open the tract. Once the wound is healed, the patient should avoid mounting animals like horses, elephants, or climbing trees for a year. Avoid swimming and consuming heavy food as well."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/36",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "मूत्रवहशुक्रवहमुष्कस्रोतोमूत्रप्रसेकसेवनीयोनिगुदबस्तीनष्टौ परिहरेत् | तत्र मूत्रवहच्छेदान्मरणं मूत्रपूर्णबस्तेः, शुक्रवहच्छेदान्मरणं क्लैब्यं वा, मुष्कस्रोत-उपघाताद् ध्वजभङ्गः, मूत्रप्रसेकक्षणनान्मूत्रप्रक्षरणं, सेवनीयोनिच्छेदाद्रुजः प्रादुर्भावः, बस्तिगुदविद्धलक्षणं प्रागुक्तमिति ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One must avoid injuring the following eight vital structures: the urinary tract, semen-carrying ducts, the scrotal vessels, urinary excretion ducts, the sevani (the line running between the anus and genitals), the yoni (female reproductive organ), the guda (anus), and the bladder. Cutting the urinary tract results in death due to a bladder filled with urine; cutting the semen-carrying ducts leads to death or impotence; injury to the scrotal vessels results in loss of erectile function; damage to the urinary excretion ducts causes continuous leakage of urine; severing the sevani or yoni causes intense pain; and damage to the bladder or anus results in symptoms described earlier."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/37",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "भवति चात्र- मर्माण्यष्टावसम्बुध्य स्रोतोजानि शरीरिणाम् | व्यापादयेद्बहून्मर्त्यान् शस्त्रकर्मापटुर्भिषक् ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And it is said here: A surgeon who fails to understand the eight vital structures (marmas) related to the body's channels can cause the death of many people while performing surgical procedures."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/38",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "सेवनी शुक्रहरणी स्रोतसी फलयोर्गुदम् | मूत्रसेकं मूत्रवहं योनिर्बस्तिस्तथाऽष्टमः ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The eight vital structures are: Sevani (perineum), Shukraharani (the channel carrying semen), Srotasi (channels related to excretion), Phala (testicles), Guda (anus), Mutraseka (urethral sphincter), Mutravaha (urinary channel), Yoni (female reproductive organ), and Basti (urinary bladder) as the eighth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7"
+      }
+    }
+  ]
+}

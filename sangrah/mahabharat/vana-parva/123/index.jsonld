@@ -1,0 +1,411 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/mahabharat/vana-parva/123",
+  "url": "https://www.siva.sh/mahabharat/vana-parva/123",
+  "lite:kind": "chapter",
+  "position": 123,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/mahabharat/vana-parva"
+  },
+  "lite:totalVerses": 23,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/1",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "[ल]       कस्य चित तव अथ कालस्य सुराणाम अश्विनौ नृप       कृताभिषेकां विवृतां सुकन्यां ताम अपश्यताम ।। ३-१२३-१ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " 'Lomasa said, \"Once, O king, the twin Ashvins, those divine beings, happened to see Sukanya as she emerged from her bath, her body uncovered and radiant.\"' ।। 3-123-1 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/2",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": " तां दृष्ट्वा दर्शनीयाङ्गीं देवराजसुताम इव       ऊचतुः समभिद्रुत्य नासत्याव अश्विनाव इदम ।। ३-१२३-२ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'And beholding her with exquisite features, resembling the daughter of the celestial lord, the nose-born Ashvins approached her and spoke to her, saying:' ।। 3-123-2 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/3",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "कस्य तवम असि वामॊरु किं वने वै करॊषि च       इच्छाव भद्रे जञातुं तवां तत तवम आख्याहि शॊभने ।। ३-१२३-३ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'O fair maiden with shapely thighs, whose daughter are you? What brings you to this forest? O auspicious one, with your radiant grace, we long to know your identity; please, do share it with us.' ।। 3-123-3 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/4",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "ततः सुकन्या संवीता ताव उवाच सुरॊत्तमौ       शर्याति तनयां वित्तं भार्यां च चयवनस्य माम ।। ३-१२३-४ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'In response, she spoke shyly to the illustrious celestial beings, saying, \"I am the daughter of Saryati and the wife of Chyavana.\"' ।। 3-123-4 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/5",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "अथाश्विनौ परहस्यैताम अब्रूतां पुनर एव तु       कथं तवम असि कल्याणि पित्रा दत्ता गताध्वने ।। ३-१२३-५ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'The Aswins then spoke to her again, smiling, \"O fortunate one, why has your father given you in marriage to one who is nearing death?\"' ।। 3-123-5 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/6",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "भराजसे वनमध्ये तवं विद्युत सौदामिनी यथा       न देवेष्व अपि तुल्यां हि तवया पश्याव भामिनि ।। ३-१२३-६ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'Indeed, O shy maiden, you shine in this forest like a flash of lightning. Even among the celestial realms, we have not seen anyone like you.' ।। 3-123-6 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/7",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "सर्वाभरणसंपन्ना परमाम्बर धारिणी       शॊभेथास तव अनवद्याङ्गि न तव एवं मलपङ्किनी ।। ३-१२३-७ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'O damsel, though unadorned and lacking colorful garments, you enhance the beauty of this wood immensely.' ।। 3-123-7 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/8",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": " कस्माद एवंविधा भूत्वा जराजर्जरितं पतिम       तवम उपास्से ह कल्याणि कामभॊग बहिष्कृतम ।। ३-१२३-८ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'Why, O exquisite maiden, do you serve a decrepit old husband, one who is unable to appreciate pleasure or provide for you?' ।। 3-123-8 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/9",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "असमर्थं परित्राणे पॊषणे च शुचिस्मिते       साधु चयवनम उत्सृज्य वरयस्वैकम आवयॊः       पत्यर्थं देवगर्भाभे मा वृथा यौवनं कृथाः ।। ३-१२३-९ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " 'O divinely beautiful damsel, forsake Chyavana and choose one of us as your husband. It is not fitting for you to squander your youth in such a manner.' ।। 3-123-9 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/10",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "एवम उक्ता सुकन्या तु सुरौ ताव इदम अब्रवीत      रताहं चयवने पत्यौ मैवं मा पर्यशङ्किथाः ।। ३-१२३-१० ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'In response, Sukanya said to the celestial beings, \"I am unwaveringly devoted to my husband, Chyavana; let there be no doubt about my fidelity.\"' ।। 3-123-10 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/11",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "ताव अब्रूतां पुनस तव एनाम आवां देव भिषग वरौ      युवानं रूपसंपन्नं करिष्यावः पतिं तव ।। ३-१२३-११ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'Then they said to her again, 'We are the foremost of divine physicians. We shall make your husband youthful and endowed with beauty.' ।। 3-123-11 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/12",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "ततस तस्यावयॊश चैव पतिम एकतमं वृणु      एतेन समयेनैनम आमन्त्रय वरानने ।। ३-१२३-१२ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " 'Choose, therefore, one among us—either your husband or one of us—as your partner. Having resolved this, O auspicious one, bring your husband here.' ।। 3-123-12 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/13",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": " सा तयॊर वचनाद राजन्न उपसंगम्य भार्गवम      उवाच वाक्यं यत ताभ्याम उक्तं भृगुसुतं परति ।। ३-१२३-१३ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'O King, in accordance with their words, she approached Bhrigu's son and faithfully conveyed to him the message of the two celestials.' ।। 3-123-13 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/14",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": " तच छरुत्वा चयवनॊ भार्याम उवाच करियताम इति      भर्त्रा सा समनुज्ञाता करियताम इत्य अथाब्रवीत ।। ३-१२३-१४ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'Hearing her message, Chyavana said to his wife, 'Let it be done.' With her husband's permission, she returned to the celestials and said, 'Let it be so.'' ।। 3-123-14 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/15",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "शरुत्वा तद अश्विनौ वाक्यं तत तस्याः करियताम इति      ऊचतू राजपुत्रीं तां पतिस तव विशत्व अपः ।। ३-१२३-१५ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'Upon hearing her words, 'Let it be so,' the Ashvins addressed the king's daughter, saying, 'Let your husband enter the waters.'' ।। 3-123-15 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/16",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "ततॊ ऽमभश चयवनः शीघ्रं रूपार्थी परविवेश ह      अश्विनाव अपि तद राजन सरः परविषतां परभॊ ।। ३-१२३-१६ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " 'Then, O King, Chyavana swiftly entered the waters, desiring the restoration of his youth, and the Ashvins too, O Lord, entered the lake.' ।। 3-123-16 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/17",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "ततॊ मुहूर्ताद उत्तीर्णाः सर्वे ते सरसस ततः      दिव्यरूपधराः सर्वे युवानॊ मृष्टकुण्डलाः      तुल्यरूपधराश चैव मनसः परीतिवर्धनाः ।। ३-१२३-१७ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'The twin Ashvins also, O King, descended into the lake. In the next moment, they all emerged, their forms surpassingly beautiful, youthful, and adorned with shining earrings.' ।। 3-123-17 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/18",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "ते ऽबरुवन सहिता सर्वे वृणीष्वान्य तमं शुभे      अस्माकम ईप्सितं भद्रे पतित्वे वरवर्णिनि      यत्र वाप्य अभिकामासि तं वृणीष्व सुशॊभने ।। ३-१२३-१८ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'All of them, possessing the same pleasing appearance, addressed her, saying, 'O fortunate one, choose one of us as your spouse. And, O beautiful one, select the one who most pleases your heart.'' ।। 3-123-18 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/19",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": " सा समीक्ष्य तु तान सर्वांस तुल्यरूपधरान सथितान      निश्चित्य मनसा बुद्ध्या देवी वव्रे सवकं पतिम ।। ३-१२३-१९ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " 'Finding them all identical in form, she pondered deeply and, after discerning the true identity of her husband, chose him.' ।। 3-123-19 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/20",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": " लब्ध्वा तु चयवनॊ भार्यां वयॊ रूपं च वाञ्छितम      हृष्टॊ ऽबरवीन महातेजास तौ नासत्याव इदं वचः ।। ३-१२३-२० ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'Having gained the desired beauty and his wife, Chyavana, radiant with immense energy, and filled with great joy, spoke these words to the celestial twin brothers:' ।। 3-123-20 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/21",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": " यथाहं रूपसंपन्नॊ वयसा च समन्वितः      कृतॊ भवद्भ्यां वृद्धः सन भार्यां च पराप्तवान इमाम ।। ३-१२३-२१ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'Since, through your grace, an old man like me has obtained youth, beauty, and this wife.' ।। 3-123-21 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/22",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": " तस्माद युवां करिष्यामि परीत्याहं सॊमपीथिनौ      मिषतॊ देवराजस्य सत्यम एतद बरवीमि वाम ।। ३-१२३-२२ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'I will, well pleased, make you the drinkers of the Soma in the presence of the lord of the celestials himself.' ।। 3-123-22 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/vana-parva/123/23",
+      "url": "https://www.siva.sh/mahabharat/vana-parva/123/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "तच छरुत्वा हृष्टमनसौ दिवं तौ परतिजग्मतुः      चयवनॊ ऽपि सुकन्या च सुराव इव विजह्रतुः ।। ३-१२३-२३ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'This I speak to you truly.\" Hearing this, the twins, greatly delighted, ascended to heaven. Chyavana and Sukanya, too, lived happily, their days blissful, like the celestials.' ।। 3-123-23 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/vana-parva/123"
+      }
+    }
+  ]
+}

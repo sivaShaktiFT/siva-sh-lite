@@ -1,0 +1,323 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/ishavasya-upanishad",
+  "url": "https://www.siva.sh/ishavasya-upanishad",
+  "lite:kind": "hymn",
+  "name": "Ishavasya Upanishad",
+  "alternativeHeadline": "ईशावास्य उपनिषद्",
+  "lite:totalVerses": 18,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/1",
+      "url": "https://www.siva.sh/ishavasya-upanishad/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ईशावास्यमिदं सर्वं यत्किञ्च जगत्यां जगत् । तेन त्यक्तेन भुञ्जीथा मा गृधः कस्य स्विद्धनम् ॥ १ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All this is for habitation by the Lord, whatsoever is individual universe of movement in the universal motion. By that renounced thou shouldst enjoy; lust not after any man's possession."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/2",
+      "url": "https://www.siva.sh/ishavasya-upanishad/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "कुर्वन्नेवेह कर्माणि जिजीविषेत् शतं समाः। एवं त्वयि नान्यथेतोऽस्ति न कर्म लिप्यते नरे ॥२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Doing verily works in this world one should wish to live a hundred years. Thus it is in thee and not otherwise than this. Action cleaves not to a man."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/3",
+      "url": "https://www.siva.sh/ishavasya-upanishad/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "असूर्या नाम ते लोका अन्धेन तमसावृताः।तांस्ते प्रेत्याभिगच्छन्ति ये के चात्महनो जनाः ॥३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sunless are those worlds and enveloped in blind gloom whereto all they in their passing hence resort who are slayers of their souls."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/4",
+      "url": "https://www.siva.sh/ishavasya-upanishad/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अनेजदेकं मनसो जवीयो नैनद्देवा आप्नुवन् पूर्वमर्षत्‌। तद्धावतोऽन्यानत्येति तिष्ठत् तस्मिन्नपो मातरिश्वा दधाति ॥४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One unmoving that is swifter than Mind, That the Gods reach not, for It progresses ever in front. That, standing, passes beyond others as they run. In That the Master of Life establishes the Waters."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/5",
+      "url": "https://www.siva.sh/ishavasya-upanishad/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "तदेजति तन्नैजति तद् दूरे तद्वन्तिके। तदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः ॥ ५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That moves and That moves not; That is far and the same is near; That is within all this and That also is outside all this."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/6",
+      "url": "https://www.siva.sh/ishavasya-upanishad/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "यस्तु सर्वाणि भूतानि आत्मन्येवानुपश्यति। सर्वभूतेषु चात्मानं ततो न विजुगुप्सते ॥६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But he who sees everywhere the Self in all existences and all existences in the Self, shrinks not thereafter from aught."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/7",
+      "url": "https://www.siva.sh/ishavasya-upanishad/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "यस्मिन् सर्वाणि भूतानि आत्मैवाभूद् विजानतः। तत्र को मोहः कः शोक एकत्वमनुपश्यतः ॥७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He in whom it is the Self-Being that has become all existences that are Becomings, for he has the perfect knowledge, how shall he be deluded, whence shall he have grief who sees everywhere oneness?"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/8",
+      "url": "https://www.siva.sh/ishavasya-upanishad/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "स पर्यगाच्छुक्रमकायमव्रणमस्नाविरं शुद्धमपापविद्धम्‌। कविर्मनीषी परिभूः स्वयम्भूर्याथातथ्यतोऽर्थान्‌ व्यदधात् शाश्वतीभ्यः समाभ्यः ॥८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is He that has gone abroad—That which is bright, bodiless, without scar of imperfection, without sinews, pure, unpierced by evil. The Seer, the Thinker, the One who becomes everywhere, the Self-existent has ordered objects perfectly according to their nature from years sempiternal."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/9",
+      "url": "https://www.siva.sh/ishavasya-upanishad/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "अन्धं तमः प्रविशन्ति येऽविद्यामुपासते। ततो भूय इव ते तमो य उ विद्यायां रताः ॥९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Into a blind darkness they enter who follow after the Ignorance, they as if into a greater darkness who devote themselves to the Knowledge alone."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/10",
+      "url": "https://www.siva.sh/ishavasya-upanishad/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "अन्यदेवाहुर्विद्ययाऽन्यदाहुरविद्यया। इति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे ॥१०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Other, verily, it is said, is that which comes by the Knowledge, other that which comes by the Ignorance; this is the lore we have received from the wise who revealed That to our understanding."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/11",
+      "url": "https://www.siva.sh/ishavasya-upanishad/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "विद्याञ्चाविद्याञ्च यस्तद्वेदोभयं सह। अविद्यया मृत्युं तीर्त्वा विद्ययाऽमृतमश्नुते ॥११॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who knows That as both in one, the Knowledge and the Ignorance, by the Ignorance crosses beyond death and by the Knowledge enjoys Immortality."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/12",
+      "url": "https://www.siva.sh/ishavasya-upanishad/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "अन्धं तमः प्रविशन्ति येऽसम्भूतिमुपासते। ततो भूय इव ते तमो य उ सम्भूत्यां रताः ॥ १२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Into a blind darkness they enter who follow after the Non-Birth, they as if into a greater darkness who devote themselves to the Birth alone."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/13",
+      "url": "https://www.siva.sh/ishavasya-upanishad/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "अन्यदेवाहुः सम्भवादन्यदाहुरसम्भवात्‌। इति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे ॥१३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Other, verily, it is said, is that which comes by the Birth, other that which comes by the Non-Birth; this is the lore we have received from the wise who revealed That to our understanding."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/14",
+      "url": "https://www.siva.sh/ishavasya-upanishad/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "सम्भूतिञ्च विनाशञ्च यस्तद्वेदोभयं सह। विनाशेन मृत्युं तीर्त्वा सम्भूत्याऽमृतमश्नुते ॥१४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who knows That as both in one, the Birth and the dissolution of Birth, by the dissolution crosses beyond death and by the Birth enjoys Immortality."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/15",
+      "url": "https://www.siva.sh/ishavasya-upanishad/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखम्‌। तत् त्वं पूषन्नपावृणु सत्यधर्माय दृष्टये ॥१५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The face of Truth is covered with a brilliant golden lid; that do thou remove, O Fosterer, for the law of the Truth, for sight."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/16",
+      "url": "https://www.siva.sh/ishavasya-upanishad/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "पूषन्नेकर्षे यम सूर्य प्राजापत्य व्यूह रश्मीन्‌ समूह। तेजो यत् ते रूपं कल्याणतमं तत्ते पश्यामि योऽसावसौ पुरुषः सोऽहमस्मि ॥ १६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Fosterer, O sole Seer, O Ordainer, O illumining Sun, O power of the Father of creatures, marshal thy rays, draw together thy light; the Lustre which is thy most blessed form of all, that in Thee I behold. The Purusha there and there, He am I."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/17",
+      "url": "https://www.siva.sh/ishavasya-upanishad/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "वायुरनिलममृतमथेदं भस्मांतं शरीरम्‌। ॐ क्रतो स्मर कृतं स्मर क्रतो स्मर कृतं स्मर ॥१७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Breath of things is an immortal Life, but of this body ashes are the end. OM! O Will, remember, that which was done remember! O Will, remember, that which was done remember."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ishavasya-upanishad/18",
+      "url": "https://www.siva.sh/ishavasya-upanishad/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "अग्ने नय सुपथा राये अस्मान्‌ विश्वानि देव वयुनानि विद्वान्‌। युयोध्यस्मज्जुहुराणमेनो भूयिष्ठां ते नम‍उक्तिं विधेम ॥१८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O god Agni, knowing all things that are manifested, lead us by the good path to the felicity; remove from us the devious attraction of sin. To thee completest speech of submission we would dispose."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ishavasya-upanishad"
+      }
+    }
+  ]
+}

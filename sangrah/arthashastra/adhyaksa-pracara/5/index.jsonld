@@ -1,0 +1,396 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5",
+  "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5",
+  "lite:kind": "chapter",
+  "position": 5,
+  "name": "The Duties Of The Chamberlain",
+  "alternativeHeadline": "राजकीय वस्तु",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara"
+  },
+  "lite:totalVerses": 22,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/1",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "सम्निधाता कोश गृहं पण्य गृहं कोष्ठ अगारं कुप्य गृहम् आयुध अगारं बन्धन अगारं च कारयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "THE Chamberlain (sannidhátá = one who ever attends upon the king) shall see to the construction of the treasury-house, trading-house, the store-house of grains, the storehouse of forest produce, the armoury and the jail. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/2",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "चतुर् अश्रां वापीम् अन्-उदक उपस्नेहां खानयित्वा पृथु शिलाभिर् उभयतः पार्श्वं मूलं च प्रचित्य सार दारु पञ्जरं भूमि समं त्रि तलम् अनेक विधानं कुट्टिम देश स्थान तलम् एक द्वारं यन्त्र युक्त सोपानं भूमि गृहं कारयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having dug up a square well not too deep to be moist with water, having paved both the bottom and the sides with slabs of stone, he shall, by using strong timber, construct in that well a cage-like under-ground chamber of three stories high, the top-most being on a level with the surface of the ground, with many compartments of various design, with floor plastered with small stones, with one door, with a movable staircase, and solemnised with the presence of the guardian deity. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/3",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "तस्य उपरि उभयतो निषेधं स प्रग्रीवम् ऐष्टकं भाण्ड वाहिनी परिक्षिप्तं कोश गृहं कारयेत्, प्रासादं वा ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Above this chamber, the treasury house closed on both sides, with projecting roofs and extensively opening into the store-house shall be built of bricks. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/4",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "जन पद अन्ते ध्रुव निधिम् आपद् अर्थम् अभित्यक्तैः कारयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He may employ outcast men (abhityakta-purusha) to build at the extreme boundary of the kingdom a palacious mansion to hold substantial treasure against dangers and calamities. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/5",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "पक्व इष्टका स्तम्भं चतुः शालम् एक द्वारम् अनेक स्थान तलं विवृत स्तम्भ अपसारम् उभयतः पण्य गृहं कोष्ठ अगारं च दीर्घ बहु शालं कक्ष्य आवृत कुड्यम् अन्तः कुप्य गृहम्, तद् एव भूमि गृह युक्तम् आयुध अगारं  पृथग् धर्म स्थीयं महा मात्रीयं विभक्त स्त्री पुरुष स्थानम् अपसारतः सुगुप्त कक्ष्यं बन्धन अगारं कारयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The trading-house shall be a quadrangle enclosed by four buildings with one door, with pillars built of burnt bricks, with many compartments, and with a row of pillars on both sides kept apart. The store-house shall consist of many spacious rooms and enclose within itself the store-house of forest produce separated from it by means of wall and connected with both the underground chamber and the armoury. The court (dharmasthíya) and the office of the ministers (mahámátríya) shall be built in a separate locality. Provided with separate accommodation for men and women kept apart and with many compartments well guarded, a jail shall also be constructed. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/6",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "सर्वेषां शालाः खात उद पान वर्च स्नान गृह अग्नि विष त्राण मार्जार नकुल आरक्षा स्व दैवत पूजन युक्ताः कारयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All these buildings shall be provided with halls (sála) pits (kháta—privy [?]), water-well, bath-room, remedies against fire and poison, with cats, mangooses, and with necessary means to worship the guardian gods appropriate to each. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/7",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "कोष्ठ अगारे वर्षमानम् अरत्नि मुखं कुण्डं स्थापयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In (front of) the store-house a bowl (kunda) with its mouth as wide as an aratni (24 angulag) shall be set up as rain-gauge (varshamána). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/8",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "तत् जात करण अधिष्ठितः पुराणं नवं च रत्नं सारं फल्गु कुप्यं वा प्रतिगृह्णीयात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Assisted by experts having necessary qualifications and provided with tools and instruments, the chamberlain shall attend to the business of receiving gems either old or new, as well as raw materials of superior or inferior value. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/9",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "तत्र रत्न उपधाव् उत्तमो दण्डः कर्तुः कारयितुश् च सार उपधौ मध्यमः, फल्गु कुप्य उपधौ तत् च तावत् च दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of deception in gems, both the deceiver and the abettor shall be punished with the highest amercement; in the case of superior commodities, they shall be punished with the middle-most amercement; and in that of commodities of inferior value, they shall be compelled not only to restore the same, but also pay a fine equal to the value of the articles. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/10",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "रूप दर्शक विशुद्धं हिरण्यं प्रतिगृह्णीयात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He shall receive only such gold coins as have been declared to be pure by the examiner of coins."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/11",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "अशुद्धं छेदयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Counterfeit coins shall be cut into pieces. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/12",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "आहर्तुः पूर्वः साहस दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whoever brings in counterfeit coins shall be punished with the first amercement. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/13",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "शुद्धं पूर्णम् अभिनवं च धान्यं प्रतिगृह्णीयात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Grains pure and fresh shall be received in full measures."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/14",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "विपर्यये मूल्य द्विगुणो दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "otherwise a fine of twice the value of the grains shall be imposed. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/15",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "तेन पण्यं कुप्यम् आयुधं च व्याख्यातम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The same rule shall hold good with the receipt of merchandise, raw materials, and weapons. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/16",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "सर्व अधिकरणेषु युक्त उपयुक्त तत्पुरुषाणां पण आदि चतुष् पण परम अपहारेषु पूर्व मध्यम उत्तम वधा दण्डाः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In all departments, whoever, whether as an officer (yukta), a clerk (upayukta), or a servant (tatpurusha), misappropriates sums from one to four panas or any other valuable things shall be punished with the first, middlemost, and highest amercements and death respectively. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/17",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "कोश अधिष्ठितस्य कोश अवच्छेदे घातः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the officer who is in charge of the treasury causes loss in money."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/18",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "तद् वैयावृत्य कराणाम् अर्ध दण्डाः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "he shall be whipped (ghátah), while his abettors shall receive half the punishmen."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/19",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "परिभाषणम् अविज्ञाते ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " if the loss is due to ignorance, he shall be censured. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/20",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "चोराणाम् अभिप्रधर्षणे चित्रो घातः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If, with the intention of giving a hint, robbers are frightened (by the guards), (the latter) shall be tortured to death. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/21",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "तस्माद् आप्त पुरुॡअ अधिष्ठितः सम्निधाता निचयान् अनुतिष्ठेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hence assisted by trustworthy persons, the chamberlain shall attend to the business of revenue collection. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/22",
+      "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "बाह्यम् अभ्यन्तरं चायं विद्याद् वर्ष शताद् अपि । यथा पृष्टो न सज्जेत व्यये शेषे च संचये ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He shall have so thorough a knowledge of both external and internal incomes running even for a hundred years that, when questioned, he can point out without hesitation the exact amount of net balance that remains after expenditure has been met with. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5"
+      }
+    }
+  ]
+}

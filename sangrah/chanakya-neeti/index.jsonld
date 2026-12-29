@@ -1,0 +1,102 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/chanakya-neeti",
+  "url": "https://www.siva.sh/chanakya-neeti",
+  "lite:kind": "book",
+  "name": "Chanakya Neeti",
+  "alternativeHeadline": "चाणक्य नीति",
+  "lite:totalChapters": 17,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/1",
+      "lite:sha256": "089d75d7078760f4283defe935ab2ebd3a0e5fecc15539acf7d0f01d96e44df1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/2",
+      "lite:sha256": "fd53e5d76253bb555b5927c0fe88c93e3bc28390ae5bd982f3420ac1aedad638"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/3",
+      "lite:sha256": "cb9da5703346ea4101ef89ad53956f18efdbe46b3961c006561b34985fccb482"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/4",
+      "lite:sha256": "70b2e09f97cd7d9848fce34dbfc6f43cb9599d4e9aca66373c93907f4225bf62"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/5",
+      "lite:sha256": "2d8a64340ec41d7c58cf5bca620f8fab517514af6415ee308ec2b93a9a07fc5c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/6",
+      "lite:sha256": "6b7d663d87d0cc270292da4810636379c88d9c529093fe9599fb28b9d21c4547"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/7",
+      "lite:sha256": "1a3efd4a6471f1d8dac82d2018cb199038aec471644801e88b46570f7268cc4f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/8",
+      "lite:sha256": "cce47486ffe1857ea1df172a1a4e1869d46c1027dfba08ea263846977111a442"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/9",
+      "lite:sha256": "1ebff2d36971af4ee8b2fa30562aafa612e8191d84feed1099f10466316b35c8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/10",
+      "lite:sha256": "da403304cd6e85307ec012295498832c7c0eba42b153d5c688527b2256fcce80"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/11",
+      "lite:sha256": "7aadbb75fa145864ff4259727a86324d2401ca03b086e515960865af155bbba2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/12",
+      "lite:sha256": "b16be54f2b9ef2282993b565229694a1c39474af76db263c4afce6120c9311ca"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/13",
+      "lite:sha256": "1574ff6012985f9934c48975726c4baf6bcb8ec0d7e97b0dbf762df2c9c57ff3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/14",
+      "lite:sha256": "6cb4099456abdf0decfa0414664f9be93e6c359805db94a6644dc0d2200357f3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/15",
+      "lite:sha256": "de6cda9073ab56daa1d4eae813dd36ba37e8d712442bc563a08276714a25ab52"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/16",
+      "lite:sha256": "8cf55d14281d93171506a0cef632cb0b2fdaf1fc1a6d0abed9841272fc5ec0ee"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/chanakya-neeti/17",
+      "lite:sha256": "f29ab8cf4bd8562c9aaf9eb0b6187fe221c0c8fe5fd6e3bf11a76728ead54ffa"
+    }
+  ]
+}

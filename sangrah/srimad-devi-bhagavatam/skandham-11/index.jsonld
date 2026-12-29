@@ -1,0 +1,58 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-11",
+  "url": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-11",
+  "lite:kind": "book",
+  "position": 11,
+  "name": "skandham-11",
+  "alternativeHeadline": "स्कन्धः११",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/srimad-devi-bhagavatam"
+  },
+  "lite:totalChapters": 24,
+  "lite:chapterLabel": "अध्यायः",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-11/1",
+      "lite:sha256": "e060f4f76a9e1d430394e940edb5374cd34434633ba925e3d1ff79fd4c044f0a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-11/2",
+      "lite:sha256": "f04eee24493d619dfbc2822172fed5bd0acbd9f214aa62a15f0b3748e66d4a68"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-11/3",
+      "lite:sha256": "c7574340b392720fc471f2f24f51a0f171b9bb78ae0fdf054a02b3647724746c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-11/4",
+      "lite:sha256": "b3dd668187dd6ee8b8acc57a0e7f83fe9b7f3ee594f32e1b56ea3de1a0c7905c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-11/5",
+      "lite:sha256": "6f7f54d0302cbe2e9066bf000c443f5fa94c6966f8dd352d7de3d77341c9b219"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-11/6",
+      "lite:sha256": "fa0344be91cd881106325f78a25e453f5153ab0a0150156e722fb6a556f60865"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-11/7",
+      "lite:sha256": "234d2bc41e962621be53cebbf9139e2201befaaa660620f5f01c85ee9091673b"
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/ramayana/kishkindha-kanda",
+  "url": "https://www.siva.sh/ramayana/kishkindha-kanda",
+  "lite:kind": "book",
+  "position": 4,
+  "name": "Kishkindha Kanda",
+  "alternativeHeadline": "किष्किन्धाकाण्ड",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/ramayana"
+  },
+  "lite:totalChapters": 67,
+  "lite:totalVerses": 2462,
+  "lite:chapterLabel": "सर्ग",
+  "lite:verseLabel": "श्लोक ",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/1",
+      "lite:sha256": "784bf4221e8c7b5b6dc91db831e278aba4bf6a01cf56556f1cd6c6e0a3ee02ca"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/2",
+      "lite:sha256": "a4e25a1ccf36cc92c3caa13957bb7d8de3deec2b82de1fbada29052655144f9d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/3",
+      "lite:sha256": "fc12b4c64288e770eaaf80096f5654cf38cdebbf35320a4f18e47c21067b88d1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/4",
+      "lite:sha256": "b7d6b26b63544d88dbb2c4338e015c095d4a5fb9e1b5c0f37766ec55f91ffd33"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/5",
+      "lite:sha256": "56f110d04f70a7ac5dc7213c45f028c7dd52fb9ed950574feea735d22574ff26"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/6",
+      "lite:sha256": "b6d04d4e9b9c4512ea70892c8472d965915d5c8b20c020d74e8de10e9d05e7b9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/7",
+      "lite:sha256": "82b679d411bb70c563127b9234f867c074d468dad985a3c945695f0133436283"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/8",
+      "lite:sha256": "7fd794f98aa79f792bca52f73279b1ea271569db044c9750e5a1e754aaf44737"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/9",
+      "lite:sha256": "d677310691b216dd6bba555b1ab629870eaaaf83d3b42241100a2636708a8746"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/10",
+      "lite:sha256": "02007b9722e932d1db8ed0c6c4610f6ef4ac68b1c33c26b57cd41cd849700248"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/11",
+      "lite:sha256": "c65ca6f3b6ceb2e50b30856addecfbb1bacd1326c9473d9900a623b943b0a920"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/12",
+      "lite:sha256": "ae44984a55be1a62d0c0c20d48a31ce7bf86805c6a6e3e899bbc9f980e5cfcee"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/13",
+      "lite:sha256": "2793f9866f609ab731e8a3bcb511214e460e774cfe7838bd35f79a78a1144152"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/14",
+      "lite:sha256": "beed9580a203578e4892828faa3122a74bf1ea3467a6a640e2740e0c2685607b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/15",
+      "lite:sha256": "08d9e1913353c865819dd8074405a0a3164eca3f2f446cd8b6fee1daf4750001"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/16",
+      "lite:sha256": "18d70a285faf8af6e6801eed4f8279275aa64337f5cf7a951b4bac311b4396bb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/17",
+      "lite:sha256": "e8e2251f2f8c09764bf33ba1c2b6249cc52a3fed631cf8af8cb5940512c92bf2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/18",
+      "lite:sha256": "ed4adebc39d29c1937c044b9f420adf0b573bd1e2f0917e3f216e463fec50b07"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/19",
+      "lite:sha256": "ef73ce404c372930fc102b26c807e14d754d900d849ec8fd2a4713033ce68b97"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/20",
+      "lite:sha256": "3dbfa60709b9721e3be25dc99f6de5983ef01c7a3f82e63cd7491cef5de582aa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/21",
+      "lite:sha256": "906bcc68eeabf791dfca6e2daf15e3ae5cedd97bfb469802d5bad078640b49c7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/22",
+      "lite:sha256": "a8cd0e9ffe5cbca88baad1189442fc8cd1153e76d5ed526e4573f21791d0abb1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/23",
+      "lite:sha256": "71f5589f9b46c15573ccb787dcae64079954ca314745a4bb4b4a55d253fb71b8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/24",
+      "lite:sha256": "a8f62d0b5de7b24f1fdbd06208693a820cee634015757dbfd3841804166ce91c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/25",
+      "lite:sha256": "5d1632fc369bb1490638bd3b3c59d9aee362936bee25cec9fd90d69b8997b4bf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/26",
+      "lite:sha256": "0441afc7434cf3cb83716cf18958bd70c7c8de7d4f88a8323323ac88539f1701"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/27",
+      "lite:sha256": "462fd69f149717dd840d2174d956c7d63ab3240f1a1c30d568c26d15292cb225"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/28",
+      "lite:sha256": "394d9da699005d13bea13e99c5a8cfbf0ad9e5ea352811d0b498db50099a6336"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/29",
+      "lite:sha256": "6686c7c8636f1eccbae41a4a56289394c56c4cde62e33db3e1404cbf540fd6f7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/30",
+      "lite:sha256": "b8ce478d6470db4730ce5380205e8294241c794328a75abe9a40d6c0786d5528"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/31",
+      "lite:sha256": "62f419cebf8300509dcaacf30747e36faed04340ade33d5c2cb5b2dec6854447"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/32",
+      "lite:sha256": "9238ddc1a128d94fc474fce01c6c5dd7e6e69432f736efa00e4b9f39218a3e02"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/33",
+      "lite:sha256": "26a4f986a2128901d3f4891d21b799401255a223e8d8542ee0ec86812bd7dcda"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/34",
+      "lite:sha256": "ac30456c73a02d8b9a11dd056c4d6468b07f1080abfe287c459988a10e3eacfe"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/35",
+      "lite:sha256": "14df3a0f8ba96d448370957930f4344a493f1f7261d202d3d96b6c61b41d5e7f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/36",
+      "lite:sha256": "d44e5d7f2a3a100e08b6aacd3dae9c9af1d1c3ba6493a096d8a9acc2cc42eb30"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/37",
+      "lite:sha256": "20c1a6b64b1ca92a6a66a936aa1ab5eb76bfc81fb5933a35cf5096b9d3539c13"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/38",
+      "lite:sha256": "725bf0406f0eff0012eeeb0c6e01397a03bd9e0bd1aadf93b4746af05e668734"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/39",
+      "lite:sha256": "6bbc2a465e0af79a52349353fd134c7225dec1971b715e38137764a8787155b5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/40",
+      "lite:sha256": "f5dd67353d614de0c723b49cd179886d8a33f00db644a4c703bafcacf043f5a0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/41",
+      "lite:sha256": "a064450470fbd200a31f02b596d76068be4968105d4da0323699de38f6e7119a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/42",
+      "lite:sha256": "59e8f3a3be79627122f05f148ba557e6ee85c7cbae78d732fbac1e1481856bd3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/43",
+      "lite:sha256": "0697a8a6727f58bc61209dd2d27f869297e50f64ceee23d07eb11b5559aa40f7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/44",
+      "lite:sha256": "c32742467830b9e334ec7d089ad7bdb21657b7c31083f04e034bf3bf696540f5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/45",
+      "lite:sha256": "0c3bec37116cdff51617c802e24ca48b8462260995275d4456a07dc32edf8ee7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/46",
+      "lite:sha256": "702fbd6e5497080c840fcdc260851506b9ccbce4d67b202f55cbde972405ac86"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/47",
+      "lite:sha256": "b7997d9d2542cedae74d1b2b3adcfc215bcbf57c185b808fe5b66d8af3894fa3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/48",
+      "lite:sha256": "572813152d02a7b78ca4256f360756cefc8c729031efdca0a2e69eeb11d36269"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/49",
+      "lite:sha256": "0933c913ee307f5c83a2946142cee5f5707b0eb4449f7cafbf72f65846e9efb9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/50",
+      "lite:sha256": "5d6d045e4030c1aee850522f35d65d3988fa23cf17c0cf7de0fd5f2de427e1f5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/51",
+      "lite:sha256": "e21ab12447929efb7e1b073a2ff962c09282464cdc0f4c8b71359a8da6e0c7f6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/52",
+      "lite:sha256": "8e31b103c1012b55d1ff9f260c0d985946f46373cb0f695ead5946f8b788e0be"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/53",
+      "lite:sha256": "49f5e9e7a9e622adb44628942f50d63f7437c790f92f9d428f7769d7d7cca41d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/54",
+      "lite:sha256": "8928b4352e1d6476c15d505f18f3dca3d960d9250e60ea6a501fbdc05c47a97a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/55",
+      "lite:sha256": "a6bce316523233515f8d28deb6be99052142a7839fd5c8c54fa443a7d1a6bd65"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/56",
+      "lite:sha256": "eaf2cfa81af0ae151d7575bf0d717f9142cb1103ee143b8c46af844a20f10888"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/57",
+      "lite:sha256": "951f4b6a307b2bb9c767e471301eba5c110ec914b28d67e70cd298a718c81a1c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/58",
+      "lite:sha256": "2f9c09c3d3d8b715d78bc8d61e4fb8e549bcbc4a66e2bc66696560b56534081b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/59",
+      "lite:sha256": "29282abce8447b019c0db547e2b031e2413e6651c7528a97b1eeb9c768fd9774"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/60",
+      "lite:sha256": "45a3c8c82734055ee62903a802b4aa31aedcb814cc91212748eaa2b43b97e24e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/61",
+      "lite:sha256": "c08b3244c34abafc100026f81021d83ca7b8646b1c7ee6778e6073b2ead94f11"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/62",
+      "lite:sha256": "4037ce6281174697e8509e5d5d970a909ed92e136a91018a8e5f27d8f7266ca9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/63",
+      "lite:sha256": "e09c0ffc5de02a12b04ca3b4cfac8a9f03b7131f627ce6dc22a3b565473e7145"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/64",
+      "lite:sha256": "5b6935ce85c6313efb54a96dbc7c23cb8029050cfee1391b1bbc77f006b7b9e6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/65",
+      "lite:sha256": "fedcfc597458765d0e7ba7732bba13c4cf05745de55c0a60d151881611891530"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/66",
+      "lite:sha256": "44c0e58d09d38d07a52a73a8ba574f8a0a75767fdfd093c2b6432a09c075c1dd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/kishkindha-kanda/67",
+      "lite:sha256": "9b376452903c0a16d347c077b05ca0eb77bcbb7fe51b15b1eb7462b568d5926b"
+    }
+  ]
+}

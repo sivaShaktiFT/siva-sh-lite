@@ -1,0 +1,85 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana",
+  "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana",
+  "lite:kind": "book",
+  "position": 8,
+  "name": "Preamble of Siddhi Sthana (Siddhi Sthana)",
+  "alternativeHeadline": "सिद्धिस्थानम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/caraka-samhita"
+  },
+  "lite:totalChapters": 12,
+  "lite:totalVerses": 700,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/1",
+      "lite:sha256": "65a8db08bc0d2d8dba87dee248ffaa57772352cf0564617d5bd7d6fb509ee5ba"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/2",
+      "lite:sha256": "b06b024cdcca0bcc2026b0cc35049885ea46b240ccea28e7bed52cd2f5523821"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/3",
+      "lite:sha256": "43b9c767ae8b5f0c1698b6e1edac59af2f979f9f080a1e0b6f67839a85317f9b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/4",
+      "lite:sha256": "7934994b1666b08e7f668132a0ab2b87f362da15a9b1f9e7ee85d0f2c51b7919"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/5",
+      "lite:sha256": "b192d66d06837b029aacad83b1abf5aea53b72bf9cd03860f672fa83cd1d62e0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/6",
+      "lite:sha256": "a0918c3e37d2e7e31c5d0c3d2ae6478dcb926f62b63cb0bd4722a775ad7bf552"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/7",
+      "lite:sha256": "e7abd03d86fc7bb4d47a392f0d1a42864a4cb9d699a53cbc98b887ea0f3d791c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/8",
+      "lite:sha256": "394a03a14afa49b8690acd770408be5737cd112223f27eea89087f58dd3a6ad8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/9",
+      "lite:sha256": "0d06f8c3c2b5d60b9771d370e9ed90bd33c5272d3161873b3eace2fed27c7b5f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10",
+      "lite:sha256": "2e2769e96598a6af209d22f2110790f9a0e6bd499e00d485bb213dfe1da9cc05"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/11",
+      "lite:sha256": "b8462602d7ac9fbeab12661011d86712a67b50815001fb4db31a06a1b9cf099b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/12",
+      "lite:sha256": "d93809569a0c09670e693103da42479d28421f4937096a65b37d41317a03074e"
+    }
+  ]
+}

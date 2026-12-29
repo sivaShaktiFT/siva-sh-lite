@@ -1,0 +1,35 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/shiva-sutra",
+  "url": "https://www.siva.sh/shiva-sutra",
+  "lite:kind": "book",
+  "name": "Śivasūtra",
+  "alternativeHeadline": "शिवसूत्र",
+  "lite:totalChapters": 3,
+  "lite:totalVerses": 77,
+  "lite:chapterLabel": "उन्मेष",
+  "lite:verseLabel": "सूत्र",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/shiva-sutra/1",
+      "lite:sha256": "b7151098341eb96c2e05bcf7a8067f07016a3c066fa9005680b75473849e1e81"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/shiva-sutra/2",
+      "lite:sha256": "27310c76a1d24a1597a160256084d4192b9d4de495eb83e2cf99ad114eb2a93b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/shiva-sutra/3",
+      "lite:sha256": "d40f56f116974f53b357c362e561a0ae074611c10ff20a1936864ee5c19ac2c4"
+    }
+  ]
+}

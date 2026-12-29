@@ -1,0 +1,445 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/kapila-gita/1",
+  "url": "https://www.siva.sh/kapila-gita/1",
+  "lite:kind": "chapter",
+  "position": 1,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/kapila-gita"
+  },
+  "lite:totalVerses": 25,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/1",
+      "url": "https://www.siva.sh/kapila-gita/1/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "देवहूतिरुवाच  निर्विण्णा नितरां भूमन्नसदिन्द्रियतर्षणात्।  येन सम्भाव्यमानेन प्रपन्नास्मि तमः प्रभो।।1.1।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Devahuti Said) O Infinite Lord! I am extremely exhausted form gratifying these deceptive Senses. I have fallen into blindening darkness that has risen form this gratification."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/2",
+      "url": "https://www.siva.sh/kapila-gita/1/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "तस्य त्वं तमसोऽन्धस्य दुष्पारस्याद्य पारगम्।  सच्चक्षुर्जन्मनामन्ते लब्धं मे त्वदनुग्रहात्।।1.2।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By Thy Grace, at the end of many lifetime, I have gained in You an excellent eye (guide) that can penetrate that blindening darkness of ignorance and infatuation which if difficult to cross."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/3",
+      "url": "https://www.siva.sh/kapila-gita/1/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "य आद्यो भगवान् पुंसामीश्वरो वै भवान् किल।  लोकस्य तमसान्धस्य चक्षुः सूर्य इवोदितः।।1.3।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Indeed, Thou art the Lord of all Beings, verily the lord who is the origin of the word, born like the sun, the eye of the beings blinded by the darkness of ignorance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/4",
+      "url": "https://www.siva.sh/kapila-gita/1/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अथ मे देव सम्मोहमपाक्रष्टुं त्वमर्हसि।  योऽवग्रहोऽहं ममेतीत्येतस्मिन् योजितस्त्वया।।1.4।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Lord! Thou art capable of destroying my delusion which is the false identification with the body and world as `I`and `mine`, as it is imposed by thee only."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/5",
+      "url": "https://www.siva.sh/kapila-gita/1/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "तं त्वा गताहं शरणं शरण्यं  स्वभृत्यसंसारतरोः कुठारम्।  जिज्ञासयाहं प्रकृतेः पूरुषस्य  नमामि सद्धर्मविदां वरिष्ठम्।।1.5।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With a thirst for knowledge of matter and spirit, I take refuge in you, the only shelter, the veritable axe that cuts the tree of samsara of Your servant. I prostrate to you, the greatest amongst the knowers of the noble truth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/6",
+      "url": "https://www.siva.sh/kapila-gita/1/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "श्री भगवानुवाच  योगः आध्यात्मिकः पुंसां मतो निःश्रेयसाय मे।  अत्यन्तोपरतिर्यत्र दुःखस्य च सुखस्य च।।1.6।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(The Lord replies) According to me, the spiritual yoga is the only means of attaining the supreme good for all mankind where there is a total cessation of both sorrow and joy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/7",
+      "url": "https://www.siva.sh/kapila-gita/1/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "तमिमं ते प्रवक्ष्यामि यमवोचं पुरानघे।  ऋषीणां श्रोतुकामानां योगं सर्वाङ्गनैपुणम्।।1.7।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O sinless one! I shall expound to you that yoga, with all its aspects, which was earlier taught to rishi-s who were eager to listen."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/8",
+      "url": "https://www.siva.sh/kapila-gita/1/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "चेतः खल्वस्य बन्धाय मुक्तये चात्मनो मतम्।  गुणेषु सक्तं बन्धाय रतं वा पुंसि मुक्तये।।1.8।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is considered by Me that it is the mind, indeed, that is the cause for bondage and liberation of the Self."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/9",
+      "url": "https://www.siva.sh/kapila-gita/1/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "न युज्यमानया भक्त्या भगवत्यखिलात्मनि।  सदृशोऽस्ति शिवः पन्थाः योगिनां ब्रह्मसिद्धये।।1.9।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For spiritual seekers, for attaining the Reality, there is no path as auspicious as devotion, which unites one to the Lord who is the Self of all beings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/10",
+      "url": "https://www.siva.sh/kapila-gita/1/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "प्रसङ्गमजरं पाशमात्मनः कवयो विदुः।  स एव साधुषु कृतो मोक्षद्वारमपावृतम्।।1.10।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Extreme attachment (to the world) is an unbreakable rope for the Self – say learned men. The same when done for noble men, opens the gateway to liberation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/11",
+      "url": "https://www.siva.sh/kapila-gita/1/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "तितिक्षवः कारुणिकाः सुहृदः सर्वदेहिनाम्।  अजातशत्रवः शान्ताः साधवः साधुभूषणाः।।1.11।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Peaceful men of forbearance and compassion, without enemies, and the well wishers of all beings, are the best among all noble people."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/12",
+      "url": "https://www.siva.sh/kapila-gita/1/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "मय्यनन्येन भावेन भक्तिं कुर्वन्ति ये दृढाम्।  मत्कृते त्यक्तकर्माणस्त्यक्तस्वजनबान्धवाः।।1.12।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who practice firm devotion in Me, with an unwavering mind, having given up all actions, relations, and friends for My sake;..... -"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/13",
+      "url": "https://www.siva.sh/kapila-gita/1/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "मदाश्रयाः कथा मृष्टाः शृण्वन्ति कथयन्ति च।  तपन्ति विविधास्तापाः नैतान् मद्गतचेतसः।।1.13।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "- who depend on Me alone, who listen and tell My sweet stories, and whose mind is absorbed in Me, various worldly afflictions do not trouble them."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/14",
+      "url": "https://www.siva.sh/kapila-gita/1/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "त एते साधवः साध्वि सर्वसङ्गविवर्जिताः।  सङ्गस्तेष्वथ ते प्रार्थ्यः सङ्गदोषहरा हि ते।।1.14।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O noble lady (mother)! You should seek the company of those noble souls who are free of all attachments as they remove all your worldly attachments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/15",
+      "url": "https://www.siva.sh/kapila-gita/1/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": " देवहूतिरुवाच  काचित् त्वय्युचिता भक्तिः कीदृशी मम गोचरा।  यया पदं ते निर्वाणमञ्जसान्वाश्नवा अहम्।।1.15।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Devahuti said – What is appropriate devotion and how will it manifest for me, by which I will quickly gain Your adobe of freedom?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/16",
+      "url": "https://www.siva.sh/kapila-gita/1/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "यो योगो भगवद्बाणो निर्वाणात्मंस्त्वयोदितः।  कीदृशः कति चाङ्गानि यतस्तत्त्वावबोधनम्।।1.16।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O embodiment of nirvana! What is that yoga that You indicated, whose object is You? How and what are its limbs? Please tell me the yoga by which I will know the Reality."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/17",
+      "url": "https://www.siva.sh/kapila-gita/1/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "तदेतन्मे विजानीहि यथाहं मन्दधीर्हरे।  सुखं बुद्ध्येय दुर्बोधं योषा भवदनुग्रहात्।।1.17।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Hari! Do make me understand that difficult yoga such that I, a dull- witted woman, too, can easily understand it by your Grace."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/18",
+      "url": "https://www.siva.sh/kapila-gita/1/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "श्रीभगवानुवाच  देवानां गुणलिङ्गानामानुश्रविककर्मणाम्।  सत्त्व एवैकमनसो वृत्तिः स्वाभाविकी तु या॥1.18॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sri Bhagavan said: Devotion is the single-pointed natural flow of thoughts along with senses by the guna-s and actions understood by the scriptures, towards the Lord who is purity itself."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/19",
+      "url": "https://www.siva.sh/kapila-gita/1/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "अनिमित्ता भागवती भक्तिः सिद्धेर्गरीयसी।  जरयत्याशु या कोशं निर्गीणमनलो यथा॥1.19॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is causeless, pertaining to the Lord, superior to all siddhi-s and destroys the covering of ignorance just as fire swallows all that is put in it."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/20",
+      "url": "https://www.siva.sh/kapila-gita/1/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "नैकात्मतां मे स्पृहन्ति केचिन्मत्पादसेवाभिरता मदीहाः।  येऽन्योन्यतो भागवताः प्रसज्य सभाजयन्ते मम पौरुषाणि॥1.20॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some devotees do not desire to become one with Me. They revel in serving My feet and doing activities for Me. They assemble together and enjoy My work."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/21",
+      "url": "https://www.siva.sh/kapila-gita/1/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "पश्यन्ति ते मे रुचिराण्यम्ब सन्तः प्रसन्नवक्त्रारुणलोचनानि।  रूपाणि दिव्यानि वरप्रदानि साकं वाचं स्पृहणीयां वदन्ति॥1.21॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Amba (mother) ! those saints, with joy repeatedly gaze at and speak of my cheerful faces, red eyes, of divine forms which are bestower of desired boons."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/22",
+      "url": "https://www.siva.sh/kapila-gita/1/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "न कर्हिचिन्मत्पराः शान्तिरूपे  नङ्क्षयन्ति नो मेऽनिमिषो लेढि हेतिः।  येषामहं प्रिय आत्मा सुतश्च  सखा गुरुः सुहृदो दैवमिष्टम्॥1.22॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those for whom I am the supreme beloved, the Self, son, friend, Guru, well-wisher, and dear Lord; and who meditate on My peaceful form, never perish as unwinking time has no power over them."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/23",
+      "url": "https://www.siva.sh/kapila-gita/1/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "इमं लोकं तथैवामुमात्मानमुभयायिनम्।  आत्मानमनु ये चेह ये रायः पशवो गृहाः॥1.23॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This world, the other world, the jiva-hood that goes from this world to the other, the body, and all that relates to it like prosperity, animals, and houses,..... - "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/24",
+      "url": "https://www.siva.sh/kapila-gita/1/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "विसृज्य सर्वानन्यांश्च मामेवं विश्वतोमुखम्।  भजन्त्यनन्यया भक्त्या तान् मृत्योरतिपारये॥1.24॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "- and others, who, having renounced all these, worship Me alone of universal form with single pointed devotion, I take them (devotees) across death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kapila-gita/1/25",
+      "url": "https://www.siva.sh/kapila-gita/1/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": " एतावानेव लोकेऽस्मिन् पुंसां निःश्रेयसोदयः।  तीव्रेण भक्तियोगेन मनो मय्यर्पितं स्थिरम्॥1.25॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is the only way in this world for human to rise, is to established their mind in me with intense devotion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kapila-gita/1"
+      }
+    }
+  ]
+}

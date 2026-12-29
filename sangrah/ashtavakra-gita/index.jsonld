@@ -1,0 +1,119 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/ashtavakra-gita",
+  "url": "https://www.siva.sh/ashtavakra-gita",
+  "lite:kind": "book",
+  "name": "Ashtavakra Gita",
+  "alternativeHeadline": "अष्टावक्र गीता",
+  "lite:totalChapters": 20,
+  "lite:chapterLabel": "प्रकरण",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/1",
+      "lite:sha256": "3fec65619bad9b387480e420d8aa822b6cc26e06bad5a88627f3ddc18c9d9b6f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/2",
+      "lite:sha256": "5c23d7fd89c210273f723e4231704b1dfe7bd17c1db6f7059fb79253d458d5ed"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/3",
+      "lite:sha256": "51de381bec82b7ae60878db68b27736263cb470934dea1840a41788b2d434ff8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/4",
+      "lite:sha256": "a9ff13db89b9e2a80738729f3ac850d9c356888e05a734fe4186417b432ad784"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/5",
+      "lite:sha256": "5de17df7d345dfbbb3e487c2920a33a34d580147dd099f2afb1c33688c5a3524"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/6",
+      "lite:sha256": "170dfdb712cd69761951773282357973b18c5adedc180d0baa45829f4362f412"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/7",
+      "lite:sha256": "7cd737112c2a65156c3833e2e174dbe3133242a61e58e05ad3ee504b56880e19"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/8",
+      "lite:sha256": "f7e55bfd305e9d65884797153800fed37fb687dbfcd497a554a3481e7ec88ace"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/9",
+      "lite:sha256": "8243658f95f1062437ba1d70b40f3140c86bd4c39e4260770a907611aded3ba0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/10",
+      "lite:sha256": "a4be9e369ed702c8bc823edec9f49011cfc51d37e885ae47e705d392b2b08b0e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/11",
+      "lite:sha256": "9d3693d735176b019295810b2373a33334b38276cb1ac33ee9540c51f9520f2c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/12",
+      "lite:sha256": "e19725a03bf4f95c5cec8978c9722a53a5f569aed882f34a415e2f73014c0781"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/13",
+      "lite:sha256": "a26276e550534d0cdea32c35875a7f8a0b5fd933ae2e47caa0ba42fb4de78b2a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/14",
+      "lite:sha256": "2badfa77656cd30fbc6b2f999f19898f7b78ee127c68fa1b65ef2f6cab52de28"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/15",
+      "lite:sha256": "60d99a5e07e728beecfe59f526f367e52440b991de3c4869e744c9eee87e02d7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/16",
+      "lite:sha256": "d191d2ae76d0d0b10c042c8a62de9f46e8c65b144246a3cd564bb1ad419f4846"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/17",
+      "lite:sha256": "d095079c1d3fa96e50ac5fe4433f79612d94f2f44ab9a58836d94b213017c641"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/18",
+      "lite:sha256": "a5f8ad9b6a17341f899ad3b88f6aa5da8b36f2ad9fb2058aa46221a2bf2350a9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/19",
+      "lite:sha256": "1955202d1cc2c210567f23e2fe295a365385b0489c0ec9c012e6890e5a6798f1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ashtavakra-gita/20",
+      "lite:sha256": "1212373dd6323fb2276974595c42ce0a7f4250e798c7496121db568d33e4c9d9"
+    }
+  ]
+}

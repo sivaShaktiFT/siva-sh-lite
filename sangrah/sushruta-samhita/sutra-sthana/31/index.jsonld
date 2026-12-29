@@ -1,0 +1,566 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31",
+  "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31",
+  "lite:kind": "chapter",
+  "position": 31,
+  "name": "Signs of Color and Fatal Prognosis",
+  "alternativeHeadline": "छायाविप्रतिपत्त्यध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 32,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/1",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातश्छायाविप्रतिपत्तिमध्यायं  व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the chapter, which deals with the prognosis to be gathered from the altered condition of features (Chaya-vipratipatti-adhyaya)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/2",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/3",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "श्यावा लोहितिका नीला पीतिका वाऽपि मानवम् | अभिद्रवन्ति यं छायाः स परासुरसंशयम् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The man, whose complexion suddenly assumes a brown, red, blue, or yellow shade, should be regarded as already gathered to his rest."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/4",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": " ह्रीरपक्रमते यस्य प्रभास्मृतिधृतिश्रियः | अकस्माद्यं भजन्ते वा स गतासुरसंशयम् ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The man, who has lost all sense of modesty or propriety, and whose complexion, strength, memory, and radiance have suddenly deteriorated, should be counted with the dead."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/5",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "यस्याधरौष्ठः पतितः क्षिप्तश्चोर्ध्वं तथोत्तरः | उभौ वा जाम्बवाभासौ दुर्लभं तस्य जीवितम् ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Little chance there is of the life of a patient whose lower lip hangs down while the upper one is drawn or turned up, and both of them have assumed a black color like that of a jamboline fruit."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/6",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "आरक्ता दशना यस्य श्यावा वा स्युः पतन्ति वा | खञ्जनप्रतिमा वाऽपि तं गतायुषमादिशेत् ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient whose teeth fall out or have assumed a reddish or dark brown color, or a color like that of a Khanjana bird (dark blue), should be reckoned as already gathered to his fathers."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/7",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "कृष्णा स्तब्धाऽवलिप्ता वा जिह्वा शूना च यस्य वै | कर्कशा वा भवेद्यस्य सोऽचिराद्विजहात्यसून् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient whose tongue has become black, stiff, inert, or swollen, or rough in texture, should be considered as soon to lose his life."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/8",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "कुटिला स्फुटिता वाऽपि शुष्का वा यस्य नासिका | अवस्फूर्जति मग्ना वा न स जीवति मानवः ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient whose nose has become crooked, cracked, dried, or sunken, or who makes a gurgling sound while breathing, should be given up as lost."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/9",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "सङ्क्षिप्ते विषमे स्तब्धे रक्ते स्रस्ते च लोचने | स्यातां वा प्रस्रुते यस्य स गतायुर्नरो ध्रुवम् ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A patient whose eyes appear contracted, unequal, oblique, inert, insensitive to light or touch, sunk in their sockets, or marked by a copious lachrymation, should be regarded as certain to die."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/10",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "केशाः सीमन्तिनो यस्य सङ्क्षिप्ते विनते भ्रुवौ | लुण्डन्ति  चाक्षिपक्ष्माणि सोऽचिराद्याति मृत्यवे ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient, whose hair appears to have been glued to his head, whose eyebrows are contracted and hang down, and whose eyelashes are listless, should be considered as about to leave his mortal frame."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/11",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "नाहरत्यन्नमास्यस्थं न धारयति यः शिरः | एकाग्रदृष्टिर्मूढात्मा सद्यः प्राणान् जहाति सः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A patient who is incapable of swallowing food, unable to hold up his head, and whose gaze is fixed in a kind of daze, should be deemed as dying on that very day."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/12",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "बलवान् दुर्बलो वाऽपि सम्मोहं योऽधिगच्छति | उत्थाप्यमानो बहुशस्तं पक्वं  भिषगादिशेत् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A wise or prudent physician should give up the medical treatment of a patient, no matter whether strong or weak, who is found to be fainting away every time he is lifted up or seated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/13",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "उत्तानः सर्वदा शेते पादौ विकुरुते च यः | विप्रसारणशीलो वा न स जीवति मानवः ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient who constantly extends or draws up his lower extremities, or keeps them in a gathered up posture, should be looked upon as rapidly succumbing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/14",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "शीतपादकरोच्छ्वासश्छिन्नोच्छ्वासश्च  यो भवेत् | काकोच्छ्वासश्च यो मर्त्यस्तं धीरः परिवर्जयेत् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A wise physician should abandon a patient characterized by the coldness of his breath and extremities, hurried and intermittent respiration, or who breathes with his mouth open."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/15",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "निद्रा न छिद्यते यस्य यो वा जागर्ति सर्वदा | मुह्येद्वा वक्तुकामश्च प्रत्याख्येयः स जानता ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly, a patient affected with a kind of stupor or insomnia and remaining drowsy all day long, or fainting at the least attempt of speaking, should be counted with the dead."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/16",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "उत्तरौष्ठं च यो लिह्यादुत्कारांश्च  करोति यः | प्रेतैर्वा भाषते सार्धं प्रेतरूपं तमादिशेत् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A patient who licks his upper lip, is troubled with eructations, or holds conversations with the departed, should be deemed as already entered into the region of the dead."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/17",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": " खेभ्यः सरोमकूपेभ्यो यस्य रक्तं प्रवर्तते | पुरुषस्याविषार्तस्य सद्यो जह्यात् स जीवितम् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A man, spontaneously bleeding through the roots of his hair or other orifices, otherwise than in a case of poisoning, should be deemed as dying on that day."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/18",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "वाताष्ठीला तु हृदये यस्योर्ध्वमनुयायिनी | रुजान्नविद्वेषकरी स परासुरसंशयम्  ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A patient, affected with an up-coursing pain about the cardiac region, like the one which distinguishes a case of Vatashtila (appearance of a stone-like lump rising or seated within the thorax and ascribed to the action of the deranged Vayu), accompanied by an aversion to food, should be already reckoned among the dead."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/19",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "अनन्योपद्रवकृतः शोफः पादसमुत्थितः | पुरुषं हन्ति, नारीं तु मुखजो गुह्यजो द्वयम् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "An idiopathic swelling (Shopha) first occurring in either of the lower extremities in a male patient, or a similar swelling first appearing at the face, or about the region of the anus in a female patient, is sure to have a fatal termination."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/20",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "अतिसारो ज्वरो हिक्का छर्दिः शूनाण्डमेढ्रता | श्वासिनः कासिनो वाऽपि यस्य तं क्षीणमादिशेत् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A patient suffering from cough or asthma accompanied by dysentery, fever, hiccough, vomiting, and swelling of the penis and scrotum should be given up as lost."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/21",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "स्वेदो दाहश्च बलवान् हिक्का श्वासश्च मानवम् | बलवन्तमपि प्राणैर्वियुञ्जन्ति न संशयः ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Excessive perspiration, burning, hiccough, dyspnea, and hyperpyrexia with a burning sensation of the body are undoubtedly capable of extinguishing the vital spark even in a strong patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/22",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "श्यावा जिह्वा भवेद्यस्य सव्यं चाक्षि निमज्जति | मुखं च जायते पूति यस्य तं परिवर्जयेत् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A patient with a black-coated tongue, a left eye sunk in its socket, and a foul smell from the mouth should be given up as lost."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/23",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "वक्त्रमापूर्यतेऽश्रूणां स्विद्यतश्चरणावुभौ | चक्षुश्चाकुलतां याति यमराष्ट्रं गमिष्यतः ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mouth of a man who is on his way to the mansions of the god of death becomes filled with tears, his legs are wet with perspiration, and the pupils of his eyes roll about or become listless."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/24",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "अतिमात्रं लघूनि स्युर्गात्राणि गुरुकाणि वा | यस्याकस्मात् स विज्ञेयो गन्ता वैवस्वतालयम् ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A patient whose limbs suddenly become excessively light or heavy should be considered as sure to go to the mansions of Yama."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/25",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "पङ्कमत्स्यवसातैलघृतगन्धांश्च ये नराः | मृष्टगन्धांश्च ये वान्ति गन्तारस्ते यमालयम् ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A patient whose body emits a fishy, dirty, or fragrant smell, or smells like fat, oil, or clarified-butter should be considered as on the way to the mansions of Death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/26",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "यूका ललाटमायान्ति बलिं नाश्नन्ति वायसाः | येषां चापि रतिर्नास्ति यातारस्ते यमालयम् ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A patient whose forehead is covered with lice, whose offerings are not eaten by crows, or who does not find comfort in any position or place, is heading towards the mansions of the god of death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/27",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "ज्वरातिसारशोफाः स्युर्यस्यान्योन्यावसादिनः | प्रक्षीणबलमांसस्य नासौ शक्यश्चिकित्सितम् ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A patient who is suffering from a combination of fever, dysentery, and swelling, and is enfeebled with diminished strength and flesh, is beyond the scope of treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/28",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "क्षीणस्य यस्य क्षुत्तृष्णे हृद्यैर्मिष्टैर्हितैस्तथा | न शाम्यतोऽन्नपानैश्च तस्य मृत्युरुपस्थितः ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A patient with excessive hunger and thirst who cannot be satisfied with sweet, wholesome, and palatable food or drink should be regarded as having a fatal prognosis."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/29",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "प्रवाहिका शिरःशूलं कोष्ठशूलं च दारुणम् | पिपासा बलहानिश्च तस्य मृत्युरुपस्थितः ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A patient suffering from profuse flow of bodily fluids, severe headache, severe abdominal pain, excessive thirst, and weakness should be regarded as having a fatal prognosis."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/30",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": " विषमेणोपचारेण कर्मभिश्च पुराकृतैः | अनित्यत्वाच्च जन्तूनां जीवितं निधनं व्रजेत् ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to the transient nature of life, and despite treatment with antidotes and actions done according to ancient practices, living beings are ultimately destined for death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/31",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": " प्रेता भूताः पिशाचाश्च रक्षांसि विविधानि च | मरणाभिमुखं नित्यमुपसर्पन्ति मानवम् ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ghosts, evil spirits, pishachas, and various kinds of malevolent beings constantly approach individuals who are facing death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/32",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "तानि भेषजवीर्याणि प्रतिघ्नन्ति जिघांसया | तस्मान्मोघाः क्रियाः सर्वा भवन्त्येव गतायुषाम् ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These malevolent beings, driven by a desire to harm, nullify the efficacy of medicines. Therefore, any treatments for those destined to die are rendered futile."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31"
+      }
+    }
+  ]
+}

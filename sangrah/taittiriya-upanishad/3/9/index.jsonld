@@ -1,0 +1,73 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/taittiriya-upanishad/3/9",
+  "url": "https://www.siva.sh/taittiriya-upanishad/3/9",
+  "lite:kind": "section",
+  "position": 9,
+  "name": "Anuvāka 9",
+  "alternativeHeadline": "अनुवाक ९",
+  "isPartOf": {
+    "@type": "Chapter",
+    "@id": "https://www.siva.sh/taittiriya-upanishad/3"
+  },
+  "lite:totalVerses": 3,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/9/1",
+      "url": "https://www.siva.sh/taittiriya-upanishad/3/9/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अन्नं बहु कुर्वीत । तद् व्रतम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He shall make food plentiful; that his vow."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/3/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/9/2",
+      "url": "https://www.siva.sh/taittiriya-upanishad/3/9/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "पृथिवी वा अन्नम् । आकाशोऽन्नादः । पृथिव्यामाकाशः प्रतिष्ठितः । आकाशे पृथिवी प्रतिष्ठिता । तदेतदन्नमन्ने प्रतिष्ठितम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Earth verily is food, ether the food-eater. In earth is ether set; earth is set in ether. Thus food is set in food."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/3/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/9/3",
+      "url": "https://www.siva.sh/taittiriya-upanishad/3/9/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "स य एतदन्नमन्ने प्रतिष्ठितं वेद प्रतितिष्ठति । अन्नवानन्नादो भवति । महान् भवति प्रजया पशुभिर्ब्रह्मवर्चसेन । महान् कीर्त्या",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whoso knows that thus food is set in food, he is settled; possessor of food and food-eater he becomes. Great he becomes by progeny, by cattle, by spiritual lustre; great by fame."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/3/9"
+      }
+    }
+  ]
+}

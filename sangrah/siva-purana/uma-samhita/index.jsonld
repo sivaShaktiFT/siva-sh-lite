@@ -1,0 +1,279 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/siva-purana/uma-samhita",
+  "url": "https://www.siva.sh/siva-purana/uma-samhita",
+  "lite:kind": "book",
+  "position": 5,
+  "name": "Umā-Saṃhitā",
+  "alternativeHeadline": "उमा संहिता",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/siva-purana"
+  },
+  "lite:totalChapters": 51,
+  "lite:chapterLabel": "अध्यायः ",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/1",
+      "lite:sha256": "efd79d032aff76368f03b2030be0b9260d9a0239ca6bc3b930fad9e4964e779c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/2",
+      "lite:sha256": "d0816257fc9b31ee08d1c63e31f8ff90396a731469f78b1f8d3f214eeac0606c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/3",
+      "lite:sha256": "b7dfe02a0573236cba358789cdc6796e87056065f04737adb559b6f0b988477c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/4",
+      "lite:sha256": "9c50a05943373060f6186fd861af795927090e7b6e212cbeb649f2e7ca6dbc8f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/5",
+      "lite:sha256": "5c7621cf0d5a0f1424a21f77864df4542930131d5d91657b5c369dc86acfe5eb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/6",
+      "lite:sha256": "b6d17b36cc9f9c1953cfdbbd157d3a260497e8902a870ce1ac35f1cc23f84d92"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/7",
+      "lite:sha256": "1a9f73b712f4bcfe5aafc160ce87299d420029a29799d5d0bd6189f0da7a8704"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/8",
+      "lite:sha256": "81645704570c3d7a97b807542533535ffaa21b208cc4ac7ef7554892c5e819fc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/9",
+      "lite:sha256": "016606903dc01d0a42aa9748eedadd1fd44ea7c5e96579dba8553bc729ac67c4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/10",
+      "lite:sha256": "7455d890c82b4f3de4b2a2cd0cfe74324d65a6bc9205a4af8a8386869493985d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/11",
+      "lite:sha256": "c87eee04648dff7f6a36008ebf2aa7d5e06be4150df1915a69745342ede5614b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/12",
+      "lite:sha256": "28dce44e312ac5019412ca1a10951329dfd4187abe23945f5f2bf0c8d622c59a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/13",
+      "lite:sha256": "9d00167509fe3b3cb1b27c700804b27341fbd0c1d2665beb9cf73b577a763159"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/14",
+      "lite:sha256": "033c2e3c1b2353b3b720420c674feabcc50879f47a0602809666f9c98e7f2a63"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/15",
+      "lite:sha256": "9b9a1e0f1184070a9413b9171c670f53fa4b4d1d14592e6208528cc316a4f42f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/16",
+      "lite:sha256": "eb0efc8a12bd995561493658dbadf7b43cc457446ee13a62a4e98749f2d41271"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/17",
+      "lite:sha256": "8637b919b051ad22a8cc48d4e1432cae4d4485eb759aab15988fce4d188be9b9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/18",
+      "lite:sha256": "fc79403b4ea0decc637af84a7a2e290c3f16f364a3ddf67220e0a64d2ae1214f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/19",
+      "lite:sha256": "0eeb6a422a7b69d3dc1eae2028ace299acebe5c977347bd86c495e950aab5365"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/20",
+      "lite:sha256": "4e182208a92ddb4d0a03245d6e2093d3645560b65448e2d69c334207da9e67af"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/21",
+      "lite:sha256": "74e2043f2d7cd9f7f89864d1bd8e96ed3199a5a0baf6385f46462041e9126b9a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/22",
+      "lite:sha256": "2ef57a601d95ea537dffbec576a88c98d23bffcecaa14ab6144459ed59cf35f4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/23",
+      "lite:sha256": "ddcca5b3ddccf8cd6f19fe42dbce350b3fddb1b54593fc23ef92b9c4feda89e8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/24",
+      "lite:sha256": "347153890a368ed9d84d148df56fea732c3c7320c091cb9ef7648f61385d790b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/25",
+      "lite:sha256": "2e9e7e97e99c521316a26ada31560c6b146c1c3912ce59d8bf60cc979585df2f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26",
+      "lite:sha256": "accd399e7151dc0aaca79333def4cc4c9d381ae355aea55edbec64851b1d9e7a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/27",
+      "lite:sha256": "bafe79d0d770cb633cbc04fb2609992830b25d57bce65dcc9b19035f0f795091"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/28",
+      "lite:sha256": "1b053cad310350484f71443df41cbd6633101dddaac1e48fb17a45311f87bcc0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/29",
+      "lite:sha256": "cfbb07365d0e6d3d3e54d87e051b56a142f68517b04de374f186fff977c40629"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/30",
+      "lite:sha256": "298bd3e8519c449730d1f8cedb8e1b1889437ff4ba225abcca463a2e1e3f5607"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/31",
+      "lite:sha256": "c9dafe7407b72f63e97540a5464fc9afbc79d6576b476e16efcfaa19ec77c83e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/32",
+      "lite:sha256": "b8f5f27d2eaa72a556080c84ecf4e4d94188234547f31e9c07606749d2a955f4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33",
+      "lite:sha256": "966b37a8234fae7857eb8aa06615432bbe09b1cce7fe0940f7557c089d29d4f3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/34",
+      "lite:sha256": "e04b3b5b517c29feedbb7e0680482eecdd8c6b99a2907cdd73fd90dd78d17d87"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/35",
+      "lite:sha256": "acce2049fd6c3301f565de93793c6a098b5a6a14f0e36e11be3931243890bbc8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/36",
+      "lite:sha256": "c94705d633d2e758ae5bfbd1c7fe631f23c8302099d551dcc700bdba8406d6d7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/37",
+      "lite:sha256": "8c9875c524d9ef5445fb728dc24263378af4a06ada390165223ba21babaf3d8f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/38",
+      "lite:sha256": "92e21c6958d579de98397a57fc8ee80d8ae74a38c569611126ef68f41c8f7fc6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/39",
+      "lite:sha256": "59cf566695c9f42d6c17c967461f3ee42907124845e998bf06c8502b21200fc5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/40",
+      "lite:sha256": "f258c1548d62bff6822c076693c63785b7f56965682fb7964be1e2bd2dd8d59d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/41",
+      "lite:sha256": "7533fc73702ef596d42b4e341d059ed0f2d80a61599b9eb958d25f4fc417de7e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/42",
+      "lite:sha256": "1e24f8491e90b51e68f6384a1228e0c49f48d158d3891ede71512cec782e85c0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/43",
+      "lite:sha256": "e29dcfad8b3e896185dc47fb6cc06d9667dafc6423e20c8f1580a54dedb731d3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/44",
+      "lite:sha256": "5e411a4bf67f5249e3be8f2dff9fadd75036b01ff51b5d8c7ed50acb38cc38bd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/45",
+      "lite:sha256": "e1ac4ab3225374fb528d00589a7f68f966de98c4c0075a0f4c80e942ab4bab05"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/46",
+      "lite:sha256": "c2926543b0110d6c4cfdf210846eff4eeb97336faef4d43b9f8bc0cf453271ab"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/47",
+      "lite:sha256": "a6d898312060afd43f7a1aa78d97f5c2f8a8d646b196c7334669b993bfaad86f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/48",
+      "lite:sha256": "85a88c60d03f6c76334aac8df242798e6c83a3e5cbde95765f4d92522be60854"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/49",
+      "lite:sha256": "bde690326c62d117434136b18f2fc86796c4511a8dc59573d2936b01515b2230"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/50",
+      "lite:sha256": "454161f8c36f6152394fb87489732d4240c7fdfe256f0bd609a21ee437c7f21b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/51",
+      "lite:sha256": "7cbf574ed020257e2aebb1ba0ff9c61a2efebd038d5dfcc675dbc37f14ab9b34"
+    }
+  ]
+}

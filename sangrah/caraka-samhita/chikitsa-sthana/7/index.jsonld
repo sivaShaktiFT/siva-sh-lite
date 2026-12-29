@@ -1,0 +1,3082 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7",
+  "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7",
+  "lite:kind": "chapter",
+  "position": 7,
+  "name": "Kushtha Chikitsa (Management of Kushtha (Skin Diseases))",
+  "alternativeHeadline": "कुष्ठचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 180,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/1",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः कुष्ठचिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter Kushtha Chikitsa (Management of skin diseases). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/2",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इतिहस्माहभगवानात्रेयः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Atreya. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/3",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "हेतुं द्रव्यं लिङ्गं कुष्ठानामाश्रयं प्रशमनं च| शृण्वग्निवेश! सम्यग्विशेषतः स्पर्शनघ्नानाम् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Etiology, factors essential for genesis of disease, symptoms and signs, premonitory features, pathogenesis along with treatment is being mentioned. Listen Agnivesha! The specialty of this disease is that there is loss of integrity of seat of sparshanendriya i.e. tvacha. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/4",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "विरोधीन्यन्नपानानि द्रवस्निग्धगुरूणि च| भजतामागतां छर्दिं वेगांश्चान्यान्प्रतिघ्नताम् ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Etiology] Viruddha annapana, excessive intake of drava, snigdha and guru dravyas; restraining natural urges like vomiting etc;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/5",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "व्यायाममतिसन्तापमतिभुक्त्वोपसेविनाम्| शीतोष्णलङ्घनाहारान् क्रमं मुक्त्वा निषेविणाम् ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "exercising or coming in contact of excessive heat after eating excessive quantity of food. Indulging in habits such as, taking shita quality food etc. followed by ushna quality or either fasting followed by heavy meals. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/6",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "घर्मश्रमभयार्तानां द्रुतं शीताम्बुसेविनाम्| अजीर्णाध्यशिनां चैव पञ्चकर्मापचारिणाम् ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having cold water immediately after exposure to scorching sun, exertion and fear, eating uncooked or raw foods or having meals although previously taken meals have not been digested. Indulging in food and other habits which have been restricted during the phase of Panchakarma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/7",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "नवान्नदधिमत्स्यातिलवणाम्लनिषेविणाम्| माषमूलकपिष्टान्नतिलक्षीरगुडाशिनाम् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Consuming new grains, curds, fish, excessive salty and sour food items. Black grams, radish, food prepared from flour paste, sesame, milk and jaggery products."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/8",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "व्यवायं चाप्यजीर्णेऽन्ने निद्रां च भजतां दिवा| विप्रान् गुरून् धर्षयतां पापं कर्म च कुर्वताम् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Indulging in sexual activity even if the food is not well digested (sexual intercourse immediately after taking food), sleeping during day time, insulting peers like brahmin / guru and other respected personal and doing sinful acts are the etiological and risk factors of kushtha. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/9",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "वातादयस्त्रयो दुष्टास्त्वग्रक्तं मांसमम्बु च| दूषयन्ति स कुष्ठानां सप्तको द्रव्यसङ्ग्रहः ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Pathogenic factors] The vitiated three doshas- vata, pitta, kapha along with impaired tvak, rakta, mamsa and ambu together constitute seven essential entities which play role in pathogenesis of kushtha. Kushtha can be classified into seven mahakushtha (major skin disorders)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/10",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "अतः कुष्ठानि जायन्ते सप्त चैकादशैव च| न चैकदोषजं किञ्चित् कुष्ठं समुपलभ्यते ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and eleven kshudrakushtha (eleven minor skin disorders). Single dosha cannot cause kushtha on its own i.e. kushtha is not an nanatmaja (disease caused by single specific dosha) disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/11",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "स्पर्शाज्ञत्वमतिस्वेदो न वा वैवर्ण्यमुन्नतिः| कोठानां लोमहर्षश्च कण्डूस्तोदः श्रमः क्लमः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Premonitory signs and sympto ms] Decreased touch sensation, excessive sweating or absence of sweating (which may be localized or generalized), change in color (discoloration), papules on skin, horripilation, pruritus, pricking pain,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/12",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "व्रणानामधिकं शूलं शीघ्रोत्पत्तिश्चिरस्थितिः| दाहः [१] सुप्ताङ्गता चेति कुष्ठलक्षणमग्रजम् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "physical exhaustion, mental fatigue, severe pain in ulcerated area, sudden appearance and chronic the ulcers, burning sensation, numbness are the premonitory symptoms of skin disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/13",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "अत ऊर्ध्वमष्टादशानां कुष्ठानां कपालोदुम्बरमण्डलर्ष्यजिह्वपुण्डरीकसिध्मकाकणकैककुष्ठचर्माख्य-किटिभविपादिकालसकदद्रुचर्मदलपामाविस्फोटकशतारुर्विचर्चिकानां लक्षणान्युपदेक्ष्यामः||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Eighteen types of skin diseases]  Henceforth 18 types of kushtha alongwith their signs and symptoms are described viz. kapāla, udumbara, maṇḍala, rṣyajihva, puṇḍarīka, sidhma, kākaṇaka, ekkuṣṭha, carmākhya, kiṭibha, vipādikā, alasaka, dadru, charmadala, pāmā, visphōṭaka, śatāru and vicārchikā."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/14",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "कृष्णारुणकपालाभं यद्रूक्षं परुषं तनु| कापालं तोदबहुलं तत्कुष्ठं विषमं स्मृतम् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Seven major kushtha] 1. Kapala Kushtha  The clinical presentation of kapala kushtha is as follows: 1.\tColor –- kr̥ṣṇa (blackish), aruṇa (reddish) 2.\tNature – kapāla (similar to broken piece of earthen pot) 3.\tTouch – rūkṣa (dry), paruṣa (rough), tanu (thin) 4.\tAssociated symptoms – severe pain 5.\tSadhya / sadyata – Difficult to cure"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/15",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "दाहकण्डूरुजारागपरीतं लोमपिञ्जरम्| उदुम्बरफलाभासं कुष्ठमौदुम्बरं विदुः ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[2. Udumbara kushtha] The clinical presentation of udumbara kushtha is as follows: 1.\tColor – Similar to udumbara fruit 2.\tNature – rāgaparīta (redness), lōmapiñjara (hair on the patch become brown) 3.\tAssociated symptoms – burning sensation, pruritus and pain"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/16",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "श्वेतं रक्तं स्थिरं स्त्यानं स्निग्धमुत्सन्नमण्डलम्| कृच्छ्रमन्योन्यसंसक्तं कुष्ठं मण्डलमुच्यते ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Mandala Kushtha] The clinical features of mandala kushtha are as follows: 1.\tColor – white and red 2.\tNature – sthira (slow progress), styāna/ghana (compact), snigdha, elevated round patches 3.\tAssociated symptoms – patches are matted 4.\tSadhyasadhyata – Difficult to cure"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/17",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "कर्कशं रक्तपर्यन्तमन्तः श्यावं सवेदनम्| यदृष्यजिह्वासंस्थानमृष्यजिह्वं तदुच्यते ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[4. Rishyajivha Kushtha] The clinical features of rishyajivha kushtha are as follows: 1.\tColor – Rakta paryanta anta śyāvaṁ (red in edges and brown inside) 2.\tNature – karkaśa (rough), it resembles the tongue of rṣya ,a type of deer with blue testicles[ Cha.Sa. Chikitsa Sthana 7 / 17 Chakrapani] 3.\tAssociated symptoms – pain"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/18",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "सश्वेतं रक्तपर्यन्तं पुण्डरीकदलोपमम्| सोत्सेधं च सदाहं च पुण्डरीकं तदुच्यते ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[5.Pundarika Kushtha] The clinical features of pundarika kushtha are as follows: 1.\tColor – White with red edges 2.\tNature – resembles lotus petals, elevated patches 3.\tAssociated symptoms – burning sensation"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/19",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "श्वेतं ताम्रं तनु च यद्रजो [१] घृष्टं विमुञ्चति| अलाबूपुष्पवर्णं तत् सिध्मं प्रायेण चोरसि ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[6.Sidhma Kushtha] The clinical features of sidhma kushtha are as follows: 1.\tColor – white coppery, color resembles flower of alabu (lagenaria siceraria) 2.\tNature – thin 3.\tAssociated symptom – particles resembling dust are observed, it is located mostly on chest due to dominance of kapha on ura pradesh [Cha.Sa Chikitsa Sthana 7/19 Chakrapani]."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/20",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "यत् काकणन्तिकावर्णमपाकं तीव्रवेदनम्| त्रिदोषलिङ्गं तत् कुष्ठं काकणं नैव सिध्यति ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[7. Kakanaka Kushtha] The clinical features of Kākaṇaka kuṣṭha are as follows: 1.\tColor – resemble gunjā (abrus precatorious) i.e. red in color 2.\tNature – does not get suppurated 3.\tAssociated symptoms – Pain and incurable, all the three doshas are present"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/21",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "अस्वेदनं महावास्तु यन्मत्स्यशकलोपमम्| तदेककुष्ठ  चर्माख्यं बहलं हस्तिचर्मवत् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "1. Eka kuṣṭha: The clinical features of eka kushtha are as follows: 1.\tNature – resembles scales of fish 2.\tLocation – Extensive. 2. Charmakhya Kushtha: The clinical features of charmakhya are as follows: 1.\tNature – skin is thick resembling elephant skin"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/22",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "श्यावं किणखरस्पर्शं परुषं किटिभं स्मृतम्| वैपादिकं पाणिपादस्फुटनं तीव्रवेदनम् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3. Kitibha Kushtha: The clinical features of are as follows: 1.\tColor – It is blackish brown 2.\tNature – Rough similar to scar tissue and hard to touch Touch similar to the granulation process in wound. 4. Vaipadika Kushtha: The clinical features are as follows: 1.\tLocation – Hand and legs 2.\tNature – cracks in palms and sole 3.\tAssociated symptoms – severe / excruciating pain"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/23",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "कण्डूमद्भिः सरागैश्च गण्डैरलसकं चितम्| सकण्डूरागपिडकं दद्रुमण्डलमुद्गतम् ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "5. Alasaka Kuṣhtha: The clinical features are as follows: 1.\tNature – Nodules 2.\tAssociated symptoms – Pruritus 3.\tColor – redness 6. Dadru Kushtha: The clinical features are as follows: 1.\tColor – redness 2.\tNature – Elevated circular patch with pidaka 3.\tAssociated symptoms – Itching"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/24",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "रक्तं [१] सकण्डु सस्फोटं सरुग्दलति चापि यत्| तच्चर्मदलमाख्यातं संस्पर्शासहमुच्यते ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "7. Charmadala Kushtha: The clinical features are as follows: 1.\tColor – Redness 2.\tNature – pustules, cracks in skin which are crusted 3.\tAssociated symptoms – Itching"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/25",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "पामाश्वेतारुणश्यावाः कण्डूलाः पिडका भृशम्| स्फोटाः श्वेतारुणाभासो विस्फोटाः स्युस्तनुत्वचः ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "8. Pāmā kuṣṭha: The clinical features are as follows: 1.\tColor – white, reddish, brownish blackish 2.\tNature – Itching 3.\tAssociated symptoms –piḍakā (erruptions) 9. Visphōṭa kuṣṭha:  The clinical features are as follows: 1.\tColor – white reddish in appearance 2.\tNature – erruptions and pustules with thin skin"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/26",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "रक्तं श्यावं सदाहार्ति शतारुः स्याद्बहुव्रणम्| सकण्डूः पिडका श्यावा बहुस्रावा विचर्चिका ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "10. Śatāru kuṣṭha: The clinical features are as follows: 1.\tColor – reddish, blackish 2.\tNature – ulcerated 3.\tAssociated symptoms – burning sensation and pain 11. Vicārcikā kuṣṭha: The clinical features are as follows: 1.\tColor – blackish brown 2.\tNature – excessive exudation, eruptions 3.\tAssociated symptoms – pruritus."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/27",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "वातेऽधिकतरे कुष्ठं कापालं मण्डलं कफे| पित्ते त्वौदुम्बरं विद्यात् काकणं तु त्रदोषजम् ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Dosha dominance in types of kushtha] Predominant Dosha: Vata; Disease: Kapala; Predominant Dosha: Kapha; Disease: Mandala, Vicharchika; Predominant Dosha: Pitta; Disease: Udumbara;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/28",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "वातपित्ते श्लेष्मपित्ते वातश्लेष्मणि चाधिके| ऋष्यजिह्वं पुण्डरीकं सिध्मकुष्ठं च जायते ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Predominant Dosha: Tridosha;\tDisease: Kakanaka; Predominant Dosha: Vata-Pitta; Disease: Rishyajihva;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/29",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "चर्माख्यमेककुष्ठं च किटिमं सविपादिकम्| कुष्ठं चालसकं ज्ञेयं प्रायो वातकफाधिकम् ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Predominant Dosha: Kapha-Pitta; Disease: Pundarika; Predominant Dosha: Vata-Kapha; Disease: Siddhma, Carmākhya, Ekkuṣṭha, Kiṭibha, Vipādikā, Alasaka;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/30",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "पामा शतारुर्विस्फोटं दद्रुश्चर्मदलं तथा| पित्तश्लेष्माधिकं प्रायः कफप्राया विचर्चिका ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Predominant Dosha: Pitta-Kapha; Disease: Pāmā, Śatāru, Visphōṭaka, Dadru, Charmadala;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/31",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "सर्वं त्रिदोषजं कुष्ठं दोषाणां तु बलाबलम्| यथास्वैर्लक्षणैर्बुद्ध्वा कुष्ठानां क्रियते क्रिया ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[General guidelines for diagnosis] Tridosha are involved in pathogenesis of all types of kushtha. Depending on dosha predominant symptoms are manifested and treatment should be decided on the basis of symptoms shown in specific kushtha. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/32",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "दोषस्य यस्य पश्येत् कुष्ठेषु विशेषलिङ्गमद्रिक्तम्| तस्यैव शमं कुर्यात्ततः परं चानुबन्धस्य ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The dosha presenting important and specific symptoms should be alleviated firstly followed by the treatment of associated dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/33",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "कुष्ठविशेषैर्दोषा दोषविशेषैः पुनश्च कुष्ठानि| ज्ञायन्ते तैर्हेतुर्हेतुस्तांश्च [१] प्रकाशयति ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Specific kushtha determine the predominance of specific dosha and vice versa is also true i.e. predominance of dosha determines the specific type of kushtha. Similarly specific symptoms determine the causative factors vice versa causative factors determine the specific symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/34",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "रौक्ष्यं शोषस्तोदः शूलं सङ्कोचनं तथाऽऽयामः| पारुष्यं खरभावो हर्षः श्यावारुणत्वं च ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Dosha specific features of diagnosis of dosha dominance in kushtha]  Symptoms due to dosha predominance include dryness, atrophy, pricking pain / paraesthesia, pain, constriction or loss of elasticity, hardness, roughness, horripilation, blackish, brownish, slight reddish in color are manifestation of vata dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/35",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "कुष्ठेषु वातलिङ्गं, दाहो रागः परिस्रवः पाकः| विस्रो गन्धः क्लेदस्तथाऽङ्गपतनं च पित्तकृतम् ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Burning sensation, redness, exudation, suppuration, offensive smell, stickiness / moist and sloughing of body parts are the symptoms caused by predominance of pitta dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/36",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "श्वैत्यं शैत्यं कण्डूः स्थैर्यं चोत्सेधगौरवस्नेहाः| कुष्ठेषु तु कफलिङ्गं जन्तुभिरभिभक्षणं क्लेदः ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kapha dosha is responsible for symptoms like whitish discoloration, cold in touch, pruritus, non-progressive / slow progression of disease, elevated; heaviness and oiliness are presented along with maggot’s formation and stickiness like symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/37",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "सर्वैर्लिङ्गैर्युक्तं मतिमान् विवर्जयेदबलम्| तृष्णादाहपरीतं शान्ताग्निं जन्तुभिर्जग्धम् ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Prognosis] If all the symptoms are simultaneously observed, in weak (immune-compromised) patient, suffering from morbid thirst, burning sensation, loss of digestive power and presence of maggots then the intelligent person should avoid treatment (as it is incurable)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/38",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "वातकफप्रबलं यद्यदेकदोषोल्बणं न तत् कृच्छ्रम्| कफपित्त-वातपित्तप्रबलानि तु कृच्छ्रसाध्यानि ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Further vata kapha predominated kushtha and single dosha predominated kushtha are not so difficult to treat. Whereas kapha pitta and vata pitta dominated kushtha are krichchra sadhya i.e. curable, but with efforts. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/39",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "वातोत्तरेषु सर्पिर्वमनं श्लेष्मोत्तरेषु कुष्ठेषु| पित्तोत्तरेषु मोक्षो रक्तस्य विरेचनं चाग्रे ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Principles of management] In vataja kushtha, firstly administer ghritapana, whereas in kaphaja kushtha vamana procedure should be done and in pittaja kushtha, virechana along with raktamokshana should be first line of treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/40",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "वमनविरेचनयोगाः कल्पोक्ताः कुष्ठिनां प्रयोक्तव्याः| प्रच्छनमल्पे कुष्ठे महति च शस्तं सिराव्यधनम् ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For vamana and virechana drugs mentioned in Kalpa Sthana should be used. Prachhana karma i.e. blood letting by rubbing with coarse device should be carried out if dushya dushti is less and venesection should be carried out in condition where dosha dusya dusti is strong."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/41",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "बहुदोषः संशोध्यः कुष्ठी बहुशोऽनुरक्षता प्राणान्| दोषे ह्यतिमात्रहृते वायुर्हन्यादबलमाशु ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Patients with excessive vitiated dosha should be given shodhana therapy repeatedly; taking care about their prana (strength). Excessive elimination of dosha may increase vata dosha which may bring about weakness and in rare condition endanger the life of patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/42",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "स्नेहस्य पानमिष्टं शुद्धे कोष्ठे प्रवाहिते रक्ते| वायुर्हि शुद्धकोष्ठं कुष्ठिनमबलं विशति शीघ्रम् ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After shodhana and letting of blood, sneha should be administered since after shodhana, vata dosha enters the shuddha koshtha of patient and is cause for immediate bala kshaya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/43",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "दोषोत्क्लिष्टे हृदये वाम्यः कुष्ठेषु चोर्ध्वभागेषु| कुटजफलमदनमधुकैः सपटोलैर्निम्बरसयुक्तैः ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Various formulations] If dosha are utklishta and located in hridaya or kushtha is manifested in the upper part of body, then vamana should be administered with help of fruit of kuthaja, madanaphala and madhuka along with juice of patola and nimba."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/44",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "शीतरसः पक्वरसो मधूनि मधुकं च वमनानि| कुष्ठेषु त्रिवृता दन्ती त्रिफला च विरेचने शस्ता ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sheeta rasa (cold effusion), pakva rasa(decoction), honey and madhuka should be used for vamana.  Trivrita, danti and triphala are to be used for virechana in kushtha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/45",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "सौवीरकं तुषोदकमालोडनमासवाश्च सीधूनि| शंसन्त्यधोहराणां यथाविरेकं क्रमश्चेष्टः ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sauviraka, tushodaka, alodhana, asava, sidhu are types of aushadi kalpana to be used in virechana. Further sansarjana karma should be followed as per order. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/46",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "दार्वीबृहतीसेव्यैः पटोलपिचुमर्दमदनकृतमालैः| सस्नेहैरास्थाप्यः कुष्ठी सकलिङ्गयवमुस्तैः ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Darvi, brihati, patola, pichumarda, madanphala, kritamala, kalinga, yava and musta should be used along with sneha for asthapana. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/47",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "वातोल्बणं विरिक्तं निरूढमनुवासनार्हमालक्ष्य| फलमधुकनिम्बकुटजैः सपटोलैः साधयेत्स्नेहम् ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " After virechana and asthapana basti still if there is excess of vata than give anuvasana basti should be given. In such condition sneha fortified with madanaphala, madhuka, nimba, kutaja, and patola should be used. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/48",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "सैन्धवदन्तीमरिचं फणिज्झकः पिप्पली करञ्जफलम्| नस्यं स्यात्सविडङ्गं क्रिमिकुष्ठकफप्रकोपघ्नम् [१]  ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Saindhava, dantī, maricha, phaṇijjhaka, pippali, fruit of karanja and vidanga should be used for nasya especially in case of krimi and kapha pradhan kushtha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/49",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "वैरेचनिकैर्धूमैः श्लोकस्थानेरितैः प्रशाम्यन्ति| कृमयः कुष्ठकिलासाः प्रयोजितैरुत्तमाङ्गस्थाः ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Drugs mentioned in Sutra Sthana for vairechanika dhuma should be used in krimija kushtha and kilasa and also disease affecting the upper part of the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/50",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "स्थिरकठिनमण्डलानां स्विन्नानां प्रस्तरप्रणाडीभिः| कूर्चैर्विघट्टितानां रक्तोत्क्लेशोऽपनेतव्यः ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the patches are stable and hard, then give fomentation by prastara sweda or nadi sweda method and later on with the help of kurcha (a surgical instrument) scrub the patches so that there is increased flow of rakta in that specific area along with blood letting."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/51",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "आनूपवारिजानां मांसानां पोट्टलैः सुखोष्णैश्च| स्विन्नोत्सन्नं [१] विलिखेत् कुष्ठं तीक्ष्णेन शस्त्रेण ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Local treatments] If the patches are elevated then swedana with lukewarm poultice of meat of aquatic animals should be followed by scrubbing with sharp edge surgical instrument for blood letting. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/52",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "रुधिरागमार्थमथवा शृङ्गालाबूनि [२] योजयेत् कुष्ठे| प्रच्छितमल्पं कुष्ठं विरेचयेद्वा जलौकोभिः ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For blood letting shringa (horn), alabu (gourd) may be used. Especially in alpa kushtha, prachana, virechana and/or use of jaluka should be done."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/53",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "ये लेपाः कुष्ठानां युज्यन्ते निर्हृतास्रदोषाणाम्| संशोधिताशयानां सद्यः सिद्धिर्भवेत्तेषाम् ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Lepa explained in kushtha become efficient if applied after raktamokshana and other shodhana procedures."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/54",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "येषु न शस्त्रं क्रमते स्पर्शेन्द्रियनाशनानि यानि स्युः| तेषु निपात्यः क्षारो रक्तं दोषं च विस्राव्य ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When there is loss of sensation and/or surgical interventions is prohibited, kshara should be used after rakta and dosha are eliminated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/55",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "पाषाणकठिनपरुषे सुप्ते कुष्ठे स्थिरे पुराणे च| पीतागदस्य कार्यो विषैः प्रदेहोऽगदैश्चानु ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If kushtha is hard like stone with numbness, it is stable (not spreading) and chronic in such cases antidotes should be given internally prior to the application of poison in the form of lepa followed by application of antidote."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/56",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "स्तब्धानि सुप्तसुप्तान्यस्वेदनकण्डुलानि कुष्ठानि| कूर्चैर्दन्तीत्रिवृताकरवीरकरञ्जकुटजानाम् ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If there is numbness around the patch of kushtha associated with complete loss of sensation along with anhidrosis, and pruritus then for scrubbing in such condition brush (kurcha) prepared from danti, trivrita, karavira, karanja, kutaja "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/57",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "जात्यर्कनिम्बजैर्वा पत्रैः शस्त्रैः समुद्रफेनैर्वा| घृष्टानि गोमयैर्वा ततः प्रदेहैः प्रदेह्यानि ||५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or leaves of jāti, arka, nimba or surgical instruments, samudra phena, dried cow-dung should be used followed by application of lepa. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/58",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "मारुतकफकुष्ठघ्नं कर्मोक्तं पित्तकुष्ठिनां कार्यम्| कफपित्तरक्तहरणं तिक्तकषायैः प्रशमनं च ||५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In pittaja kushtha line of treatment followed in vata kaphaja kushtha should be followed along with kapha, pitta and rakta should be eliminated and tikta (bitter), kashaya (astringent) drugs are to be used for pacifying the dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/59",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "सर्पींषि तिक्तकानि च यच्चान्यद्रक्तपित्तनुत् [१] कर्म| बाह्याभ्यन्तरमग्र्यं तत् कार्यं पित्तकुष्ठेषु ||५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Ghee fortified with tikta (bitter) drugs and line of treatment of raktapitta should be followed internally and externally for treatment of pittaja kushtha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/60",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "दोषाधिक्यविभागादित्येतत् कर्म कुष्ठनुत् प्रोक्तम्| वक्ष्यामि कुष्ठशमनं प्रायस्त्वग्दोषसामान्यात् ||६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Treatment of different kushtha categorized on basis of aggravated dosha has been explained henceforth treatment for pacifying of kushtha is being explained wherein defect in skin is general symptom."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/61",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "दार्वी रसाञ्जनं वा गोमूत्रेण प्रबाधते कुष्ठम्| अभया प्रयोजिता वा मासं सव्योषगुडतैला ||६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dārvi or rasāñjana along with cow’s urine helps in treatment of kushtha. Similarly haritaki along with trikatu or gud and taila for period of one month is helpful."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/62",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "मूलं पटोलस्य तथा गवाक्ष्याः पृथक् पलांशं त्रिफलात्वचश्च [१] | स्यात्त्रायमाणा कटुरोहिणी च भागार्धिका नागरपादयुक्ता ||६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One pala of root of patola and gavakshi, contents of triphala (haritaki, bibhataki and amalaki) taken separately in one pala quantity each. Trayamana and katuki in quantity of 6 sanas and 4 sana of sunthi, should be taken together."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/63",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "पलं तथैषां सह चूर्णितानां जले शृतं दोषहरं पिबेन्ना| जीर्णे रसैर्धन्वमृगद्विजानां पुराणशाल्योदनमाददीत ||६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One pala of this combination should be boiled in water and administered for elimination of dosha.  After the combination has been digested by jatharagni of patient, soup of animal and birds residing in arid land along with old shali type of rice should be given. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/64",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "कुष्ठानि शोफं ग्रहणीप्रदोषमर्शांसि कृच्छ्राणि हलीमकं च| षड्रात्रयोगेन निहन्ति चैष हृद्बस्तिशूलं विषमज्वरं च ||६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " The preparation when administered for 6 days cures kushtha, shotha, grahani, arsha, mutrakricha, halimaka, chest pain and pain in bladder region along with vishama jwara. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/65",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "मुस्तं व्योषं त्रिफला मञ्जिष्ठा दारु पञ्चमूल्यौ द्वे| सप्तच्छदनिम्बत्वक् सविशालश्चित्रको मूर्वा ||६५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Mustadi churna] Musta, trikatu, triphala, manjishthā, dāruharidra, two panchamūla (brihat and laghu) saptacchada, bark of nimba, viśāla, chitraka, mūrvā are taken in equal quantity and powdered together."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/66",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "चूर्णं तर्पणभागैर्नवभिः संयोजितं समध्वाज्यम् [१] | सिद्धं कुष्ठनिबर्हणमेतत् प्रायोगिकं भक्ष्यम् ||६६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This powder should be mixed with nine times of saktu and should be prescribed with honey and ghrita. It is among the best treatment for kushtha which should be given everyday. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/67",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "श्वयथुं सपाण्डुरोगं श्वित्रं ग्रहणीप्रदोषमर्शांसि| ब्रघ्नभगन्दरपिडकाकण्डूकोठांश्च विनिहन्ति ||६७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The combination is also useful in shotha, pāṇḍu, śvitra, grahaṇīdoṣa, arśa, braghna, bhagandar, piḍakā, kaṇḍū, kōṭhā."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/68",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "त्रिफलाफलातिविषाकटुकानिम्बकलिङ्गकवचापटोलानाम्| मागधिकारजनीद्वयपद्मकमूर्वाविशालानाम् ||६८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Triphala, ativiṣā, kaṭuki, nimba, kaliṅgaka, vachā, paṭōla, pippali, haridra, dāruharidra, padmaka, mūrvā, viśālā, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/69",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "भूनिम्बपलाशानां दद्याद्विपलं ततस्त्रिवृद्द्विगुणा| तस्याश्च पुनर्ब्राह्मी तच्चूर्णं सुप्तिनुत् परमम् ||६९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "bhūnimba and palāśa, all are taken in two pala quantity each (i.e. total 34 pala), double the total quantity of above churna (68 pala) trivrita is taken and double of trivrita (136 pala) brahmi churna should be taken. It is a best combination for numbness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/70",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "लेलीतकप्रयोगो [१] रसेन जात्याः समाक्षिकः परमः| सप्तदशकुष्ठघाती माक्षिकधातुश्च मूत्रेण ||७०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Benefits of lelitaka (sulphur)] Lelitaka (sulphur) when administered with juice of jāti (āmalaki) along with honey is beneficial in 17 types of kushtha. Similarly use of makshika (copper pyrite) with cows’ urine too is very beneficial. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/71",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/71",
+      "position": 71,
+      "inLanguage": "sa",
+      "text": "श्रेष्ठं [२] गन्धकयोगात् सुवर्णमाक्षिकप्रयोगाद्वा| सर्वव्याधिनिबर्हणमद्यात् कुष्ठी रसं च निगृहीतम् ||७१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Gandhaka (sulphur) and/or suvarṇamākṣika when used for processing of rasa (mercury) acts as the best medicine in treatment of all disease especially kushtha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/72",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/72",
+      "position": 72,
+      "inLanguage": "sa",
+      "text": "वज्रशिलाजतुसहितं सहितं वा योगराजेन| सर्वव्याधिप्रशमनमद्यात्कुष्ठी निगृह्य नित्यं च ||७२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly kushtha patient should regularly consume parada (mercury) with vajra shilajatu or yogaraja which helps in curing of all diseases. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/73",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/73",
+      "position": 73,
+      "inLanguage": "sa",
+      "text": "खदिरसुरदारुसारं श्रपयित्वा तद्रसेन तोयार्थः| क्षौद्रप्रस्थे कार्यः कार्ये ते चाष्टपलिके च ||७३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Madhvasava] Decoction should be prepared from 8 pala each of water extract of khadira and devadāru to this one prastha of honey should be added. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/74",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/74",
+      "position": 74,
+      "inLanguage": "sa",
+      "text": "तत्राश्चूर्णानामष्टपलं प्रक्षिपेत्तथाऽमूनि| त्रिफलैले त्वङ्मरिचं पत्रं कनकं च कर्षांशम् ||७४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "To this powder (bhasma / mandura) of iron in 8 pala quantity should be added along with triphala, ela, tvak, maricha, patra and kanaka (nagkeshara) in one karsa quantity. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/75",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/75",
+      "position": 75,
+      "inLanguage": "sa",
+      "text": "मत्स्यण्डिका मधुसमा तन्मासं जातमायसे भाण्डे| मध्वासवमाचरतः कुष्ठकिलासे शमं यातः ||७५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Matsyaṇḍikā (sugar) should be added in quantity equal to honey (one prastha). This preparation should be kept in an iron jar for one month. This is called as madhvāsava and it is administered in kushtha and kilāsa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/76",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/76",
+      "position": 76,
+      "inLanguage": "sa",
+      "text": "खदिरकषायद्रोणं कुम्भे घृतभाविते समावाप्य| द्रव्याणि चूर्णितानि च षट्पलिकान्यत्र देयानि ||७६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Kanaka bindu arishta] In ghee smeared jar one drona of decoction of khadira should be added."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/77",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/77",
+      "position": 77,
+      "inLanguage": "sa",
+      "text": "त्रिफलाव्योषविडङ्गरजनीमुस्ताटरूषकेन्द्रयवाः| सौवर्णी च तथा त्वक् छिन्नरुहा चेति तन्मासम् ||७७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " To these 6 palas each of powdered triphala, trikatu, viḍaṅga, haridra, musta, vāsā, indrayava, bark of sauvarni (dāruharidra), and guduchi should be added."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/78",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/78",
+      "position": 78,
+      "inLanguage": "sa",
+      "text": "निदधीत धान्यमध्ये प्रातः प्रातः पिबेत्ततो युक्त्या| मासेन महाकुष्ठं हन्त्येवाल्पं तु पक्षेण ||७८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The jar should be kept for one month inside a heap of grains. Every morning if this preparation is taken then in one month mahakuṣṭha gets cured and within 15 days ksudrakuṣṭha is cured."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/79",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/79",
+      "position": 79,
+      "inLanguage": "sa",
+      "text": "अर्शःश्वासभगन्दरकासकिलासप्रमेहशोषांश्च| ना भवति कनकवर्णः पीत्वाऽरिष्टं कनकबिन्दुम् ||७९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " It is also useful arśa, śvāsa, bhagandar, kasa, kilasa, prameha and shosha. Skin achieves golden complexion after having kanakabindu. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/80",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/80",
+      "position": 80,
+      "inLanguage": "sa",
+      "text": "इति कनकबिन्द्वरिष्टम् कुष्ठेष्वनिलकफकृतेष्वेवं पेयस्तथाऽपि पैत्तेषु| कृतमालक्वाथश्चाप्येष विशेषात् कफकृतेषु ||८०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This ends explanation of kanakabindvariṣṭa. It is useful in all vataja, pittaja and kaphaja kushtha.  Especially in kaphaja kuṣṭha, kritmalaka decoction should be used in place of khadira."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/81",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/81",
+      "position": 81,
+      "inLanguage": "sa",
+      "text": "त्रिफलासवश्च गौडः सचित्रकः कुष्ठरोगविनिहन्ता| क्रमुकदशमूलदन्तीवराङ्गमधुयोगसंयुक्तः ||८१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Triphalāsava prepared from jaggery along with chitraka, kramuka, daśamūla, dantī, varā (triphala) and honey helps in treating various kushtha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/82",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/82",
+      "position": 82,
+      "inLanguage": "sa",
+      "text": "लघूनि चान्नानि हितानि विद्यात् कुष्ठेषु शाकनि च तिक्तकानि| भल्लातकैः सत्रिफलैः सनिम्बैर्युक्तानि चान्नानि घृतानि चैव ||८२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Diet in kushtha] Easily digestible and wholesome food, green leafy vegetables bitter in taste, food and ghee prepared by fortifying with bhallataka, triphala and nimba, one year old cereals, meat of animals inhabiting from arid area, preparations of mudga and patola."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/83",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/83",
+      "position": 83,
+      "inLanguage": "sa",
+      "text": "पुराणधान्यान्यथ जाङ्गलानि मांसानि मुद्गाश्च पटोलयुक्ताः| शस्ता, न गुर्वम्लपयोदधीनि नानूपमत्स्या न गुडस्तिलाश्च ||८३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Avoid heavy to digest, sour food, milk, curd, meat of animals residing in marshy area, fish, jaggery and sesame."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/84",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/84",
+      "position": 84,
+      "inLanguage": "sa",
+      "text": "एला कुष्ठं दार्वी शतपुष्पा चित्रको विडङ्गश्च| कुष्ठालेपनमिष्टं रसाञ्जनं चाभया चैव ||८४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ela, kuṣṭha, dārvi, śatapuṣpā, chitraka, viḍaṅga, rasāñjana and abhaya taken together and their paste when applied has a very efficacious role in kushtha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/85",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/85",
+      "position": 85,
+      "inLanguage": "sa",
+      "text": "चित्रकमेलां बिम्बीं [१] वृषकं त्रिवृदर्कनागरकम्| चूर्णीकृतमष्टाहं भावयितव्यं पलाशस्य ||८५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Chitraka, ela, bimbi, vr̥ṣaka, trivr̥tā, arka and shunthi should be powdered together and trichurate with palāśa kshara and fortify"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/86",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/86",
+      "position": 86,
+      "inLanguage": "sa",
+      "text": "क्षारेण गवां मूत्रस्रुतेन तेनास्य मण्डलान्याशु| भिद्यन्ते विलयन्ति च लिप्तान्यर्काभितप्तानि ||८६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "it with cows urine for eight days. Application of this paste followed by sun exposure leads to bursting and dissolution of maṇḍala."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/87",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/87",
+      "position": 87,
+      "inLanguage": "sa",
+      "text": "मांसी मरिचं लवणं रजनी तगरं सुधा गृहाद्धूमः| मूत्रं पित्तं [२] क्षारः पालाशः कुष्ठहा लेपः ||८७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Māṁsī, maricha, lavana, haridra, tagara, sudhā and gr̥hāddhūma paste should be prepared along with cow urine, cow’s bile and palasha kshara should be applied."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/88",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/88",
+      "position": 88,
+      "inLanguage": "sa",
+      "text": "त्रपु सीसमयश्चूर्णं मण्डलनुत् फल्गुचित्रकौ बृहती| गोधारसः सलवणो दारु च मूत्रं च मण्डलनुत् ||८८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Trapu (tin), sīsa (lead) and ayaś (iron) powders when applied treats maṇḍala kuṣṭha. Similarly application of phalgu, citraka, br̥hatī, gōdhārasa (meat soup of iguana) lavana, devdāru and cow’s urine is also helpful in maṇḍala."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/89",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/89",
+      "position": 89,
+      "inLanguage": "sa",
+      "text": "कदलीपलाशपाटलिनिचुलक्षाराम्भसा प्रसन्नेन| मांसेषु तोयकार्यं कार्यं पिष्टे च किण्वे [३] च ||८९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From kshara of kadalī, palāśa, pātalā and nichula kshara jala (alkaline water) should be prepared which should be well filtered. The same should be added to meat of animals for cleaning of meat, for making paste and for fermentation process."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/90",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/90",
+      "position": 90,
+      "inLanguage": "sa",
+      "text": "तैर्मेदकः सुजातः किण्वैर्जनितं प्रलेपनं शस्तम्| मण्डलकुष्ठविनाशनमातपसंस्थं कृमिघ्नं च ||९०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A self fermented (medaka) alcoholic formulation should be prepared. After well fermented medaka prepared the kinva (fermented paste of drug) should be removed and applied as paste. It is useful in maṇḍala kuṣṭha and other kr̥imi infestations."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/91",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/91",
+      "position": 91,
+      "inLanguage": "sa",
+      "text": "मुस्तं मदनं त्रिफला करञ्ज आरग्वधकलिङ्गयवाः| दार्वी ससप्तपर्णा स्नानं सिद्धार्थकं नाम ||९१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Siddharthaka snana( medicinal bath)]  Powder of musta, madanphala, triphala, karañja, āragvadha, kaliṅgaka, yava, dārvi, saptaparna are boiled in water and used for bath. This preparation is called as siddhārthaka snana."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/92",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/92",
+      "position": 92,
+      "inLanguage": "sa",
+      "text": "एष कषायो वमनं विरेचनं वर्णकस्तथोद्घर्षः| त्वग्दोषकुष्ठशोफप्रबाधनः पाण्डुरोगघ्नः ||९२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Decoction of above combination is useful for vamana and virechana procedures. It helps in promotion of color and complexion. It is also useful in tvagdōṣa, kuṣṭha, śōpha and panduroga."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/93",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/93",
+      "position": 93,
+      "inLanguage": "sa",
+      "text": "कुष्ठं करञ्जबीजान्येडगजः कुष्ठसूदनो लेपः| प्रपुन्नाडबीजसैन्धवरसाञ्जनकपित्थलोध्राश्च ||९३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[External applications] Lepa of kuṣṭha (herb), seeds of karañja and ēḍagaja is useful in kuṣṭha roga. Similarly, paste of seeds prapunnāḍa, saindhava, rasāñjana, kapittha, lōdhra,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/94",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/94",
+      "position": 94,
+      "inLanguage": "sa",
+      "text": "श्वेतकरवीरमूलं कुटजकरञ्जयोः फलं त्वचो दार्व्याः| सुमनःप्रवालयुक्तो लेपः कुष्ठापहः सिद्धः ||९४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "root of white variety of karavīra, fruits of kuṭaja and karañja, bark of dāruharidra along with tender leaves of jati is useful in kuṣṭha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/95",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/95",
+      "position": 95,
+      "inLanguage": "sa",
+      "text": "लोध्रस्य धातकीनां वत्सकबीजस्य नक्तमालस्य| कल्कश्च मालतीनां कुष्ठेषून्मर्दनालेपौ ||९५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Paste of lōdhra, dhātakī, seeds of vatsaka (kuṭaja), naktamāla and malati is to be used externally for udvartan and lepa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/96",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/96",
+      "position": 96,
+      "inLanguage": "sa",
+      "text": "शैरीषी त्वक् पुष्पं कार्पास्या राजवृक्षपत्राणि| पिष्टा च काकमाची चतुर्विधः कुष्ठनुल्लेपः ||९६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Paste of bark of shirīṣa or flowers of kārpās, leaves of rājavr̥kksha or paste of kākamācī are 4 different types of lepa useful in kuṣṭha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/97",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/97",
+      "position": 97,
+      "inLanguage": "sa",
+      "text": "दार्व्या रसाञ्जनस्य च निम्बपटोलस्य खदिरसारस्य| आरग्वधवृक्षकयोस्त्रिफलायाः सप्तपर्णस्य ||९७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Following six decoctions viz. 1.\tDārvi, rasāñjana 2.\tNimba, paṭōla 3.\tHeart wood of khadira"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/98",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/98",
+      "position": 98,
+      "inLanguage": "sa",
+      "text": "इति षट् कषाययोगाः कुष्ठघ्नाः सप्तमश्च तिनिशस्य| स्नाने पाने च हितास्तथाऽष्टमश्चाश्वमारस्य ||९८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "4.\tĀragvadha and vr̥kṣaka 5.\tTriphala 6.\tSaptaparna Seventh decoction is of tiniśa and decoction of āśvamāra."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/99",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/99",
+      "position": 99,
+      "inLanguage": "sa",
+      "text": "आलेपनं प्रघर्षणमवचूर्णनमेत एव च कषायाः| तैलघृतपाकयोगे चेष्यन्ते कुष्ठशान्त्यर्थम् ||९९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All of the above decoctions should be used for bathing, drinking, in the form of lepa, for scrubbing and for dusting. The same decoctions can be used for fortifying of medicated ghee and oil."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/100",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/100",
+      "position": 100,
+      "inLanguage": "sa",
+      "text": "त्रिफला निम्बपटोलं मञ्जिष्ठा रोहिणी वचा रजनी| एष कषायोऽभ्यस्तो निहन्ति कफपित्तजं कुष्ठम् ||१००||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In kaphaja-pittaja kuṣṭha, triphala, nimba, paṭōla, mañjiṣṭhā, rōhiṇī, vacā, rajani should be regularly taken in the form of decoction. The same medicine, when used to fortify ghr̥ita helps in curing vataja kuṣṭha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/101",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/101",
+      "position": 101,
+      "inLanguage": "sa",
+      "text": "एतैरेव च सर्पिः सिद्धं वातोल्बणं जयति कुष्ठम्| एष च कल्पो दिष्टः खदिरासनदारुनिम्बानाम् ||१०१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Khadira, asana, devadāru and nimba together when used like above has similar benefits."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/102",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/102",
+      "position": 102,
+      "inLanguage": "sa",
+      "text": "कुष्ठार्कतुत्थकट्फलमूलकबीजानि रोहिणी कटुका| कुटजफलोत्पलमुस्तं बृहतीकरवीरकासीसम् ||१०२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kuṣṭha, arka, tuttha, katphala, seeds of mūlaka, katukarōhiṇī, fruits of kuṭaja, utpala, musta, br̥hatī, karavīra, kāsīsa,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/103",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/103",
+      "position": 103,
+      "inLanguage": "sa",
+      "text": "एडगजनिम्बपाठा दुरालभा चित्रको विडङ्गश्च| तिक्तालाबुकबीजं कम्पिल्लकसर्षपौ वचा दार्वी ||१०३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "ēḍagaja, nimba, pāṭhā, durālabhā, citraka, viḍaṅga, seeds of alābū which is bitter in taste, kampillaka, sarṣapa, vacā and dārvī "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/104",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/104",
+      "position": 104,
+      "inLanguage": "sa",
+      "text": "एतैस्तैलं सिद्धं कुष्ठघ्नं योग एष चालेपः| उद्वर्तनं प्रघर्षणमवचूर्णनमेष एवेष्टः ||१०४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "when used for preparation of medicated oil helps in reducing kuṣṭha. The same contents may be used for lepa, udvartana, scrubbing and dusting."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/105",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/105",
+      "position": 105,
+      "inLanguage": "sa",
+      "text": "श्वेतकरवीरकरसो गोमूत्रं चित्रको विडङ्गश्च| कुष्ठेषु तैलयोगः सिद्धोऽयं सम्मतो भिषजाम् ||१०५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Shweta-karaviradya taila] Physicians recommend that, medicated oil prepared with the help of juice of white variety of karavīra, cows’ urine, chitraka and viḍaṅga cures all type of kuṣṭha. This ends the explanation of śvēta karavīrādya taila."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/106",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/106",
+      "position": 106,
+      "inLanguage": "sa",
+      "text": "श्वेतकरवीरपल्लवमूलत्वग्वत्सको विडङ्गश्च| कुष्ठार्कमूलसर्षपशिग्रुत्वग्रोहिणी कटुका ||१०६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Paste of tender leaves of śvēta karavīra, root and bark of vatsaka, viḍaṅga, kuṣṭha, root of arka, sarṣapa, bark of śigru, rōhiṇī,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/107",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/107",
+      "position": 107,
+      "inLanguage": "sa",
+      "text": "एतैस्तैलं सिद्धं कल्कैः पादांशिकैर्गवां मूत्रम्| दत्त्वा तैलचतुर्गुणमभ्यङ्गात् कुष्ठकण्डूघ्नम् ||१०७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "1/4th quantity of oil and cows urine in quantity four times that of oil and then taila siddhi is done then it helps in treating kuṣṭha and itching. The preparation is known as śvēta karavīrapallavādya tailam."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/108",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/108",
+      "position": 108,
+      "inLanguage": "sa",
+      "text": "तिक्तालाबुकबीजं द्वे तुत्थे रोचना हरिद्रे द्वे| बृहतीफलमेरण्डः सविशालश्चित्रको मूर्वा ||१०८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Tikta-ikshwakwadi tailam] Seeds of bitter variety of alābu, both varieties of tuttha (mayura and kharparika tuttha) gorōcanā, haridra, dāruharidra, fruit of br̥hatī, ēraṇḍa, viśāla, citraka, murva,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/109",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/109",
+      "position": 109,
+      "inLanguage": "sa",
+      "text": "कासीसहिङ्गुशिग्रुत्र्यूषणसुरदारुतुम्बुरुविडङ्गम्| लाङ्गालकं कुटजत्वक् कटुकाख्या रोहिणी चैव ||१०९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "kāsīsa, hiṅgu, śigru, trikatu suradāru, tumburu, viḍaṅga, lāṅgāli, bark of kuṭaja, katukarōhiṇī are pasted together and mustard oil is fortified with above medicines and cow’s urine taken in quantity four times of oil."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/110",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/110",
+      "position": 110,
+      "inLanguage": "sa",
+      "text": "सर्षपतैलं कल्कैरेतैर्मूत्रे चतुर्गुणे साध्यम्| कण्डूकुष्ठविनाशनमभ्यङ्गान्मारुतकफहन्तृ ||११०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Application of tikta ekṣvākvādi tailam is useful in itching, kuṣṭha and vata kapha dominated diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/111",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/111",
+      "position": 111,
+      "inLanguage": "sa",
+      "text": "कनकक्षीरी शैला भार्गी दन्त्याः फलानि मूलं च| जातीप्रवालसर्षपलशुनविडङ्गं करञ्जत्वक् ||१११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kanakakṣīrī (Kankuṣṭha), śailā (manashila), bhārangi, fruits, root and tender leaves of dantī, sarṣapa, laśuna, viḍaṅga, bark of karañja,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/112",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/112",
+      "position": 112,
+      "inLanguage": "sa",
+      "text": "सप्तच्छदार्कपल्लवमूलत्वङ्निम्बचित्रकास्फोताः| गुञ्जैरण्डं बृहतीमूलकसुरसार्जकफलानि ||११२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "saptacchadā, tender leaves, root and bark of arka, nimba, chitraka, āsphōtāḥ, guñja, eraṇḍa, root of br̥hatī, seeds of surasā and fruits of arjaka "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/113",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/113",
+      "position": 113,
+      "inLanguage": "sa",
+      "text": "कुष्ठं पाठा मुस्तं तुम्बुरुमूर्वावचाः सषड्ग्रन्थाः [१] | एडगजकुटजशिग्रुत्र्यूषणभल्लातकक्षवकाः ||११३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "kuṣṭha, pāṭhā, musta, tumburu, vacā, murva, ṣaḍgranthā, ēḍagaja, kuṭaja, śigru, trikatu, bhallataka, kṣavaka,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/114",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/114",
+      "position": 114,
+      "inLanguage": "sa",
+      "text": "हरितालमवाक्पुष्पी तुत्थं कम्पिल्लकोऽमृतासञ्ज्ञः| सौराष्ट्री कासीसं दार्वीत्वक् सर्जिकालवणम् ||११४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " haritāla, avākpuṣpī (apāmārga), tuttha, kampillaka, amr̥tāsañjña (kharparika tuttha), saurāṣṭrī, kāsīsa, bark of dārvi, sarjikālavaṇa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/115",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/115",
+      "position": 115,
+      "inLanguage": "sa",
+      "text": "कल्कैरेतैस्तैलं करवीरकमूलपल्लवकषाये| सार्षपमथवा तैलं गोमूत्रचतुर्गुणं साध्यम् ||११५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " All the above medicines should be pasted and oil should be added (either sesame or mustard oil) along with decoction of root and tender leaves of karavira and four times of oil, cows urine should be added and the same should be stored in container of kaṭukālābu."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/116",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/116",
+      "position": 116,
+      "inLanguage": "sa",
+      "text": "स्थाप्यं कटुकालाबुनि तत्सिद्धं तेन मण्डलान्याशु| भिन्द्याद्भिषगभ्यङ्गात्कृमींश्च कण्डूं च विनिहन्यात् ||११६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It immediately cures maṇḍala kuṣṭha by bhedana of mandala also cures kr̥imi and itching. This preparation is known as kanakakṣīrī taila ."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/117",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/117",
+      "position": 117,
+      "inLanguage": "sa",
+      "text": "कुष्ठं तमालपत्रं मरिचं समनःशिलं सकासीसम्| तैलेन युक्तमुषितं सप्ताहं भाजने ताम्रे ||११७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Sidhmahara lepa] The paste of kuṣṭha, tamālapatra, maricha, manaḥśila, kāsīsa should be mixed with oil and kept for seven days in copper vessel."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/118",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/118",
+      "position": 118,
+      "inLanguage": "sa",
+      "text": "तेनालिप्तं सिध्मं सप्ताहाह्येति [१] तिष्ठतो घर्मे| मासान्नवं किलासं स्नानं मुक्त्वा विशुद्धतनोः ||११८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Application of this oil and exposure to sun helps in curing siddhma within a week and kilāsa gets cured within a month provided the patient does not take bath but maintains cleaned body. The preparation is called as sidhma lepa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/119",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/119",
+      "position": 119,
+      "inLanguage": "sa",
+      "text": "सर्षपकरञ्जकोषातकीनां तैलान्यथेङ्गुदीनां च| कुष्ठेषु हितान्याहुस्तैलं यच्चापि खदिरसारस्य ||११९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Oil extracted from sarṣapa, karañja, kōṣātakī, and ingudi when fortified with heartwood of khadira is useful in kuṣṭha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/120",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/120",
+      "position": 120,
+      "inLanguage": "sa",
+      "text": "जीवन्ती मञ्जिष्ठा दार्वी कम्पिल्लकः पयस्तुत्थम्| एष घृततैलपाकः सिद्धः सिद्धे च सर्जरसः ||१२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Vipadikahara ghee and taila] With jīvantī, mañjiṣṭhā, dārvi, kampillaka, payas (milk) and tuttha should be used to prepare ghee and/or fortify oil. Once sneha siddhi lakshana are seen sarjarasa and madhūcchiṣṭa should be added."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/121",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/121",
+      "position": 121,
+      "inLanguage": "sa",
+      "text": "देयः समधूच्छिष्टो विपादिका तेन शाम्यतेऽभ्यक्ता| चर्मैककुष्ठकिटिमं कुष्ठं शाम्यत्यलसकं च ||१२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Application of the oil cures, charmakuṣṭha, ekakuṣṭha, kiṭibha and alasaka type of kuṣṭha. This preparation is called as vipādikāhara ghr̥ita and taila."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/122",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/122",
+      "position": 122,
+      "inLanguage": "sa",
+      "text": "किण्वं [१] वराहरुधिरं पृथ्वीका सैन्धवं च लेपः स्यात्| लेपो योज्यः कुस्तुम्बुरूणि कुष्ठं च मण्डलनुत् ||१२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Application of paste of kiṇva (enzyme used for fermentation), blood of boar, pr̥thvīkā and saindhava or lepa of kustumburūṇi cures maṇḍala type of kuṣṭha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/123",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/123",
+      "position": 123,
+      "inLanguage": "sa",
+      "text": "पूतीकदारुजटिलाः पक्वसुरा क्षौद्रमुद्गपर्ण्यौ च| लेपः सकाकनासो मण्डलकुष्ठापहः सिद्धः ||१२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Application of lepa of pūtīka, devadāru, jaṭi, pakvasurā, ksaudravalli (guduchi) mudgaparṇi and kākanāsa cures maṇḍala kuṣṭha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/124",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/124",
+      "position": 124,
+      "inLanguage": "sa",
+      "text": "चित्रकशोभाञ्जनकौ गुडूच्यपामार्गदेवदारूणि| खदिरो धवश्च लेपः श्यामा दन्ती द्रवन्ती च ||१२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "1.\tCitraka and śōbhāñjana 2.\tGuduchi , apāmārga , devadāru 3.\tKhandira 4.\tDhava"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/125",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/125",
+      "position": 125,
+      "inLanguage": "sa",
+      "text": "लाक्षारसाञ्जनैलाः पुनर्नवा चेति कुष्ठिनो लेपाः| दधिमण्डयुताः सर्वे देयाः षण्मारुतकफकुष्ठघ्नाः ||१२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "5.\tSyama, dantī, dravanti 6.\tlākṣā, rasāñjana , ela, punarnava The above six combinations when mixed separately with dadhimaṇḍa and applied in the form of lepa cures kuṣṭha having predominance of vata and kapha dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/126",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/126",
+      "position": 126,
+      "inLanguage": "sa",
+      "text": "एडगजकुष्ठसैन्धवसौवीरकसर्षपैः कृमिघ्नैश्च| कृमिकुष्ठमण्डलाख्यं दद्रूकुष्ठं च शममुपैति ||१२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Application of ēḍagaja, kuṣṭha, saindhava, sauviraka, sarṣapa and kr̥mighna (viḍaṅga) cures kr̥mi, maṇḍala and dadru kuṣṭha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/127",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/127",
+      "position": 127,
+      "inLanguage": "sa",
+      "text": "एडगजः सर्जरसो मूलकबीजं च सिध्मकुष्ठानाम्| काञ्जिकयुक्तं तु पृथङ्मतमिदमुद्वर्तनं लेपाः ||१२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Application of ēḍagaja or sarjarasa or seeds of mūlaka prepared by adding kāñji should be used as udvartana or in the form of lepa it cures sidhma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/128",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/128",
+      "position": 128,
+      "inLanguage": "sa",
+      "text": "वासा त्रिफला पाने स्नाने चोद्वर्तने प्रलेपे च| बृहतीसेव्यपटोलाः ससारिवा रोहिणी चैव ||१२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Management of pitta-kapha dominant kushtha]  Vāsā and triphalā may be used internally, for bathing, udvartana and lepa along with br̥hatī, sēvya, paṭōla, sārivā, rōhiṇī."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/129",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/129",
+      "position": 129,
+      "inLanguage": "sa",
+      "text": "खदिरावघातककुभरोहीतकलोध्रकुटजधवनिम्बाः| सप्तच्छदकरवीराः शस्यन्ते स्नानपानेषु ||१२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly khadira, avaghāta (karnikākāra), kakubha, rōhītaka, lōdhra, kuṭaja, dhava, nimba, saptacchada and karavira combination is useful for external use, for bathing and internal use."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/130",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/130",
+      "position": 130,
+      "inLanguage": "sa",
+      "text": "जलवाप्यलोहकेशरपत्रप्लवचन्दनं मृणालानि| भागोत्तराणि सिद्धं प्रलेपनं पित्तकफकुष्ठे ||१३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Application of water (one part), vāpya (kuṣṭha herb) (2 part), lōha (agaru) (3 part) kēśara (4 part), patra (5 part), plava or kaivartamusta (6 part), chāndana, mr̥ṇāla (8 part) is useful in pitta-kapha type of kuṣṭha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/131",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/131",
+      "position": 131,
+      "inLanguage": "sa",
+      "text": "यष्ट्याह्वलोध्रपद्मकपटोलपिचुमर्दचन्दनरसाश्च| स्नाने पाने च हिताः सुशीतलाः पित्तकुष्ठिभ्यः ||१३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Management of pitta dominant kushtha]  Decoction of yaṣṭyāhva, lōdhra, padmaka, paṭōla, pichumarda and chandana may be used externally for bathing and internal use. It has cooling effect and is beneficial in pittaja kuṣṭha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/132",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/132",
+      "position": 132,
+      "inLanguage": "sa",
+      "text": "आलेपनं प्रियङ्गुर्हरेणुका वत्सकस्य च फलानि| सातिविषा च ससेव्या सचन्दना रोहिणी कटुका ||१३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Application of priyaṅgu, harēṇuka, fruits of vatsaka, ativiṣā, sēvyā, chandana and katu rōhiṇī is also useful in paittika kuṣṭha. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/133",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/133",
+      "position": 133,
+      "inLanguage": "sa",
+      "text": "तिक्तघृतैर्धौतघृतैरभ्यङ्गो दह्यमानकुष्ठेषु| तैलैश्चन्दनमधुकप्रपौण्डरीकोत्पलयुतैश्च ||१३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Massaging with tiktaghr̥ta and dhautaghr̥ta helps in reducing burning sensation in kuṣṭha. Similarly medicated oil prepared from chandana, madhuka, prapauṇḍarīka and utpala also has similar effect. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/134",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/134",
+      "position": 134,
+      "inLanguage": "sa",
+      "text": "क्लेदे प्रपतति चाङ्गे दाहे विस्फोटके सचर्मदले| शीताः प्रदेहसेका व्यधो विरेको घृतं तिक्तम् ||१३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If there is excessive secretions from skin lesion, sloughing of body parts, burning sensation, eruptions and exfoliation of skin then shitā pradēha (application of lepa with shitā dravya), sēkā, virechana and use of tikta ghr̥ita should be done."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/135",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/135",
+      "position": 135,
+      "inLanguage": "sa",
+      "text": "खदिरघृतं निम्बघृतं दार्वीघृतमुत्तमं पटोलघृतम्| कुष्ठेषु रक्तपित्तप्रबलेषु भिषग्जितं सिद्धम् ||१३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Khandiraghr̥ta, nimbaghr̥ta, dārvighr̥ta and paṭōlaghr̥ta are among the best to be used in rakta and pitta pradhana kuṣṭha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/136",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/136",
+      "position": 136,
+      "inLanguage": "sa",
+      "text": "त्रिफलात्वचोऽर्धपलिकाः पटोलपत्रं च कार्षिकाः शेषाः| कटुरोहिणी सनिम्बा यष्ट्याह्वा त्रायमाणा च ||१३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Triphala fruit pulp in quantity of ½ pala each, paṭōla patra ½ pala quantity, one karsa each of katurōhiṇī, nimba, yaṣṭyāhva and trāyamāṇa"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/137",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/137",
+      "position": 137,
+      "inLanguage": "sa",
+      "text": "एष कषायः साध्यो दत्त्वा द्विपलं मसूरविदलानाम्| सलिलाढकेऽष्टभागे शेषे पूतो रसो ग्राह्यः ||१३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and two pala of dehusked seeds of masūra which should be boiled in one āḍhaka of water and reduced to 1/8th."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/138",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/138",
+      "position": 138,
+      "inLanguage": "sa",
+      "text": "ते च [१] कषायेऽष्टपले चतुष्पलं सर्पिषश्च पक्तव्यम्| यावत्स्यादष्टपलं शेषं पेयं ततः कोष्णम् ||१३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The decoction should be filtered and to this eight pala of decoction, four pala of ghee should be added and cooked till 8 palas remain and this medicated ghee should be administered lukewarm."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/139",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/139",
+      "position": 139,
+      "inLanguage": "sa",
+      "text": "तद्वातपित्तकुष्ठं वीसर्पं वातशोणितं प्रबलम्| ज्वरदाहगुल्मविद्रधिविभ्रमविस्फोटकान् हन्ति ||१३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " It is useful in vata pitta kuṣṭha, visarpa, vātarakta, jwara, daha, gulma, vidradhi, giddiness and visphōṭaka. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/140",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/140",
+      "position": 140,
+      "inLanguage": "sa",
+      "text": "निम्बपटोलं दार्वीं दुरालभां तिक्तरोहिणीं त्रिफलाम्| कुर्यादर्धदलांशं पर्पटकं त्रायमाणां च ||१४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Tikta shatpala ghee] Nimba, paṭōla, dārvi, duralabha, tiktarōhiṇī, triphala, parpaṭaka and trāyamāṇa are taken in half pala quantity "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/141",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/141",
+      "position": 141,
+      "inLanguage": "sa",
+      "text": "सलिलाढकसिद्धानां रसेऽष्टभागस्थिते क्षिपेत् पूते| चन्दनकिराततिक्तकमागधिकास्त्रायमाणां च ||१४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and boiled with water in quantity of one āḍhaka and reduced to 1/8th. The decoction should be filtered and to it paste of chandana, kirātatiktaka, pippali, trāyamāṇa,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/142",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/142",
+      "position": 142,
+      "inLanguage": "sa",
+      "text": "मुस्तं वत्सकबीजं कल्कीकृत्यार्धकार्षिकान् भागान्| नवसर्पिषश्च षट्पलमेतत्सिद्धं [३] घृतं पेयम् ||१४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " musta, seeds of vatsaka in quantity of half karsa should be added along with 6 palas of ghr̥ita and sneha siddhi should be carried out."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/143",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/143",
+      "position": 143,
+      "inLanguage": "sa",
+      "text": "कुष्ठज्वरगुल्मार्शोग्रहणीपाण्ड्वामयश्वयथुहारि| पामाविसर्पपिडकाकण्डूमदगण्डनुत्सिद्धम् ||१४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This tiktaṣaṭpala ghr̥ita is useful in kuṣṭha, jwara, gulma, arśa, grahani, pāṇḍu, śvayathu, pāmā, visarpa, piḍakā, kaṇḍū, mada and galagaṇḍa. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/144",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/144",
+      "position": 144,
+      "inLanguage": "sa",
+      "text": "सप्तच्छदं प्रतिविषां शम्पाकं तिक्तरोहिणीं पाठाम्| मुस्तमुशीरं त्रिफलां पटोलपिचुमर्दपर्पटकम् ||१४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Mahatiktaka ghee] Saptacchada, prativiṣā, śampāka (āragvada), tiktarōhiṇī, pāṭhā, musta, uśīra, triphala, paṭōla, picumarda, parpaṭaka, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/145",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/145",
+      "position": 145,
+      "inLanguage": "sa",
+      "text": "धन्वयवासं चन्दनमुपकुल्यां पद्मकं हरिद्रे द्वे| षड्ग्रन्थां सविशालां शतावरीं सारिवे चोभे ||१४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "dhanvayavās, candana, upakulyā (pippali), padmaka haridra, dāruharidra, ṣaḍgrantha, viśālā, śatāvarī, both the type of sāriva (Krsna and sveta), "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/146",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/146",
+      "position": 146,
+      "inLanguage": "sa",
+      "text": "वत्सकबीजं यासं [४] मूर्वाममृतां किराततिक्तं च| कल्कान् कुर्यान्मतिमान्यष्ट्याह्वं त्रायमाणां च ||१४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "seeds of vatsaka, yāsa, mūrvā, amr̥tā, kirātatikta, yastimadhu and trayamana are taken together and paste is prepared in quantity of one fourth of ghr̥ita. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/147",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/147",
+      "position": 147,
+      "inLanguage": "sa",
+      "text": "कल्कश्चातुर्भागो [५] जलमष्टगुणं रसोऽमृतफलानाम्| द्विगुणो घृतात्प्रदेयस्तत्सर्पिः पाययेत्सिद्धम् ||१४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " To this water should be added in quantity of 8 times of ghee along with juice of amr̥taphala (amalaki) in quantity of twice of ghr̥ita and siddha ghr̥ita should be prepared."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/148",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/148",
+      "position": 148,
+      "inLanguage": "sa",
+      "text": "कुष्ठानि रक्तपित्तप्रबलान्यर्शांसि रक्तवाहीनि| वीसर्पमम्लपित्तं [६] वातासृक् पाण्डुरोगं च ||१४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is beneficial in kuṣṭha, raktapitta, serious type of bleeding piles, vīsarpa, amlapitta, vātarakta, pāṇḍurōga,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/149",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/149",
+      "position": 149,
+      "inLanguage": "sa",
+      "text": "विस्फोटकान्सपामानुन्मादं कामलां ज्वरं कण्डूम्| हृद्रोगगुल्मपिडका असृग्दरं गण्दमालां च ||१४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "visphōṭakaka, pāmā, unmāda, kāmalā, jwara, kaṇḍū, hr̥drōga, gulma, piḍakā, raktapradar, gaṇdamālā. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/150",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/150",
+      "position": 150,
+      "inLanguage": "sa",
+      "text": "हन्यादेतत् सर्पिः पीतं काले यथाबलं सद्यः| योगशतैरप्यजितान्महाविकारान्महातिक्तम् ||१५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This ghee should be administered at recommended time and dose according to the strength of patient. This mahātiktakaghr̥ita is useful in above mentioned disease conditions where hundred of other preparations do not cure above diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/151",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/151",
+      "position": 151,
+      "inLanguage": "sa",
+      "text": "दोषे हृतेऽपनीते रक्ते बाह्यान्तरे कृते शमने [७] | स्नेहे च कालयुक्ते न कुष्ठमनुवर्तते [८] साध्यम् ||१५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After shodhana of dosha, blood letting, external and internal shamana therapies and administration of ghee at appropriate time helps in curing skin diseases and also prevents recurrence."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/152",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/152",
+      "position": 152,
+      "inLanguage": "sa",
+      "text": "खदिरस्य तुलाः पञ्च शिंशपासनयोस्तुले| तुलार्धाः सर्व एवैते करञ्जारिष्टवेतसाः ||१५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Maha khadira ghee] Five tulā of khadira, one tulā each of śiṁśapa and āsana, half tulā each of karañja, ariṣṭa, vētasa, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/153",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/153",
+      "position": 153,
+      "inLanguage": "sa",
+      "text": "पर्पटः कुटजश्चैव वृषः कृमिहरस्तथा| हरिद्रे कृतमालश्च गुडूची त्रिफला त्रिवृत् ||१५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "parpata, kuṭaja, vrsa, kr̥mi hara (viḍaṅga), haridra, kr̥tamāla, guḍūcī, triphala, trivr̥t,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/154",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/154",
+      "position": 154,
+      "inLanguage": "sa",
+      "text": "सप्तपर्णश्च सङ्क्षुण्णा दशद्रोणेषु वारिणः| अष्टभागावशेषं तु कषायमवतारयेत् ||१५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " saptaparṇa should be cut into small parts and boiled in 10 drōṇa of water and reduced to 1/8th . "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/155",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/155",
+      "position": 155,
+      "inLanguage": "sa",
+      "text": "धात्रीरसं च तुल्यांशं सर्पिषश्चाढकं पचेत्| महातिक्तककल्कैस्तु यथोक्तैः पलसम्मितैः ||१५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "o this add one ādhaka each of ghrit and juice of āmalaki along with one pala of mahātiktaka kalka content. Sneha siddhi should be done; "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/156",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/156",
+      "position": 156,
+      "inLanguage": "sa",
+      "text": "निहन्ति सर्वकुष्ठानि पानाभ्यङ्गनिषेवणात्| महाखदिरमित्येतत् परं कुष्ठविकारनुत् ||१५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " this mahākhadira ghr̥ita when used internally and for application cures all type of kuṣṭha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/157",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/157",
+      "position": 157,
+      "inLanguage": "sa",
+      "text": "प्रपतत्सु लसीकाप्रस्रुतेषु गात्रेषु जन्तुजग्धेषु| मूत्रं निम्बविडङ्गे स्नानं पानं प्रदेहश्च ||१५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Treatment of maggots/micro-organisms in kushtha]  If there is sloughing of phalanges, exudation, maggots than such kuṣṭha patient should use gomūtra, nimba and viḍaṅga in appropriated quantity for bath (dressing), internally and for lepa. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/158",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/158",
+      "position": 158,
+      "inLanguage": "sa",
+      "text": "वृषकुटजसप्तपर्णाः करवीरकरञ्जनिम्बखदिराश्च| स्नाने पाने लेपे क्रिमिकुष्ठनुदः सगोमूत्राः ||१५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vr̥ṣa, kuṭaja, saptaparna, karavira, karañja, nimba, khadira, along with gomūtra is useful in kr̥imi and kuṣṭha in the form of lepa, internal and external use."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/159",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/159",
+      "position": 159,
+      "inLanguage": "sa",
+      "text": "पानाहारविधाने प्रसेचने धूपने प्रदेहे च| कृमिनाशनं विडङ्गं विशिष्यते कुष्ठहा खदिरः ||१५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For internal use in the form of medicine and diet along with external use in the form of prasēchana, dhupana, lepa viḍaṅga which is effective in kr̥imi and khadira which is special drug for kuṣṭha should be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/160",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/160",
+      "position": 160,
+      "inLanguage": "sa",
+      "text": "एडगजः सविडङ्गो मूलान्यारग्वधस्य कुष्ठानाम्| उद्दालनं श्वदन्ता गोश्ववराहोष्ट्रदन्ताश्च ||१६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ēḍagaja, viḍaṅga, root of āragvadha and tooth of dog, cow, horse, boar and camel are useful in kuṣṭha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/161",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/161",
+      "position": 161,
+      "inLanguage": "sa",
+      "text": "एडगजः सविडङ्गो द्वे च निशे राजवृक्षमूलं च| कुष्ठोद्दालनमग्र्यं सपिप्पलीपाकलं योज्यम् ||१६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ēḍagaja, viḍaṅga, haridra, dāruharidra, root of rājavr̥kṣa, pippali, pākala (kuṣṭha herb) are useful in kuṣṭha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/162",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/162",
+      "position": 162,
+      "inLanguage": "sa",
+      "text": "श्वित्राणां सविशेषं [१] योक्तव्यं सर्वतो विशुद्धानाम्| श्वित्रे स्रंसनमग्र्यं मलपूरस इष्यते सगुडः ||१६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Management of shwitra(vitiligo)] In case of śvitrā, shodhana is the specific treatment especially purgation with malapūrasa along with jaggery is the best treatment for leucoderma. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/163",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/163",
+      "position": 163,
+      "inLanguage": "sa",
+      "text": "तं पीत्वा सुस्निग्धो यथाबलं सूर्यपादसन्तापम्| संसेवेत विरिक्तस्त्र्यहं पिपासुः पिबेत् पेयाम् ||१६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient must be firstly oleated and should take the above mentioned combination as per his bala and disease bala and later on expose to sunlight. Purgation will be started and whenever patient feels thirsty pēyā should be given for next three days. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/164",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/164",
+      "position": 164,
+      "inLanguage": "sa",
+      "text": "श्वित्रेऽङ्गे ये स्फोटा जायन्ते कण्टकेन तान्भिन्द्यात्| स्फोटेषु विस्रुतेषु प्रातः प्रातः पिबेत् पक्षम् ||१६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Eruptions that occur over the hypo-pigmented patches should be punctured with thorn so that the exudation within the eruptions is removed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/165",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/165",
+      "position": 165,
+      "inLanguage": "sa",
+      "text": "मलपूमसनं प्रियङ्गुं शतपुष्पां चाम्भसा समुत्क्वाथ्य| पालाशं वा क्षारं यथाबलं फाणितोपेतम् ||१६५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Later on for 15 days malapū, asana, priyaṅgu, śatapuṣpā should be boiled in water and should be administered as per strength with pālāśa kṣāra and/or with phāṇita."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/166",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/166",
+      "position": 166,
+      "inLanguage": "sa",
+      "text": "यच्चान्यत् कुष्ठघ्नं श्वित्राणां सर्वमेव तच्छस्तम्| खदिरोदकसंयुक्तं खदिरोदकपानग्र्यं वा ||१६६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All the treatment which is kuṣṭhaghna is also useful in śvitrā especially drinks of khadira or mixed with decoctions of khadira."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/167",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/167",
+      "position": 167,
+      "inLanguage": "sa",
+      "text": "समनःशिलं विडङ्गं कासीसं रोचनां कनकपुष्पीम्| श्वित्राणां प्रशमार्थं ससैन्धवं लेपनं दद्यात् ||१६७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Manaḥśila, viḍaṅga, kāsīsa, gorōcana, kanakapuṣpī (svarnakshri) and saindhava when applied externally is useful in leucoderma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/168",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/168",
+      "position": 168,
+      "inLanguage": "sa",
+      "text": "कदलीक्षारयुतं वा खरास्थि दग्धं गवां रुधिरयुक्तम्| हस्तिमदाध्युषितं वा मालत्याः कोरकक्षारम् ||१६८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "1.\tKadalīkṣāra and bone ash of ass with blood of cow. 2.\tkṣāra of flower buds of mālati mixed with hastimada (crut of elephant)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/169",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/169",
+      "position": 169,
+      "inLanguage": "sa",
+      "text": "नीलोत्पलं सकुष्ठं ससैन्धवं हस्तिमूत्रपिष्टं वा| मूलकबीजावल्गुजलेपः पिष्टो गवां मूत्रे ||१६९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3.\tNīlōtpala, kuṣṭha (herb), saindhava mixed with elephant urine. 4.\tSeed of mūlaka and bakuchi with cows’ urine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/170",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/170",
+      "position": 170,
+      "inLanguage": "sa",
+      "text": "काकोदुम्बरिका वा सावल्गुजचित्रका गवां मूत्रे| पिष्टा मनःशिला वा संयुक्ता बर्हिपित्तेन ||१७०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "5.\tKākōdumbar along with bakuchi, citraka and cows urine. 6.\tManaḥśilā with peacocks’ bile."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/171",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/171",
+      "position": 171,
+      "inLanguage": "sa",
+      "text": "लेपः किलासहन्ता बीजान्यावल्गुजानि लाक्षा च| गोपित्तमञ्जने द्वे पिप्पल्यः काललोहरजः ||१७१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Seeds of avalguja, lākṣā, cow bile, both type of añjana (rasāñjana and sauvirāñjan) pippali and powder of kalaloha. The above 7 combination of lepa is useful in leucoderma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/172",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/172",
+      "position": 172,
+      "inLanguage": "sa",
+      "text": "शुद्ध्या शोणितमोक्षैर्विरूक्षणैर्भक्षणैश्च सक्तूनाम्| श्वित्रं कस्यचिदेव प्रणश्यति क्षीणपापस्य ||१७२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After shodhana therapy raktamoksana and also intake of ununctuous food like saktū (roasted corn flour) leucoderma is cured only in few who are free from effects of sinful deeds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/173",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/173",
+      "position": 173,
+      "inLanguage": "sa",
+      "text": "दारुणं चारुणं [१] श्वित्रं किलासं नामभिस्त्रिभिः| विज्ञेयं त्रिविधं तच्च [२] त्रिदोषं प्रायशश्च तत् ||१७३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Various stages of shwitra] Dāruṇa, chāruṇa, and kilāsa are the various synonyms for śvitrā. It is of 3 types and generally all the tridosha are involved. If the dosha responsible for śvitrā are seated in the rakta dhatu then the color of hypo-pigmentation is red. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/174",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/174",
+      "position": 174,
+      "inLanguage": "sa",
+      "text": "दोषे रक्ताश्रिते रक्तं ताम्रं मांससमाश्रिते| श्वेतं मेदःश्रिते श्वित्रं गुरु तच्चोत्तरोत्तरम् ||१७४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " It is copper-colored if dosha are seated in mamsa dhatu and whitish in color if located in meda dhatu. The subsequent ones are more difficult to treat than earlier ones."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/175",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/175",
+      "position": 175,
+      "inLanguage": "sa",
+      "text": "यत् परस्परतोऽभिन्नं बहु यद्रक्तलोमवत्| यच्च वर्षगणोत्पन्नं तच्छ्वित्रं नैव सिध्यति ||१७५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Prognosis of vitiligo] If the patches are conjoined together and are more in number, if the body hair above the patches are red in color and if the disease is more than one year old. Such śvitrā never gets cured. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/176",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/176",
+      "position": 176,
+      "inLanguage": "sa",
+      "text": "अरक्तलोम तनु यत् पाण्डु नातिचिरोत्थितम्| मध्यावकाशे चोच्छूनं श्वित्रं तत्साध्यमुच्यते ||१७६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If body hair over the patches is not red if skin is thin and pale in color. The disease, if is not old, space between patches is elevated then such śvitrā is sādhya (curable). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/177",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/177",
+      "position": 177,
+      "inLanguage": "sa",
+      "text": "वचांस्यतथ्यानि कृतघ्नभावो निन्दा सुराणां [१] गुरुधर्षणं च| पापक्रिया पूर्वकृतं च कर्म हेतुः किलासस्य विरोधि चान्नम् ||१७७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Meta-physical causes of kilasa] Untruthfulness, ungratefulness, no respect for the gods, disrespect for the peers (guru), sinful acts, and misdeeds of past life and intake of mutually contradictory food are the causes for śvitrā."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/178",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/178",
+      "position": 178,
+      "inLanguage": "sa",
+      "text": "तत्र श्लोकाः- हेतुर्द्रव्यं लिङ्गं विविधं ये येषु चाधिका दोषाः| कुष्ठेषु दोषलिङ्गं समासतो दोषनिर्देशः ||१७८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Summary] Etiology, dravya (tridosha, rasa, rakta, mamsa, ambu), various signs and symptoms, predominance of dosha in various kushtha and symptoms as per type of vitiated dosha,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/179",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/179",
+      "position": 179,
+      "inLanguage": "sa",
+      "text": "साध्यमसाध्यं कृच्छ्रं कुष्ठं कुष्ठापहाश्च ये योगाः| सिद्धाः किलासहेतुर्लिङ्गं गुरुलाघवं तथा शान्तिः ||१७९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "curable and difficult to cure types of kushtha, preparation useful in kushtha. Similarly etiology, symptoms, curable and incurable symptoms and treatment of śvitrā have been explained."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/180",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7/180",
+      "position": 180,
+      "inLanguage": "sa",
+      "text": "इति सङ्ग्रहः प्रणीतो महर्षिणा कुष्ठनाशनेऽध्याये| स्मृतिबुद्धिवर्घनार्थं शिष्याय हुताशवेशाय ||१८०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The above detailed description has been given by Lord Punarvasu with a view of sharpening the memory and intellect of disciple Agnivesha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7"
+      }
+    }
+  ]
+}

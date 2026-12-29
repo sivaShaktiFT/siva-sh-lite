@@ -1,0 +1,35 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/aitareya-upanishad",
+  "url": "https://www.siva.sh/aitareya-upanishad",
+  "lite:kind": "book",
+  "name": "Aitareya Upaniṣad",
+  "alternativeHeadline": "ऐतरेयोपनिषत्",
+  "lite:totalChapters": 3,
+  "lite:totalVerses": 33,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "मन्त्र",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/aitareya-upanishad/1",
+      "lite:sha256": "582f4806bda67ad535ddf3e61425a4d2a217b904473f315f2f6aec58b0af3662"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/aitareya-upanishad/2",
+      "lite:sha256": "2f9696eec3af222ed1628fd772685c17d9d69621c3e2806b4082c7154f624c86"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/aitareya-upanishad/3",
+      "lite:sha256": "b9e385fa358fe4a5ac73dfc98ef4a41f0dcf21d8dae6ff3d5639cb6205e77c84"
+    }
+  ]
+}

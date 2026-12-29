@@ -1,0 +1,226 @@
+:is(.book, .saved, .jump, [data-sort]):hover {
+  text-decoration: underline;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  min-width: 0;
+  margin: 0;
+  padding: 0 4px;
+  border: 0;
+  gap: 8px;
+}
+.filters button {
+  padding: 4px 12px;
+  min-height: 32px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  box-shadow: 0 4px 8px -2px #0000000d;
+  background-color: var(--bg);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+}
+@media (pointer: coarse) {
+  .filters button {
+    min-height: 44px;
+  }
+}
+.filters button:hover,
+.filters button[aria-pressed="true"] {
+  background-color: var(--soft);
+}
+.filters button[aria-pressed="true"] {
+  border-color: var(--red);
+}
+.jump,
+.saved,
+.book,
+[data-sort] {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 12px;
+  font-weight: 500;
+  justify-content: start;
+}
+.jump,
+[data-sort] {
+  font-size: 14px;
+  line-height: 20px;
+}
+.rail .group > :is(.jump, .saved) {
+  padding: 12px 8px;
+  align-items: flex-start;
+}
+.rail .group > :is(.jump, .saved) .brand-arrow {
+  height: 1lh;
+}
+.library h1:not(.sr-only) {
+  font-size: 24px;
+  line-height: 32px;
+  margin-bottom: 16px;
+}
+.library > p:not(.sr-only) {
+  color: var(--sub);
+  font-size: 14px;
+  line-height: 20px;
+}
+.table {
+  --column-height: 48px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 100px 104px;
+  min-height: var(--column-height);
+  align-items: center;
+}
+.table > .columns:first-child {
+  position: sticky;
+  top: var(--search-bottom);
+  z-index: 1;
+  background: var(--bg);
+  box-shadow: 0 1px var(--line);
+}
+.listed :is(a, summary) {
+  scroll-margin-top: calc(var(--search-bottom) + var(--column-height) + 4px);
+}
+[data-sort] {
+  gap: 8px;
+  color: var(--sub);
+  padding-inline: 12px;
+}
+[data-sort][data-direction="descending"] svg {
+  transform: rotate(180deg);
+}
+#sort-name {
+  justify-self: start;
+  padding-left: 36px;
+}
+#sort-available,
+#sort-type {
+  justify-content: flex-end;
+}
+.record-count {
+  padding-right: 34px;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.listed,
+.saved + .saved {
+  border-top: 1px solid var(--line);
+}
+.book {
+  padding: 16px 12px;
+}
+.book .titles {
+  gap: 4px;
+  font-size: 16px;
+  line-height: 24px;
+}
+.saved small {
+  color: var(--sub);
+  font-size: 12px;
+  line-height: 16px;
+}
+.book .original {
+  /* Leave room for vowel signs inside the gradient's text clipping area. */
+  padding-block: 6px 2px;
+  font-size: 20px;
+  line-height: 36px;
+}
+.listed details {
+  display: contents;
+}
+.listed summary:hover {
+  background-color: var(--hover);
+}
+.listed summary {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-height: 44px;
+  gap: 8px;
+  padding: 8px 4px;
+  margin-inline: 8px;
+  border-radius: 6px;
+  color: var(--sub);
+}
+.pill {
+  color: var(--ink);
+  background: var(--soft);
+  border-radius: 6px;
+  white-space: nowrap;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  padding: 3px 9px;
+}
+.listed details::details-content {
+  grid-column: 1 / -1;
+}
+.more {
+  grid-column: 1 / -1;
+  border-top: 1px solid var(--line);
+  padding: 16px 16px 16px 36px;
+}
+.more .jump {
+  width: fit-content;
+  margin-bottom: 8px;
+}
+.library .empty {
+  text-align: center;
+  padding: 32px 16px;
+}
+.saved {
+  padding: 16px 12px;
+}
+.check-row {
+  padding: 16px 12px;
+  font-size: 14px;
+  display: grid;
+  gap: 8px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+@media (max-width: 480px) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr) 76px 76px;
+  }
+  .book {
+    padding-inline: 8px;
+    gap: 6px;
+  }
+  [data-sort] {
+    padding-inline: 4px;
+    gap: 4px;
+  }
+  #sort-name {
+    padding-left: 26px;
+  }
+  .record-count {
+    padding-right: 22px;
+  }
+  #sort-type {
+    padding-right: 8px;
+  }
+  .listed summary {
+    margin-inline: 0 4px;
+    gap: 4px;
+  }
+  .pill {
+    padding-inline: 6px;
+  }
+}
+@media (max-width: 359px) {
+  .book .titles {
+    font-size: 15px;
+  }
+  .book .original {
+    font-size: 18px;
+  }
+}

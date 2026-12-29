@@ -1,0 +1,802 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/ramayana/sundara-kanda/51",
+  "url": "https://www.siva.sh/ramayana/sundara-kanda/51",
+  "lite:kind": "chapter",
+  "position": 51,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/ramayana/sundara-kanda"
+  },
+  "lite:totalVerses": 45,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/1",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "तं समीक्ष्य महासत्त्वं सत्त्ववान् हरिसत्तमः | वाक्यमर्थवदव्यग्रस्तमुवाच दशाननम् || ५-५१-१",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Gazing upon that [Rāvaṇa] of great might (mahāsattvam), the mighty and foremost of monkeys (sattvavān harisattamaḥ), wholly unperturbed (avyagraḥ), spoke this purposeful speech (vākyam arthavat) to the ten-faced one (daśānanam): [5-51-1]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/2",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "अहं सुग्रीवसंदेशादिह प्राप्तस्तवान्तिके | राक्षसेश हरीशस्त्वां भ्राता कुशलमब्रवीत् || ५-५१-२",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“By the command of Sugrīva (sugrīvasaṃdeśāt) I have arrived here in your presence (prāptas tavāntike); O lord of the rākṣasas (rākṣaseśa), the lord of the monkeys, your brother (harīśas tvāṃ bhrātā), has inquired after your welfare (kuśalam abravīt). [5-51-2]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/3",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "भ्रातुः श्रृणु समादेशं सुग्रीवस्य महात्मनः | धर्मार्थसहितं वाक्यमिह चामुत्र च क्षमम् || ५-५१-३",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Hear the message of your high-souled brother Sugrīva (bhrātuḥ śṛṇu samādeśaṃ sugrīvasya mahātmanaḥ)—a speech fraught with dharma and artha (dharmārthasahitaṃ vākyam), salutary both in this world and in the hereafter (iha cāmutra ca kṣamam): [5-51-3]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/4",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "राजा दशरथो नाम रथकुञ्जरवाजिमान् | पितेव बन्धुर्लोकस्य सुरेश्वरसमद्युतिः || ५-५१-४",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“‘There was a king named Daśaratha, possessed of chariots, elephants, and horses (rathakuñjaravājimān), a kinsman to the world like a father (piteva bandhur lokasya), and equal in splendor to the lord of the gods (sureśvarasamadyutiḥ). [5-51-4]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/5",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "ज्येष्ठस्तस्य महाबाहुः पुत्रः प्रियतरः प्रभुः | पितुर्निदेशान्निष्क्रान्तः प्रविष्टो दण्डकावनम् || ५-५१-५",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“‘His eldest, mighty-armed son (jyeṣṭhas tasya mahābāhuḥ putraḥ), dearly beloved and a lord (priyataraḥ prabhuḥ), went forth at his father's command (pitur nideśān niṣkrāntaḥ) and entered the Daṇḍaka forest (praviṣṭo daṇḍakāvanam); [5-51-5]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/6",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "लक्ष्मणेन सह भ्राता सीतया सह भार्यया | रामो नाम महातेजा धर्म्यं पन्थानमाश्रितः || ५-५१-६",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“‘Together with his brother Lakṣmaṇa and together with his wife Sītā, that one of great splendor named Rāma (rāmo nāma mahātejāḥ) betook himself to the path of righteousness (dharmyaṃ panthānam āśritaḥ). [5-51-6]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/7",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "तस्य भार्या जनस्थाने भ्रष्टा सीतेति विश्रुता | वैदेहस्य सुता राज्ञो जनकस्य महात्मनः || ५-५१-७",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“‘His wife, renowned as Sītā (sīteti viśrutā), the daughter of the high-souled Videha king Janaka (vaidehasya sutā rājño janakasya mahātmanaḥ), was lost in Janasthāna (janasthāne bhraṣṭā). [5-51-7]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/8",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "मार्गमाणस्तु तां देवीं राजपुत्रः सहानुजः | ऋष्यमूकमनुप्राप्तः सुग्रीवेण च संगतः || ५-५१-८",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“‘Searching for that royal lady (mārgamāṇas tu tāṃ devīm), the prince together with his younger brother (rājaputraḥ sahānujaḥ) reached Mount Ṛṣyamūka and formed an alliance with Sugrīva (sugrīveṇa ca saṃgataḥ). [5-51-8]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/9",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "तस्य तेन प्रतिज्ञातं सीतायाः परिमार्गणम् | सुग्रीवस्यापि रामेण हरिराज्यं निवेदितुम् || ५-५१-९",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“‘By him [Sugrīva] a thorough search for Sītā was promised to him [Rāma] (tasya tena pratijñātaṃ sītāyāḥ parimārgaṇam), and by Rāma too [it was promised] to bestow the monkey kingdom upon Sugrīva (sugrīvasyāpi rāmeṇa harirājyaṃ niveditum). [5-51-9]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/10",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "ततस्तेन मृधे हत्वा राजपुत्रेण वालिनम् | सुग्रीवः स्थापितो राज्ये हर्यृक्षाणां गणेश्वरः || ५-५१-१०",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“‘Thereupon, having slain Vālin in battle (mṛdhe hatvā vālinam), that prince established Sugrīva in the sovereignty (sugrīvaḥ sthāpito rājye) as lord of the hosts of monkeys and bears (haryṛkṣāṇāṃ gaṇeśvaraḥ). [5-51-10]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/11",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "त्वया विज्ञातपूर्वश्च वाली वानरपुङ्गवः | स तेन निहतः संख्ये शरेणैकेन वानरः || ५-५१-११",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“‘And Vālin, that bull among monkeys (vānarapuṅgavaḥ), was formerly known by you (tvayā vijñātapūrvaś ca); that monkey was slain by him in combat with a single arrow (sa tena nihataḥ saṃkhye śareṇaikena)! [5-51-11]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/12",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "स सीतामार्गणे व्यग्रः सुग्रीवः सत्यसंगरः | हरीन् सम्प्रेषयामास दिशः सर्वा हरीश्वरः || ५-५१-१२",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“‘Intent upon the search for Sītā (sītāmārgaṇe vyagraḥ), that Sugrīva, true to his pledge (satyasaṃgaraḥ) and lord of the monkeys, dispatched monkeys to all the quarters (harīn sampreṣayāmāsa diśaḥ sarvāḥ).’ [5-51-12]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/13",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "तां हरीणां सहस्राणि शतानि नियुतानि च | दिक्षु सर्वासु मार्गन्ते ह्यधश्चोपरि चाम्बरे || ५-५१-१३",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Hundreds, thousands, and myriads of monkeys (harīṇāṃ sahasrāṇi śatāni niyutāni ca) are searching for her in all directions (dikṣu sarvāsu mārgante), below [on the earth] and above in the sky (adhaś copari cāmbare). [5-51-13]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/14",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "वैनतेयसमाः केचित् केचित् तत्रानिलोपमाः | असङ्गगतयः शीघ्रा हरिवीरा महाबलाः || ५-५१-१४",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Some among them are equal to Vinatā's son [Garuḍa] (vainateyasamāḥ), and some are like the wind (anilopamāḥ)—swift monkey-heroes of unobstructed course and mighty strength (asaṅgagatayaḥ śīghrā harivīrā mahābalāḥ). [5-51-14]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/15",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "अहं तु हनुमान्नाम मारुतस्यौरसः सुतः | सीतायास्तु कृते तूर्णं शतयोजनमायतम् || ५-५१-१५",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“And I, Hanūmān by name, the legitimate son of Māruta (mārutasyaurasaḥ sutaḥ), for Sītā's sake (sītāyās tu kṛte) swiftly [leapt across] the hundred-yojana-wide [ocean] (śatayojanam āyatam); [5-51-15]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/16",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "समुद्रं लङ्घयित्वैव त्वां दिदृक्षुरिहागतः | भ्रमता च मया दृष्टा गृहे ते जनकात्मजा || ५-५१-१६",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Having crossed right over the ocean (samudraṃ laṅghayitvaiva), I came here desiring to see you (tvāṃ didṛkṣur ihāgataḥ); and while roaming about (bhramatā ca mayā), Janaka's daughter was seen by me in your house (dṛṣṭā gṛhe te janakātmajā). [5-51-16]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/17",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "तद् भवान् दृष्टधर्मार्थस्तपःकृतपरिग्रहः | परदारान् महाप्राज्ञ नोपरोद्धुं त्वमर्हसि || ५-५१-१७",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Therefore, O highly wise one (mahāprājña), since your honor has perceived the truth of dharma and artha (dṛṣṭadharmārthaḥ) and has won your possessions through austerity (tapaḥkṛtaparigrahaḥ), you ought not to hold another's wife captive (paradārān noparoddhuṃ tvam arhasi). [5-51-17]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/18",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "नहि धर्मविरुद्धेषु बह्वपायेषु कर्मसु | मूलघातिषु सज्जन्ते बुद्धिमन्तो भवद्विधाः || ५-५१-१८",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“For men of understanding such as yourself (buddhimanto bhavadvidhāḥ) do not cleave to actions that are contrary to dharma (dharmaviruddheṣu), fraught with manifold perils (bahvapāyeṣu), and destructive of one's very root (mūlaghātiṣu)! [5-51-18]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/19",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "कश्च लक्ष्मणमुक्तानां रामकोपानुवर्तिनाम् | शराणामग्रतः स्थातुं शक्तो देवासुरेष्वपि || ५-५१-१९",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“And who even among gods and asuras (devāsureṣv api) is able to stand before the arrows (śarāṇām agrataḥ sthātuṃ śaktaḥ) loosed by Lakṣmaṇa (lakṣmaṇamuktānām) and following in the wake of Rāma's wrath (rāmakopānuvartinām)? [5-51-19]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/20",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "न चापि त्रिषु लोकेषु राजन् विद्येत कश्चन | राघवस्य व्यलीकं यः कृत्वा सुखमवाप्नुयात् || ५-५१-२०",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Nor in all the three worlds, O king (triṣu lokeṣu rājan), could anyone be found (vidyeta kaścana) who, having committed an offense against Rāghava (rāghavasya vyalīkaṃ yaḥ kṛtvā), might attain happiness (sukham avāpnuyāt). [5-51-20]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/21",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "तत् त्रिकालहितं वाक्यं धर्म्यमर्थानुयायि च | मन्यस्व नरदेवाय जानकी प्रतिदीयताम् || ५-५१-२१",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Therefore, heed this speech beneficial in all three times (trikālahitaṃ vākyaṃ manyasva), righteous and conducive to profit (dharmyam arthānuyāyi ca): let Jānakī be restored to the lord of men (naradevāya jānakī pratidīyatām)! [5-51-21]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/22",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "दृष्टा हीयं मया देवी लब्धं यदिह दुर्लभम् | उत्तरं कर्म यच्छेषं निमित्तं तत्र राघवः || ५-५१-२२",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“For this royal lady has been seen by me (dṛṣṭā hīyaṃ mayā devī), and what was hard to achieve here has been accomplished (labdhaṃ yad iha durlabham); as for the subsequent work that remains (uttaraṃ karma yac cheṣam), Rāghava himself is the instrument therein (nimittaṃ tatra rāghavaḥ). [5-51-22]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/23",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "लक्षितेयं मया सीता तथा शोकपरायणा | गृहे यां नाभिजानासि पञ्चास्यामिव पन्नगीम् || ५-५१-२३",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“This Sītā has been observed by me utterly given over to grief (tathā śokaparāyaṇā)—she whom in your house you do not recognize (gṛhe yāṃ nābhijānāsi) to be like a five-hooded female serpent (pañcāsyām iva pannagīm)! [5-51-23]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/24",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "नेयं जरयितुं शक्या सासुरैरमरैरपि | विषसंस्पृष्टमत्यर्थं भुक्तमन्नमिवौजसा || ५-५१-२४",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Even by the immortals together with the asuras (sāsurair amarair api), she cannot be digested through their might (neyaṃ jarayituṃ śakyā ojasā), any more than food heavily laced with poison (viṣasaṃspṛṣṭam atyarthaṃ bhuktam annam iva) [can be digested] by the digestive fire (ojasā)!” [5-51-24]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/25",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "तपःसंतापलब्धस्ते सोऽयं धर्मपरिग्रहः | न स नाशयितुं न्याय्य आत्मप्राणपरिग्रहः || ५-५१-२५",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“This store of religious merit of yours (so'yaṃ dharmaparigrahaḥ) has been won through the heat of austerity (tapaḥsaṃtāpalabdhas te); it is not right to destroy that (na sa nāśayituṃ nyāyyaḥ), nor the preservation of your own life-breath (ātmaprāṇaparigrahaḥ)! [5-51-25]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/26",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "अवध्यतां तपोभिर्यां भवान् समनुपश्यति | आत्मनः सासुरैर्देवैर्हेतुस्तत्राप्ययं महान् || ५-५१-२६",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“And as for that invulnerability of yours to gods and asuras (avadhyatāṃ yām ātmanaḥ sāsurair devaiḥ) which your honor beholds as won through austerities (tapobhiḥ samanupaśyati), there too this great cause [for alarm] exists (hetus tatrāpy ayaṃ mahān): [5-51-26]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/27",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "सुग्रीवो न हि देवोऽयं नासुरो न च राक्षसः | न दानवो न गन्धर्वो न यक्षो न च पन्नगः || ५-५१-२७",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'Sugriva is not an demon, nor a danava nor gandharva, nor a yaksha nor even a pannaga. [5-51-27]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/28",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "न तु धर्मोपसंहारमधर्मफलसंहितम् | तदेव फलमन्वेति धर्मश्चाधर्मनाशनः || ५-५१-२८",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“The fruit of dharma does not attend one who, though possessed of accumulated merit, is conjoined with the fruit of unrighteousness (na tu dharmopasaṃhāram adharmaphalasaṃhitam); that very fruit [of unrighteousness] follows him (tad eva phalam anveti), while dharma destroys adharma [only when practiced anew] (dharmaś cādharmanāśanaḥ). [5-51-28]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/29",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "प्राप्तं धर्मफलं तावद् भवता नात्र संशयः | फलमस्याप्यधर्मस्य क्षिप्रमेव प्रपत्स्यसे || ५-५१-२९",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“The fruit of dharma has already been reaped by your honor (prāptaṃ dharmaphalaṃ tāvad bhavatā)—of this there is no doubt (nātra saṃśayaḥ); and very soon you shall reap the fruit of this unrighteousness as well (phalam asyāpy adharmasya kṣipram eva prapatsyase)! [5-51-29]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/30",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "फलमस्याप्यधर्मस्य क्षिप्रमेव प्रपत्स्यसे | जनस्थानवधं बुद्ध्वा बुद्ध्वा वालिवधं तथा || ५-५१-३०",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'But now you will quickly reap the result of your unrighteousness also. You know about the killing of all ogres at Janasthana and of Vali also. [5-51-30]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/31",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "रामसुग्रीवसख्यं च बुध्यस्व हितमात्मनः | कामं खल्वहमप्येकस्सवाजिरथकुञ्जराम् || ५-५१-३१",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'You know about the alliance of Rama and Sugriva. You may decide on a proper course of action for the sake of your own welfare. I am indeed, even alone, can (along with horses, chariots and elephants)..... - [5-51-31]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/32",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "कामं खल्वहमप्येकः सवाजिरथकुञ्जराम् | लङ्कां नाशयितुं शक्तस्तस्यैष तु न निश्चयः || ५-५१-३२",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“To be sure (kāmaṃ khalu), I alone by myself (aham apy ekaḥ) am able to destroy Laṅkā together with its horses, chariots, and elephants (savājirathakuñjarāṃ laṅkāṃ nāśayituṃ śaktaḥ); yet this is not his [Rāma's] resolve (tasyaiṣa tu na niścayaḥ). [5-51-32]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/33",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "रामेण हि प्रतिज्ञातं हर्यृक्षगणसंनिधौ | उत्सादनममित्राणां सीता यैस्तु प्रधर्षिता || ५-५१-३३",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“For in the presence of the hosts of monkeys and bears (haryṛkṣagaṇasaṃnidhau), Rāma has solemnly vowed (rāmeṇa hi pratijñātam) the extermination of the enemies (utsādanam amitrāṇām) by whom Sītā was outraged (sītā yais tu pradharṣitā). [5-51-33]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/34",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "अपकुर्वन् हि रामस्य साक्षादपि पुरंदरः | न सुखं प्राप्नुयादन्यः किं पुनस्त्वद्विधो जनः || ५-५१-३४",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“For even Purandara [Indra] himself (sākṣād api purandaraḥ), doing wrong to Rāma (apakurvan hi rāmasya), could not attain happiness (na sukhaṃ prāpnuyāt)—how much less another person such as yourself (kiṃ punas tvadvidho janaḥ)! [5-51-34]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/35",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "यां सीतेत्यभिजानासि येयं तिष्ठति ते गृहे | कालरात्रीति तां विद्धि सर्वलङ्काविनाशिनीम् || ५-५१-३५",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“She whom you know merely as ‘Sītā’ (yāṃ sītety abhijānāsi), who abides here in your house (yeyaṃ tiṣṭhati te gṛhe)—know her to be the Night of All-Destroying Time (kālarātrīti tāṃ viddhi), the destroyer of all Laṅkā (sarvalaṅkāvināśinīm)! [5-51-35]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/36",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "तदलं कालपाशेन सीताविग्रहरूपिणा | स्वयं स्कन्धावसक्तेन क्षेममात्मनि चिन्त्यताम् || ५-५१-३६",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Therefore, enough of this noose of Death in the bodily form of Sītā (tad alaṃ kālapāśena sītāvigraharūpiṇā), which you yourself have hung around your own neck (svayaṃ skandhāvasaktena)! Let thought be taken for your own welfare (kṣemam ātmani cintyatām)! [5-51-36]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/37",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "स्वानि मित्राणि मन्त्रींश्च ज्ञातीन् भ्रातॄन् सुतान्हितान् | भोगान् दारांश्च लङ्कां च मा विनाशमुपानय || ५-५१-३७",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Do not lead (mā upānaya) your own friends, ministers, kinsmen, brothers, well-wishing sons (sutān hitān), pleasures, wives, and Laṅkā to destruction (vināśam)! [5-51-37]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/38",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "सत्यं राक्षसराजेन्द्र शृणुष्व वचनं मम | रामदासस्य दूतस्य वानरस्य विशेषतः || ५-५१-३८",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“O chief of rākṣasa kings (rākṣasarājendra), hear my truthful speech (satyaṃ śṛṇuṣva vacanaṃ mama)—the word of Rāma's servant (rāmadāsasya), of an envoy (dūtasya), and especially of a monkey (vānarasya viśeṣataḥ)! [5-51-38]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/39",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "सर्वाल्ँ लोकान् सुसंहृत्य सभूतान् सचराचरान् | पुनरेव तथा स्रष्टुं शक्तो रामो महायशाः || ५-५१-३९",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Having completely dissolved all the worlds (sarvāl lokān susaṃhṛtya) together with their elements and moving and unmoving beings (sabhūtān sacarācarān), Rāma of great renown (rāmo mahāyaśāḥ) is able to create them anew just as before (punar eva tathā sraṣṭuṃ śaktaḥ)! [5-51-39]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/40",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "देवासुरनरेन्द्रेषु यक्षरक्षोरगेषु च | विद्याधरेषु नागेषु गन्धर्वेषु मृगेषु च || ५-५१-४०",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Among the lords of gods, asuras, and men (devāsuranarendreṣu), among yakṣas, rākṣasas, and serpents (yakṣarakṣorageṣu ca), and among vidyādharas, nāgas, gandharvas, and beasts (mṛgeṣu ca), [5-51-40]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/41",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "सिद्धेषु किंनरेन्द्रेषु पतत्त्रिषु च सर्वतः | सर्वत्र सर्वभूतेषु सर्वकालेषु नास्ति सः || ५-५१-४१",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“And among siddhas, chiefs of kinnaras, and winged birds on every side (patattriṣu ca sarvataḥ)—everywhere, among all beings, and at all times (sarvatra sarvabhūteṣu sarvakāleṣu), there does not exist that one (nāsti saḥ) [5-51-41]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/42",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "सर्वभूतेषु सर्वत्र सर्वकालेषु नास्ति सः | यो रामं प्रतियुध्येत विष्णुतुल्यपराक्रमम् || ५-५१-४२",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "- all beings at all places and at all times, there is none who can dare to face his rage. He is equal to Visnu in valour. [5-51-42]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/43",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "सर्वलोकेश्वरस्यैवं कृत्वा विप्रियमुत्तमम् | रामस्य राजसिंहस्य दुर्लभं तव जीवितम् || ५-५१-४३",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'Rama is the supreme lord of all worlds, a lion among kings. Having pained him it is very difficult for you to sustain your life after offending him to this extent. [5-51-43]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/44",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "देवाश्च दैत्याश्च निशाचरेन्द्र गन्धर्वविद्याधरनागयक्षाः | रामस्य लोकत्रयनायकस्य स्थातुं न शक्तास्समरेषु सर्वे || ५-५१-४४",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'O king of demons, even devas, daityas, gandharvas, vidyadharas, nagas, and yakshas are incompetent to face Rama the lord of the three worlds in wars. [5-51-44]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/45",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "ब्रह्मा स्वयम्भूश्चतुराननो वा रुद्रस्त्रिणेत्रस्त्रिपुरान्तको वा | इन्द्रो महेन्द्रस्सुरनायको वा त्रातुं न शक्ता युधि रामवध्यम् || ५-५१-४५",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'Even the selfborn, four-faced Brahma, the three-eyed Siva who destroyed Tripura, Mahendra, the king of suras do not have the power to save one whom Rama decides to kill.' [5-51-45]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ramayana/sundara-kanda/51/46",
+      "url": "https://www.siva.sh/ramayana/sundara-kanda/51/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "स सौष्ठवोपेतमदीनवादिनः कपेर्निशम्याप्रतिमोऽप्रियं वचः | दशाननः कोपविवृत्तलोचनः समादिशत्तस्य वधं महाकपेः || ५-५१-४६",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hearing that unwelcome speech (apriyaṃ vacaḥ), endowed with eloquence (sauṣṭhavopetam), of the monkey who spoke so fearlessly (adīnavādinaḥ kapeḥ), that peerless ten-faced one (saḥ apratimo daśānanaḥ), his eyes rolling with wrath (kopavivṛttalocanaḥ), commanded the execution of that great monkey (samādiśat tasya vadhaṃ mahākapeḥ). [5-51-46]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ramayana/sundara-kanda/51"
+      }
+    }
+  ]
+}

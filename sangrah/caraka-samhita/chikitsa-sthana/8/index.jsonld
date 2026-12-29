@@ -1,0 +1,3269 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8",
+  "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8",
+  "lite:kind": "chapter",
+  "position": 8,
+  "name": "Rajayakshma Chikitsa (Management of Rajayakshma (Wasting Diseases))",
+  "alternativeHeadline": "राजयक्ष्मचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 191,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/1",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो राजयक्ष्मचिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter “Rajayakshma Chikitsa\"(Management of Wasting Diseases). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/2",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इति ह स्माह भगवानात्रेयः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Atreya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/3",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "दिवौकसां कथयतामृषिभिर्वै श्रुता कथा| कामव्यसनसंयुक्ता पौराणी शशिनं प्रति ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[History of disease] The following story – of Chandrama (Moon)’s passionate cohabiting (with Rohini, one of his 28 celestial wives) - was narrated by the Gods to the sages. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/4",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "रोहिण्यामतिसक्तस्य शरीरं नानुरक्षतः| आजगामाल्पतामिन्दोर्देहः स्नेहपरिक्षयात् ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Because of his excessive sexual indulgence with Rohini, Chandrama soon started neglecting his own health, becoming emaciated due to depletion of his bodily unctuousness (essence or vitality). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/5",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "दुहितॄणामसम्भोगाच्छेषाणां च प्रजापतेः| क्रोधो निःश्वासरूपेण मूर्तिमान् निःसृतो मुखात् ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Besides, his inordinate attention to just one wife in comparison to the others resulted in his not being able to satisfy the desires of his remaining wives – all of whom were the daughters of Daksha Prajapati (Lord of Progeny). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/6",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "प्रजापतेर्हि दुहितॄरष्टाविंशतिमंशुमान्| भार्यार्थं प्रतिजग्राह न च सर्वास्ववर्तत ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This ill-treatment to his daughters made Daksha furious, and his anger came out of his mouth in the form of breath that took a physical form (Yakshma)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/7",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "गुरुणा तमवध्यातं भार्यास्वसमवर्तिनम्| रजःपरीतमबलं यक्ष्मा शशिनमाविशत् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " [yakshma]   entered into the moon who had failed to treat all his wives impartially, and who was submergedin passion and had grown weak. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/8",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "सोऽभिभूतोऽतिमहता गुरुक्रोधेन निष्प्रभः| देवदेवर्षिसहितो जगाम शरणं गुरुम् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The now lusterless, afflicted Moon sought clemency from the great Daksha, accompanied by the Gods and Sages. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/9",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "अथ चन्द्रमसः शुद्धां मतिं बुद्ध्वा प्रजापतिः| प्रसादं कृतवान् सोमस्ततोऽश्विभ्यां चिकित्सितः ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " now realizing Chandrama’s pure state of mind (and therefore, admitting his folly), became cordial to him got him treated by the Ashwin, the celestial physicians. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/10",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "स विमुक्तग्रहश्चन्द्रो विरराज विशेषतः| ओजसा [२] वर्धितोऽश्विभ्यां शुद्धं सत्त्वमवाप च ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Ashwins having enhanced his ojas (vital essence), Chandrama additionally acquired a great purity of mind."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/11",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "क्रोधो यक्ष्मा ज्वरो रोग एकार्थो दुःखसञ्ज्ञकः| यस्मात् स राज्ञः प्रागासीद्राजयक्ष्मा ततो मतः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Synonyms of disease and history of yakshma]  Krodha(rage), yakshma (sickness), jwara(fever) and roga (disease suffering) – these terms are synonymous, and indicate misery. Because it afflicted Chandrama, the king of stars, originally, it is called rajayakshma, or the king of diseases. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/12",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "स यक्ष्मा हुङ्कृतोऽश्विभ्यां मानुषं लोकमागतः| लब्ध्वा चतुर्विधं हेतुं समाविशति मानवान् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This disease, having been treated by the Ashwin in the celestial world, has come down to the world of mortals (i.e., human beings). Here, it afflicts human beings after being triggered by a four-fold causative factor "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/13",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "अयथाबलमारम्भं वेगसन्धारणं क्षयम्| यक्ष्मणः कारणं विद्याच्चतुर्थं विषमाशनम् ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Four important c ausative factors of disease] Over–exertion beyond one’s capacity, suppression of natural urges, depletion of tissue elements and irregular dietary habits are the etiological factors of rajayakshma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/14",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "युद्धाध्ययनभाराध्वलङ्घनप्लवनादिभिः| पतनैरभिघातैर्वा साहसैर्वा तथाऽपरैः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[1. Sahasaja rajayakshma (due to over exertion beyond one’s capacity)]  When beyond one’s capacity, a person indulges in excess battle, reading, weight-lifting, walking, jumping, swimming etc. or falls down - or gets injured -or exerts himself in any action that is beyond his strength or tolerance, leads to chest injury and , vitiates vata dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/15",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "अयथाबलमारम्भैर्जन्तोरुरसि विक्षते| वायुः प्रकुपितो दोषावुदीर्योभौ प्रधावति ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This vata dosha afflicts the other two (pitta and kapha dosha). These vitiated dosha, along with vayu, spread in all direction within body (pradhavati) and cause eleven symptoms, with each symptom directly corresponding to the particular part of the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/16",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "स शिरःस्थः शिरःशूलं करोति गलमाश्रितः| कण्ठोद्ध्वंसं च कासं च स्वरभेदमरोचकम् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " If the deranged dosha enters the head, it causes headache; if the throat, then irritation in throat, cough, hoarseness of voice and anorexia; "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/17",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "पार्श्वशूलं च पार्श्वस्थो वर्चोभेदं गुदे स्थितः| जृम्भां ज्वरं च सन्धिस्थ उरःस्थश्चोरसो रुजम् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "if the chest, then pain in the sides of the chest; if the anus, then diarrhea; if in the joints, then fever, yawning and pain in the chest."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/18",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "क्षणनादुरसः कासात् कफं ष्ठीवेत् सशोणितम्| जर्जरेणोरसा कृच्छ्रमुरःशूलातिपीडितः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Injury to the chest and coughing cause the patient to spit out phlegm along with blood. In this case, the patient suffers from unbearable pain in his chest due to pulmonic damage."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/19",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "इति साहसिको यक्ष्मा रूपैरेतैः प्रपद्यते| एकादशभिरात्मज्ञो भजेत्तस्मान्न साहसम् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These eleven symptoms are manifested in the patients suffering from yakshma caused by overexertion. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/20",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "ह्रीमत्त्वाद्वा घृणित्वाद्वा भयाद्वा वेगमागतम्| वातमूत्रपुरीषाणां निगृह्णाति यदा नरः ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[2. Vegasandharanaja rajayakshma (due to suppression of natural urges)]  When due to bashfulness or disgust or fear one suppresses the impelling urge to pass flatus, urine and/or feces,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/21",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "तदा वेगप्रतीघातात् कफपित्ते समीरयन्| ऊर्ध्वं तिर्यगधश्चैव विकारान् कुरुतेऽनिलः ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " vata, due to the obstruction of such urges, propels kapha and pitta upwards, obliquely and downwards within the body,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/22",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "प्रतिश्यायं च कासं च स्वरभेदमरोचकम्| पार्श्वशूलं शिरःशूलं ज्वरमंसावमर्दनम् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "ausing the disorders having symptoms of all three doshas such as coryza, cough, hoarseness of voice, anorexia, pain in flank, headache, fever, pain in shoulders, bodyache,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/23",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "अङ्गमर्दं मुहुश्छर्दिं वर्चोभेदं त्रिलक्षणम्| रूपाण्येकादशैतानि यक्ष्मा यैरुच्यते महान् ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " frequent vomiting and diarrhea. These are the eleven symptoms of rajayakshma caused due to suppression of urges."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/24",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "ईर्ष्योत्कण्ठाभयत्रासक्रोधशोकातिकर्शनात्| अतिव्यवायानशनाच्छुक्रमोजश्च हीयते ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[3. Kshayaja rajayakshma (due to depletion of tissues)]  Excessive envy, eagerness, fever, terror, anger, grief, excessive indulgence in sexual intercourse, and fasting leads to depletion of shukra and ojas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/25",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "ततः स्नेहक्षयाद्वायुर्वृद्धो दोषावुदीरयन्| प्रतिश्यायं ज्वरं कासमङ्गमर्दं शिरोरुजम् ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This, in turn, due to loss of unctuousness, provokes vata which further aggravates the other two doshas and causes eleven symptoms such as—coryza, fever, cough, bodyache, headache,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/26",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "श्वासं विड्भेदमरुचिं पार्श्वशूलं स्वरक्षयम्| करोति चांससन्तापमेकादशगदानिमान् [१]  ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " dyspnea, diarrhea, anorexia, pain in flanks, feeble voice and feeling of warmth in shoulders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/27",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "लिङ्गान्यावेदयन्त्येतान्येकादश महागदम्| सम्प्राप्तं राजयक्ष्माणं क्षयात् प्राणक्षयप्रदम् ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These eleven symptoms indicate the advent of the great disease rajayakshma due to wasting."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/28",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "विविधान्यन्नपानानि वैषम्येण समश्नतः| जनयन्त्यामयान् घोरान्विषमान्मारुतादयः ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[4. Vishamashanaja rajayakshma (due to irregular dietary habits)]  Irregular intake of dietary articles, or irregular dietary habits lead to vitiation of doshas, causing severe amavisha disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/29",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "स्रोतांसि रुधिरादीनां वैषम्याद्विषमं गताः| रुद्ध्वा रोगाय कल्पन्ते पुष्यन्ति च न धातवः ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These vitiated doshas obstruct the channels of blood etc. leading to weaning away of dhatus "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/30",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "प्रतिश्यायं प्रसेकं च कासं छर्दिमरोचकम्| ज्वरमंसाभितापं च छर्दनं रुधिरस्य च ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and causing the 11 symptoms of rajayakshma caused due to irregular dietary habit: Due to vitiated kapha: coryza, excessive salivation, cough, vomiting and anorexia,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/31",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "पार्श्वशूलं शिरःशूलं स्वरभेदमथापि च| कफपित्तानिलकृतं लिङ्गं विद्याद्यथाक्रमम् ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to vitiated pitta: fever, distress in shoulder and haemoptysis, and"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/32",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "इति व्याधिसमूहस्य रोगराजस्य हेतुजम्| रूपमेकादशविधं हेतुश्चोक्तश्चतुर्विधः ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to vitiated vata: pain in flanks, headache and hoarseness of voice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/33",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "पूर्वरूपं प्रतिश्यायो दौर्बल्यं दोषदर्शनम्| अदोषेष्वपि भावेषु काये बीभत्सदर्शनम् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Premonitory signs] The premonitory symptoms (of rajayakshma) are coryza, debility, nitpicking (or an inclination to find faults where there is no reason to), morbid appearances on the body;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/34",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "घृणित्वमश्नतश्चापि बलमांसपरिक्षयः| स्त्रीमद्यमांसप्रियता प्रियता चावगुण्ठने ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "feeling of disgust, loss of strength and flesh (inspite of consuming adequate food), craving for women, wine and meat, desire to be always covered by something (feeling of cold),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/35",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "मक्षिकाघुणकेशानां तृणानां पतनानि च| प्रायोऽन्नपाने केशानां नखानां चाभिवर्धनम् ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "imagined feeling of one’s food being infested with insects, flies, hair,, rapid growth of hairs and fingernails, imagined feeling of being attacked by birds, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/36",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "पतत्रिभिः पतङ्गैश्च श्वापदैश्चाभिधर्षणम्| स्वप्ने केशास्थिराशीनां भस्मनश्चाधिरोहणम् ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " wasps, and animals, seeing dreams of climbing heaps of hair, bones, and ashes,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/37",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "जलाशयानां शैलानां वनानां ज्योतिषामपि| शुष्यतां क्षीयमाणानां पततां यच्च दर्शनम् ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and dreaming of dried or withered ponds, mountains, and forests- these are to be known as premonitory symptoms of rajayakshma of various types."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/38",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "प्राग्रूपं बहुरूपस्य तज्ज्ञेयं राजयक्ष्मणः रूपं त्वस्य यथोद्देशं निर्देक्ष्यामि [१] सभेषजम् ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Pathogenesis and clinical features]  Now we will describe the pathogenesis, clinical features and management in brief."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/39",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "यथास्वेनोष्मणा पाकं शारीरा यान्ति धातवः| स्रोतसा च यथास्वेन धातुः पुष्यति धातुतः ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Normally, the dhatus of the body get metabolised (being acted upon) by their own ushmas or dhatvagnis (transforming enzymes in the tissue elements)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/40",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "स्रोतसां सन्निरोधाच्च रक्तादीनां च सङ्क्षयात्| धातूष्मणां चापचयाद्राजयक्ष्मा प्रवर्तते||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From these dhatus, (nutrient tissue elements), the other dhatus ( next dhatu to it that which receive nourishment) gets nourished through their respective srotas (channels of circulation). (For example, a poshaka rasa dhatu would nourish the rakta dhatu)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/41",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "तस्मिन् काले पचत्यग्निर्यदन्नं कोष्ठसंश्रितम्| मलीभवति तत् प्रायः कल्पते किञ्चिदोजसे ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Once, however, there is any obstruction to srotas or if there is diminution of stable tissue elements like rakta or if there is diminution of dhatu-ushmas or dhatvagnis then rajayakshma is manifested. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/42",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "तस्मात् पुरीषं संरक्ष्यं विशेषाद्राजयक्ष्मिणः| सर्वधातुक्षयार्तस्य बलं तस्य हि विड्बलम् ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " In such a case, whatever food is digested in the gastrointestinal tract by jatharagni is mostly reduced to waste products and very little of it contributes to the formation of ojas (nourishment). The patient is depleted of all tissue elements and strength. The patient’s stool should be preserved and it is the only source of strength left with him."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/43",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "रसः स्रोतःसु रुद्धेषु स्वस्थानस्थो विदह्यते [२] | स ऊर्ध्वं कासवेगेन बहुरूपः प्रवर्तते ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Because of the obstruction to the srotas, rasa dhatu becomes vidagdha (improperly metabolized) in its own location (heart) and this vitiated rasa comes out through the upper passages in different forms by way of coughing. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/44",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "जायन्ते व्याधयश्चातः षडेकादश वा पुनः| येषां सङ्घातयोगेन राजयक्ष्मेति कथ्यते ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Subsequently, six or eleven symptoms (or forms of diseases) are manifested, and their aggregation is the syndrome called rajayakshma. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/45",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "कासोंऽसतापो वैस्वर्यं ज्वरः पार्श्वशिरोरुजा| छर्दनं रक्तकफयोः श्वासवर्चोगदोऽरुचिः ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Cough, distress in shoulder, change of voice, fever, pain in flanks, headache, vomiting of rakta and kapha, dyspnea, diarrhea and anorexia are the eleven symptoms of rajayakshma ;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/46",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "रूपाण्येकादशैतानि यक्ष्मणः षडिमानि वा| कासो ज्वरः पार्श्वशूलं स्वरवर्चोगदोऽरुचिः ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " or they are also six viz., cough, fever, pain in flanks, hoarseness of voice diarrhea and anorexia. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/47",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "सर्वैरर्धैस्त्रिभिर्वाऽपि लिङ्गैर्मांसबलक्षये| युक्तो वर्ज्यश्चिकित्स्यस्तु सर्वरूपोऽप्यतोऽन्यथा ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With eleven, six or even three of the symptoms, a patient is incurable if he is losing mamsa (flesh tissues) and strength, but he is curable if he is behaving otherwise in spite of showing all the symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/48",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "घ्राणमूले स्थितः श्लेष्मा रुधिरं पित्तमेव वा| मारुताध्मातशिरसो मारुतं श्यायते प्रति ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Signs of pratishyaya]  The kapha or blood or pitta located at the root of the nasal passage cause nasal catarrh in the patients whose head is afflicted with vayu."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/49",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "प्रतिश्यायस्ततो घोरो जायते देहकर्शनः| तस्य रूपं शिरःशूलं गौरवं घ्राणविप्लवः ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This results in severe pratishyaya (coryza) affecting entire body of the patient, This leads to emaciation of the body; its signs and symptoms are headache, heaviness in the head, loss of smell,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/50",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "ज्वरः कासः कफोत्क्लेशः स्वरभेदोऽरुचिः क्लमः| इन्द्रियाणामसामर्थ्यं यक्ष्मा चातः [१] प्रजायते ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "fever, cough, increase of mucous secretion, change of voice, anorexia fatigue and asthenia of the senses and then rajayakshma manifests."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/51",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "पिच्छिलं बहलं विस्रं हरितं श्वेतपीतकम्| कासमानो रसं यक्ष्मी निष्ठीवति [१] कफानुगम् ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Appearance of sputum] Expectorates resulting from coughing (when afflicted with rajayakshma) contain slimy, thick, putrid, greenish or white-yellowish matter along with kapha. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/52",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "अंसपार्श्वाभितापश्च सन्तापः करपादयोः| ज्वरः सर्वाङ्गगश्चेति लक्षणं राजयक्ष्मणः ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Clinical features of rajayakshma] The typical characteristics of rajayakshma include a feeling of warmth (or burning sensation) in the shoulders and flanks, burning sensation in hands, and feet, and raised temperature all over the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/53",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "वातात्पित्तात्कफाद्रक्तात् कासवेगात् सपीनसात्| स्वरभेदो भवेद्वाताद्रूक्षः क्षामश्चलः स्वरः ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Swarabheda (hoarseness of voice) and characteristics as per dosha affliction]  Hoarseness of voice is engendered by morbid vata, pitta or kapha or blood or by, strain of coughing or by coryza. The voice becomes husky, feeble and unstable if caused by vata;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/54",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "तालुकण्ठपरिप्लोषः पित्ताद्वक्तुमसूयते| कफाद्भेदो विबद्धश्च स्वरः खुरखुरायते  ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " if by pitta, there will be burning of the palate and throat and the patient will refrain from talking; and if due to kapha, the voice is low, choked and is marked with a wheezing sound; "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/55",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "सन्नो रक्तविबद्धत्वात् स्वरः कृच्छ्रात् प्रवर्तते| कासातिवेगात् कषणः पीनसात्कफवातिकः ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " owing to the obstruction to the flow of blood, the voice becomes low and comes out with difficulty; the throat becomes injured by the strain of exorbitant coughing and in case of coryza, the characterstics of the voice resemble the condition in vata and kapha afflictions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/56",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "पार्श्वशूलं त्वनियतं सङ्कोचायामलक्षणम्| शिरःशूलं ससन्तापं यक्ष्मिणः स्यात्सगौरवम्||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The rajayakshma patient is afflicted with pain in the sides of the chest (flanks) which is inconsistent and manifests during constriction and expansion of chest during breathing, with headache, burning and heaviness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/57",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "अभिसन्ने शरीरे तु यक्ष्मिणो विषमाशनात्| कण्ठात्प्रवर्तते रक्तं श्लेष्मा चोत्क्लिष्टसञ्चितः ||५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Rakta shthivana (hemoptysis)] In the emaciated condition of rajayakshma patients’ indulgence in irregular diet causes expectoration of blood. The kapha too, having been vitiated, is expectorated from the throat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/58",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "रक्तं विबद्धमार्गत्वान्मांसादीन्नानुपद्यते | आमाशयस्थमुत्क्लिष्टं बहुत्वात् कण्ठमेति च ||५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Causes of depletion of tissues] Owing to obstruction in the circulation, the blood does not nourish the flesh tissues and other body elements. The blood staying in the stomach, getting agitated owing to incremented quantity, passes to the throat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/59",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "वातश्लेष्मविबद्धत्वादुरसः श्वासमृच्छति| दोषैरुपहते चाग्नौ सपिच्छमतिसार्यते ||५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to the obstruction of vata and kapha in the chest, there occurs dyspnea and the agni, being impaired by the morbid humors, causes the patient to pass loose and slimy stools."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/60",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "पृथग्दोषैः समस्तैर्वा जिह्वाहृदयसंश्रितैः| जायतेऽरुचिराहारे द्विष्टैरर्थैश्च मानसैः ||६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Cause of anorexia] Anorexia or dislike for food is caused by morbidity of one or all the three doshas in the tongue or heart or by repugnant perceptions. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/61",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "कषायतिक्तमधुरैर्विद्यान्मुखरसैः क्रमात्| वाताद्यैररुचिं जातां मानसीं दोषदर्शनात् ||६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " By knowing the astringent, bitter or sweet taste in the mouth, anorexia is to be diagnosed as caused due to dominance of vata, pitta or kapha respectively. Anorexia due to morbid perceptions is psychosomatic, caused due to visually observing disturbing or morbid visuals."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/62",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "अरोचकात् कासवेगाद्दोषोत्क्लेशाद्भयादपि| छर्दिर्या सा विकाराणामन्येषामप्युपद्रवः ||६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Cause of vomiting] Regurgitating or vomiting is caused by anorexia, bouts of coughing, and the precipitation of morbid dosha and as a result of fear; it occurs as a complication of other diseases additionally. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/63",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "सर्वस्त्रिदोषजो यक्ष्मा दोषाणां तु बलाबलम्| परीक्ष्यावस्थिकं वैद्यः शोषिणं समुपाचरेत् ||६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Management of rajayakshma] All types of rajayakshma are caused due to vitiated three doshas and hence the physician should treat the patient after examining the degree of intensity of the morbid dosha and the vigor of the patient. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/64",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "प्रतिश्याये शिरःशूले कासे श्वासे स्वरक्षये| पार्श्वशूले च विविधाः क्रियाः साधारणीः शृणु ||६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should carefully observe the status (of patient) – by the symptoms such as coryza, headache, cough, dyspnea, asthenia of the voice and pain in flanks."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/65",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "पीनसे स्वेदमभ्यङ्गं धूममालेपनानि च| परिषेकावगाहांश्च यावकं [१] वाट्यमेव च ||६५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Various dietary articl es in treatment] In coryza, sudation, inunction, smoke application, effusion, bath, cooked barley and barley gruel, meat juices of quail, partridge, chicken and vartaka quail prepared with salt, acid, pungent, sultry and unctuous articles should be given."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/66",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "लवणाम्लकटूष्णांश्च रसान् स्नेहोपबृंहितान्| लावतित्तिरिदक्षाणां वर्तकानां च कल्पयेत् ||६६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should imbibe the juice of goat-meat prepared with long pepper, barley, horse gram, dry ginger, pomegranate or emblic myrobalan and unctuous articles."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/67",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "सपिप्पलीकं सयवं सकुलत्थं सनागरम्| दाडिमामलकोपेतं स्निग्धमाजं रसं पिबेत् ||६७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By taking this, the hexad of coryza and other disorders vanishes. The patient should be treated with a suitable diet of soups made up of radish "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/68",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "तेन षड्विनिवर्तन्ते विकाराः पीनसादयः| मूलकानां कुलत्थानां यूषैर्वा सूपकल्पितैः [२]  ||६८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " or horse gram or out of staple food composed of barley, wheat or shali rice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/69",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "यवगोधूमशाल्यन्नैर्यथासात्म्यमुपाचरेत्| पिबेत्प्रसादं वारुण्या जलं वा पाञ्चमूलिकम् ||६९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A potion made up of the clear supernatant part of varuni wine or water, prepared with pentaradix,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/70",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "धान्यनागरसिद्धं वा तामलक्याऽथवा शृतम्| पर्णिनीभिश्चतसृभिस्तेन चान्नानि कल्पयेत् ||७०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or with coriander and dry ginger or with feather-foil, or with the tetrad of herbs called parnini is advised. Articles of diet may additionally be consumed with these decoctions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/71",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/71",
+      "position": 71,
+      "inLanguage": "sa",
+      "text": "कृशरोत्कारिकामाषकुलत्थयवपायसैः| सङ्करस्वेदविधिना कण्ठं पार्श्वमुरः शिरः ||७१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Swedana (sudation)] The throat, the flanks, the chest and the head regions should be made to sweat by a commixed type of lump sudation prepared using krushara (a type of gruel), utkarika (hot poultice), ebony gram, horse gram, barley and milk pudding;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/72",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/72",
+      "position": 72,
+      "inLanguage": "sa",
+      "text": "स्वेदयेत् पत्रभङ्गेण शिरश्च परिषेचयेत्| बलागुडूचीमधुकशृतैर्वा वारिभिः सुखैः ||७२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " or the head should be effused genially with warm decoction prepared using the leaves of heart leaved sida, guduchi and liquorice;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/73",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/73",
+      "position": 73,
+      "inLanguage": "sa",
+      "text": "बस्तमत्स्यशिरोभिर्वा नाडीस्वेदं प्रयोजयेत्| कण्ठे शिरसि पार्श्वे च पयोभिर्वा सवातिकैः ||७३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or the steam kettle sudation prepared with the decoctions of the heads of goat and fish or with vata pacifying decoctions should be utilized for sweating the throat, head and sides of the chest."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/74",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/74",
+      "position": 74,
+      "inLanguage": "sa",
+      "text": "औदकानूपमांसानि सलिलं पाञ्चमूलिकम्| सस्नेहमारनालं वा नाडीस्वेदे प्रयोजयेत् ||७४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The flesh of aquatic and wet land animals, the decoction of pentaradix or sour conjee with unctuous articles may be utilized in steam kettle sudation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/75",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/75",
+      "position": 75,
+      "inLanguage": "sa",
+      "text": "जीवन्त्याः शतपुष्पाया बलाया मधुकस्य च| वचाया वेशवारस्य विदार्या मूलकस्य च ||७५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The poultices well prepared with cork swallow wort, heart of dil seeds, leaved sida, liquorice, saccharine flag cooked meat, white yam, radish, the flesh of aquatic"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/76",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/76",
+      "position": 76,
+      "inLanguage": "sa",
+      "text": "औदकानूपमांसानामुपनाहाः सुसंस्कृताः| शस्यन्ते सचतुःस्नेहाः शिरःपार्श्वांसशूलिनाम् ||७६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and wet land creatures and commixed with all the four kinds of unctuous articles should be applied to persons suffering from pain applied to persons suffering from pain in the head, side of the chest and shoulder region."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/77",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/77",
+      "position": 77,
+      "inLanguage": "sa",
+      "text": "शतपुष्पा समधुकं कुष्ठं तगरचन्दने| आलेपनं स्यात् सघृतं शिरःपार्श्वांसशूलनुत् ||७७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Alepana (local applications)] Dil, liquorice, costus, Indian valerian and sandalwood with ghee make an effective curative for pain in the head, sides of the chest and shoulder regions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/78",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/78",
+      "position": 78,
+      "inLanguage": "sa",
+      "text": "बला रास्ना तिलाः सर्पिर्मधुकं नीलमुत्पलम्| पलङ्कषा देवदारु चन्दनं केशरं घृतम् ||७८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "1. Heart leaved sida, Indian groundsel, til, ghee, liquorice and blue water-lily; 2. gum , guggulu, deodar, sandalwood, fragrant poon and ghee;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/79",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/79",
+      "position": 79,
+      "inLanguage": "sa",
+      "text": "वीरा बला विदारी च कृष्णगन्धा पुनर्नवा| शतावरी पयस्या च कत्तृणं मधुकं घृतम् ||७९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3. climbing asparagus, heart leaved sida, white yam, drumstick and hog’s weed; 4. climbing asparagus, milky yam, ginger grass, liquorice and ghee:"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/80",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/80",
+      "position": 80,
+      "inLanguage": "sa",
+      "text": "चत्वार एते श्लोकार्धैः प्रदेहाः परिकीर्तिताः| शस्ताः संसृष्टदोषाणां शिरःपार्श्वांसशूलिनाम् ||८०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "these four groups of drugs, described one in each half verse for preparation of application are propitious in conditions of pain in the head, side of the chest and the shoulder region arising from bi-dosha discordance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/81",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/81",
+      "position": 81,
+      "inLanguage": "sa",
+      "text": "नावनं धूमपानानि स्नेहाश्चौत्तरभक्तिकाः| तैलान्यभ्यङ्गयोगीनि [१] बस्तिकर्म तथा परम् ||८१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Beneficial procedures of purification]  Nasal errhines, medicated smokes, post prandial unctuous potions, inunctions with medicated oils, and enemata are very useful options to help ease pain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/82",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/82",
+      "position": 82,
+      "inLanguage": "sa",
+      "text": "शृङ्गालाबुजलौकोभिः प्रदुष्टं व्यधनेन वा| शिरःपार्श्वांसशूलेषु रुधिरं तस्य निर्हरेत् ||८२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In conditions of pain in the head, flanks and shoulder region, the vitiated blood should be depleted by betokens of the horn, bottle gourd, application of leeches or venesection."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/83",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/83",
+      "position": 83,
+      "inLanguage": "sa",
+      "text": "प्रदेहः सघृतश्चेष्टः पद्मकोशीरचन्दनैः| दूर्वामधुकमञ्जिष्ठाकेशरैर्वा घृताप्लुतैः ||८३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[External applications] The application of Himalayan cherry, cuscus grass and sandal wood with ghee is salutary; or the application of scitch grass, liquorice, Indian madder and fragrant poon soaked in ghee;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/84",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/84",
+      "position": 84,
+      "inLanguage": "sa",
+      "text": "प्रपौण्डरीकनिर्गुण्डीपद्मकेशरमुत्पलम् [२] | कशेरुकाः पयस्या च ससर्पिष्कं प्रलेपनम् ||८४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " or the application composed of tubers of white lotus chaste tree, red lotus, fragrant poon, blue water lily, rushnut and milky yam with ghee."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/85",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/85",
+      "position": 85,
+      "inLanguage": "sa",
+      "text": "चन्दनाद्येन तैलेन शतधौतेन सर्पिषा| अभ्यङ्गः, पयसा सेकः शस्तश्च मधुकाम्बुना ||८५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Inunction with the compound sandal oil or ghee processed for hundred times and affusion with milk or liquorice water are recommended."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/86",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/86",
+      "position": 86,
+      "inLanguage": "sa",
+      "text": "माहेन्द्रेण सुशीतेन चन्दनादिशृतेन वा| परिषेकः प्रयोक्तव्य इति संशमनी क्रिया ||८६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Effusion with cold rainwater or the sandalwood group should be given. Thus the pacification treatment has been described."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/87",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/87",
+      "position": 87,
+      "inLanguage": "sa",
+      "text": "दोषाधिकानां वमनं शस्यते सविरेचनम्| स्नेहस्वेदोपपन्नानां सस्नेहं यन्न कर्शनम् ||८७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Indications of shodhana (purification)]  In cases of excessively aggravated dosha, mild therapeutic emesis and purgation therapies after proper snehana (oleation) and swedana (sudation) which do not cause emaciation can be administered."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/88",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/88",
+      "position": 88,
+      "inLanguage": "sa",
+      "text": "शोषी मुञ्चति गात्राणि पुरीषस्रंसनादपि| अबलापेक्षिणीं मात्रां किं पुनर्यो विरिच्यते ||८८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The emaciated man (consumptive) may suffer death even on loosening of stools. Then what can be said if a strong dose of purification is given in rajayakshma patient beyond his tolerance?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/89",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/89",
+      "position": 89,
+      "inLanguage": "sa",
+      "text": "योगान् संशुद्धकोष्ठानां कासे श्वासे स्वरक्षये| शिरःपार्श्वांसशूलेषु सिद्धानेतान्प्रयोजयेत् ||८९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Various formulations for nasya (nasal errhines)]  When the alimentary system is well purified, the following tested recipes should be utilized for the remedy of cough, dyspnea, loss of voice and pain in the head, sides of the chest and shoulder region:"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/90",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/90",
+      "position": 90,
+      "inLanguage": "sa",
+      "text": "बलाविदारिगन्धाद्यैर्विदार्या [१] मधुकेन वा| सिद्धं सलवणं सर्पिर्नस्यं स्यात्स्वर्यमुत्तमम् ||९०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ghee admixed with heart-leaved sida and tick-trefoil group of drugs or with white yam or with liquorice and salted, makes good nasal medication for the amelioration of voice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/91",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/91",
+      "position": 91,
+      "inLanguage": "sa",
+      "text": "प्रपौण्डरीकं मधुकं पिप्पली बृहती बला| क्षीरं [२] सर्पिश्च तत्सिद्धं स्वर्यं स्यान्नावनं परम् ||९१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ghee admixed with the tubers of white lotus, liquorice long pepper, Indian nightshade, heart leaved sida and milk is an excellent nasal medication for the amendment of the voice. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/92",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/92",
+      "position": 92,
+      "inLanguage": "sa",
+      "text": "शिरःपार्श्वांसशूलघ्नं कासश्वासनिबर्हणम्| प्रयुज्यमानं बहुशो घृतं चौत्तरभक्तिकम् ||९२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Various unctuous formulations] The frequent utilization of ghee as a post prandial potion remedies the pain in the head, sides of the chest and shoulder region in addition to curing cough and dyspnea."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/93",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/93",
+      "position": 93,
+      "inLanguage": "sa",
+      "text": "दशमूलेन पयसा सिद्धं मांसरसेन च| बलागर्भं घृतं सद्यो रोगानेतान् प्रबाधते ||९३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ghee prepared with the decoction of dashamula (group of ten roots), milk, meat juice and the pulp of heart leaved sida is a quick remedy for all these disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/94",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/94",
+      "position": 94,
+      "inLanguage": "sa",
+      "text": "भक्तस्योपरि मध्ये वा यथाग्न्यभ्यवचारितम्| रास्नाघृतं वा सक्षीरं सक्षीरं वा बलाघृतम् ||९४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Indian groundsell ghee should be administered with milk or heart-leaved sida ghee or should be administered with milk (in the above complaints) either after or during the course of meals, in a dose considering the agni of the patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/95",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/95",
+      "position": 95,
+      "inLanguage": "sa",
+      "text": "लेहान् कासापहान् स्वर्याञ् श्वासहिक्कानिबर्हणान्| शिरःपार्श्वांसशूलघ्नान् स्नेहांश्चातः परं शृणु ||९५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Listen hereafter the description of the linctuses and unctuous preparations that are curative of cough, improving quality of voice, dyspnea, hiccup and pain in the head, flanks and shoulder region."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/96",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/96",
+      "position": 96,
+      "inLanguage": "sa",
+      "text": "घृतं खर्जूरमृद्वीकाशर्कराक्षौद्रसंयुतम् [३] | सपिप्पलीकं वैस्वर्यकासश्वासज्वरापहम् ||९६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ghee prepared of dates and grapes and commixed with sugar, honey and long pepper is curative of hoarseness of voice, cough, dyspnea and fever."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/97",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/97",
+      "position": 97,
+      "inLanguage": "sa",
+      "text": "दशमूलशृतात् क्षीरात् सर्पिर्यदुदियान्नवम्| सपिप्पलीकं सक्षौद्रं तत् परं स्वरबोधनम् ||९७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Fresh ghee prepared from the milk in which the dashamula ( group of ten roots) has been decocted and commixed with long pepper and honey,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/98",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/98",
+      "position": 98,
+      "inLanguage": "sa",
+      "text": "शिरःपार्श्वांसशूलघ्नं कासश्वासज्वरापहम्| पञ्चभिः पञ्चमूलैर्वा शृताद्यदुदियाद्घृतम् ||९८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "is an excellent tonic for the voice, is curative of pain in the head, sides of the chest and shoulder region, and remedies cough, dyspnea and fever."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/99",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/99",
+      "position": 99,
+      "inLanguage": "sa",
+      "text": "पञ्चानां पञ्चमूलानां रसे क्षीरचतुर्गुणे| सिद्धं सर्पिर्जयत्येतद्यक्ष्मणः सप्तकं बलम् ||९९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Another effective remedy is fresh ghee prepared from the milk in which have been decocted the roots of all the five varieties of panchamula. The ghee, prepared in the decoction of all the five varieties of panchamula with four times its quantity of milk, subdues the rigor of the syndrome of seven of the key symptoms of rajayakshma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/100",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/100",
+      "position": 100,
+      "inLanguage": "sa",
+      "text": "खर्जूरं पिप्पली द्राक्षा पथ्या शृङ्गी दुरालभा| त्रिफला पिप्पली मुस्तं शृङ्गाटगुडशर्कराः ||१००||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dates, long pepper, grapes, chebulic myrobalans, galls, and cretan prickly clover ; (2) the three myrobalans , long pepper, nut-grass, Indian water-chestnut, gur and sugar; "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/101",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/101",
+      "position": 101,
+      "inLanguage": "sa",
+      "text": "वीरा शटी पुष्कराख्यं सुरसः शर्करा गुडः| नागरं चित्रको लाजाः पिप्पल्यामलकं गुडः ||१०१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(3) climbing asparagus, zedoary orris root, holy basils, sugar and gur; (4) dry ginger, white-flowered leadwort roasted paddy, long pepper, emblic myrobalan and gur:"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/102",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/102",
+      "position": 102,
+      "inLanguage": "sa",
+      "text": "श्लोकार्धैर्विहितानेतांल्लिह्यान्ना मधुसर्पिषा| कासश्वासापहान्स्वर्यान्पार्श्वशूलापहांस्तथा ||१०२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "of any of these groups of drugs mentioned in each of the hemistichs, a lincture may be made and taken with honey and ghee. They are curative of cough, dyspnea and pain in flanks, and as voice-tonics."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/103",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/103",
+      "position": 103,
+      "inLanguage": "sa",
+      "text": "सितोपलां तुगाक्षीरीं पिप्पलीं बहुलां त्वचम्| अन्त्यादूर्ध्वं द्विगुणितं लेहयेन्मधुसर्पिषा ||१०३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Sitopaladi formulation] Sugar candy, bamboo manna, long pepper, cardamom and cinnamon - each taken in double the quantity of the preceding one (in the order mentioned here) should be ground into a powder and admixed with honey and ghee, and administered as a lincture; or the powder may be taken by itself. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/104",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/104",
+      "position": 104,
+      "inLanguage": "sa",
+      "text": "चूर्णितं प्राशयेद्वा तच्छ्वासकासकफातुरम् [१] | सुप्तजिह्वारोचकिनमल्पाग्निं पार्श्वशूलिनम् ||१०४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This remedies dyspnea, cough and excess of kapha. It can be given to the patients suffering from anesthesia of tongue, anorexia, poor digestive fire and pleurodynia."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/105",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/105",
+      "position": 105,
+      "inLanguage": "sa",
+      "text": "हस्तपादाङ्गदाहेषु ज्वरे रक्ते तथोर्ध्वगे| वासाघृतं शतावर्या सिद्धं वा परमं हितम् ||१०५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Vasa ghee and shatavari ghee] In cases of burning sensations in the hands, feet and limbs, fever and hemorrhage from the upper orifices of the body, vasa ghee or shatavari ghee proves very beneficial."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/106",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/106",
+      "position": 106,
+      "inLanguage": "sa",
+      "text": "दुरालभां श्वदंष्ट्रां च चतस्रः पर्णिनीर्बलाम्| भागान्पलोन्मितान् कृत्वा पलं पर्पटकस्य च ||१०६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Duralabhadi ghee] Decoct 48 gram each of cretan prickly clover, diminutive caltrops, and the tetrad of the drugs called parnini, sida and trailing rungia, in ten times the quantity of water. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/107",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/107",
+      "position": 107,
+      "inLanguage": "sa",
+      "text": "पचेद्दशगुणे तोये दशभागावशेषिते| रसे सुपूते द्रव्याणामेषां कल्कान् समावपेत् ||१०७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " When it is reduced to one tenth of its quantity, the solution should be filtered and a medicated ghee should be prepared "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/108",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/108",
+      "position": 108,
+      "inLanguage": "sa",
+      "text": "शट्याः पुष्करमूलस्य पिप्पलीत्रायमाणयोः| तामलक्याः किरातानां तिक्तस्य कुटजस्य च ||१०८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " by mixing these into a solution along with the paste of one tola each of zedoary, orris root, long pepper, zalil, feather foil,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/109",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/109",
+      "position": 109,
+      "inLanguage": "sa",
+      "text": "फलानां सारिवायाश्च सुपिष्टान् कर्षसम्मितान्| ततस्तेन घृतप्रस्थं क्षीरद्विगुणितं पचेत् ||१०९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " kurchi seeds, and Indian sarsaparilla and 64 tolas of ghee and double this quantity of milk."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/110",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/110",
+      "position": 110,
+      "inLanguage": "sa",
+      "text": "ज्वरं दाहं भ्रमं कासमंसपार्श्वशिरोरुजम्| तृष्णां छर्दिमतीसारमेतत् सर्पिर्व्यपोहति ||११०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This ghee is effective in healing fever, burning sensations, giddiness, cough, headache, pain in flanks and shoulder region, thirst, regurgitating and diarrhea."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/111",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/111",
+      "position": 111,
+      "inLanguage": "sa",
+      "text": "जीवन्तीं मधुकं द्राक्षां फलानि कुटजस्य च| शटीं पुष्करमूलं च व्याघ्रीं गोक्षुरकं बलाम् ||१११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Jivantyadi ghee] The physician may prepare a medicated ghee by integrating pastes of equal quantities of cork swallow-wort, liquorice, grape, kurchi seeds, zedoary, orris roots, Indian night- shade, diminutive caltrops, heart leaved sida,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/112",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/112",
+      "position": 112,
+      "inLanguage": "sa",
+      "text": "नीलोत्पलं तामलकीं त्रायमाणां दुरालभाम्| पिप्पलीं च समं पिष्ट्वा घृतं वैद्यो विपाचयेत् ||११२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "blue water-lily, feature foil, zalil, cretan prickly clover and long pepper. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/113",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/113",
+      "position": 113,
+      "inLanguage": "sa",
+      "text": "एतद्व्याधिसमूहस्य रोगेशस्य समुत्थितम्| रूपमेकादशविधं सर्पिरग्र्यं व्यपोहति ||११३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " This excellent medicated ghee remedies the eleven symptoms of rajayakshma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/114",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/114",
+      "position": 114,
+      "inLanguage": "sa",
+      "text": "बलां स्थिरां पृश्निपर्णीं बृहतीं सनिदिग्धिकाम्| साधयित्वा रसे तस्मिन्पयो गव्यं सनागरम् ||११४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Baladi medicated milk] Decoct in water the heart-leaved sida tick-trefoil, painted leaved uraria and yellow berried night- shade and prepare a medicated ghee by integrating to this decoction cow’s milk,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/115",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/115",
+      "position": 115,
+      "inLanguage": "sa",
+      "text": "द्राक्षाखर्जूरसर्पिर्भिः पिप्पल्या च शृतं सह| सक्षौद्रं ज्वरकासघ्नं स्वर्यं चैतत् प्रयोजयेत् ||११५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " the pulp of dry ginger, dates, ghee and long pepper. This milk, taken with honey, remedies fever and cough and amends the voice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/116",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/116",
+      "position": 116,
+      "inLanguage": "sa",
+      "text": "आजस्य पयसश्चैवं प्रयोगो जाङ्गला रसाः| यूषार्थे चणका मुद्गा मकुष्ठाश्चोपकल्पिताः ||११६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly, goat’s milk along with the meat-juice of jungala animals and chick pea, green gram and math gram, prepared in the form of soup, may additionally be utilized as wholesome diet."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/117",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/117",
+      "position": 117,
+      "inLanguage": "sa",
+      "text": "ज्वराणां शमनीयो यः पूर्वमुक्तः क्रियाविधिः| यक्ष्मिणां ज्वरदाहेषु ससर्पिष्कः प्रशस्यते ||११७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Treatment of burning sensation] Medicinal pacification measures described earlier (in Jwara Chikitsa) are employed with ghee for the treatment of fever and burning sensations in the cases of patients suffering from rajayakshma. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/118",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/118",
+      "position": 118,
+      "inLanguage": "sa",
+      "text": "कफप्रसेके बलवाञ् श्लैष्मिकश्छर्दयेन्नरः| पयसा फलयुक्तेन माधुकेन [१] रसेन वा ||११८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Treatment of productive cough/excessive expectoration and vomiting]  In cases of excessive expectoration of phlegm in a strong patient and kapha dominant condition, he should be treated with emesis by a draught of milk mixed with emetic nut or with liquorice decoction mixed with emetic nut,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/119",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/119",
+      "position": 119,
+      "inLanguage": "sa",
+      "text": "सर्पिष्मत्या यवाग्वा वा वमनीयोपसिद्धया| वान्तोऽन्नकाले लघ्वन्नमाददीत सदीपनम् ||११९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " or gruel prepared with emetic drugs and mixed with ghee. And after proper emesis, light diet along with digestive stimulants should be given in meals."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/120",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/120",
+      "position": 120,
+      "inLanguage": "sa",
+      "text": "यवगोधूममाध्वीकसिध्वरिष्टसुरासवान्| जाङ्गलानि च शूल्यानि सेवमानः कफं जयेत् ||१२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person who is taking the diet consisting of barley and wheat, honey wine, sidhu wine, medicated wine and the spit roasted meat of animals of arid habitat will subdue his kapha dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/121",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/121",
+      "position": 121,
+      "inLanguage": "sa",
+      "text": "श्लेष्मणोऽतिप्रसेकेन वायुः श्लेष्माणमस्यति| कफप्रसेकं तं विद्वान् स्निग्धोष्णेनैव निर्जयेत् ||१२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When there is excessive formation of phlegm, the vata expels this phlegm out of the body. This type of excessive phlegm expectoration should be treated with unctuous and hot medications."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/122",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/122",
+      "position": 122,
+      "inLanguage": "sa",
+      "text": "क्रिया कफप्रसेके या वम्यां सैव प्रशस्यते| हृद्यानि चान्नपानानि वातघ्नानि लघूनि च ||१२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This line of treatment for excess expectoration is also recommended for vomiting. A diet consisting of food and beverages that are hridya ( liked by mind), alleviate vata and light to digest are advised. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/123",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/123",
+      "position": 123,
+      "inLanguage": "sa",
+      "text": "प्रायेणोपहताग्नित्वात् सपिच्छमतिसार्यते| प्राप्नोति चास्यवैरस्यं न चान्नमभिनन्दति ||१२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Treatment of diarrhea] Due to the impairement of agni, diarrhea accompanied with mucus occurs in patients of rajayakshma. Further distaste in the mouth (asyavairasya) and aversion towards food occurs. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/124",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/124",
+      "position": 124,
+      "inLanguage": "sa",
+      "text": "तस्याग्निदीपनान् योगानतीसारनिबर्हणान्| वक्त्रशुद्धिकरान् कुर्यादरुचिप्रतिबाधकान् ||१२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The following recipes to stimulate digestion, treat diarrhea, cleanse up mouth to enhance taste and counteract anorexia are described."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/125",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/125",
+      "position": 125,
+      "inLanguage": "sa",
+      "text": "सनागरानिन्द्रयवान् पाययेत्तण्डुलाम्बुना| सिद्धां यवागूं जीर्णे च चाङ्गेरीतक्रदाडिमैः ||१२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Indrayava (Wrightia tinctoria) with nagara (zingiber officinale) admixed with tandulambu (rice water), and yavagu (thick gruel) cooked along with changeri (Oxalis corniculata), butter-milk, and pomegranate (punica granatum)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/126",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/126",
+      "position": 126,
+      "inLanguage": "sa",
+      "text": "पाठा बिल्वं यमानी च पातव्यं तक्रसंयुतम्| दुरालभा शृङ्गवेरं पाठा च सुरया सह ||१२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "*Potion made up of patha (Cyclea peltata), bilva (Agele Marmelos), and yavani (Carum copticum) mixed with buttermilk. *Duralabha (Fagonia cretica), sringavera (Zingiber officinale), and patha (Cyclea peltata) taken along with sura (wine)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/127",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/127",
+      "position": 127,
+      "inLanguage": "sa",
+      "text": "जम्ब्वाम्रमध्यं बिल्वं च सकपित्थं सनागरम्| पेयामण्डेन पातव्यमतीसारनिवृत्तये ||१२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "*Pulp of the seeds of jambu (Syzygium cumini) and amra (Mangifera Indica), bilva (Aegle marmelos), kapittha (limonia acidissima) and nagara (zingiber officinale) mixed with manda of peya (i.e. cream of a thin gruel)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/128",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/128",
+      "position": 128,
+      "inLanguage": "sa",
+      "text": "एतानेव च योगांस्त्रीन् पाठादीन् कारयेत् खडान्| ससूप्यधान्यान्सस्नेहान् [२] साम्लान्सङ्ग्रहणान् परम् ||१२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The last two recipes could also be prepared in the form of khada (a type of sour drink) by adding fats, sour ingredients, and pulses. These are also very effective recipes to cure diarrhea. Some of the recipes for preparing khada include:"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/129",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/129",
+      "position": 129,
+      "inLanguage": "sa",
+      "text": "वेतसार्जुनजम्बूनां मृणालीकृष्णगन्धयोः| श्रीपर्ण्या मदयन्त्याश्च यूथिकायाश्च पल्लवान् ||१२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mixing the leaves of vetasa (Garcinia pedunculata), arjuna (Terminalia arjuna), jambu (Syzygium cumini), mrinali, krishnagandha, sriparni (Gmelina arborea), madayanti (Lawsonia inermis), and yuthika (Jasminum auriculatum)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/130",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/130",
+      "position": 130,
+      "inLanguage": "sa",
+      "text": "मातुलुङ्गस्य धातक्या दाडिमस्य च कारयेत्| स्नेहाम्ललवणोपेतान् खडान् साङ्ग्राहिकान् परम् ||१३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "mixed with matulunga (Citrus medica), dhataki (Woodfordia fruticosa), dadima (Punica granatum), fats, sour ingredients, and salt."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/131",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/131",
+      "position": 131,
+      "inLanguage": "sa",
+      "text": "चाङ्गेर्याश्चुक्रिकायाश्च दुग्धिकायाश्च कारयेत्| खडान्दधिसरोपेतान् ससर्पिष्कान्सदाडिमान् ||१३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Changeri (Oxalis corniculata), chukrika (Rumex vesicarius), and dugdhika (Euphorbia thymifolia) mixed with cream of curd, ghee, and dadima (Punica granatum)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/132",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/132",
+      "position": 132,
+      "inLanguage": "sa",
+      "text": "मांसानां लघुपाकानां रसाः साङ्ग्राहिकैर्युताः| व्यञ्जनार्थं प्रशस्यन्ते भोज्यार्थं रक्तशालयः ||१३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Soups of different types of meat (light to digest), mixed with astringent ingredients, consumed with shali rice - are effective remedies for counteracting diarrhea."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/133",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/133",
+      "position": 133,
+      "inLanguage": "sa",
+      "text": "स्थिरादिपञ्चमूलेन पाने शस्तं शृतं जलम्| तक्रं सुरा सचुक्रीका दाडिमस्याथवा रसः ||१३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Water boiled with laghupanchamula (shalaparni, prishnaparni (Uraria picta), brihati (Solanum indicum), kantakari (Solanum xanthocarpum) and goksura (Tribulus terrestris), butter, sura, chukrika (Rumex vesicarius) and the juice of dadima (Punica granatum) "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/134",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/134",
+      "position": 134,
+      "inLanguage": "sa",
+      "text": "इत्युक्तं भिन्नशकृतां दीपनं ग्राहि भेषजम् परं मुखस्य वैरस्यनाशनं रोचनं शृणु [३] ||१३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "makes for an excellent digestive stimulant and grahi (constipative) for patients of tuberculosis suffering from bouts of diarrhea  [Formulations for treatment of anorexia]  Now, hear this description of remedies for the removal of distaste in the mouth and for enhancing appetite. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/135",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/135",
+      "position": 135,
+      "inLanguage": "sa",
+      "text": "द्वौ कालौ दन्तपवनं भक्षयेन्मुखधावनम्| तद्वत् प्रक्षालयेदास्यं धारयेत् कवलग्रहान् ||१३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These are as follows:  1. Tooth-twigs should be used twice a day for brushing one’s teeth and then use mukhadhavana (drugs chewed for alleviating vitiated doshas in the mouth)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/136",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/136",
+      "position": 136,
+      "inLanguage": "sa",
+      "text": "पिबेद्धूमं ततो मृष्टमद्याद्दीपनपाचनम्| भेषजं पानमन्नं च हितमिष्टोपकल्पितम् ||१३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "2. Wash the mouth and use kavala graha (keeping mouthful of medicinal preparations in a thin paste form in the oral cavity), and 3. Smoke medicated cigars and, thereafter, take digestive stimulant drugs, and wholesome food, and drinks."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/137",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/137",
+      "position": 137,
+      "inLanguage": "sa",
+      "text": "त्वङ्मुस्तमेला धान्यानि मुस्तमामलकं त्वचम्| दार्वीत्वचो यवानी च तेजोह्वा पिप्पली तथा ||१३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The recipe for mukhadhavana are:  (1)Cinnamon, nut-grass, cardamom and coriander; (2) nut- grass, emblic myrobalan and cinnamon; (3) Indian berberry and cinnamon; (4) Indian tooth-ache tree and long pepper;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/138",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/138",
+      "position": 138,
+      "inLanguage": "sa",
+      "text": "यवानी तिन्तिडीकं च पञ्चैते मुखधावनाः| श्लोकपादेष्वभिहिता रोचना मुखशोधनाः ||१३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(5) bishop’s weed and tamarind- these five groups of mouthwashes mentioned one in each quarter verse, act as taste stimulant and relish-givers and mouth- cleansers."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/139",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/139",
+      "position": 139,
+      "inLanguage": "sa",
+      "text": "गुटिकां धारयेदास्ये चूर्णैर्वा शोधयेन्मुखम्| एषामालोडितानां वा धारयेत् कवलग्रहान् ||१३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "4. Pills prepared of these may be kept in the mouth; or the mouth may be cleansed with these powders; or a mouthful of water commixed with these powders may be kept for a time in the mouth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/140",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/140",
+      "position": 140,
+      "inLanguage": "sa",
+      "text": "सुरामाध्वीकसीधूनां तैलस्य मधुसर्पिषोः| कवलान् धारयेदिष्टान् क्षीरस्येक्षुरसस्य च ||१४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "5. Mouthfuls of sura, madhvika or sidhu wines, oil, honey ghee, milk or sugar-cane juice may be utilized as found beneficial."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/141",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/141",
+      "position": 141,
+      "inLanguage": "sa",
+      "text": "यवानीं तिन्तिडीकं च नागरं साम्लवेतसम्| दाडिमं बदरं चाम्लं कार्षिकं चोपकल्पयेत् ||१४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Yavani shadava formulation] Bishop’s weed, tamarind, dry ginger, country sorrel, pomegranate, sour jujube - "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/142",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/142",
+      "position": 142,
+      "inLanguage": "sa",
+      "text": "धान्यसौवर्चलाजाजीवराङ्गं चार्धकार्षिकम्| पिप्पलीनां शतं चैकं द्वे शते मरिचस्य च ||१४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "- take one tola each of these and half tolas of coriander, rock-salt, cumin seeds, cinnamon, one hundred pieces of long pepper, 200 ebony pepper grains "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/143",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/143",
+      "position": 143,
+      "inLanguage": "sa",
+      "text": "शर्करायाश्च चत्वारि पलान्येकत्र चूर्णयेत्| जिह्वाविशोधनं हृद्यं तच्चूर्णं भक्तरोचनम् ||१४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and 16 tolas of sugar: all these should be powdered and commixed together. This powder is tongue-detergent, cordial, and refreshing, curative of pain in the stomach, splenic region and flanks, and remedies constipation, tympanitis, cough and dyspnea."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/144",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/144",
+      "position": 144,
+      "inLanguage": "sa",
+      "text": "हृत्प्लीहपार्श्वशूलघ्नं विबन्धानाहनाशनम्| कासश्वासहरं ग्राहि ग्रहण्यर्शोविकारनुत् ||१४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is an astringent and is curative of assimilative disorders and hemorrhoids. Thus has been described the shadava preparation of bishop’s weed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/145",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/145",
+      "position": 145,
+      "inLanguage": "sa",
+      "text": "तालीशपत्रं मरिचं नागरं पिप्पली शुभा| यथोत्तरं भागवृद्ध्या त्वगेले चार्धभागिके ||१४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Talisadi formulation] Take Himalayan silver fir, ebony pepper, dry ginger and long pepper and in proportions of 1,2,3 and 4 chunks/pieces respectively;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/146",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/146",
+      "position": 146,
+      "inLanguage": "sa",
+      "text": "पिप्पल्यष्टगुणा चात्र प्रदेया सितशर्करा| कासश्वासारुचिहरं तच्चूर्णं दीपनं परम् ||१४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "cinnamon and cardamom in the proportion of ½ part each and white sugar eight times the quantity of long pepper (32 components). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/147",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/147",
+      "position": 147,
+      "inLanguage": "sa",
+      "text": "हृत्पाण्डुग्रहणीदोषशोषप्लीहज्वरापहम्| वम्यतीसारशूलघ्नं मूढवातानुलोमनम् ||१४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This powder is curative of cough, dyspnea and anorexia and is an excellent digestive stimulant, alleviative of stomach disorders anemia, assimilation disorders, rajayakshma, splenic disorders, fever, regurgitating, diarrhea, colic and alleviate aggravated vata."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/148",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/148",
+      "position": 148,
+      "inLanguage": "sa",
+      "text": "कल्पयेद्गुटिकां चैतच्चूर्णं पक्त्वा सितोपलाम्| गुटिका ह्यग्निसंयोगाच्चूर्णाल्लघुतराः स्मृताः ||१४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Pills can also be prepared from this formulation after processing it with sugar water on fire. The pills are light to digest because of they are processed on fire."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/149",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/149",
+      "position": 149,
+      "inLanguage": "sa",
+      "text": "शुष्यतां क्षीणमांसानां कल्पितानि विधानवित्| दद्यान्मांसादमांसानि बृंहणानि विशेषतः ||१४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Importance of meat in emaciation] The patient who are emaciated and depleted with mamsa dhatu (flesh), should be prescribed with dishes of the meats of carnivorous animals intended for special nourishment therapy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/150",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/150",
+      "position": 150,
+      "inLanguage": "sa",
+      "text": "शोषिणे बार्हिणं दद्याद्बर्हिशब्देन चापरान्| गृध्रानुलूकांश्चाषांश्च विधिवत् सूपकल्पितान् ||१५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The flesh of peacock should be given to the patient, and that of vultures, owls and blue jays, well prepared in the prescribed manner, should be given in the denomination of peacock’s flesh."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/151",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/151",
+      "position": 151,
+      "inLanguage": "sa",
+      "text": "काकांस्तित्तिरिशब्देन वर्मिशब्देन चोरगान्| भृष्टान् मत्स्यान्त्रशब्देन दद्याद्गण्डूपदानपि ||१५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the denomination of partridge, give the flesh of crows; in the denomination of the snake fish, give the flesh of snakes, and in the designation of the intestines of fish, give fried earth-worms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/152",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/152",
+      "position": 152,
+      "inLanguage": "sa",
+      "text": "लोपाकान् स्थूलनकुलान् बिडालांश्चोपकल्पितान्| शृगालशावांश्च भिषक् शशशब्देन दापयेत् ||१५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician may give dressed meats of the fox, astronomically immense mongoose, feline and jackal-cubs in the designation of rabbit-flesh."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/153",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/153",
+      "position": 153,
+      "inLanguage": "sa",
+      "text": "सिंहानृक्षांस्तरक्षूंश्च व्याघ्रानेवंविधांस्तथा| मांसादान् मृगशब्देन दद्यान्मांसाभिवृद्धये ||१५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The flesh of lion, bear, hyena, tiger, and such other carnivorous animals may be given in the denomination of the flesh of deer for strengthening the patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/154",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/154",
+      "position": 154,
+      "inLanguage": "sa",
+      "text": "गजखड्गितुरङ्गाणां वेशवारीकृतं भिषक्| दद्यान्महिषशब्देन मांसं मांसाभिवृद्धये ||१५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The meats of elephant, rhinoceros and horse well-seasoned with spices should be given in the denomination of buffalo-flesh, for promoting the flesh of the patient. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/155",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/155",
+      "position": 155,
+      "inLanguage": "sa",
+      "text": "मांसेनोपचिताङ्गानां मांसं मांसकरं परम्| तीक्ष्णोष्णलाघवाच्छस्तं विशेषान्मृगपक्षिणाम् ||१५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The flesh of birds and animals that have grown plump on flesh diet is an excellent flesh-enhancing food. because of its quick action, hot potency and light to digest nature."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/156",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/156",
+      "position": 156,
+      "inLanguage": "sa",
+      "text": "मांसानि यान्यनभ्यासादनिष्टानि प्रयोजयेत्| तेषूपधा, सुखं भोक्तुं तथा शक्यानि तानि हि ||१५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Administration of meats in disguised form (or without telling the patient)]  When the patient is not used to consume meats and that are not relished, it may cause harm to patient. Then considering the benefit towards patient’s health and making him suitable to eat, meat should be given trickily in other disguised forms (or under dissimulated designations without telling the patient)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/157",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/157",
+      "position": 157,
+      "inLanguage": "sa",
+      "text": "जानञ्जुगुप्सन्नैवाद्याज्जग्धं वा पुनरुल्लिखेत्| तस्माच्छद्मोपसिद्धानि मांसान्येतानि दापयेत् ||१५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the patient comes to know that meat is being given to him, then he would not eat the meat or if eaten, would vomit it. (Hence, in these patients, the recipe should not be shared with patients)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/158",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/158",
+      "position": 158,
+      "inLanguage": "sa",
+      "text": "बर्हितित्तिरिदक्षाणां हंसानां शूकरोष्ट्रयोः| खरगोमहिषाणां च मांसं मांसकरं परम् ||१५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Best animal meats in rajayakshma]  The fleshes of peacock, partridge, chicken, swan, hog, camel, ass, bull, and buffalo are best to enhance flesh tissues in the patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/159",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/159",
+      "position": 159,
+      "inLanguage": "sa",
+      "text": "योनिरष्टविधा चोक्ता मांसानामन्नपानिके| तां परीक्ष्य भिषग्विद्वान् दद्यान्मांसानि शोषिणे ||१५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " A wise physician should take meticulous note of the eight groups of creatures, described in the chapter on ‘eats and drinks’, and then cull the opportune flesh for the patient. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/160",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/160",
+      "position": 160,
+      "inLanguage": "sa",
+      "text": "प्रसहा भूशयानूपवारिजा वारिचारिणः| आहारार्थं प्रदातव्या मात्रया वातशोषिणे ||१६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Types of meats for alleviation of specific dosha]  The flesh of the tearer group of creatures , wet land and aquatic animals and wading birds should be given in large measures as food to one suffering from the vata dominance in rajayakshma. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/161",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/161",
+      "position": 161,
+      "inLanguage": "sa",
+      "text": "प्रतुदा विष्किराश्चैव धन्वजाश्च मृगद्विजाः| कफपित्तपरीतानां प्रयोज्याः शोषरोगिणाम् ||१६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " The flesh of peckers, gallinaceous birds and jangala beasts and birds should be given to those consumptives who are predominantly affected with kapha and pitta. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/162",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/162",
+      "position": 162,
+      "inLanguage": "sa",
+      "text": "विधिवत्सूपसिद्धानि मनोज्ञानि मृदूनि च| रसवन्ति सुगन्धीनि मांसान्येतानि भक्षयेत् ||१६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After preparing these fleshes well in the prescribed manner and having rendered them soft, palatable, ambrosial and fragrant, they should be given to the rajayakshma patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/163",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/163",
+      "position": 163,
+      "inLanguage": "sa",
+      "text": "मांसमेवाश्नतः शोषो माध्वीकं पिबतोऽपि च| नियतानल्पचित्तस्य चिरं काये न तिष्ठति ||१६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Prescription of wines in rajayakshma]  Only meat shall be consumed in rajayakshma with madhvika (wine prepared from honey). The disease does not persist long in one who is well disciplined and with good mental strength (control over mind), "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/164",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/164",
+      "position": 164,
+      "inLanguage": "sa",
+      "text": "वारुणीमण्डनित्यस्य बहिर्मार्जनसेविनः| अविधारितवेगस्य यक्ष्मा न लभतेऽन्तरम् ||१६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "who daily drinks varuni wine, regularly follows the external cleansing of the body and who does not suppress the natural urges."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/165",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/165",
+      "position": 165,
+      "inLanguage": "sa",
+      "text": "प्रसन्नां वारुणीं सीधुमरिष्टानासवान्मधु| यथार्हमनुपानार्थं पिबेन्मांसानि भक्षयन् ||१६५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The rajayakshma patient shall take prasanna, varuni or sidhu wine or simple medicated wines as per suitability after taking a meat-diet. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/166",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/166",
+      "position": 166,
+      "inLanguage": "sa",
+      "text": "मद्यं तैक्ष्ण्यौष्ण्यवैशद्यसूक्ष्मत्वात् स्रोतसां मुखम्| प्रमथ्य विवृणोत्याशु तन्मोक्षात् सप्त धातवः ||१६६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Wine owing to its qualities of quickly acting, hot potency, cleansing effect, and subtle action, churns up obstructions in the orifices of the body channels and soon dilates them. As a result of this re-establishment of the liberation of circulation in the vessels,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/167",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/167",
+      "position": 167,
+      "inLanguage": "sa",
+      "text": "पुष्यन्ति धातुपोषाच्च शीघ्रं शोषः प्रशाम्यति| मांसादमांसस्वरसे सिद्धं सर्पिः प्रयोजयेत् ||१६७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "all the seven body- elements get nourished, and the wasting due to rajayakshma soon gets cured. [Various ghee formulations] The ghee prepared with the meat-juice of carnivorous animals"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/168",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/168",
+      "position": 168,
+      "inLanguage": "sa",
+      "text": "सक्षौद्रं, पयसा सिद्धं सर्पिर्दशगुणेन वा| सिद्धं मधुरकैर्द्रव्यैर्दशमूलकषायकैः ||१६८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " may be administered with honey to the rajayakshma patient or the ghee prepared in ten times the quantity of milk may be given to the patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/169",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/169",
+      "position": 169,
+      "inLanguage": "sa",
+      "text": "क्षीरमांसरसोपेतैर्घृतं शोषहरं परम्| पिप्पलीपिप्पलीमूलचव्यचित्रकनागरैः ||१६९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The medicated ghee prepared in the decoction of dashamula, milk and meat-juice with the paste of drugs of the madhura (sweet) group is an excellent remedy for rajayakshma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/170",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/170",
+      "position": 170,
+      "inLanguage": "sa",
+      "text": "सयावशूकैः सक्षीरैः स्रोतसां शोधनं घृतम्| रास्नाबलागोक्षुरकस्थिरावर्षाभुसाधितम् ||१७०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The medicated ghee prepared with the paste of long pepper, roots of long pepper, chaba pepper, white flowered leadwort, dry ginger, barley, alkali and milk is a cleanser of body channels."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/171",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/171",
+      "position": 171,
+      "inLanguage": "sa",
+      "text": "जीवन्तीपिप्पलीगर्भं सक्षीरं शोषनुद्घृतम्| यवाग्वा वा पिबेन्मात्रां लिह्याद्वा मधुना सह ||१७१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The medicated ghee prepared in the decoction of Indian ground sel, heart-leaved sida, small caltrop, tick trefoil, fog weed and milk along with the paste of cork swallow wort and long pepper, is curative of rajayakshma ."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/172",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/172",
+      "position": 172,
+      "inLanguage": "sa",
+      "text": "सिद्धानां सर्पिषामेषामद्यादन्नेन वा सह| शुष्यतामेष निर्दिष्टो विधिराभ्यवहारिकः ||१७२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These medicated ghees may be taken with gruel or licked with honey or eaten commixed with the food in the suitable dose. Thus has been described the dietetic regimen for the rajayakshma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/173",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/173",
+      "position": 173,
+      "inLanguage": "sa",
+      "text": "बहिःस्पर्शनमाश्रित्य वक्ष्यतेऽतः परं विधिः| स्नेहक्षीराम्बुकोष्ठेषु स्वभ्यक्तमवगाहयेत् ||१७३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[External treatments] The patient, after being proper therapeutic massage, should be given a tub- bath with unctuous liquid, milk and water in order to mitigate the constriction of the channels and to enhance vigor and plumpness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/174",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/174",
+      "position": 174,
+      "inLanguage": "sa",
+      "text": "स्रोतोविबन्धमोक्षार्थं बलपुष्ट्यर्थमेव च| उत्तीर्णं मिश्रकैःस्नेहैः पुनराक्तैः सुखैः करैः ||१७४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After tub-bath, the patient should be made to sit at his ease and once again be treated with a gentle massage lightly with hands utilizing mishraka sneha( mixed forms of sneha),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/175",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/175",
+      "position": 175,
+      "inLanguage": "sa",
+      "text": "मृद्नीयात् सुखमासीनं सुखं चोत्सादयेन्नरम्| जीवन्तीं शतवीर्यां च विकसां सपुनर्नवाम् ||१७५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " and then with a massage mixed with powder and unctuous matter as described below. Take cork swallow wort, scotch grass, mudar, hog-weed, winter cherry, rough chaff, wind killer,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/176",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/176",
+      "position": 176,
+      "inLanguage": "sa",
+      "text": "अश्वगन्धामपामार्गं तर्कारीं मधुकं बलाम्| विदारीं सर्षपं कुष्ठं तण्डुलानतसीफलम् ||१७६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "liquorice, heart-leaved sida, white yam, rape seed, costus, rice, linseed, ebony gram, til and yeast, and powder the mixture . "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/177",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/177",
+      "position": 177,
+      "inLanguage": "sa",
+      "text": "माषांस्तिलांश्च किण्वं च सर्वमेकत्र चूर्णयेत्| यवचूर्णत्रिगुणितं दध्ना युक्तं समाक्षिकम् ||१७७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Co-mix this with thrice its quantity of barley powder and integrate curds and honey; this should be utilized for massage for promoting plumpness, complexion and vitality. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/178",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/178",
+      "position": 178,
+      "inLanguage": "sa",
+      "text": "एतदुत्सादनं कार्यं पुष्टिवर्णबलप्रदम्| गौरसर्षपकल्केन कल्कैश्चापि सुगन्धिभिः ||१७८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then the patient should take a bath in water in which have been boiled vitality-enhancing herbs, the paste of white mustard and the paste of fragrant substances, cooling the water to the degree of temperature found congenial in the particular season. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/179",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/179",
+      "position": 179,
+      "inLanguage": "sa",
+      "text": "स्नायादृतुसुखैस्तोयैर्जीवनीयौषधैः शृतैः| गन्धैः समाल्यैर्वासोभिर्भूषणैश्च विभूषितः ||१७९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Lifestyle treatments] The consumptive patient should then adorn himself with perfumes, flower garlands, habiliments and ornaments, touch auspicious articles, worship the gods, the Brahmins and the Vaidya. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/180",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/180",
+      "position": 180,
+      "inLanguage": "sa",
+      "text": "स्पृश्यान् संस्पृश्य सम्पूज्य देवताः सभिषग्द्विजाः| इष्टवर्णरसस्पर्शगन्धवत् पानभोजनम् ||१८०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He should eat suitable food and drink with favorite color, taste, feel and odor, prepared by agreeable persons and leading to comfort."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/181",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/181",
+      "position": 181,
+      "inLanguage": "sa",
+      "text": "इष्टमिष्टैरुपहितं सुखमद्यात् [१] सुखप्रदम्| समातीतानि धान्यानि कल्पनीयानि शुष्यताम् ||१८१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those grains, which are a year old, are to be utilized in the preparation of food for the patients of rajayakshma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/182",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/182",
+      "position": 182,
+      "inLanguage": "sa",
+      "text": "लघून्यहीनवीर्याणि स्वादूनि गन्धवन्ति च| यानि प्रहर्षकारीणि तानि पथ्यतमानि हि ||१८२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Those which are light to digest , which have not lost their nutritive quality and which are dainty, fragrant and virilific, are the most wholesome."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/183",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/183",
+      "position": 183,
+      "inLanguage": "sa",
+      "text": "यच्चोपदेक्ष्यते पथ्यं [२] क्षतक्षीणचिकित्सिते| यक्ष्मिणस्तत् प्रयोक्तव्यं बलमांसाभिवृद्धये ||१८३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The rajayakshma patients, in order to amend their vigor and flesh must utilize those articles that are prescribed as wholesome in the treatment of kshata-kshina(chapter 11). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/184",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/184",
+      "position": 184,
+      "inLanguage": "sa",
+      "text": "अभ्यङ्गोत्सादनैश्चैव वासोभिरहतैः प्रियैः| यथर्तुविहितैः स्नानैरवगाहैर्विमार्जनैः ||१८४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is a recourse to inunction (applying oil), massage, congenial and untorn garments, effusions, baths immersion baths, internal and external cleansing which are congruous to the prevailing season, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/185",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/185",
+      "position": 185,
+      "inLanguage": "sa",
+      "text": "बस्तिभिः क्षीरसर्पिर्भिर्मांसैर्मांसरसौदनैः| इष्टैर्मद्यैर्मनोज्ञानां गन्धानामुपसेवनैः ||१८५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "enemata, milk ghee, meat-foods cooked rice commixed with meat juices, suitable wines, delectable perfumes, optical discernment of friends,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/186",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/186",
+      "position": 186,
+      "inLanguage": "sa",
+      "text": "सुहृदां रमणीयानां प्रमदानां च दर्शनैः| गीतवादित्रशब्दैश्च प्रियश्रुतिभिरेव च ||१८६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "comely things and adolescent women, the congenial sound of musical compositions and the musical instruments , cheering and comforting words, constant accommodation to preceptors "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/187",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/187",
+      "position": 187,
+      "inLanguage": "sa",
+      "text": "हर्षणाश्वासनैर्नित्यं गुरूणां समुपासनैः| ब्रह्मचर्येण दानेन तपसा देवतार्चनैः ||१८७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and elders, practice of brahmacharya, charity, austerity, worship of the gods, truth,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/188",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/188",
+      "position": 188,
+      "inLanguage": "sa",
+      "text": "सत्येनाचारयोगेन मङ्गल्यैरप्यहिंसया| वैद्यविप्रार्चनाच्चैव रोगराजो निवर्तते ||१८८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "rectitudinous, conduct, auspicious rites, nonviolence and deference to the physician and Brahmins, that one gets liberate from rajayakshma , the king of disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/189",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/189",
+      "position": 189,
+      "inLanguage": "sa",
+      "text": "यया प्रयुक्तया चेष्ट्या राजयक्ष्मा पुरा जितः| तां वेदविहितामिष्टिमारोग्यार्थी प्रयोजयेत् ||१८९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient desirous of regaining his health should perform the same spiritual therapies enjoined by the vedas as those by the performance of which this king of diseases was subdued in the first instance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/190",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/190",
+      "position": 190,
+      "inLanguage": "sa",
+      "text": "तत्र श्लोकौ- प्रागुत्पत्तिर्निमित्तानि प्राग्रूपं रूपसङ्ग्रहः| समासाद् व्यासतश्चोक्तं भेषजं राजयक्ष्मणः ||१९०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Summary] Concerning rajayakshma, the protogenesis, etiological factors, premonitory symptoms band syndromes of designations and symptoms have been described in brief and methods of treatment extensively."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/191",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8/191",
+      "position": 191,
+      "inLanguage": "sa",
+      "text": "नामहेतुरसाध्यत्वं साध्यत्वं कृच्छ्रसाध्यता| इत्युक्तः सङ्ग्रहः कृत्स्नो राजयक्ष्मचिकित्सिते ||१९१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Explanations of the designation of rajayakshma, incurable, curable, and formidable conditions: these have been addressed in this chapter on the ‘ Therapeutics of rajayakshma ’."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8"
+      }
+    }
+  ]
+}

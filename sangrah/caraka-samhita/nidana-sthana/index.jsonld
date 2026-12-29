@@ -1,0 +1,65 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana",
+  "url": "https://www.siva.sh/caraka-samhita/nidana-sthana",
+  "lite:kind": "book",
+  "position": 2,
+  "name": " Section on diagnostic principles (Nidana Sthana)",
+  "alternativeHeadline": "निदानस्थानम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/caraka-samhita"
+  },
+  "lite:totalChapters": 8,
+  "lite:totalVerses": 247,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/1",
+      "lite:sha256": "08e2c8d0bfee34fdc81abce09b6101163fd4988c4cefdc1b9a12e5fe38e935c0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2",
+      "lite:sha256": "159a19ce4a4b64342b26dfdd195556ea1b93a6bc065a678137016cfdd0909b08"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/3",
+      "lite:sha256": "5c0fb7916af7fe70060226757b2ce0e61d8d5fac4b8466536d15b5c88891c16b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/4",
+      "lite:sha256": "8489f435c8953b01b1385d616887c4cc185631b9fd550b786064d881395ce082"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/5",
+      "lite:sha256": "3de91fa7b8b0902eb52bdd6e95f1bfac0c4cc75c50cc5fe9822a091a1e29b743"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/6",
+      "lite:sha256": "6be7b67f4510177fb4a7084b4b856129b428386899ad064bef3b2f7645ef75e7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/7",
+      "lite:sha256": "1b5b873c2e0bbe51865e6fb8d6982b9bfd83a1c7e572c43a123a919d9b347061"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/8",
+      "lite:sha256": "9ac19801c857bd6bedb185060686709f5d3ac4add9a06c4c74b22fff3268cf52"
+    }
+  ]
+}

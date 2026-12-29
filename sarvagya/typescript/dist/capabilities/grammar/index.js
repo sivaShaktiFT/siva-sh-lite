@@ -1,0 +1,1 @@
+import{D,G,H,K,U,X,Q,m}from"../../index-ab174qsk.js";import{t}from"../../index-skdrw5pc.js";var e=t("derive"),o=t("generate"),i=t("paradigm");export{K as benedictiveForms,D as conditionalForms,e as derive,o as generate,i as paradigm,X as paradigmAlternatives,U as perfectForms,G as periphrasticForms,m as regularShortA,Q as shortAForms,H as thematicAoristForms};

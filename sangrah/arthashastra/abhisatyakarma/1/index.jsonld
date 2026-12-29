@@ -1,0 +1,90 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/arthashastra/abhisatyakarma/1",
+  "url": "https://www.siva.sh/arthashastra/abhisatyakarma/1",
+  "lite:kind": "chapter",
+  "position": 1,
+  "name": "The Knowledge Of Power, Place, Time, Strength, And Weakness; The Time Of Invasion",
+  "alternativeHeadline": "वल और निर्बलता का वर्णन",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/arthashastra/abhisatyakarma"
+  },
+  "lite:totalVerses": 52,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abhisatyakarma/1/6",
+      "url": "https://www.siva.sh/arthashastra/abhisatyakarma/1/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "न इति कौटिल्यः ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "No, says Kauṭilya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abhisatyakarma/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abhisatyakarma/1/13",
+      "url": "https://www.siva.sh/arthashastra/abhisatyakarma/1/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "न इति कौटिल्यः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "No, says Kauṭilya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abhisatyakarma/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abhisatyakarma/1/26",
+      "url": "https://www.siva.sh/arthashastra/abhisatyakarma/1/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "\"शक्ति देश कालानां तु शक्तिः श्रेयसी\" इत्य् आचार्याः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "My teacher says that of strength, place, and time, strength is the best."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abhisatyakarma/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abhisatyakarma/1/32",
+      "url": "https://www.siva.sh/arthashastra/abhisatyakarma/1/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "न इति कौटिल्यः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "No, says Kauṭilya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abhisatyakarma/1"
+      }
+    }
+  ]
+}

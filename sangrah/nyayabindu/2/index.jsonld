@@ -1,0 +1,277 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/nyayabindu/2",
+  "url": "https://www.siva.sh/nyayabindu/2",
+  "lite:kind": "chapter",
+  "position": 2,
+  "name": "Inference as a Process of Thought",
+  "alternativeHeadline": "द्वितीयः स्वार्थानुमानपरिच्छेदः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/nyayabindu"
+  },
+  "lite:totalVerses": 48,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/2/1",
+      "url": "https://www.siva.sh/nyayabindu/2/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अनुमानं द्विधा ॥ १ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Inference is twofold."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/2/2",
+      "url": "https://www.siva.sh/nyayabindu/2/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "स्वार्थं परार्थं च ॥ २ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For one self and for others."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/2/3",
+      "url": "https://www.siva.sh/nyayabindu/2/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "तत्र स्वार्थं त्रिरूपाल्लिङ्गाद् यदनुमेये ज्ञानं तदनुमानम् ॥ ३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A cognition which is produced (indirectly) through a mark that has a threefold aspect, and which refers to an object, (not perceived, but) inferred—is internal inference."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/2/4",
+      "url": "https://www.siva.sh/nyayabindu/2/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "प्रमाणफलव्यवस्थाऽत्रापि प्रत्यक्षवत् ॥ ४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The distinction between a source of cognition and its result is here just the same as in the case of perception."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/2/5",
+      "url": "https://www.siva.sh/nyayabindu/2/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "त्रैरूप्यं पुनर्लिङ्गस्यानुमेये सत्त्वमेव, सपक्ष एव सत्त्वम्, असपक्षे चासत्त्वमेव निश्चितम् ॥ ५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The three aspects of the mark are (first)—«just» its presence in the object cognized by inference. Its presence only in similar cases. Its absolute absence in dissimilar cases is necessary."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/2/6",
+      "url": "https://www.siva.sh/nyayabindu/2/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "अनुमेयोऽत्र जिज्ञासितविशेषो धर्मी ॥ ६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The object (cognized in) inference is here the substratum whose property it is desired to cognize."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/2/7",
+      "url": "https://www.siva.sh/nyayabindu/2/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "साध्यधर्मसामान्येन समानोऽर्थः सपक्षः ॥ ७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A similar case is an object which is similar through the common possession of the inferred property."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/2/8",
+      "url": "https://www.siva.sh/nyayabindu/2/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "न सपक्षोऽसपक्षः ॥ ८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A case which is not similar is dissimilar—"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/2/9",
+      "url": "https://www.siva.sh/nyayabindu/2/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "ततोऽन्यस्तद्विरुद्धस्तदभावश्चेति ॥ ९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(it can be) different from it, contrary to it or its absence."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/2/10",
+      "url": "https://www.siva.sh/nyayabindu/2/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "त्रिरूपाणि च त्रीण्येव लिङ्गानि ॥ १० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And there are only three varieties of the three-aspected mark."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/2/11",
+      "url": "https://www.siva.sh/nyayabindu/2/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "अनुपलब्धिः स्वभावः कार्यं चेति ॥ ११ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Negation, Identity and Causation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/2/12",
+      "url": "https://www.siva.sh/nyayabindu/2/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "तत्रानुपलब्धिर्यथा--न प्रदेशविशेषे क्वचिद् घटः, उपलब्धिलक्षणप्राप्तस्यानुपलब्धेरिति ॥ १२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Between these (three, the formula) of Negation is as follows. Thesis. On some particular place there is no jar. Reason. Because it is not perceived, although the conditions of perception are fulfilled."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/2/13",
+      "url": "https://www.siva.sh/nyayabindu/2/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "उपलब्धिलक्षणप्राप्तिरुपलम्भप्रत्ययान्तरसाकल्यं स्वभावविशेषश्च ॥ १३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The presence of (all) the conditions of cognition consists in the presence of an individual entity and the totality of all other conditions of cognition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/2/14",
+      "url": "https://www.siva.sh/nyayabindu/2/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "यः स्वभावः सत्स्वन्येषूपलम्भप्रत्ययेषु सन् प्रत्यक्ष एव भवति स स्वभावविशेषः ॥ १४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is a thing which, being present, is necessarily perceived when all other conditions of perceptibility are fulfilled."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nyayabindu/2/15",
+      "url": "https://www.siva.sh/nyayabindu/2/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "स्वभावः स्वसत्तामात्रभाविनि साध्यधर्मे हेतुः ॥ १५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Identity is a reason for deducing a property when (the subject) alone is by itself sufficient for that deduction."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/nyayabindu/2"
+      }
+    }
+  ]
+}

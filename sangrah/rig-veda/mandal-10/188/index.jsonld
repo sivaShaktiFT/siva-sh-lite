@@ -1,0 +1,71 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-10/188",
+  "url": "https://www.siva.sh/rig-veda/mandal-10/188",
+  "lite:kind": "chapter",
+  "position": 188,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-10"
+  },
+  "lite:totalVerses": 3,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-10/188/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-10/188/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "प्र नू॒नं जा॒तवे॑दस॒मश्वं॑ हिनोत वा॒जिन॑म् । इ॒दं नो॑ ब॒र्हिरा॒सदे॑ ॥ प्र नूनं जातवेदसमश्वं हिनोत वाजिनम् । इदं नो बर्हिरासदे ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Urge the food-giver, Jātavedas, (as) a horse, to sit down upon this our sacred grass."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-10/188"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-10/188/2",
+      "url": "https://www.siva.sh/rig-veda/mandal-10/188/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "अ॒स्य प्र जा॒तवे॑दसो॒ विप्र॑वीरस्य मी॒ळ्हुष॑: । म॒हीमि॑यर्मि सुष्टु॒तिम् ॥ अस्य प्र जातवेदसो विप्रवीरस्य मीळ्हुषः । महीमियर्मि सुष्टुतिम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I offer earnest and ample praise to this Ja-tavedas, the showerer (of benefits), whose sons are intelligent (worshippers)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-10/188"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-10/188/3",
+      "url": "https://www.siva.sh/rig-veda/mandal-10/188/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "या रुचो॑ जा॒तवे॑दसो देव॒त्रा ह॑व्य॒वाह॑नीः । ताभि॑र्नो य॒ज्ञमि॑न्वतु ॥ या रुचो जातवेदसो देवत्रा हव्यवाहनीः । ताभिर्नो यज्ञमिन्वतु ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May he invest our sacrifice with those bright (flames) of Jātavedas, that are the bearers of the oblation to the gods."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-10/188"
+      }
+    }
+  ]
+}

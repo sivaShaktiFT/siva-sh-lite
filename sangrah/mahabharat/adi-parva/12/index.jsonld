@@ -1,0 +1,105 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/mahabharat/adi-parva/12",
+  "url": "https://www.siva.sh/mahabharat/adi-parva/12",
+  "lite:kind": "chapter",
+  "position": 12,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/mahabharat/adi-parva"
+  },
+  "lite:totalVerses": 5,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/12/1",
+      "url": "https://www.siva.sh/mahabharat/adi-parva/12/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "[रु]       कथं हिंसितवान सर्पान कषत्रियॊ जनमेजयः       सर्पा वा हिंसितास तात किमर्थं दविजसत्तम  ।। १-१२-१ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'Sauti continued, 'Ruru inquired, 'O excellent Brahmana, what motivated King Janamejaya to embark on the destruction of the serpents?'।। 1-12-1 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/adi-parva/12"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/12/2",
+      "url": "https://www.siva.sh/mahabharat/adi-parva/12/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "किमर्थं मॊक्षिताश चैव पन्नगास तेन शंस मे       आस्तीकेन तद आचक्ष्व शरॊतुम इच्छाम्य अशेषतः  ।। १-१२-२ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'And why and how were they saved by the wise Astika? I am anxious to hear all this in detail.'।। 1-12-2 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/adi-parva/12"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/12/3",
+      "url": "https://www.siva.sh/mahabharat/adi-parva/12/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "[रसि]       शरॊष्यसि तवं रुरॊ सर्वम आस्तीक चरितं महत       बराह्मणानां कथयताम इत्य उक्त्वान्तरधीयत  ।। १-१२-३ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'The Rishi replied, 'O Ruru, the important history of Astika you will learn from the lips of Brahmanas.' Saying this, he vanished.'।। 1-12-3 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/adi-parva/12"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/12/4",
+      "url": "https://www.siva.sh/mahabharat/adi-parva/12/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "[स]       रुरुश चापि वनं सर्वं पर्यधावत समन्ततः       तम ऋषिं दरष्टुम अन्विच्छन संश्रान्तॊ नयपतद भुवि  ।। १-१२-४ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'Sauti continued, 'Ruru ran about in search of the missing Rishi, and having failed to find him in all the woods, fell down on the ground, fatigued.'।। 1-12-4 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/adi-parva/12"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/12/5",
+      "url": "https://www.siva.sh/mahabharat/adi-parva/12/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "लब्धसंज्ञॊ रुरुश चायात तच चाचख्यौ पितुस तदा       पिता चास्य तद आख्यानं पृष्टः सर्वं नयवेदयत  ।। १-१२-५ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'And revolving in his mind the words of the Rishi, he was greatly confounded and seemed to be deprived of his senses. Regaining consciousness, he came home and asked his father to relate the history in question. Thus asked, his father related all about the story.''।। 1-12-5 ।।"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/adi-parva/12"
+      }
+    }
+  ]
+}

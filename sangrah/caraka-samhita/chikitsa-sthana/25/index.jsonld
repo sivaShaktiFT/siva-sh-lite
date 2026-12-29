@@ -1,0 +1,2079 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25",
+  "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25",
+  "lite:kind": "chapter",
+  "position": 25,
+  "name": "Dwivraniya Chikitsa (Management of two types of Vrana (ulcers))",
+  "alternativeHeadline": "द्विव्रणीयचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 121,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/1",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो द्विव्रणीयचिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter \"Dwivraniya chikitsa\" (Management of two types of ulcers)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/2",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इति ह स्माह भगवानात्रेयः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Atreya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/3",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "परावरज्ञमात्रेयं गतमानमदव्यथम् |  अग्निवेशो गुरुं काले विनयादिदमब्रवीत् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Query by Agnivesha] Agnivesha, in opportune moment, respectfully submitted to his teacher Atreya, knower of the best and the worst and devoid of conceit, ego and suffering –"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/4",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "भगवन्! पूर्वमुद्दिष्टौ द्वौ व्रणौ रोगसङ्ग्रहे |  तयोर्लिङ्गं चिकित्सां च वक्तुमर्हसि शर्मद! ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“ O Lord ! Two types of ulcers have been mentioned earlier under enumeration of disorders; kindly describe their symptoms and treatment O conferer of happiness!”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/5",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "इत्यग्निवेशस्य वचो निशम्य गुरुरब्रवीत् |  यौ व्रणौ पूर्वमुद्दिष्टौ निजश्चागन्तुरेव च ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Classification and etiology of vrana] After listening the request of Agnivesa the teacher said – ‘O gentle! Listen about the symptoms and treatment of the two types of vrana (ulcers) ,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/6",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "श्रूयतां विधिवत् सौम्य! तयोर्लिङ्गं च [१] भेषजम् |  निजः शरीरदोषोत्थ आगन्तुर्बाह्यहेतुजः ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "endogenous ulcer and exogenous ulcer, as mentioned earlier.The endogenous ulcers occur from the bodily dosha, whereas the exogenous ulcers are caused by external causative factors. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/7",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "वधबन्धप्रपतनाद्दंष्ट्रादन्तनखक्षतात् |  आगन्तवो व्रणास्तद्वद्विषस्पर्शाग्निशस्त्रजाः ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Exogenous ulcer are caused by blowing, binding, falling down, injury with fangs, teeth or nails as well as due to poisonous contact, fire and weapons etc."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/8",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "मन्त्रागदप्रलेपाद्यैर्भेषजैर्हेतुभिश्च ते |  लिङ्गैकदेशैर्निर्दिष्टा विपरीता निजैर्व्रणैः [२] ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Exogenous ulcers are different from the endogenous ones in respect of treatment with mantra (incantations), anti-poisonous pastes for external application etc. While endogenous ulcer bears opposite characteristic features in respect of etiology, sign symptoms and treatment. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/9",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "व्रणानां निजहेतूनामागन्तूनामशाम्यताम् |  कुर्याद्दोषबलापेक्षी निजानामौषधं यथा ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Importance of dosha dominance in treatment]  Exogenous ulcers not being pacified and having endogenous causative factors should be treated as endogenous ulcers according to predominance of dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/10",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "यथास्वैर्हेतुभिर्दुष्टा वातपित्तकफा नृणाम् |  बहिर्मार्गं समाश्रित्य जनयन्ति निजान् व्रणान् ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Endogenous ulcers] Vata, pitta and kapha are vitiated by their respective causes get lodged in external passage and thus produce endogenous ulcers."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/11",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "स्तब्धः कठिनसंस्पर्शो मन्दस्रावोऽतितीव्ररुक् [१] |  तुद्यते स्फुरति श्यावो व्रणो मारुतसम्भवः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Dosha dominant vrana and their treatment: Vata dominant vrana and treatment] The ulcer caused by vata is stiff, hard to touch, with scanty exudation, excruciating and pricking pain with throbbing and blackish discoloration."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/12",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "सम्पूरणैः स्नेहपानैः स्निग्धैः स्वेदोपनाहनैः |  प्रदेहैः परिषेकैश्च वातव्रणमुपाचरेत् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vatika ulcer should be treated with sampurana (filling of ulcer cavity), intake of unctuous substances (oleation therapy), unctuous fomentation and poultices, ointments and sprinklings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/13",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "तृष्णामोहज्वरस्वे(क्ले)ददाहदुष्ट्यवदारणैः |  व्रणं पित्तकृतं विद्याद्गन्धैः स्रावैश्च पूतिकैः ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Pitta dominant vrana and treatment] Pittaja ulcer is known from thirst, unconsciousness, fever, sweating, burning sensation, impurity, tearing and foul smell with discharge of pus from ulcer."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/14",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "शीतलैर्मधुरैस्तिक्तैः प्रदेहपरिषेचनैः |  सर्पिष्पानैर्विरेकैश्च पैत्तिकं शमयेद्व्रणम् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should pacify the pittaja ulcer by anointing and sprinkling with cold, intake of sweet and bitter drugs, intake of ghee and purgation. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/15",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "बहुपिच्छो गुरुः स्निग्धः स्तिमितो मन्दवेदनः |  पाण्डुवर्णोऽल्पसङ्क्लेदश्चिरकारी कफव्रणः ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Kapha dominant vrana and treatment] Kaphaja ulcer has much sliminess, heavyness, unctuousness, numbness, with mild pain, paleness in color, little slough and prolonged healing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/16",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "कषायकटुरूक्षोष्णैः प्रदेहपरिषेचनैः |  कफव्रणं प्रशमयेत्तथा लङ्घनपाचनैः [३] ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kaphaja ulcer is treated with anointing and sprinkling with astringent, pungent, dry and hot drugs as well as fasting and digestive measures."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/17",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "तौ द्वौ नानात्वभेदेन निरुक्ता विंशतिर्व्रणाः |  तेषां परीक्षा त्रिविधा, प्रदुष्टा द्वादश स्मृताः ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Above two types of ulcers are further divided into twenty types on the basis of distinctive features. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/18",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "स्थानान्यष्टौ तथा गन्धाः, परिस्रावाश्चतुर्दश |  षोडशोपद्रवा दोषाश्चत्वारो विंशतिस्तथा ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Their examination can be done by three ways, signs of excess vitiation at site of ulcers are of twelve types, eight locations, fourteen types of discharges, sixteen complications, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/19",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "तथा चोपक्रमाः सिद्धाः षट्त्रिंशत् समुदाहृताः |  विभज्यमानाञ्छृणु [१] मे सर्वानेतान् यथेरितान् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " twenty four defects and thirty six therapeutic measures. Now listen about these in details."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/20",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "कृत्योत्कृत्यस्तथा [१] दुष्टोऽदुष्टो मर्मस्थितो न च |  संवृतो दारुणः स्रावी सविषो विषमस्थितः ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Twenty types of ulcers] Curable (can be treated with surgical intervention), incurable; infected, non-infected; situated in vital parts, not situated in vital parts; closed, open; hard, soft; "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/21",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "उत्सङ्ग्युत्सन्न एषां च व्रणान् विद्याद्विपर्ययात् |  इति नानात्वभेदेन निरुक्ता [२] विंशतिर्व्रणाः ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "discharging, non-discharging; poisonous, non-poisonous; unevenly located, evenly located; pouched, un-pouched; elevated, depressed – these are the twenty types of ulcers according to various distinguishing features."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/22",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "दर्शनप्रश्नसंस्पर्शैः परीक्षा त्रिविधा स्मृता |  वयोवर्णशरीराणामिन्द्रियाणां च दर्शनात् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Three fold examination: Examination of ulcer can be performed by three methods e.g. by inspection, interrogation and palpation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/23",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "हेत्वर्तिसात्म्याग्निबलं परीक्ष्यं वचनाद्बुधैः |  स्पर्शान्मार्दवशैत्ये च परीक्ष्ये सविपर्यये ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Age, complexion and color, body parts and sense organs are examined by inspection. Etiology, nature of pain, suitability and power of digestion should be known by patient’s statement. By palpation softness and coldness are known with their contraries. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/24",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "श्वेतोऽवसन्नवर्त्माऽतिस्थूलवर्त्माऽतिपिञ्जरः [१] |  नीलःश्यावोऽतिपिडको रक्तः कृष्णोऽतिपूतिकः ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Twelve types of ulcers: White, with depressed margins, very thick margins, much greyish (pinjara), blue, blackish, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/25",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "रोप्यः कुम्भीमुखश्चेति प्रदुष्टा द्वादश व्रणाः |  चतुर्विंशतिरुद्दिष्टा [२] दोषाः कल्पान्तरेण वै ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " surrounded with numerous boils, red, black, very fetid odor, non- healing nature and bottle-necked (narrow opening) these are twelve types of defective (dushta) ulcers."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/26",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "त्वक्सिरामांसमेदोऽस्थिस्नायुमर्मान्तराश्रयाः |  व्रणस्थानानि निर्दिष्टान्यष्टावेतानि सङ्ग्रहे ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sites of vitiation: In the treatise, eight locations of wounds have been mentioned such as skin, blood vessels, flesh, fat, bone, ligament, vital parts and viscera."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/27",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "सर्पिस्तैलवसापूयरक्तश्यावाम्लपूतिकाः |  व्रणानां व्रणगन्धज्ञैरष्टौ गन्धाः प्रकीर्तिताः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Specific odors of vrana: Eight types of wound odors have been defined by the experts like ghee, oil, muscle-fat, pus, blood, and cadaver, sour and fetid."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/28",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "लसीकाजलपूयासृग्घारिद्रारुणपिञ्जराः |  कषायनीलहरितस्निग्धरूक्षसितासिताः ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Fourteen types of discharges and sixteen complications]  Discharges from ulcers are of fourteen types in appearance such as lasika (like lymph), water, pus, blood, color of exudation as yellow, reddish, brownish, ochre-colored, blue, green, unctuous, rough, white and black."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/29",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "इति रूपैः समुद्दिष्टा व्रणस्रावाश्चतुर्दश |  विसर्पः पक्षघातश्च सिरास्तम्भोऽपतानकः ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The experts have mentioned sixteen complications of wounds such as erysipelas, paralysis, occlusion in blood vessels, tetanus, and mental confusion,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/30",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "मोहोन्मादव्रणरुजो ज्वरस्तृष्णा हनुग्रहः |  कासश्छर्दिरतीसारो हिक्का श्वासः सवेपथुः ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and insanity, pain in wound, fever, thirst, lockjaw, cough, vomiting, diarrhea, hiccups, dyspnea and trembling."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/31",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "षोडशोपद्रवाः प्रोक्ता व्रणानां व्रणचिन्तकैः | स्नायुक्लेदात्सिराक्लेदाद्गाम्भीर्यात्कृमिभक्षणात् [१] ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Causes of non-healing ulcers] Defects are known to be twenty four according to etiological factors which are as follows: moistening of ligaments, excess of fluid in blood vessels, deepness, eaten by maggots, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/32",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "अस्थिभेदात् सशल्यत्वात् सविषत्वाच्च [२] सर्पणात् |  नखकाष्ठप्रभेदाच्च चर्मलोमातिघट्टनात् [३] ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " cracking of bones, presence of foreign body, presence of toxins, spreading, excessive tearing with nails or wooden piece, friction of skin, friction of body hair,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/33",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "मिथ्याबन्धादति स्नेहादतिभैषज्यकर्षणात् |  अजीर्णादतिभुक्ताच्च विरुद्धासात्म्यभोजनात् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "faulty bandage, over-application of uncting substance, excessive emaciation due to over dose, indigestion, over-eating, intake of incompatible food items, unsuitable food, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/34",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "शोकात् क्रोधाद्दिवास्वप्नाद्व्यायामान्मैथुनात्तथा |  व्रणा न प्रशमं यान्ति निष्क्रियत्वाच्च देहिनाम् ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "grief, anger, day-sleep, physical exercise, sexual intercourse and inactivity.These factors lead to delay in the healing process."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/35",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "परिस्रावाच्च गन्धाच्च दोषाच्चोपद्रवैः सह |  व्रणानां बहुदोषाणां कृच्छ्रत्वं चोपजायते ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ulcers having much impurity become difficult to be cured due to presence of excessive discharges, odors, defects and complications."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/36",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "त्वङ्मांसजः सुखे देशे तरुणस्यानुपद्रवः |  धीमतोऽभिनवः काले सुखसाध्यः स्मृतो व्रणः ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Factors affecting prognosis] Wound is easily curable if it is located in skin and muscles, easy places, youthful age, without complication, in a wise patient and of recent origin. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/37",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "गुणैरन्यतमैर्हीनस्ततः कृच्छ्रो व्रणः स्मृतः |  सर्वैर्विहीनो विज्ञेयस्त्वसाध्यो निरुपक्रमः [१] ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " If it is devoid of some of these qualities it is curable with difficulty and when it is devoid of all the qualities it is incurable and thus not to be treated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/38",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "व्रणानामादितः कार्यं यथासन्नं विशोधनम् |  ऊर्ध्वभागैरधोभागैः शस्त्रैर्बस्तिभिरेव च ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Principles of management] In cases of wound, first of all, purification with therapeutic emesis, purgation, shastra karma (surgical intervention) and basti (medicated enema) should be done after assessment of condition"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/39",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "सद्यः शुद्धशरीराणां प्रशमं यान्ति हि व्रणाः | यथाक्रममतश्चोर्ध्वं शृणु सर्वानुपक्रमान् ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "because the wounds get healed quickly in those with cleansed body. [Procedures for management of ulcers] Hereafter listen about all the measures of treatment in order such as –"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/40",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "शोफघ्नं षड्विधं चैव शस्त्रकर्मावपीडनम् |  निर्वापणं ससन्धानं स्वेदः शमनमेषणम् ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "measures for pacification of swelling, six types of surgical operations, pressing, cooling?, uniting, fomentation, pacification, probing, cleansing, healing paste, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/41",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "शोधनौ रोपणीयौ च कषायौ सप्रलेपनौ |  द्वे तैले तद्गुणे [१] पत्रं छादने द्वे च बन्धने ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " cleaning oil, healing oil, two types of covering with leaf, two types of bandaging, diet, elevation,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/42",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "भोज्यमुत्सादनं दाहो द्विविधः सावसादनः |  काठिन्यमार्दवकरे धूपनालेपने शुभे ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " two types of cauterization, depression, hardening fumigation, softening fumigation, hardening paste, softening paste,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/43",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "व्रणावचूर्णनं वर्ण्यं रोपणं लोमरोहणम् |  इति षट्त्रिंशदुद्दिष्टा व्रणानां समुपक्रमाः ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "softening paste, powdering, colorization, healing, repilatory- these are the thirty six measures of treatment of wounds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/44",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "पूर्वरूपं भिषग्बुद्ध्वा व्रणानां शोफमादितः |  रक्तावसेचनं कुर्यादजातव्रणशान्तये ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Guidelines for management of ulcers] The physician observing shopha (swelling) as prodromal sign in the beginning should apply blood-letting to prevent the manifestation of wound. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/45",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "शोधयेद्बहुदोषांस्तु स्वल्पदोषान् विलङ्घयेत् |  पूर्वं कषायसर्पिर्भिर्जयेद्वा मारुतोत्तरान् ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " One should evacuate the persons with plenty of impurity and lighten those with little impurity. He should overcome the wound predominant in vata first with decoctions and ghritas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/46",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "न्यग्रोधोदुम्बराश्वत्थप्लक्षवेतसवल्कलैः |  ससर्पिष्कैः प्रलेपः स्याच्छोफनिर्वापणः परम् ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Paste of nyogrodha bark (Ficus bengalensis Linn.), udumbara (Ficus glomerata Roxb.), ashwattha (Ficus religiosa Linn.), plaksha (Ficus lacor Buch.Ham.) and vetasa (Salix caprea Linn.) are mixed with ghee is an excellent cooling for inflammation,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/47",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "विजया मधुकं वीरा बिसग्रन्थिः शतावरी |  नीलोत्पलं नागपुष्पं प्रदेहः स्यात् सचन्दनः ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "other local applications prescribed are (1) vijaya (Terminalia chebula Retz.), madhuka (Glycyrrhiza glabra Linn.), vira , bisagranthi, shatavari (Asparagus racemosus Willd.), nilotpala (Nymphea stellata Willd.), nagapuspa (Mesua ferrea Linn.) and sandal (Santalum album Linn.). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/48",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "सक्तवो मधुकं सर्पिः प्रदेहः स्यात् सशर्करः |  अविदाहीनि चान्नानि शोफे भेषजमुत्तमम् ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " (2) Parched grain flour, madhuka, sarkara and ghee. Avidahi (non-burning) food is the best remedy for inflammation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/49",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "स चेदेवमुपक्रान्तः शोफो न प्रशमं व्रजेत् |  तस्योपनाहैः पक्वस्य पाटनं हितमुच्यते ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Patana (incision) and upanaha (poultice)] If swelling of ulcers treated in this way does not subside, poultice should be applied and when ripened should be incised. Warm poultice of the bolus of parched grain flour mixed with oil or ghee or both is useful for ripening of inflammation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/50",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "तैलेन सर्पिषा वाऽपि ताभ्यां वा सक्तुपिण्डिका |  सुखोष्णा शोफपाकार्थमुपनाहः प्रशस्यते ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bolus of parched grain flour mixed with tila (Sesamum indicum Linn.), linseeds (Linum usitatissimum Linn.), sour curd, yeast, kustha (Saussurea lappa C. B. Clarke) and salt is recommended as poultice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/51",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "सतिला सातसीबीजा दध्यम्ला सक्तुपिण्डिका |  सकिण्वकुष्ठलवणा शस्ता स्यादुपनाहने ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Swelling is known as vidagdha (under ripening) by the symptoms such as pain, burning sensation, redness and piercing pain. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/52",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "रुग्दाहरागतोदैश्च विदग्धं शोफमादिशेत् |  जलबस्तिसमस्पर्शं सम्पक्वं पीडितोन्नतम् ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The same should be known as ripened when it is like water-bag on palpation and rises on pressure. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/53",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "उमाऽथो गुग्गुलुः सौधं पयो दक्षकपोतयोः |  विट् पलाशभवः क्षारो हेमक्षीरी मुकूलकः ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Linseed, guggulu (Commiphora mukul), latex of snuhi (Euphorbia neriifolia Linn.), feces of chicken and pigeon, alkali of palasha (Butea monosperma Linn.), svarnakhsiri (Argemone mexicana Linn.) and mukulaka (Pistacia vera Linn.). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/54",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "इत्युक्तो भेषजगणः पक्वशोथप्रभेदनः |  सुकुमारस्य, कृच्छ्रस्य शस्त्रं तु परमुच्यते ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is the group of drugs which helps in the tearing of ripened inflammation in delicate patients otherwise it should be operated upon surgically."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/55",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "पाटनं व्यधनं चैव छेदनं लेपनं तथा |  प्रच्छनं सीवनं चैव षङ्विधं शस्त्रकर्म तत् ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Six types of surgical procedures] Surgical treatment is of six types such as – incision, puncturing, excision, scrapping, scarification and suturing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/56",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "नाडीव्रणाः पक्वशोथास्तथा क्षतगुदोदरम् |  अन्तःशल्याश्च ये शोफाः [१] पाट्यास्ते तद्विधाश्च ये ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Indications of various surgical procedures] Sinuses, ripened inflammations (i.e.suppurated ulcer or abscess), intestinal perforation, intestinal obstruction, having foreign body within and other similar conditions are incisable."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/57",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "दकोदराणि सम्पक्वा गुल्मा ये ये च रक्तजाः |  व्यध्याः शोणितरोगाश्च विसर्पपिडकादयः ||५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ascites, suppurated tumor and raktaja gulma (uterine tumor), blood disorders such as erysipelas, boils etc, are treated by puncturing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/58",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "उद्वृत्तान् स्थूलपर्यन्तानुत्सन्नान् कठिणान् व्रणान् |  अर्शःप्रभृत्यधीमांसं छेदनेनोपपादयेत् ||५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Wounds protruded with thick margins, elevated, hard, piles etc and other growths should be excised."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/59",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "किलासानि सकुष्ठानि लिखेल्लेख्यानि बुद्धिमान् |  वातासृग्ग्रन्थिपिडकाः सकोठा रक्तमण्डलम् ||५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The wise physician should scrape leucoderma, skin diseases and other such disorders which need scraping. The physician should perform scarification over vatarakta(nodular swelling), granthi (cysts) pimples, urticarial rashes, red patches, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/60",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "कुष्ठान्यभिहतं चाङ्गं शोथांश्च प्रच्छयेद्भिषक् |  सीव्यं कुक्ष्युदराद्यं तु गम्भीरं यद्विपाटितम् ||६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "skin diseases, injured parts and swellings. Suturing should be done in pelvic, abdominal surgeries (i.e., laparotomy) etc."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/61",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "इति षड्विधमुद्दिष्टं शस्त्रकर्म मनीषिभिः | सूक्ष्माननाः कोषवन्तो ये व्रणास्तान्प्रपीडयेत् ||६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus the scholars have mentioned six types of surgical treatments. [Vrana pidana(pressing of wound)]  Wounds with narrow opening and multiple loculi should be pressed on. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/62",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "कलायाश्च मसूराश्च गोधूमाः सहरेणवः |  कल्कीकृताः प्रशस्यन्ते निःस्नेहा व्रणपीडने ||६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Kalaya (Pisum sativum Linn.), masura (Lens culinaris Medic.), wheat (Triticum sativum Lam.) and peas pounded and applied as paste without mixing any fat are useful for pressing the wound."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/63",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "शाल्मलीत्वग्बलामूलं तथा न्यग्रोधपल्लवाः |  न्यग्रोधादिकमुद्दिष्टं बलादिकमथापि वा ||६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Various treatment modalities for pacification of ulcer]  Bark of shalmali (Salmalia malabarica Schott), bala (Sida cordifolia) root, tender leaves of nyagrodha – this group (of drugs) known as nyagrodhadi or baladi acts as cooling agent applied as paste and sprinkling."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/64",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "आलेपनं निर्वपणं तद्विद्यात्तैश्च [१] सेचनम् |  सर्पिषा शतधौतेन पयसा मधुकाम्बुना ||६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Wounds predominant in raktapitta should be cooled by applying very cold ghee washed hundred times, milk or decoction of madhuka (Madhuka indica)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/65",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "निर्वापयेत् सुशीतेन रक्तपित्तोत्तरान् व्रणान् | लम्बानि व्रणमांसानि प्रलिप्य मधुसर्पिषा ||६५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Chronic wound should be pasted with honey and ghee there after bandaged leads to evenly union."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/66",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "सन्दधीत समं वैद्यो बन्धनैश्चोपपादयेत् |  तान्समान्सुस्थिताञ्ज्ञात्वा फलिनीलोध्रकट्फलैः ||६६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When they are replaced properly, the wound should be dusted with the powders of perfumed cherry, lodh, box-myrtle and madder and fulsee flowers."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/67",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "समङ्गाधातकीयुक्तैश्चूर्णितैरवचूर्णयेत् |  पञ्चवल्कलचूर्णैर्वा शुक्तिचूर्णसमायुतैः ||६७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "katphala (Myrica esculenta Buch-Ham.), lajjalu (Mimosa pudica Linn.) and dhataki (Woodfordia fruticosa Kurz.) should be applied thereon or the powder of panchavalkala mixed with that of sukti bhasma (pearl ash) or"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/68",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "धातकीलोध्रचूर्णैर्वा तथा रोहन्ति ते व्रणाः | अस्थिभग्नं च्युतं सन्धिं सन्दधीत समं पुनः ||६८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " the powder of dhataki and lodhra should be applied.  Application of above measures leads to proper wounds healing.  [Management of bone fracture and dislocation] Fractured bone and dislocated joints should be set correctly comparing with its counterpart."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/69",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "समेन सममङ्गेन कृत्वाऽन्येन विचक्षणः |  स्थिरैः कवलिकाबन्धैः कुशिकाभिश्च संस्थितम् ||६९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Setting with firm pad-bandages and splints, it should be immobilized without any discomfort by binding with cloth pieces dipped in plenty of ghee. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/70",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "पट्टैः प्रभूतसर्पिष्कैर्बध्नीयादचलं सुखम् |  अविदाहिभिरन्नैश्च पैष्टिकैस्तमुपाचरेत् ||७०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should be kept on non-burning foods (avidahi) made of flour."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/71",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/71",
+      "position": 71,
+      "inLanguage": "sa",
+      "text": "ग्लानिर्हि न हिता तस्य सन्धिविश्लेषकारिका |  विच्युताभिहताङ्गानां विसर्पादीनुपद्रवान् ||७१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Such patients should not resort to physical exercise which may cause dislocation of joint. The physician, according to time, should treat the complications such as erysipelas etc in fracture and dislocation of bone."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/72",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/72",
+      "position": 72,
+      "inLanguage": "sa",
+      "text": "उपाचरेद्यथाकालं [१] कालज्ञः स्वाच्चिकित्सितात् | शुष्का महारुजः स्तब्धा ये व्रणा मारुतोत्तराः |  स्वेद्याः सङ्करकल्पेन ते स्युः कृशरपायसैः ||७२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Management of various conditions of vrana]  Wounds which are dry, intensely painful, stiffened and predominant in vata should be fomented by bolus fomentation with krishara and payasa (a type of dietary preparation)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/73",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/73",
+      "position": 73,
+      "inLanguage": "sa",
+      "text": "ग्राम्यबैलाम्बुजानूपैर्वैशवारैश्च संस्कृतैः |  उत्कारिकाभिश्चोष्णाभिः सुखी स्याद्व्रणितस्तथा ||७३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly, they should be fomented with seasoned vesavara made of the meat of domestic, burrow-dwellers, aquatic or marshy animals or hot utkarika. Thus the patient gets relief."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/74",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/74",
+      "position": 74,
+      "inLanguage": "sa",
+      "text": "सदाहा वेदनावन्तो ये व्रणा मारुतोत्तराः |  तेषामुमां तिलांश्चैव भृष्टान् पयसि निर्वृतान् ||७४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the wounds predominant in vata have burning sensation and pain, they should be pasted upon with linseed and sesamum seeds roasted, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/75",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/75",
+      "position": 75,
+      "inLanguage": "sa",
+      "text": "तेनैव पयसा पिष्ट्वा कुर्यादालेपनं भिषक् |  बला गुडूची मधुकं पृश्निपर्णी शतावरी ||७५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "then dipped in milk and again pounded with the same milk. Bala (Sida cordifolia Linn.), guduchi (Tinospora cordifolia), madhuka (Glycyrrhiza glabra Linn.), prishnaparni (Uraria picta Desv), shatavari (Asparagus racemosus Willd),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/76",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/76",
+      "position": 76,
+      "inLanguage": "sa",
+      "text": "जीवन्ती शर्करा क्षीरं तैलं मत्स्यवसा घृतम् |  संसिद्धा समधूच्छिष्टा शूलघ्नी स्नेहशर्करा ||७६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " jivanti (Leptadenia reticulate W. & A.), sugar, milk, oil, fish fat, ghee cooked with beeswax is known as sneha sarkara, it relieves pain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/77",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/77",
+      "position": 77,
+      "inLanguage": "sa",
+      "text": "द्विपञ्चमूलक्वथितेनाम्भसा पयसाऽथवा [१] |  सर्पिषा वा सतैलेन कोष्णेन परिषेचयेत् ||७७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The wound should be sprinkled with warm decoction of two panchamula (ie.dashamula), milk and ghee with oil."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/78",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/78",
+      "position": 78,
+      "inLanguage": "sa",
+      "text": "यवचूर्णं समधुकं सतिलं सह सर्पिषा |  दद्यादालेपनं कोष्णं दाहशूलोपशान्तये ||७८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Barley powder (Hordeum vulgare Linn.), madhuka (Glycyrrhiza glabra Linn.) and tila mixed with ghee should be applied as warm paste for alleviating burning sensation and pain. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/79",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/79",
+      "position": 79,
+      "inLanguage": "sa",
+      "text": "उपनाहश्च कर्तव्यः सतिलो मुद्गपायसः |  रुग्दाहयोः प्रशमनो व्रणेष्वेष विधिर्हितः ||७९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Payasa prepared of mudga (Phaseolus radiates Linn.) mixed with tila should be applied as poultice to pacify pain and burning sensation. These management principles are beneficial in wounds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/80",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/80",
+      "position": 80,
+      "inLanguage": "sa",
+      "text": "सूक्ष्मानना बहुस्रावाः कोषवन्तश्च ये व्रणाः | न च मर्माश्रितास्तेषामेषणं हितमुच्यते ||८०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Eshana (Probing)] In case of wounds with narrow opening, profuse discharge and pouch and not situated in vital parts, probing is beneficial. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/81",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/81",
+      "position": 81,
+      "inLanguage": "sa",
+      "text": "द्विविधामेषणीं विद्यान्मृद्वीं च कठिनामपि | औद्भिदैर्मृदुभिर्नालैर्लोहानां वा शलाकया ||८१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Probe is of two types – soft and hard, the former is made of soft stalks of plants and the latter of iron (metallic) rods. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/82",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/82",
+      "position": 82,
+      "inLanguage": "sa",
+      "text": "गम्भीरे मांसले देशे पाट्यं लौहशलाकया | एष्यं विद्याद्व्रणं नालैर्विपरीतमतो भिषक् ||८२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In deep and muscular parts iron rods preferred while in other parts plant stalks should be used for probing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/83",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/83",
+      "position": 83,
+      "inLanguage": "sa",
+      "text": "पूतिगन्धान् विवर्णांश्च बहुस्रावान्महारुजः | व्रणानशुद्धान् विज्ञाय शोधनैः समुपाचरेत् ||८३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Vrana shodhana (local purification of ulcers)]  Wounds with foul odor, abnormal color, profuse discharge and intense pain should be known as dushta vrana (unclean) and as such wounds should be treated with cleansing agents. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/84",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/84",
+      "position": 84,
+      "inLanguage": "sa",
+      "text": "त्रिफला खदिरो दार्वी न्यग्रोधादिर्बला [१] कुशः | निम्बकोलकपत्राणि कषायाः शोधना मताः ||८४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Decoctions of triphala, khadira (Acasia catechu Willd), daruharidra (Berberis aristata DC), nyagrodhadi group, bala (Sida cordifolia Linn.), kusa (Desmostachya bipinnata Stapf.), leaves of nimba (Azadirachta indica A. Juss) and badara (Zizyphus jujube Lam.) are regarded as cleansing drugs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/85",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/85",
+      "position": 85,
+      "inLanguage": "sa",
+      "text": "तिलकल्कः सलवणो द्वे हरिद्रे त्रिवृद्धृतम् | मधुकं निम्बपत्राणि प्रलेपो व्रणशोधनः ||८५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Tila paste, salt, haridra (Curcuma longa Linn.), daruharidra (Berberis aristata DC), trivrit (Operculina turpethum Linn.) ghrita, madhuka, nimba leaves – this formulation is said as wound cleanser. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/86",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/86",
+      "position": 86,
+      "inLanguage": "sa",
+      "text": "नातिरक्तो नातिपाण्डुर्नातिश्यावो न चातिरुक् | न चोत्सन्नो न चोत्सङ्गी शुद्धो रोप्यः परं व्रणः ||८६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Ropana (healing) of ulcer] Those ulcers, are not very red, pale, blackish, painful, elevated and protruded should be known as clean and appeals healing process. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/87",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/87",
+      "position": 87,
+      "inLanguage": "sa",
+      "text": "न्यग्रोधोदुम्बराश्वत्थकदम्बप्लक्षवेतसाः | करवीरार्ककुटजाः कषाया व्रणरोपणाः ||८७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Decoction of nyagrodha, udumbara, asvattha, kadamba, plaksha, vetasa, karavira (Nerium indicum Mill.), arka (Calotropis procera R. Br.) and kutaja (Holarrhena antidysentrica Linn.) are wound healing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/88",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/88",
+      "position": 88,
+      "inLanguage": "sa",
+      "text": "चन्दनं पद्मकिञ्जल्कं दार्वीत्वङ्नीलमुत्पलम् | मेदे मूर्वा समङ्गा च यष्ट्याह्वं व्रणरोपणम् ||८८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Chandana (Santalum album Linn.), lotus stamens, daruharidra bark, blue water lily, meda (Polygonatum airrhifolium Royle), mahameda (Polygonatum airrhifolium Royle), murva (Marsdenia tenacissima W. & A.), lajjalu (Mimosa pudica Linn.) and madhuyasti- this formulation is wound healer. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/89",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/89",
+      "position": 89,
+      "inLanguage": "sa",
+      "text": "प्रपौण्डरीकं जीवन्ती गोजिह्वा धातकी बला | रोपणं सतिलं दद्यात् प्रलेपं सघृतं व्रणे ||८९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Prapaundarika, jivanti, gojihva (Onosma bracteatum Wall.), dhataki, bala and sesamum should be applied as paste with ghee for wound healing. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/90",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/90",
+      "position": 90,
+      "inLanguage": "sa",
+      "text": "कम्पिल्लकं विडङ्गानि वत्सकं त्रिफलां बलाम् | पटोलं पिचुमर्दं च लोध्रं मुस्तं प्रियङ्गुकम् ||९०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Kampillaka (Mallotus philippinensis Muell Arg), vidanga (Embelia ribes Burm), kutaja, triphala, bala, patola (Trichosanthes dioica Roxb.), nimba, musta (Cyperus rotundus Linn.), priyangu, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/91",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/91",
+      "position": 91,
+      "inLanguage": "sa",
+      "text": "खदिरं धातकीं सर्जमेलामगुरुचन्दने | पिष्ट्वा साध्यं भवेत्तैलं तत् परं व्रणरोपणम् ||९१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " khadira, dhataki, sarja, ela (Elleteria cardamomum Maton.), aguru (Aquilaria agallocha Roxb.) and chandana are pounded together and oil is extracted."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/92",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/92",
+      "position": 92,
+      "inLanguage": "sa",
+      "text": "प्रपौण्डरीकं मधुकं काकोल्यौ द्वे च चन्दने | सिद्धमेतैः समैस्तैलं परं स्याद्व्रणरोपणम् ||९२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This oil is used as ulcer healing agent.  Similarly, oil prepared with equal quantity of prapaundarika, mahuka, kakoli (Roscoca procera Wall.), kshirakakoli (Roscoca procera Wall.), chandana and rakta chandana (Pterocarpus santalinus Linn.) is an excellent ulcer healing agent."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/93",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/93",
+      "position": 93,
+      "inLanguage": "sa",
+      "text": "दूर्वास्वरससिद्धं वा तैलं कम्पिल्लकेन वा | दार्वीत्वचश्च कल्केन प्रधानं व्रणरोपणम् ||९३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Oil cooked with durva juice or kampillaka or paste of daruharidra bark is an important ulcer healer. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/94",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/94",
+      "position": 94,
+      "inLanguage": "sa",
+      "text": "येनैव विधिना तैलं घृतं तेनैव साधयेत् | रक्तपित्तोत्तरं दृष्ट्वा रोपणीयं व्रणं भिषक् ||९४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By the above method ghrita should be prepared and used for healing, ulcers predominant in rakta and pitta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/95",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/95",
+      "position": 95,
+      "inLanguage": "sa",
+      "text": "कदम्बार्जुननिम्बानां पाटल्याः पिप्पलस्य च | व्रणप्रच्छादने विद्वान् पत्राण्यर्कस्य चादिशेत् ||९५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Patta bandhana (bandage)] For covering the wound, leaves of kadamba, arjuna, nimba, patala (Stereospermum suaveolens DC.), pippala (Ficus religiosa Linn.) and arka should be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/96",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/96",
+      "position": 96,
+      "inLanguage": "sa",
+      "text": "वार्क्षोऽथवाऽऽजिनः क्षौमः पट्टो व्रणहितः स्मृतः | बन्धश्च द्विविधः शस्तो व्रणानां सव्यदक्षिणः ||९६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bandage made of plant bark, deer hide or flaxen cloth is used in wounds. Bandaging of wounds are of two types i.e, It can be started either from left or right side. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/97",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/97",
+      "position": 97,
+      "inLanguage": "sa",
+      "text": "लवणाम्लकटूष्णानि विदाहीनि गुरूणि च | वर्जयेदन्नपानानि व्रणी मैथुनमेव च ||९७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Contraindications] Patients of ulcer should abstain from salt, sour, pungent, hot, burning and heavy food and drinks and also sexual intercourse. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/98",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/98",
+      "position": 98,
+      "inLanguage": "sa",
+      "text": "नातिशीतगुरुस्निग्धमविदाहि यथाव्रणम् | अन्नपानं व्रणहितं हितं चास्वपनं दिवा ||९८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Food and drinks that are not too cold, heavy and fatty, non-burning, according to the nature of ulcer are beneficial, while day-sleep is not suitable in these patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/99",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/99",
+      "position": 99,
+      "inLanguage": "sa",
+      "text": "स्तन्यानि जीवनीयानि बृंहणीयानि यानि च | उत्सादनार्थं निम्नानां व्रणानां तानि कल्पयेत् ||९९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Suitable food and medicines] For raising the depressed wounds galactogogues (stanyajanana), vitalizers (jeevaniya) and bulk promotives (brinhaniya) drugs should be applied. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/100",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/100",
+      "position": 100,
+      "inLanguage": "sa",
+      "text": "भूर्जग्रन्थ्यश्मकासीसमधोभागानि गुग्गुलुः | व्रणावसादनं तद्वत् कलविङ्ककपोतविट् ||१००||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly, bhurjagranthi (nodes in the tree of Butea utilis), asmakasisa (copper sulphate), purgatives, guggulu and excrement of sparrow and pigeon should be used for depressing the wounds. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/101",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/101",
+      "position": 101,
+      "inLanguage": "sa",
+      "text": "रुधिरेऽतिप्रवृत्ते तु च्छिन्ने च्छेद्येऽधिमांसके | कफग्रन्थिषु गण्डेषु वातस्तम्भानिलार्तिषु ||१०१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Indications and contraindications of agni karma (cauterization)]  Excessive hemorrhage after excision, excisable growths, kaphaja nodules, glands, stiffness and disorders due to vata, wounds with hidden pus and lymph, deep and firm;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/102",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/102",
+      "position": 102,
+      "inLanguage": "sa",
+      "text": "गूढपूयलसीकेषु गम्भीरेषु स्थिरेषु च | कलाप्तेषु [१] चाङ्गदेशेषु कर्माग्नेः सम्प्रशस्यते ||१०२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and after amputation of body part, cauterization is prescribed. The expert in cauterization should cauterize the spot with beeswax, oil, marrow, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/103",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/103",
+      "position": 103,
+      "inLanguage": "sa",
+      "text": "मधूच्छिष्टेन तैलेन मज्जक्षौद्रवसाघृतैः | तप्तैर्वा विविधैर्लोहैर्दहेद्दाहविशेषवित् ||१०३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician, expert in cauterization, may cauterize it with heated bee’s wax, oil, bone marrow, honey, fat or ghee or with various heated metallic instruments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/104",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/104",
+      "position": 104,
+      "inLanguage": "sa",
+      "text": "रूक्षाणां सुकुमाराणां गम्भीरान्मारुतोत्तरान् | दहेत् स्नेहमधूच्छिष्टैर्लोहैः क्षौद्रैस्ततोऽन्यथा ||१०४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Wounds deep and predominant in vata and in patients rough and delicate should be cauterized with fat or beeswax otherwise with iron stick or honey. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/105",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/105",
+      "position": 105,
+      "inLanguage": "sa",
+      "text": "बालदुर्बलवृद्धानां गर्भिण्या रक्तपित्तिनाम् | तृष्णाज्वरपरीतानामबलानां विषादिनाम् ||१०५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Cauterization should not be applied in children, debilitated, old persons, pregnant women, those suffering from internal hemorrhage, thirst, fever, weak and poisoned persons "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/106",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/106",
+      "position": 106,
+      "inLanguage": "sa",
+      "text": "नाग्निकर्मोपदेष्टव्यं स्नायुमर्मव्रणेषु च | सविषेषु च शल्येषु नेत्रकुष्ठव्रणेषु च ||१०६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and in wounds situated at ligaments and vital parts, poisoned, foreign body, ophthalmic and leprotic wounds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/107",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/107",
+      "position": 107,
+      "inLanguage": "sa",
+      "text": "रोगदोषबलापेक्षी मात्राकालाग्निकोविदः | शस्त्रकर्माग्निकृत्येषु क्षारमप्यवचारयेत् ||१०७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Kshara karma (application of alkali) and dhupana(fumigation)]  The physician conversant with dose, time and agni (heat) may apply alkali in cases amenable to surgical treatment and cauterization according to severity of disease and morbidity."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/108",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/108",
+      "position": 108,
+      "inLanguage": "sa",
+      "text": "कठिनत्वं व्रणा यान्ति गन्धैः सारैश्च धूपिताः | सर्पिर्मज्जवसाधूपैः शैथिल्यं यान्ति हि व्रणाः ||१०८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Wounds attain hardness by being fumigated with aromatic substances and heartwood. The wounds get softened if fumigated with ghrita, marrow or muscle-fat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/109",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/109",
+      "position": 109,
+      "inLanguage": "sa",
+      "text": "रुजः स्रावाश्च गन्धाश्च कृमयश्च व्रणाश्रिताः | शैथिल्यं मार्दवं चापि धूपनेनोपशाम्यति ||१०९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Through fumigation pain, discharges, odors, maggots, hardness and softness of wounds are removed. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/110",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/110",
+      "position": 110,
+      "inLanguage": "sa",
+      "text": "लोध्रन्यग्रोधशुङ्गानि खदिरस्त्रिफला घृतम् | प्रलेपो व्रणशैथिल्यसौकुमार्यप्रसाधनः ||११०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Lodhra, leaf-buds of nyagrodha, khadira, triphala and ghrita - this combination used as paste provides looseness and softness in wounds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/111",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/111",
+      "position": 111,
+      "inLanguage": "sa",
+      "text": "सरुजः कठिनाः स्तब्धा निरास्रावाश्च ये व्रणाः | यवचूर्णैः ससर्पिष्कैर्बहुशस्तान् प्रलेपयेत् ||१११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The wounds which are painful, hard, stiff and without discharge should be pasted frequently with barley powder mixed with ghrita."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/112",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/112",
+      "position": 112,
+      "inLanguage": "sa",
+      "text": "मुद्गषष्टिकशालीनां पायसैर्वा यथाक्रमम् | सघृतैर्जीवनीयैर्वा तर्पयेत्तानभीक्ष्णशः ||११२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Wounds may be saturated by applying frequently the paste of payasa (cereals cooked with milk) made of mudga, shashtika and shali rice or jivaniya drugs mixed with ghrita."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/113",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/113",
+      "position": 113,
+      "inLanguage": "sa",
+      "text": "ककुभोदुम्बराश्वत्थलोध्रजाम्बवकट्फलैः | त्वचमाश्वेव गृह्णन्ति त्वक्चूर्णैश्चूर्णिता व्रणाः ||११३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[External applications] By dusting the wounds with the powders of barks of kakubha (Termalia arjuna), udumbara, asvattha, lodhra (Symplocos racemosa Roxb), jambu (Eugenia jambolana Lam) and katphala (Myrica esculenta Buch-Ham) they heals the skin quickly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/114",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/114",
+      "position": 114,
+      "inLanguage": "sa",
+      "text": "मनःशिलैला [१] मञ्जिष्ठा लाक्षा च रजनीद्वयम् | प्रलेपः सघृतक्षौद्रस्त्वग्विशुद्धिकरः परः ||११४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Manashila (Realgar), manjishtha, lac, haridra and daruharidra used as paste with ghee and honey is an excellent cleanser of skin."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/115",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/115",
+      "position": 115,
+      "inLanguage": "sa",
+      "text": "अयोरजः सकासीसं त्रिफलाकुसुमानि च | करोति लेपः कृष्णत्वं [२] सद्य एव नवत्वचि ||११५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The paste prepared by bhasmas of iron, kasisa and triphala (haritaki,vibhitaki and amalaki) flowers provide blackness in the newly formed skin quickly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/116",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/116",
+      "position": 116,
+      "inLanguage": "sa",
+      "text": "कालीयकनताम्रास्थिहेमकान्तारसोत्तमैः [३] | लेपः सगोमयरसः सवर्णीकरणः परः ||११६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kaliyaka (Jateorhiza palmata Miers), nata /tagara (Valeriana wallichii DC), mango seeds, nagakeshara, iron and triphala powder mixed with cow-dung juice make an excellent paste for reviving normal color in skin."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/117",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/117",
+      "position": 117,
+      "inLanguage": "sa",
+      "text": "ध्यामकाश्वत्थनिचुलमूलं लाक्षा सगैरिका | सहेमश्चामृतासङ्गः कासीसं चेति वर्णकृत् ||११७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Roots of dhyamaka, ashvattha and nichula (Barringtonia acutangula Linn), lac, gairic(red-ochre), nagakeshara and kasisa – These restore the natural colour of the skin."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/118",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/118",
+      "position": 118,
+      "inLanguage": "sa",
+      "text": "चतुष्पदानां त्वग्लोमखुरशृङ्गास्थिभस्मना | तैलाक्ता चूर्णिता भूमिर्भवेल्लोमवती पुनः ||११८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The hairless spots are smeared with oil and dusting with the ash of skin, hair, hoof, horns and bone of quadrupeds, reproduces hairs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/119",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/119",
+      "position": 119,
+      "inLanguage": "sa",
+      "text": "षोडशोपद्रवा ये च व्रणानां परिकीर्तिताः | तेषां चिकित्सा निर्दिष्टा यथास्वं स्वे चिकित्सिते ||११९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment of sixteen complications of wounds has been mentioned in their respective contexts."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/120",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/120",
+      "position": 120,
+      "inLanguage": "sa",
+      "text": "तत्र श्लोकौ-  द्वौ व्रणौ व्रणभेदाश्च परीक्षा दुष्टिरेव च | स्थानानि गन्धाः स्रावाश्च सोपसर्गाः क्रियाश्च याः ||१२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Summary] Now the summing up verses –  Two types of wounds, kinds of wounds, examination of wounds, defects, locations, odors, discharges, complications and treatment modalities are described. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/121",
+      "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25/121",
+      "position": 121,
+      "inLanguage": "sa",
+      "text": "व्रणाधिकारे सप्रश्नमेतन्नवकमुक्तवान् | मुनिर्व्याससमासाभ्यामग्निवेशाय धीमते ||१२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These topics after queries have been described in brief as well details by the sage to the wise Agnivesha in the chapter on treatment of wound (Dwivraniya Chikitsa). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25"
+      }
+    }
+  ]
+}

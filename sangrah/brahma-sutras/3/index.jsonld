@@ -1,0 +1,44 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/brahma-sutras/3",
+  "url": "https://www.siva.sh/brahma-sutras/3",
+  "lite:kind": "chapter",
+  "position": 3,
+  "name": "Chapter 3 - Sadhana",
+  "alternativeHeadline": "अध्याय ३ - साधना",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/brahma-sutras"
+  },
+  "lite:totalSections": 4,
+  "lite:totalVerses": 186,
+  "lite:chapterType": "sectioned",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/brahma-sutras/3/1",
+      "lite:sha256": "7b7575bb71035437e363b58419943ef537ff87e588f26600a2eb0efe02991173"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/brahma-sutras/3/2",
+      "lite:sha256": "cb878a25443967ab2edcebe237fd2c8198865bcd9329c6e65296223df583e751"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/brahma-sutras/3/3",
+      "lite:sha256": "c87692c07298802bb6549704812499ce1f1959febf1fb08bc927a0eac57b5fe5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/brahma-sutras/3/4",
+      "lite:sha256": "bd657a5506883994c311f87643a0224ea7ae59ad32332d0761a5cb15d68afe35"
+    }
+  ]
+}

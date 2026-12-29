@@ -1,0 +1,1212 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10",
+  "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10",
+  "lite:kind": "chapter",
+  "position": 10,
+  "name": "The nursing and management of pregnant women",
+  "alternativeHeadline": "गर्भिणीव्याकरणशारीरम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana"
+  },
+  "lite:totalVerses": 70,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/1",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो गर्भिणीव्याकरणं शारीरं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, we shall explain the physiology of the pregnant woman."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/2",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus spoke Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/3",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "गर्भिणी प्रथमदिवसात् प्रभृति नित्यं प्रहृष्टा शुच्यलङ्कृता शुक्लवसना शान्तिमङ्गलदेवताब्राह्मणगुरुपरा च भवेत्, मलिनविकृतहीनगात्राणि न स्पृशेत्, दुर्गन्धदुर्दर्शनानि परिहरेत्, उद्वेजनीयाश्च कथाः, शुष्कं पर्युषितं कुथितं क्लिन्नं चान्नं नोपभुञ्जीत, बहिर्निष्क्रमणं शून्यागारचैत्यश्मशानवृक्षाश्रयान् क्रोधमयशस्करांश्च  भावानुच्चैर्भाष्यादिकं च परिहरेद्यानि च गर्भं व्यापादयन्ति, न चाभीक्ष्णं तैलाभ्यङ्गोत्सादनादीनि सेवेत, न चायासयेच्छरीरं, पूर्वोक्तानि च परिहरेत्, शयनासनं मृद्वास्तरणं नात्युच्चमपाश्रयोपेतमसम्बाधं च विदध्यात्, हृद्यं द्रवमधुरप्रायं स्निग्धं दीपनीयसंस्कृतं च भोजनं भोजयेत्, सामान्यमेतदाप्रसवात् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From the first day of pregnancy, a woman should always be cheerful, pure, adorned, dressed in white, and devoted to peaceful and auspicious deities, as well as her Brahmin guru. She should avoid contact with impure, malformed, and foul-smelling objects, should stay away from disturbing conversations, and should not consume dry, stale, overheated, or damp food. She must avoid going outside to empty places, cremation grounds, or under trees that may induce anger and worry. She should also refrain from speaking loudly, which can disturb the fetus, and should not indulge in frequent oil massages or exhausting physical activities. The woman should maintain a comfortable posture while sleeping, with a soft bedding that is not too high or too constricting. She should consume pleasing, light, sweet, oily, and well-prepared food that is easy to digest. This general guideline is applicable throughout her pregnancy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/4",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "विशेषतस्तु गर्भिणी प्रथमद्वितीयतृतीयमासेषु मधुरशीतद्रवप्रायमाहारमुपसेवेत; विशेषतस्तु तृतीये षष्टिकौदनं पयसा भोजयेत्, चतुर्थे दध्ना, पञ्चमे पयसा, षष्ठे सर्पिषेत्येके; चतुर्थे पयोनवनीतसंसृष्टमाहारयेज्जाङ्गलमांससहितं हृद्यमन्नं च भोजयेत्, पञ्चमे क्षीरसर्पिःसंसृष्टं , षष्ठे श्वदंष्ट्रासिद्धस्य सर्पिषो मात्रां पाययेद् यवागूं वा, सप्तमे सर्पिः पृथक्पर्ण्यादिसिद्धम्, एवमाप्यायते गर्भः; अष्टमे बदरोदकेन बलातिबलाशतपुष्पापललपयोदधिमस्तुतैललवणमदनफलमधुघृतमिश्रेणास्थापयेत् पुराणपुरीषशुद्ध्यर्थमनुलोमनार्थं च वायोः, ततः पयोमधुरकषायसिद्धेन तैलेनानुवासयेत्, अनुलोमे हि वायौ सुखं प्रसूयते निरुपद्रवा च भवति, अत ऊर्ध्वं स्निग्धाभिर्यवागूभिर्जाङ्गलरसैश्चोपक्रमेदाप्रसवकालात्; एवमुपक्रान्ता स्निग्धा बलवती सुखमनुपद्रवा प्रसूयते ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In particular, during the first, second, and third months of pregnancy, a woman should consume sweet and cool, liquid-like foods. Specifically, in the third month, she should be fed rice with milk. In the fourth month, she can have food mixed with yogurt, in the fifth month, food with milk, and in the sixth month, food with clarified butter. Some suggest that in the fourth month, she should consume a meal made with milk and fresh ghee, along with hearty foods that include wild meat. In the fifth month, she can have food mixed with milk and ghee, and in the sixth month, she should take clarified butter in moderation, along with barley. In the seventh month, she can have clarified butter separately with leaves. This way, the fetus is nourished. In the eighth month, she should consume a mixture of water from the badara fruit, strong herbs, and milk, along with oils, salt, and honey to promote health and purification of the body. After that, she should use sweet, bitter, and astringent milk for anointing, as this helps in a smooth delivery and keeps her free from complications. Therefore, with a nourishing and wholesome diet, she will have a safe and comfortable delivery."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/5",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "नवमे मासि सूतिकागारमेनां प्रवेशयेत् प्रशस्ते तिथ्यादौ | तत्रारिष्टं  ब्राह्मणक्षत्रियवैश्यशूद्राणां श्वेतरक्तपीतकृष्णेषु भूमिप्रदेशेषु बिल्वन्यग्रोधतिन्दुकभल्लातकनिर्मितसर्वागारं [६] यथासङ्ख्यं तन्मयपर्यङ्कं समुपलिप्तभित्तिं सुविभक्तपरिच्छदं प्राग्द्वारं दक्षिणद्वारं वाऽष्टहस्तायतं चतुर्हस्तविस्तृतं रक्षामङ्गलसम्पन्नं विधेयम् ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the ninth month, she should be admitted into the postpartum chamber on an auspicious day. There, a place should be prepared for her made of materials like bilva, nyagrodha, tinduka, and bhallataka, suitable for Brahmins, Kshatriyas, Vaishyas, and Shudras, in regions with white, red, yellow, or black soil. This chamber should be constructed according to the prescribed numbers, with well-plastered walls, a comfortable bed, and adorned with a proper canopy. It should have a doorway facing east or south, measuring eight hastas in length and four hastas in width, and be endowed with protective and auspicious elements."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/6",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "जाते हि शिथिले कुक्षौ मुक्ते हृदयबन्धने | सशूले जघने नारी ज्ञेया सा तु प्रजायिनी ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As soon as the abdomen loosens and the heart's bond is released, the woman with a protruding belly is known to be in labor."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/7",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "तत्रोपस्थितप्रसवायाः कटीपृष्ठं प्रति समन्ताद्वेदना भवत्यभीक्ष्णं  पुरीषप्रवृत्तिर्मूत्रं प्रसिच्यते योनिमुखाच्छ्लेष्मा च ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "At that time, for the impending delivery, there is severe pain all around the back and abdomen; there is a discharge of feces and urine, and mucus is secreted from the vaginal opening."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/8",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "प्रजनयिष्यमाणां कृतमङ्गलस्वस्तिवाचनां कुमारपरिवृतां पुन्नामफलहस्तां स्वभ्यक्तामुष्णोदकपरिषिक्तामथैनां सम्भृतां यवागूमाकण्ठात् पाययेत्, ततः कृतोपधाने मृदुनि  विस्तीर्णे शयने स्थितामाभुग्नसक्थीमुत्तानामशङ्कनीयाश्चतस्रः स्त्रियः परिणतवयसः प्रजननकुशलाः कर्तितनखाः  परिचरेयुरिति ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For a woman about to give birth, surrounded by auspicious chants and well-wishing, having her hands adorned with the fruits of blessings, and having been purified with warm water, she should drink a mixture of barley flour. After this, while she is lying on a soft, expansive bed, three women who are mature, skilled in childbirth, and of capable hands should assist her."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/9",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": " अथास्या विशिखान्तरमनुलोममनुसुखमभ्यज्यानुब्रूयाच्चैतामेका  - सुभगे प्रवाहस्वेति, नचाप्राप्तावी प्रवाहस्व, ततो विमुक्ते गर्भनाडीप्रबन्धे सशूलेषु श्रोणिवङ्क्षणबस्तिशिरःसु च प्रवाहेथाः शनैः शनैः, ततो गर्भनिर्गमे प्रगाढं, ततो गर्भे योनिमुखं प्रपन्ने गाढतरमाविशल्यभावात्; अकालप्रवाहणाद्बधिरं मूकं कुब्जं व्यस्तहनुमूर्ध्वाभिघातिनं  कासश्वासशोषोपद्रुतं विकटं वा जनयति ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, having applied oil to her vagina in the direction of the hair, she should recite this verse once: \"O fortunate one, flow! Do not flow before it is time. Then, when the connection of the umbilical cord is severed, in the painful hip joints, groin, and head of the bladder, you should flow slowly, slowly. Then, when the child emerges, flow strongly. Then, when the child has entered the mouth of the vagina, flow even more strongly, due to the feeling of being pierced. An untimely flow can result in a child who is deaf, mute, hunchbacked, has jaw paralysis, head injuries, coughs, wheezes, and is emaciated.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/10",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "तत्र प्रतिलोममनुलोमयेत्, प्राञ्जलमाकर्षेत् ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There, one should perform both the opposite (contrary) and the agreeable (conformable) actions, and attract in a state of pranjali (with folded hands)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/11",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": " गर्भसङ्गे तु योनिं धूपयेत् कृष्णसर्पनिर्मोकेण पिण्डीतकेन वा, बध्नीयाद्धिरण्यपुष्पीमूलं हस्तपादयोः, धारयेत् सुवर्चलां विशल्यां वा ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of conception, the vagina should be fumigated with either the black snake preparation or the ball preparation, bind the root of the golden flower on the hands and feet, and hold a radiant or healing (injury-free) object."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/12",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "अथ जातस्योल्बं  मुखं च सैन्धवसर्पिषा विशोध्य, घृताक्तं मूर्ध्नि पिचुं दद्यात्; ततो नाभिनाडीमष्टाङ्गुलमायम्य सूत्रेण बद्ध्वा छेदयेत्, तत्सूत्रैकदेशं च कुमारस्य  ग्रीवायां सम्यग् बध्नीयात् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, after cleansing the face of the newborn with salt butter, he should apply ghee to the head and give it a cotton swab. Then, taking the umbilical cord, stretch it eight finger-breadths and tie it with a thread, and bind one part of that thread properly around the neck of the child."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/13",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "अथ कुमारं शीताभिरद्भिराश्वास्य जातकर्मणि कृते मधुसर्पिरनन्तचूर्णमङ्गुल्याऽनामिकया  लेहयेत्; ततो बलातैलेनाभ्यज्य, क्षीरवृक्षकषायेण सर्वगन्धोदकेन वा रूप्यहेमप्रतप्तेन वा वारिणा स्नापयेदेनं कपित्थपत्रकषायेण वा कोष्णेन यथाकालं यथादोषं यथाविभवं च ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, while comforting the child with soothing things, after the birth rituals, he should feed the child with honey mixed with ghee and finely ground herbs using the little finger. Then, anoint the child with warm oil, bathe him in milk decoction, or with water infused with all fragrant substances, or in water heated with silver or gold. The bathing should be done with warmth according to the proper time, the doshas, and the situation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/14",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "धमनीनां हृदिस्थानां विवृतत्वादनन्तरम् | चतूरात्रात्त्रिरात्राद्वा स्त्रीणां स्तन्यं प्रवर्तते ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After the opening of the arteries situated in the heart, milk flows in women either after four days or after three nights."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/15",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "तस्मात् प्रथमेऽह्नि मधुसर्पिरनन्तमिश्रं  मन्त्रपूतं त्रिकालं पाययेत्, द्वितीये लक्ष्मणासिद्धं सर्पिः, तृतीये च; ततः प्राङ्निवारितस्तन्यं मधुसर्पिः स्वपाणितलसम्मितं द्विकालं पाययेत् ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore, on the first day, she should consume honey mixed with ghee, prepared with mantras, in three doses. On the second day, ghee made from Lakshmana is to be taken, and on the third day as well; thereafter, she should drink honey-ghee for two doses, measured with her own hand."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/16",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "अथ सूतिकां बलातैलाभ्यक्तां वातहरौषधनिष्क्वाथेनोपचरेत् | सशेषदोषां तु तदहः पिप्पलीपिप्पलीमूलहस्तिपिप्पलीचित्रकशृङ्गवेरचूर्णं गुडोदकेनोष्णेन  पाययेत्, एवं द्विरात्रं त्रिरात्रं वा कुर्यादादुष्टशोणितात् | विशुद्धे ततो विदारिगन्धादिसिद्धां स्नेहयवागूं क्षीरयवागूं वा पाययेत्त्रिरात्रम् | ततो यवकोलकुलत्थसिद्धेन जाङ्गलरसेन शाल्योदनं भोजयेद्बलमग्निबलं चावेक्ष्य | अनेन विधिनाऽध्यर्धमासमुपसंस्कृता विमुक्ताहाराचारा विगतसूतिकाभिधाना स्यात्, पुनरार्तवदर्शनादित्येके ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, the woman who has given birth should be treated with a decoction of Vata-reducing herbs. On that day, she should consume a warm mixture of Pippali, Pippali root, and Chitraka, along with the powder of Shringavera mixed with jaggery and water. This should be done for two or three nights if there is any remaining dosha.   When she is purified, she should drink a decoction made from Vidarigandha or Yavagu three times for three nights. Then, considering her strength and fire, she should be fed Shali rice cooked with Jangala rasa.   Following this procedure, she will be in a purified state and will no longer be referred to as one who has given birth after half a month of proper care, as some say it is due to the sight of a disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/17",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": " धन्वभूमिजातां तु सूतिकां घृततैलयोरन्यतरस्य मात्रां पाययेत् पिप्पल्यादिकषायानुपानां, स्नेहनित्या च स्यात्त्रिरात्रं पञ्चरात्रं वा बलवती ; अबलां  यवागूं पाययेत्त्रिरात्रं पञ्चरात्रं वा | अत ऊर्ध्वं स्निग्धेनान्नसंसर्गेणोपचरेत् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For a woman who has given birth and is from the lineage of wealth, she should drink a measured quantity of either ghee or oil mixed with decoction of Pippali and similar herbs for three to five nights.   If she is weak, she should drink Yavagu for three to five nights. Furthermore, she should be treated with the utmost care without any contact with greasy food. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/18",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": " प्रायशश्चैनां प्रभूतेनोष्णोदकेन परिषिञ्चेत्, क्रोधायासमैथुनादींश्च परिहरेत् ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Generally, she should be bathed with warm water, and activities that cause anger, exertion, or sexual intercourse should be avoided. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/19",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "मिथ्याचारात् सूतिकाया यो व्याधिरुपजायते | स कृच्छ्रसाध्योऽसाध्यो वा भवेदत्यपतर्पणात् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From false practices, the disorders that arise in a postpartum woman become either difficult to cure or incurable due to excessive depletion. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/20",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "तस्मात्तां देशकालौ च व्याधिसात्म्येन कर्मणा | परीक्ष्योपचरेन्नित्यमेवं नात्ययमाप्नुयात्  ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore, one should always assess the suitability of the treatment according to the time, place, and nature of the disease, so that one does not incur excessive suffering."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/21",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "अथापराऽपतन्त्यानाहाध्मानौ कुरुते, तस्मात् कण्ठमस्याः केशवेष्टितयाऽङ्गुल्या प्रमृजेत्, कटुकालाबुकृतवेधनसर्षपसर्पनिर्मोकैर्वा कटुतैलविमिश्रैर्योनिमुखं धूपयेत्, लाङ्गलीमूलकल्केन वाऽस्याः  पाणिपादतलमालिम्पेत्, मूर्ध्नि वाऽस्या  महावृक्षक्षीरमनुसेचयेत्, कुष्ठलाङ्गलीमूलकल्कं वा मद्यमूत्रयोरन्यतरेण पाययेत्, शालमूलकल्कं  वा पिप्पल्यादिं वा मद्येन, सिद्धार्थककुष्ठलाङ्गलीमहावृक्षक्षीरमिश्रेण सुरामण्डेन वाऽऽस्थापयेत्, एतैरेव सिद्धेन सिद्धार्थकतैलेनोत्तरबस्तिं दद्यात्, स्निग्धेन वा कृत्तनखेन हस्तेनापहरेत् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When labor is obstructed, causing bloating and discomfort, gently massage the woman's throat with a finger wrapped in hair. Fumigate her vaginal opening with mustard oil mixed with the roots of Katuka, Alabu, or snake skin, or apply the paste of Langali root to the palms and soles of her feet. Pour milk from a large tree over her head. Alternatively, give her the paste of Kushta and Langali root mixed with either alcohol or urine to drink. Administer a paste of Shala root or Pippali mixed with alcohol. Use an enema of Siddharthaka mixed with Kushta, Langali root, and milk of a large tree or with fermented liquor. Administer an enema with medicated Siddharthaka oil, or manually assist with lubricated, clean nails."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/22",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "प्रजातायाश्च नार्या रूक्षशरीरायास्तीक्ष्णैरविशोधितं  रक्तं वायुना तद्देशगतेनातिसंरुद्धं नाभेरधः पार्श्वयोर्बस्तौ बस्तिशिरसि वा ग्रन्थिं करोति; ततश्च नाभिबस्त्युदरशूलानि भवन्ति, सूचीभिरिव निस्तुद्यते भिद्यते दीर्यत  इव च पक्वाशयः, समन्तादाध्मानमुदरे मूत्रसङ्गश्च भवतीति मक्कल्ललक्षणम् | तत्र वीरतर्वादिसिद्धं जलमुषकादिप्रतीवापं पाययेत्, यवक्षारचूर्णं वा सुखोदकेन पिप्पल्यादिक्वाथेन वा, पिप्पल्यादिचूर्णं वा सुरामण्डेन, वरुणादिक्वाथं वा पञ्चकोलैलाप्रतीवापं, पृथक्पर्ण्यादिक्वाथं वा भद्रदारुमरिचसंसृष्टं, पुराणगुडं वा त्रिकटुकचतुर्जातककुस्तुम्बुरुमिश्रं खादेत्, अच्छं वा पिबेदरिष्टमिति ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In a woman who has just given birth, if she has a dry body and the impure blood has not been cleansed, the vitiated Vayu accumulates in the lower part of the navel, sides, bladder, or the head of the bladder, forming a knot. This leads to pain in the navel, bladder, and abdomen. The sensation is as if needles are pricking, splitting, or tearing the intestines, and there is bloating throughout the abdomen along with urinary retention. This condition is known as \"Makkalla.\"  For treatment, water medicated with Veerataru and other herbs, or a decoction made with Yava Kshara powder in warm water or Pippali decoction, should be given. Alternatively, a mixture of Pippali powder and fermented liquor, or a decoction of Varuna and other herbs combined with Panchakola and Ila, or a decoction of Prithakparni mixed with Bhadradaru and Maricha, or old jaggery mixed with Trikatu, Chaturjata, and Kustumburu should be consumed. Additionally, Arishta liquor can be taken."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/23",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": " अथ बालं क्षौमपरिवृतं क्षौमवस्त्रास्तृतायां  शय्यायां शाययेत्, पीलुबदरीनिम्बपरूषकशाखाभिश्चैनं परिवीजयेत्, मूर्ध्नि चास्याहरहस्तैलपिचुमवचारयेत्, धूपयेच्चैनं रक्षोघ्नैर्धूपैः, रक्षोघ्नानि चास्य पाणिपादशिरोग्रीवास्ववसृजेत्, तिलातसीसर्षपकणांश्चात्र प्रकिरेत्, अधिष्ठाने चाग्निं प्रज्वालयेत्, व्रणितोपासनीयं चावेक्षेत ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, the child should be wrapped in linen cloth and laid on a bed covered with linen sheets. The child should be fanned with branches of Peelu, Badari, Neem, and Parushaka trees. Daily, oil-soaked cotton pads should be placed on the child's head. The child should also be fumigated with protective herbs, and these protective herbs should be applied to the hands, feet, head, and neck. Sesame seeds, flaxseeds, and mustard seeds should be scattered around, and a fire should be kindled nearby. Care for the wounds as instructed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/24",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "ततो दशमेऽहनि मातापितरौ कृतमङ्गलकौतुकौ स्वस्तिवाचनं कृत्वा नाम कुर्यातां यदभिप्रेतं नक्षत्रनाम वा ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, on the tenth day, after the parents perform auspicious rituals and ceremonies, they should conduct the Swastivachana (a blessing ceremony) and give the child a name, either one of their choice or based on the constellation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/25",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "ततो यथावर्णं धात्रीमुपेयान्मध्यमप्रमाणां मध्यमवयस्का(सा)मरोगां शीलवतीमचपलामलोलुपामकृशामस्थूलां प्रसन्नक्षीरामलम्बौष्ठीमलम्बोर्ध्वस्तनीमव्यङ्गामव्यसनिनीं जीवद्वत्सां दोग्ध्रीं वत्सलामक्षुद्रकर्मिणीं कुले जातामतो भूयिष्ठैश्च गुणैरन्वितां श्मामामारोग्यबलवृद्धये बालस्य | तत्रोर्ध्वस्तनी करालं कुर्यात्, लम्बस्तनी नासिकामुखं छादयित्वा मरणमापादयेत् | ततः प्रशस्तायां तिथौ शिरःस्नातमहतवाससमुदङ्मुखं शिशुमुपवेश्य धात्रीं प्राङ्मुखीं चोपवेश्य दक्षिणं स्तनं धौतमीषत्परिस्रुतमभिमन्त्र्य मन्त्रेणानेन पाययेत् ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, according to the prescribed qualities, the wet nurse should be selected. She should be of medium stature, middle-aged, healthy, virtuous, not hasty, not greedy, neither too thin nor too fat, with abundant milk, firm lips, well-formed and firm breasts, free from deformities, without any vices, having a living child, capable of nursing, affectionate, and engaged in noble tasks. She should be born in a good family and possess many good qualities for the health, strength, and growth of the child.  If her breasts are too firm, it may cause the infant to develop a stiff jaw; if they are too saggy, covering the infant’s nose and mouth may lead to death.   Then, on an auspicious day, having bathed the child and dressed him in fine clothes, the nurse should sit facing east and the child should be positioned to face north. The right breast, which has been cleaned and slightly dripping, should be given to the child after being enchanted with the following mantra."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/26",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "‘चत्वारः सागरास्तुभ्यं स्तनयोः क्षीरवाहिनः | भवन्तु सुभगे नित्यं बालस्य बलवृद्धये ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"May the four oceans continuously flow as milk in your breasts, O fortunate one, for the constant growth and strength of the child.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/27",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "पयोऽमृतरसं पीत्वा कुमारस्ते शुभानने | दीर्घमायुरवाप्नोतु देवाः प्राश्यामृतं यथा ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"By drinking the milk, which is like the nectar of immortality, may your child, O beautiful-faced one, attain a long life just as the gods obtain immortality by consuming nectar.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/28",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": " अतोऽन्यथा नानास्तन्योपयोगस्यासात्म्याद्व्याधिजन्म भवति ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Otherwise, due to the unsuitability of using various other types of milk, the child may develop diseases.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/29",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": " अपरिस्रुतेऽप्यतिस्तब्धस्तन्यपूर्णस्तनपानादुत्सुहितस्रोतसः शिशोः कासश्वासवमीप्रादुर्भावः | तस्मादेवंविधानां  स्तन्यं न पाययेत् ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Even when the milk does not flow, excessive rigidity due to full breasts leads to blockages in the channels, causing the child to develop coughing, breathing difficulties, and vomiting. Therefore, such milk should not be given.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/30",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "क्रोधशोकावात्सल्यादिभिश्च स्त्रियाःस्तन्यनाशो भवति | अथास्याः क्षीरजननार्थं सौमनस्यमुत्पाद्ययवगोधूमशालिषष्टिकमांसरससुरासौवीरकपिण्याकलशुनमत्स्यकशेरुकशृङ्गाटक- बिसविदारिकन्दमधुकशतावरीनालिकालाबूकालशाकप्रभृतीनि विदध्यात् ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Due to anger, grief, affection, and similar emotions, the milk of women dries up. To promote milk production, pleasantness should be cultivated, and she should be given barley, wheat, Shali rice, Shashtika rice, meat soup, Surā (a fermented drink), Souvira, Pinyāka (oilcake), garlic, fish, bones of Kasheruka (a fish), Shringataka, lotus stalks, Vidari root, licorice, Shatavari, Nalika, Alabu, and various kinds of leafy vegetables.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/31",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "अथास्याः स्तन्यमप्सु परीक्षेत; तच्चेच्छीतलममलं तनु शङ्खावभासमप्सु न्यस्तमेकीभावं गच्छत्यफेनिलमतन्तुमन्नोत्प्लवतेऽवसीदति  वा तच्छुद्धमिति विद्यात्, तेन कुमारस्यारोग्यं शरीरोपचयो बलवृद्धिश्च भवति | न च क्षुधितशोकार्तश्रान्तप्रदुष्टधातुगर्भिणीज्वरितातिक्षीणातिस्थूलविदग्धभक्तविरुद्धाहारतर्पितायाः  स्तन्यं पाययेत्; नाजीर्णौषधं च बालं, दोषौषधमलानां  तीव्रवेगोत्पत्तिभयात् ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Then the milk should be tested in water. If it is clear, pure, and resembles the conch shell, it is considered pure; otherwise, if it is foamy, thick, or has a singular consistency, it is known to be impure. The health of the child, the nourishment of the body, and the increase in strength will be ensured with pure milk. One should not give milk that is from a person suffering from hunger, sorrow, fatigue, or any serious illness, as well as milk from someone who has consumed improper food or is afflicted by any disorders, due to the fear of inducing a violent reaction in the child. Nor should any decoction be given to the child in cases of indigestion or if there is a strong imbalance in the doshas.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/32",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "भवन्ति चात्र- धात्र्यास्तु गुरुभिर्भोज्यैर्विषमैर्दोषलैस्तथा | दोषा देहे प्रकुप्यन्ति ततः स्तन्यं प्रदुष्यति ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"It is said here that if the milk is consumed by the mother, who is afflicted by various disorders and imbalanced doshas, the doshas in the body will aggravate, leading to the contamination of the milk.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/33",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "मिथ्याहारविहारिण्या दुष्टा वातादयः स्त्रियाः | दूषयन्ति पयस्तेन शारीरा व्याधयः शिशोः | भवन्ति कुशलस्तांश्च भिषक् सम्यग्विभावयेत् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"When women engage in improper diet and lifestyle, they cause the aggravation of Vata and other doshas, which contaminate the milk and lead to diseases in the body of the child. Thus, the physician should carefully evaluate these conditions.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/34",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "अङ्गप्रत्यङ्गदेशे तु रुजा यत्रास्य जायते | मुहुर्मुहुः स्पृशति तं स्पृश्यमाने च रोदिति ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"In the part of the body where pain arises, it repeatedly causes the child to cry whenever it is touched.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/35",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "निमीलिताक्षो मूर्धस्थे शिरो रोगे न धारयेत् | बस्तिस्थे मूत्रसङ्गार्तो रुजा तृष्यति मूर्च्छति ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The eyes closed, the head does not hold the pain in case of a head disease; when the bladder is filled and the person suffers from urinary retention, pain leads to thirst and fainting.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/36",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "विण्मूत्रसङ्गवैवर्ण्यच्छर्द्याध्मानान्त्रकूजनैः | कोष्ठे दोषान् विजानीयात् सर्वत्रस्थांश्च रोदनैः ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"By the color of the urine retention and the presence of vomiting and bloating, one should understand the doshas in the body; the cries indicate distress in all areas.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/37",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": " तेषु यथाभिहितं मृद्वच्छेदनीयमौषधं मात्रया क्षीरपस्य क्षीरसर्पिषा संयुक्तं विदध्यात्, धात्र्याश्च केवलं, क्षीरान्नादस्यात्मनि  धात्र्याश्च पूर्ववत्, अन्नादस्य कषायादीनात्मन्येव न धात्र्याः ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"In those cases, as previously mentioned, the softening medicinal substance should be combined in the appropriate quantity with milk or clarified butter, and used specifically as directed for the patient; this should be done without any change in the composition of the diet.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/38",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": " तत्र मासादूर्ध्वं क्षीरपायाङ्गुलिपर्वद्वयग्रहणसम्मितामौषधमात्रां विदध्यात्, कोलास्थिसम्मितां कल्कमात्रां क्षीरान्नादाय, कोलसम्मितामन्नादायेति ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"There, from the month onward, the medicinal quantity of milk should be measured based on the size of the patient's thumb and two fingers, and a paste made from a corresponding amount of the ingredients should be added to the milk diet, ensuring the proper measurement of both the paste and the food.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/39",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": " येषां गदानां ये योगाः प्रवक्ष्यन्तेऽगदङ्कराः | तेषु तत्कल्कसंलिप्तौ पाययेत शिशुं स्तनौ ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Those combinations of remedies for the diseases will be explained; in those, the paste should be mixed and given to the infant through breastfeeding.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/40",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "एकं द्वे त्रीणि चाहानि वातपित्तकफज्वरे | स्तन्यपायाहितं सर्पिरितराभ्यां यथार्थतः ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One, two, or three times according to the nature of the Vata, Pitta, and Kapha fevers, the clarified butter should be given with the other two preparations appropriately.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/41",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "न च तृष्णाभयादत्र पाययेत शिशुं स्तनौ | विरेकबस्तिवमनान्यृते कुर्याच्च नात्ययात् ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Nor should the breast milk be given to the child out of fear of thirst; except after proper procedures like enema or vomiting, one should not exceed the limit.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/42",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "मस्तुलुङ्गक्षयाद्यस्य वायुस्ताल्वस्थि नामयेत् | तस्य तृड्दैन्ययुक्तस्य सर्पिर्मधुरकैः शृतम् ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"If the air causes a disturbance in the upper part of the body due to the depletion of the skull, then for one who is affected by this condition, ghee mixed with sweet substances should be administered.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/43",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "पानाभ्यञ्जनयोर्योज्यं शीताम्बूद्वेजनं तथा |  वातेनाध्मापितां नाभिं सरुजां तुण्डिसञ्ज्ञिताम् ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The navel, which is agitated by the air and is called 'Tundisha,' should be treated with cold water and appropriate drinks.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/44",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "मारुतघ्नैः प्रशमयेत् स्नेहस्वेदोपनाहनैः | गुदपाके तु बालानां पित्तघ्नीं कारयेत् क्रियाम् | रसाञ्जनं विशेषेण पानालेपनयोर्हितम् ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"It should be pacified with the remedies that eliminate the air, along with oil and sweat applications. For children with a disorder in the rectum, a procedure should be performed that counteracts bile, specifically using Rasanjana for drinking and applying.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/45",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": " क्षीराहाराय सर्पिः पाययेत् सिद्धार्थकवचामांसीपयस्यापामार्गशतावरीसारिवाब्राह्मीपिप्पलीहरिद्राकुष्ठसैन्धवसिद्धं, क्षीरान्नादाय मधुकवचापिप्पलीचित्रकत्रिफलासिद्धम्, अन्नादाय द्विपञ्चमूलीक्षीरतगरभद्रदारुमरिचमधुकविडङ्गद्राक्षर्धिब्राह्मीसिद्धं  ; तेनारोग्यबलमेधायूंषि शिशोर्भवन्ति ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"For a milk diet, the child should be given clarified butter mixed with Siddhārthaka, Kavacham, Mānsī, Aṃārgā, Śatavari, Sārvī, Pippalī, Haridrā, Kuṣṭha, and Saindhava. From milk, medicines like Madhu, Kavachā, Pippalī, Chitraka, and Trifala should be prepared. From food, mixtures of Dvi-Pañcamūlī, Kṣīra, Tagara, Bhadradarū, Marica, Madhu, Vīḍaṅga, and Drakṣā should be given. These enhance the health, strength, and intellect of the child.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/46",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "बालं पुनर्गात्रसुखं गृह्णीयात्, न चैनं तर्जयेत्, सहसा न प्रतिबोधयेद्वित्रासभयात्, सहसा नापहरेदुत्क्षिपेद्वा वातादिविघातभयात्, नोपवेशयेत् कौब्ज्यभयात्, नित्यं चैनमनुवर्तेत प्रियशतैरजिघांसुः; एवमविहतमना ह्यभिवर्धते नित्यमुदग्रसत्त्वसम्पन्नो नीरोगः सुप्रसन्नमनाश्च भवति | वातातपविद्युत्प्रभापादपलताशून्यागारनिम्नस्थानग्रहच्छायादिभ्यो दुर्ग्रहोपसर्गतश्च बालं रक्षेत् ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The child should be held gently and not scolded. One should not wake him suddenly out of fear or alarm, nor should he be forcefully removed or thrown due to fear of wind or other disturbances. The child should not be made to sit up due to fear of falling. One should continuously be attentive to him, without any harmful intentions. Thus, the child, with a calm mind, will naturally thrive, be healthy, cheerful, and have a good appetite.   Protect the child from disturbances caused by wind, heat, lightning, and sudden shadows in low places or poorly lit rooms.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/47",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "नाशुचौ विसृजेद्बालं नाकाशे विषमे न च | नोष्ममारुतवर्षेषु रजोधूमोदकेषु च ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should not abandon the child in an unclean place, nor in dangerous locations such as in the sky, nor during extreme heat, wind, rain, dust, or water.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/48",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "क्षीरसात्म्यतया क्षीरमाजं गव्यमथापि वा | दद्यादास्तन्यपर्याप्तेर्बालानां वीक्ष्य मात्रया ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should provide milk, whether from cows or goats, considering the sufficient quantity for the child.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/49",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "षण्मासं चैनमन्नं प्राशयेल्लघु हितं च ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should feed the child with light, nutritious food for six months.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/50",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": " नित्यमवरोधरतश्च स्यात् कृतरक्ष उपसर्गभयात्; प्रयत्नतश्च ग्रहोपसर्गेभ्यो रक्ष्या बाला भवन्ति ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The child should always be protected from disturbances and threats, and efforts must be made to safeguard against obstacles and adverse conditions.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/51",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "अथ कुमार उद्विजते त्रस्यति रोदिति नष्टसञ्ज्ञो भवति नखदशनैर्धात्रीमात्मानं च परिणुदति दन्तान् खादति कूजति जृम्भते भ्रुवौ विक्षिपत्यूर्ध्वं निरीक्षते फेनमुद्वमति सन्दष्टौष्ठःक्रूरो भिन्नामवर्चा दीनार्तस्वरो निशि जागर्ति दुर्बलो म्लानाङ्गो मत्स्यच्छुच्छ्रुन्दरिमत्कुणगन्धो यथा पुरा धात्र्याः स्तन्यमभिलषति तथा नाभिलषतीति सामान्येन ग्रहोपसृष्टलक्षणमुक्तं, विस्तरेणोत्तरे वक्ष्यामः ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"When the child is agitated, fearful, and loses consciousness, it scratches the nurse with its nails, bites, cries, yawns, looks upward with its eyebrows raised, emits foam, has a harsh voice, and is weak and pale. It may exhibit a fish-like appearance and an unpleasant odor, similar to how a child desires the nurse's milk. This indicates a general symptom of affliction, and we will discuss it in detail in the following sections.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/52",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": " शक्तिमन्तं चैनं ज्ञात्वा यथावर्णं विद्यां ग्राहयेत् ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Knowing the child to be strong, the nurse should appropriately apply her knowledge (of care) as described.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/53",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "अथास्मै पञ्चविंशतिवर्षाय षोडशदशवर्षां  पत्नीमावहेत् पित्र्यधर्मार्थकामप्रजाः प्राप्स्यतीति ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Then, at the age of twenty-five years, he should take a wife who will help him attain offspring, wealth, and righteousness.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/54",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": " ऊनषोडशवर्षायामप्राप्तः  पञ्चविंशतिम् | यद्याधत्ते पुमान् गर्भं कुक्षिस्थः स विपद्यते ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"If a man who has not attained the age of sixteen years conceives a child while in the womb, he will be in danger.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/55",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "जातो वा न चिरं जीवेज्जीवेद्वा दुर्बलेन्द्रियः | तस्मादत्यन्तबालायां गर्भाधानं न कारयेत्  ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Whether born or not, if he lives for a short time, or lives weak with feeble senses, then conception should not be performed when the child is extremely young.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/56",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "अतिवृद्धायां दीर्घरोगिण्यामन्येन वा विकारेणोपसृष्टायां गर्भाधानं नैव कुर्वीत | पुरुषस्याप्येवंविधस्य त एव दोषाः सम्भवन्ति ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"In the case of a very old woman, or one suffering from a long-term illness, or if she is afflicted by another disease, conception should not be performed. Similar defects will also arise in the case of a man with such conditions.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/57",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "तत्र पूर्वोक्तैः कारणैः पतिष्यति गर्भे गर्भाशयकटीवङ्क्षणबस्तिशूलानि रक्तदर्शनं च | तत्र शीतैः परिषेकावगाहप्रदेहादिभिरुपचरेज्जीवनीयशृतक्षीरपानैश्च | गर्भस्फुरणे मुहुर्मुहुस्तत्सन्धारणार्थं क्षीरमुत्पलादिसिद्धं पाययेत् | प्रस्रंसमाने सदाहपार्श्वपृष्ठशूलासृग्दरानाहमूत्रसङ्गाः, स्थानात् स्थानं च प्रक्रामति  गर्भे कोष्ठे संरम्भः, तत्र स्निग्धशीताः क्रियाः | वेदनायां महासहाक्षुद्रसहामधुकश्वदंष्ट्राकण्टकारिकासिद्धं पयः शर्कराक्षौद्रमिश्रं पाययेत्; मूत्रसङ्गे दर्भादिसिद्धम्; आनाहे हिङ्गुसौवर्चललशुनवचासिद्धम् | अत्यर्थं स्रवति रक्ते कोष्ठागारिकागारमृत्पिण्डसमङ्गाधातकीकुसुमनवमालिकागैरिकसर्जरसरसाञ्जनचूर्णं मधुनाऽवलिह्यात्, यथालाभं न्यग्रोधादित्वक्प्रवालकल्कं वा पयसा पाययेत्, उत्पलादिकल्कं वा कशेरुशृङ्गाटकशालूककल्कं वा शृतेन पयसा, उदुम्बरफलौदककन्दक्वाथेन वा शर्करामधुमधुरेण शालिपिष्टं; न्यग्रोधादिस्वरसपरिपीतं वा वस्त्रावयवं योन्यां धारयेत् | अथादृष्टशोणितवेदनायां मधुकदेवदारुमञ्जिष्ठापयस्यासिद्धं पयः पाययेत्, तदेवाश्मन्तकशतावरीपयस्यासिद्धं विदारिगन्धादिसिद्धं वा, बृहतीद्वयोत्पलशतावरीसारिवापयस्यामधुकसिद्धं वा; एवमुपक्रान्ताया उपावर्तन्ते रुजो गर्भश्चाप्यायते | व्यवस्थिते च गर्भे गव्येनोदुम्बरशलाटुसिद्धेन पयसा भोजयेत् | अतीते लवणस्नेहवर्ज्याभिर्यवागूभिरुद्दालकादीनां पाचनीयोपसंस्कृताभिरुपक्रमेत यावन्तो मासा गर्भस्य तावन्त्यहानि | बस्त्युदरशूलेषु पुराणगुडं दीपनीयसंयुक्तं पाययेदरिष्टं वा | वातोपद्रवगृहीतत्वात् स्रोतसां लीयते गर्भः, सोऽतिकालमवतिष्ठमानो व्यापद्यते, तां मृदुना स्नेहादिक्रमेणोपचरेत्, उत्क्रोशरससंसिद्धामनल्पस्नेहां यवागूं पाययेत्, माषतिलबिल्वशलाटुसिद्धान् वा कुल्माषान् भक्षयेन्मधुमाध्वीकं चानुपिबेत् सप्तरात्रम् | कालातीतस्थायिनि गर्भे विशेषतः सधान्यमुदूखल मुसलेनाभिहन्याद्विषमे वा यानासने सेवेत | वाताभिपन्न एव शुष्यति गर्भः, स मातुः कुक्षिं न पूरयति मन्दं स्पन्दते च, तं बृंहणीयैः पयोभिर्मांसरसैश्चोपचरेत् | शुक्रशोणितं वायुनाऽभिप्रपन्नमवक्रान्तजीवमाध्मापयत्युदरं, तं कदाचिद्यदृच्छयोपशान्तं नैगमेषापहृतमिति भाषन्ते, तमेव कदाचित् प्रलीयमानं नागोदरमित्याहुः; तत्रापि लीनवत् प्रतीकारः ||५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Due to the aforementioned causes, the embryo will suffer from issues like constriction of the uterine cavity, abdominal pain, bleeding, and various other complications. To treat this, one should use cold compresses and provide nourishing milk preparations. For the fluctuating movements of the fetus, milk derived from lotus and similar ingredients should be administered. In cases of excessive bleeding, a mixture of milk with sugar, honey, and other herbal powders should be given. The intake of remedies for various conditions such as urinary issues and indigestion is essential, along with specific herbal preparations like the extracts from Nyagrodha (fig tree) and Udumbara. If there are complications involving blood or pain, sweet preparations with specific herbs should be utilized. This careful management can promote the growth of the fetus and alleviate distressing symptoms. If the fetus is subjected to excessive heat, it may not thrive properly, requiring careful dietary adjustments with nourishing and soothing substances.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/58",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "अत ऊर्ध्वं मासानुमासिकं वक्ष्यामः- ||५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Now, I will discuss the monthly care to be taken after the fetal development period has exceeded the usual time frame.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/59",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "मधुकं शाकबीजं च पयस्या सुरदारु च | अश्मन्तकस्तिलाः कृष्णास्ताम्रवल्ली शतावरी ||५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Milk is to be mixed with Madhu (honey), leafy vegetables, and also with Suradaru (a type of wood), along with Ashmantaka (a kind of seed), black sesame, red vally (a type of plant), and Shatavari.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/60",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "वृक्षादनी पयस्या च लता सोत्पलसारिवा | अनन्ता सारिवा रास्ना पद्मा मधुकमेव च ||६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"From the trees, milk should be mixed with creepers like Utpala (lotus), Sariva, Ananta, Rasanā, Padma, and Madhu (honey).\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/61",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "बृहत्यौ काश्मरी चापि क्षीरिशुङ्गास्त्वचो घृतम् | पृश्निपर्णी बला शिग्रुः श्वदंष्ट्रा मधुपर्णिका ||६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Also, the larger variety, Kashmiri, Kshirishunga, and the skin (of herbs) mixed with ghee, along with Prishniparni, Bala, Shigru, Shvadanstra, and Madhuparnika.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/62",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "शृङ्गाटकं बिसं द्राक्षा कशेरु मधुकं सिता | वत्सैते सप्त योगाः स्युरर्धश्लोकसमापनाः | यथासङ्ख्यं प्रयोक्तव्या गर्भस्रावे पयोयुताः ||६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Shringataka, Bisha, Draksha, Kasheru, Madhu, and Sita—these seven combinations will conclude the half-shloka. They should be used in proportion along with milk for the management of the fetal flow.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/63",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "कपित्थबृहतीबिल्वपटोलेक्षुनिदिग्धिका | मूलानि क्षीरसिद्धानि पाययेद्भिषगष्टमे ||६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Kapiththa, Brihati, Bilva, Patola, and Ikshunidgdhika—these roots, prepared with milk, should be administered by the physician in the eighth phase.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/64",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "नवमे मधुकानन्तापयस्यासारिवाः पिबेत् | क्षीरं शुण्ठीपयस्याभ्यां सिद्धं स्याद्दशमे हितम्  ||६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"In the ninth phase, the mixture of honey and Ananta (a type of herb) with Sariva should be consumed. In the tenth phase, milk prepared with dried ginger and this mixture should be beneficial.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/65",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "सक्षीरा वा हिता शुण्ठी मधुकं सुरदारु च | एवमाप्यायते गर्भस्तीव्रा रुक् चोपशाम्यति ||६५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"If there is milk, it is beneficial to add ginger, honey, and sura (liquor) to it. Thus, the fetus becomes nourished, and the intense pain subsides.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/66",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "निवृत्तप्रसवायास्तु पुनः षड्भ्यो वर्षेभ्य ऊर्ध्वं प्रसवमानाया नार्याः कुमारोऽल्पायुर्भवति ||६६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"A child born from a woman who has not completed six years after childbirth will have a shorter lifespan.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/67",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "अथ गर्भिणीं व्याध्युत्पत्तावत्यये छर्दयेन्मधुराम्लेनान्नोपहितेनानुलोमयेच्च, संशमनीयं च मृदु विदध्यादन्नपानयोः, अश्नीयाच्च मृदुवीर्यं मधुरप्रायं गर्भाविरुद्धं च, गर्भाविरुद्धाश्च क्रिया यथायोगं विदधीत मृदुप्रायाः ||६७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Then, if the pregnant woman experiences disease or complications, she should consume sweet and sour food, but not food that is difficult to digest. Soft food should be given for her, as it is gentle in strength and mostly sweet. Additionally, actions that are contrary to the pregnancy should be avoided according to their appropriateness.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/68",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "सौवर्णं सुकृतं चूर्णं कुष्ठं मधु घृतं वचा | मत्स्याक्षकः शङ्खपुष्पी मधु सर्पिः सकाञ्चनम् ||६८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Powder of golden substance, auspicious and effective, mixed with honey, ghee, and the herb Vacha, along with fish, Akshaka, Shankhapushpi, and honey-infused ghee, are to be utilized.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/69",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "अर्कपुष्पी मधु घृतं चूर्णितं कनकं वचा | हेमचूर्णानि  कैडर्यः श्वेता दूर्वा घृतं मधु ||६९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Arkpushpi, honey, and ghee, along with powdered gold and the herb Vacha, along with white grass and honey-infused ghee, are to be utilized.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/70",
+      "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "चत्वारोऽभिहिताः प्राशाः श्लोकार्धेषु  चतुर्ष्वपि | कुमाराणां वपुर्मेधाबलबुद्धिविवर्धनाः  ||७०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The four mentioned preparations are to be utilized in half verses, suitable for the enhancement of the body, intellect, strength, and understanding of children.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10"
+      }
+    }
+  ]
+}

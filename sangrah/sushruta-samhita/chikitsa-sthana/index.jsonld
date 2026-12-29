@@ -1,0 +1,222 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana",
+  "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana",
+  "lite:kind": "book",
+  "position": 4,
+  "name": "Chikitsa Sthana",
+  "alternativeHeadline": "चिकित्सास्थानम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/sushruta-samhita"
+  },
+  "lite:totalChapters": 40,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/1",
+      "lite:sha256": "74c732f5706b3de926ebfa5aab2c9cea6ccce3260bc3d1f9e7a5d160c1dac3db"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2",
+      "lite:sha256": "5202fb36fd8a64c9eeac77afd930fd6eca965f347ae93cbad6566156bc29c8dd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3",
+      "lite:sha256": "c484c3c5c5ca93c7d2d1cf0f66dbc01888cc7c33c5e7327c72c983f0bab57e4d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4",
+      "lite:sha256": "14a900576c8ae6311fc4adb897647805ed3686b08ce98398da7db3418c9a3334"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/5",
+      "lite:sha256": "80064d0cf765e6bd2a2b36bd81db88206e2669026e3593b6feddb12b8cb0fd4b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/6",
+      "lite:sha256": "3b4b41f7d3b84fabb1a8b91392d76b59f289b44db3da9b341c890ccd33c16354"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/7",
+      "lite:sha256": "fa912160bc3437e46c93be8829cba12a6c96f68bb1ac20387717df460d5b55ea"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/8",
+      "lite:sha256": "d11c7bd5a500f1e862d2089abe136ac613cb2b7694ae472f51e1f317744e23c6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/9",
+      "lite:sha256": "ad1657450f638d4ceb39c454c5d9860237c6b1e4188924baa287ad9e97d34846"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10",
+      "lite:sha256": "6f49fe95b038efc4ecc7b237f6dff253e3ac6f305a50a45ae4ffc65aeb9d964b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/11",
+      "lite:sha256": "1c245a289f2b4dd5cacafa237907583fa956e3b276429f8bb1f9fa57786d230b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/12",
+      "lite:sha256": "88e3002b79056c172d04f432d40bdfa57f4051244dac8519bddc979353ec0328"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13",
+      "lite:sha256": "f880a426409c538ab8ff413f1a6d6961be84ff96a29635f89708fc165cd1bbe5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/14",
+      "lite:sha256": "512d4b09759b5f06104f5a47799b0d63c1495c7e1f46553fe263a4334743fa3e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/15",
+      "lite:sha256": "6acda23bbe4ddf4f7324384a104bcd4d209b1e10469e5abbdc071879fa4cb137"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/16",
+      "lite:sha256": "9840b2807e6fa15a848d8c42b0182b71768d7b917e96c94f0edfd4742bd75502"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/17",
+      "lite:sha256": "55c63319d74c07577b28054888006810995980284c3609e193a72c14e8667a5f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/18",
+      "lite:sha256": "1cf36a6facfd0f1d4fabb7465c4ed29cc70ef6695e011db9e4d4f729ed8b00dc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19",
+      "lite:sha256": "cd7510bd45e5e3cd2ac835a355256453440fce0b1e9cb8d589661e2e1c734be3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/20",
+      "lite:sha256": "c06e61f3e9d3519d48fd1d83fa3833bce09756045759852c3663b3772f2c17d4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/21",
+      "lite:sha256": "4520f379f34158ea2838e3d256bf65ff2d137e38ccfea985e0869f758c97522c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/22",
+      "lite:sha256": "66e815f35dc82c289961ab2b3e6022fba550f64ef3003468dd9bc6d074819a65"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23",
+      "lite:sha256": "6da7345362369006000ee68b5191cba1f96279feaa7efcdc44882da788551c61"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/24",
+      "lite:sha256": "521dfbd26e79072002c3f92a645d213a48d337867dff89788cafa7b408bc2098"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25",
+      "lite:sha256": "1c5da584e2d882d605e80a991785aac2d643807a5174135745f8fbae9e3b5663"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/26",
+      "lite:sha256": "5a69bc35e356089706494a4b8478db4fcef3f4c9efd2e450ec5a92fc7b315669"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/27",
+      "lite:sha256": "8650a3d312baccd28168131f8f0cd7259680fa8b0862950e79815b2af9ff1c64"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/28",
+      "lite:sha256": "7600eabb41908f4359307e3e7fea58a82c7599d1a0b82c6684e1c2d472b8a2d6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/29",
+      "lite:sha256": "9dd93c98465fd0757b68d24330f6b5e82c59ffe205727e8555261b9eb65c0911"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/30",
+      "lite:sha256": "85099f7b547300092faf1274e6a44064aaa03e711fc323f1713bdcdd1b97b4df"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/31",
+      "lite:sha256": "4493a72e94edfae5952b6b9ce42e32afe71b16226f42efab2e0cbba964f7a321"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/32",
+      "lite:sha256": "a423d09a28f1d34209b85c1ee8daf3d56ad2378140d316ea8897cd1e532977bd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/33",
+      "lite:sha256": "ee1a990c0a4ec71e15c10a8c3fed3a85775f622ecce32ef16bd0c1c4e6adda41"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/34",
+      "lite:sha256": "e531d0a801e7c987db6447da65126cdc736c21bad1e9227ed3e332c645e77437"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35",
+      "lite:sha256": "640dd539e062803621c57b071627435cdf830bbf936e4f61b0ecbe629ed5c7b5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/36",
+      "lite:sha256": "b4560bb7c76931d76725ed5f6ea9784e8d9f5807a0f9cb1186e8fdb3a9a23af5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/37",
+      "lite:sha256": "f8d942fb8069930ef0b5c0947644847a2fbc4fc6fea7e17a7165cca8b1d44ddf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/38",
+      "lite:sha256": "b004bea4e9599bdb2a80eeb18c324c31b552c910965adb27360f216a312b748e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/39",
+      "lite:sha256": "c0f9acddd3f704b7ed897f22b4c52ec18f366b7280a08d8e216d76217fb0ad10"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/40",
+      "lite:sha256": "c6daa654222d00edb65390d8f2c31009e9d1f8ab67d2514222245e948595dd96"
+    }
+  ]
+}

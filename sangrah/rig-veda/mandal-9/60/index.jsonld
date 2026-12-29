@@ -1,0 +1,88 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-9/60",
+  "url": "https://www.siva.sh/rig-veda/mandal-9/60",
+  "lite:kind": "chapter",
+  "position": 60,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-9"
+  },
+  "lite:totalVerses": 4,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-9/60/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-9/60/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "प्र गा॑य॒त्रेण॑ गायत॒ पव॑मानं॒ विच॑र्षणिम् । इन्दुं॑ स॒हस्र॑चक्षसम् ॥ प्र गायत्रेण गायत पवमानं विचर्षणिम् । इन्दुं सहस्रचक्षसम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hymn with a gāyatrī hymn, Indu the purifier, the all-beholding, the thousand-eyed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-9/60"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-9/60/2",
+      "url": "https://www.siva.sh/rig-veda/mandal-9/60/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "तं त्वा॑ स॒हस्र॑चक्षस॒मथो॑ स॒हस्र॑भर्णसम् । अति॒ वार॑मपाविषुः ॥ तं त्वा सहस्रचक्षसमथो सहस्रभर्णसम् । अति वारमपाविषुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "You, the thousand-eyed, and the supporter of thousands, they make to flow through the filter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-9/60"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-9/60/3",
+      "url": "https://www.siva.sh/rig-veda/mandal-9/60/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अति॒ वारा॒न्पव॑मानो असिष्यदत्क॒लशाँ॑ अ॒भि धा॑वति । इन्द्र॑स्य॒ हार्द्या॑वि॒शन् ॥ अति वारान्पवमानो असिष्यदत्कलशाँ अभि धावति । इन्द्रस्य हार्द्याविशन् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The purifier trickles through the hairs of the filter; he hastens to the pitchers, entering Indra's heart."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-9/60"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-9/60/4",
+      "url": "https://www.siva.sh/rig-veda/mandal-9/60/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "इन्द्र॑स्य सोम॒ राध॑से॒ शं प॑वस्व विचर्षणे । प्र॒जाव॒द्रेत॒ आ भ॑र ॥ इन्द्रस्य सोम राधसे शं पवस्व विचर्षणे । प्रजावद्रेत आ भर ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All-beholding Soma, flow plural asantly for Indra's gratification; bring (us) food with male offspring."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-9/60"
+      }
+    }
+  ]
+}

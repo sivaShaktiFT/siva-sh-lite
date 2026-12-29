@@ -1,0 +1,85 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana",
+  "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana",
+  "lite:kind": "book",
+  "position": 7,
+  "name": "(Preamble of Kalpa Sthana) Kalpa Sthana ",
+  "alternativeHeadline": "कल्पस्थानम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/caraka-samhita"
+  },
+  "lite:totalChapters": 12,
+  "lite:totalVerses": 378,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/1",
+      "lite:sha256": "0fc4dc1156f35a7dd8e703f1d91ccf3338bae819079abd15e11ed274f5de56d4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/2",
+      "lite:sha256": "48f5efbb49106469c82b377946b565fd3bde263ba653d4d82f1aca9391f2df85"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/3",
+      "lite:sha256": "f06734198e8d0207614b80e36d4e0993e7e5a5b05a2fa7130d724f539605e05a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4",
+      "lite:sha256": "010a05d79cb18773f36e6fdb14d4b48d268fc8b6a4ed75d6ae7b6d88021830ce"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5",
+      "lite:sha256": "8c64cab8b98b236a69c46db292e4971e582dc60e54bdf2c15bbed134edefda2b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/6",
+      "lite:sha256": "64c41395e201f056db72967093c4dbde2849a352b213b502fe9d154d64074cfd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/7",
+      "lite:sha256": "1227c453d738e81fcefbb9b871545673a605838ac0ccf9a3b9f36de9f6063a5a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/8",
+      "lite:sha256": "16b8b15051ec75d71978c34dbc9ab78a8c6cef17a66de65b933d0a86b1bea888"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/9",
+      "lite:sha256": "6776edb42b86970013603de6b14eca9fc7ee9cd9fe0913cdf27abc1400b26439"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/10",
+      "lite:sha256": "75d47b051f7e48aeca02f7aa7b992dbdb35f9ea69cd70917c5adb8b3d1e99f40"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/11",
+      "lite:sha256": "1be73af29f13037bab768b88b27a701cdb6d795a0122b79ffac30440b16001b4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/12",
+      "lite:sha256": "065286b1363f3034bae092a2100a74ccfe6a53c5d8206b9245a3023e0de172e0"
+    }
+  ]
+}

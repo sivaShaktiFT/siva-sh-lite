@@ -1,0 +1,30 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/kokilasandesha",
+  "url": "https://www.siva.sh/kokilasandesha",
+  "lite:kind": "book",
+  "name": "The Message of the Koel",
+  "alternativeHeadline": "कोकिलसन्देशः",
+  "lite:totalChapters": 2,
+  "lite:totalVerses": 162,
+  "lite:chapterLabel": "भाग",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kokilasandesha/1",
+      "lite:sha256": "a3e1ea724bb5dbf6fcfe720e61ff9a524ed0f3de62a4656fe5f0a8982b65e417"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kokilasandesha/2",
+      "lite:sha256": "229601693100c62ea2b5475b8efbaf4dbb5f07fb7a2a97873daf0839a4b7a937"
+    }
+  ]
+}

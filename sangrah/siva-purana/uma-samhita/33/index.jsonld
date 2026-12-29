@@ -1,0 +1,547 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/siva-purana/uma-samhita/33",
+  "url": "https://www.siva.sh/siva-purana/uma-samhita/33",
+  "lite:kind": "chapter",
+  "position": 33,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/siva-purana/uma-samhita"
+  },
+  "lite:totalVerses": 31,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/1",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "सूत उवाच ।। एष मन्वन्तरे तात सर्गस्स्वारोचिषे स्मृतः ।। वैवस्वते तु महति वारुणे वितते क्रतौ ।। १ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Suta said:- My dear son this is the creation of Svarochiṣa in the Manu period The great sacrifice of Vaivasvata is extended to Varuna."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/2",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "जुह्वानस्य ब्रह्मणो वै प्रजासर्ग इहोच्यते ।। पूर्वं यानथ ब्रह्मर्षीनुत्पन्नान्सप्त मानसान् ।। २ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " The creation of the progeny by the sacrificial Brahman is described here. Then the seven mental beings who were born of the brahmarshis in the past. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/3",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "पुत्रान्वै कल्पयामास स्वयमेव पितामहः ।। तेषां विरोधो देवानां दानवानां महानृषे ।। ३ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The grandfather himself conceived his sons O great sage there was a conflict between the gods and the demons. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/4",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "दिति विनष्टपुत्रा तु कश्यपं समुपस्थिता ।। स कश्यपः प्रसन्नात्मा सम्गयगाराधितस्तया ।। ४।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Diti, having lost her son, approached Kasyapa. Kasyapa was pleased and worshiped by her in Samgayagara. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/5",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "वरेणच्छंदयामास सा च वव्रे वरं तदा।। पुत्रमिन्द्रवधार्थाय समर्थममितौजसम् ।। ५ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He flattered her with a boon and she then asked for a boon. A son of immeasurable prowess capable of killing Indra. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/6",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "स तस्यै च वरं प्रादात्प्रार्थितं सुमहातपाः ।। ब्रह्मचर्य्यादिनियमं प्राह चैव शतं समाः ।। ६ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He granted her the boon of her choice. The sage of great penance advised her celibacy and other restraints for a hundred years."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/7",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "धारयामास गर्भं तु शुचिस्सा वरवर्णिनी ।। ब्रह्मचर्य्यादिनियमं दितिर्दध्रे तथैव वै ।। ७ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The pious fair-complexioned lady conceived. She began to observe celibacy and other restraints."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/8",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "ततस्त्वाधाय सोऽदित्यां गर्भं तं शंसितव्रतः ।। जगाम कश्यपस्तप्तुं तपस्संहृष्टमानसः ।। ८ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After impregnating Diti, Kaśyapa of noble sacred rites went away satisfied for the performance of penance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/9",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "तस्याश्चैवांतरं प्रेप्सुस्सोऽभवत्पाकशासनः ।। ऊनवर्षे शते चास्या ददर्शान्तरमेव सः।। ९।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Indra waited for finding out a weak point in her. He found one such when the period of hundred years was short by a year."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/10",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "अकृत्वा पादयोः शौचं दितिरर्वाक्शिरास्तदा ।। निद्रामाहारयामास भाविनोऽर्थस्य गौरवात् ।। १० ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to the gravity of the event destined to happen, once Diti did not wash her feet. She went to sleep with head hanging down."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/11",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "एतस्मिन्नन्तरे शक्रस्तस्याः कुक्षिं प्रविश्य सः । वज्रपाणिस्तु तं गर्भं सप्तधा हि न्यकृन्तत ।। ११ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the meantime Indra entered her belly with the thunderbolt. He cut off the foetus into seven pieces."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/12",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "स पाट्यमानो गर्भोऽथ वज्रेण प्ररुरोद ह ।। रुदन्तं सप्तधैकैकं मारोदीरिति तान्पुनः ।। चकर्त वज्रपाणिस्तान्नेव मम्रुस्तथापि ते ।। १२ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "While being split into seven the foetus began to cry in seven different tones. Indra told the foetus “Do not cry, Do not cry” repeatedly. He cut them again but they did not die."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/13",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "ते तमूचुः पात्यमानास्सर्वे प्रांजलयो मुने ।। नो जिघांससि किं शक्र भ्रातरो मरुतस्तव ।। १३ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O sage, being felled down they told him with palms joined in reverence. “O Indra, why do you wish to kill us? We are your brothers, the Maruts.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/14",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "इंद्रेण स्वीकृतास्ते हि भ्रातृत्वे सर्व एव च ।। तत्यजुर्द्दैत्यभावं ते विप्रर्षे शंकरेच्छया।। १४।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O brahmin sage, at the will of Śiva, they eschewed their Daitya nature. They were accepted by Indra with due fraternity."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/15",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "मरुतो नाम ते देवा बभूवुस्तु महाबलाः।। खगा एकोनपंचाशत्सहाया वज्रपाणिनः।। १५।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the name of Maruts they became gods of great prowess. Thus traversing the sky the forty-nine Maruts became assistants of Indra."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/16",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "तेषामेव प्रवृद्धानां हरिः प्रादात्प्रजापतिः ।। क्रमशस्तानि राज्यानि पृथुपूर्वं शृणुष्व तत् ।। १६ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When they flourished, Viṣṇu the patriarch, offered them kingdoms beginning with Pṛthu. Listen to that."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/17",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "अरिष्टपुरुषो वीरः कृष्णो जिष्णुः प्रजापतिः ।। पर्जन्यस्तु धनाध्यक्षस्तस्य सर्वमिदं जगत् ।। १७।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Ariṣṭa was the heroic person. Kṛṣṇa the patriarch was ever victorious. Parjanya was the presiding deity of clouds. This entire universe belongs to him."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/18",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "भूतसर्गमिमं सम्यगवोचं ते महामुने ।। विभागं शृणु राज्यानां क्रमशस्तं ब्रुवेऽधुना ।। १८ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O great sage, I have explained the creation of living beings to you. Listen to the division of kingdoms. I shall explain that duly now."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/19",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "अभिषिच्याधिराज्ये तु पृथुं वैन्यं पितामहः ।। ततः क्रमेण राज्यानि व्यादेष्टुमुपचक्रमे ।। १९ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After crowning Pṛthu the son of Vena in the emperorship, Brahmā began to assign the kingdoms in due order."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/20",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "द्विजानां वीरुधां चैव नक्षत्रग्रहयोस्तथा ।। यज्ञानां तपसां चैव सोमं राज्येऽभ्यषेचयत्।। २०।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He crowned Soma in the kingdom of birds, creepers, stars, planets, sacrifices and austerities."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/21",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "अपां तु वरुणं राज्ये राज्ञां वैश्रवणं प्रभुम्।। आदित्यानां तथा विष्णुं वसूनामथ पावकम् ।। २१।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He crowned Varuṇa in the kingdom of waters; Vaiśravaṇa as the lord of kings; Viṣṇu as the lord of Āditvas and Pāvaka as the lord of Vasus."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/22",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "प्रजापतीनां दक्षं तु मरुतामथ वासवम् ।। दैत्यानां दानवानां च प्रह्लादममितौजसम् ।। २२।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He crowned Dakṣa as the lord of patriarchs, Indra as the lord of Maruts, and Prahlāda of great strength as the lord of Daityas and Dānavas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/23",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "वैवस्वतं पितॄणां च यमं राज्येऽभ्यषेचयत् ।। मातॄणां च व्रतानां च मन्त्राणां च तथा गवाम् ।। २३ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He crowned Vaivasvata Yama in the kingdom of Pitṛs, Mātṛs, Vratas, Mantras and cows."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/24",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "यक्षाणां राक्षसानां च पार्थिवानां तथैव च ।। सर्वभूतपिशाचानां गिरिशं शूलपाणिनम् ।। २४।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He crowned the trident-bearing Śiva, in the kingdom of Yakṣas, Rākṣasas, kings, goblins and ghosts."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/25",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "शैलानां हिमवन्तं च नदीनामथ सागरम् ।। मृगाणामथ शार्दूलं गोवृषं तु गवामपि ।। २५।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He crowned Himavat as the lord of mountains, the ocean of rivers, the tiger of deer and Bull as the lord of cows."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/26",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "वनस्पतीनां वृक्षाणां वटं राज्येऽभ्यषेचयत् ।। इति दत्तं प्रजेशेन राज्यं सर्वत्र वै क्रमात् ।। २६ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He crowned the banyan tree in the kingdom of plants and trees. Thus the kingdom was assigned everywhere by the lord of subjects."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/27",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "पूर्वस्यां दिशि पुत्रं तु वैराजस्य प्रजापतेः ।। स्थापयामास सर्वात्मा राज्ये विश्वपतिर्विभुः ।। २७।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The lord of the universe, the soul of all, established the son of patriarch Vairāja in the kingdom in the east."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/28",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "तथैव मुनिशार्दूल कर्दमस्य प्रजापतेः ।। दक्षिणस्यां तथा पुत्रं सुधन्वानमचीक्लृपत् ।। २८।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Similarly, O great king, he established Sudhanvan, son of Kardama, the patriarch, in the kingdom in the south."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/29",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "पश्चिमायां दिशि तथा रजसः पुत्रमच्युतम्।। केतुमन्तं महात्मानं राजानं व्यादिशत्प्रभुः ।। २९ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The lord directed and assigned the unfailing noble-minded son of Rajas, Ketumat as the king in the kingdom in the west."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/30",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "तथा हिरण्यरोमाणं पर्जन्यस्य प्रजापतेः ।। उदीच्यां दिशि राजानं दुर्धर्षं सोऽभ्यषेचयत् ।। ३० ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He crowned the indefatigable son of Parjanya the patriarch, Hiraṇyaroman, in the kingdom in the north."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/33/31",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/33/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "तस्य विस्तारमाख्यातं पृथोर्वेन्यस्य शौनक।। महर्ध्ये तदधिष्ठानं पुराणे परिकीर्तितम्।। ३१।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Śaunaka, the details of Pṛthu the son of Vena have been narrated to you. This base is glorified as the most ancient spot of great prosperity."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/33"
+      }
+    }
+  ]
+}

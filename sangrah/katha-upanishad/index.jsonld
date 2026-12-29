@@ -1,0 +1,50 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/katha-upanishad",
+  "url": "https://www.siva.sh/katha-upanishad",
+  "lite:kind": "book",
+  "name": "Kaṭhopaniṣad",
+  "alternativeHeadline": "कठोपनिषद्",
+  "lite:totalChapters": 6,
+  "lite:totalVerses": 119,
+  "lite:chapterLabel": "वल्ली",
+  "lite:verseLabel": "मन्त्र",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/katha-upanishad/1",
+      "lite:sha256": "cbba1f21494c59fd710274444aca852a22413023460fd21ea48868b2c899f7b7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/katha-upanishad/2",
+      "lite:sha256": "2810f909d9cd7d9802147a71cf1b7c103a87e7574d229fb395790ff9f24c0d36"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/katha-upanishad/3",
+      "lite:sha256": "52696e73705a2f4f6d487ae08c7614c1208746f1577e455023ff2125f0281053"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/katha-upanishad/4",
+      "lite:sha256": "e81df03c9b8935b43d7e9b3096e9155fb561008b0c807a9b1ce441c8c730803f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/katha-upanishad/5",
+      "lite:sha256": "0ee10b25ac3b34435f625b7f3c5edffa7efed2fc13a9b6d99667433f9af0b9b0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/katha-upanishad/6",
+      "lite:sha256": "748f5c6513a718e572bdd2784822b26563ea18a3d978b998cd818b02d77dcaac"
+    }
+  ]
+}

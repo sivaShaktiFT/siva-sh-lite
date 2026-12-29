@@ -1,0 +1,179 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6",
+  "url": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6",
+  "lite:kind": "book",
+  "position": 6,
+  "name": "skandham-6",
+  "alternativeHeadline": "स्कन्धः६",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/srimad-devi-bhagavatam"
+  },
+  "lite:totalChapters": 31,
+  "lite:totalVerses": 0,
+  "lite:chapterLabel": "अध्यायः",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/1",
+      "lite:sha256": "55c787434893f20a6a7b7b1ddcf2ce3225883c12a752713e81502396afaa6cda"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/2",
+      "lite:sha256": "f5af542bfae0ae9c822fa870543b20168e1b8b53509e79b433e57a3cc4e4a063"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/3",
+      "lite:sha256": "438ebb421468c8ea1e6abc9b8e8deb58c39ba27266674ed2f42392232c9a8be6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/4",
+      "lite:sha256": "001cbca09c58584b3842b1ed20e737b1825ef495cb504f516d0a73bf312da0c6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/5",
+      "lite:sha256": "4fd21ff783f09f0e5bbb3e79fb37d9896121e4586b6eb5ad6fbad5f1c5e3fd43"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/6",
+      "lite:sha256": "ac439cb7b3838bcc26bc0a5984a3ef793b6f7c9476e083fe75c02191f1ffc680"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/7",
+      "lite:sha256": "33a49f263819920ca2ad547569b770ccd1f36716ae11d4d5b1ca3e179fd5eee1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/8",
+      "lite:sha256": "3a97fd5199fc099933b1857a02995b1c11ce069a2e1134a95e3746d3781359c9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/9",
+      "lite:sha256": "c8c90ff9d141d00acbb3f0c950c1bcf5c7a29f780a04574991a99f564ab96b6e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/10",
+      "lite:sha256": "25ffac207e34ab82275dd36e1c2da40296608e0461041eae5f74e41b92712f92"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/11",
+      "lite:sha256": "e52252a13d63a996cff83bc97930b9f1438e154fb085096ce8b3ffceb4fbed42"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/12",
+      "lite:sha256": "257ec6b9285345262c6b41842bf880c4d9b470daf6329c1b49a80472b747fe21"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/13",
+      "lite:sha256": "a0e6acfe36310163b4b8f6e61fb0473266b424002e8980cfd0e8a0339ee9c8e5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/14",
+      "lite:sha256": "d187d6c3654e07595452599534d0c300821b212e27c448323fc1c4dafb02b2f8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/15",
+      "lite:sha256": "1b897d27f46e8a3b219bd34952857aefeed995eb009a0d1ce53551e672027033"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/16",
+      "lite:sha256": "95cabea460d3f19c55132d0e1d5ebf344fe129339894aae4efbb14dc70a93e30"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/17",
+      "lite:sha256": "b4a7de1cecc4d0663fc8c9d46ead3a86369ab8f7acb7ad256d646135ba911ad5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/18",
+      "lite:sha256": "8daabc72ea79e072641d2e99e3d5bdce48f1675f0ff19c77480673b8e392acf2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/19",
+      "lite:sha256": "199cc52cf2b6db42365c2d228eded96a478a5ffde46314a2461a7f23b56770be"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/20",
+      "lite:sha256": "8a35066a4045c4d4c09e5468706a4a354e7a1ae1f7803ff8607e5fa205608d15"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/21",
+      "lite:sha256": "ff5d340612b4fda9f488499a1d951b703af4f577691f242b74c753d29a123a1c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/22",
+      "lite:sha256": "ab541cbfc35792d9b496b91d6d79d0091be5ccb043d44b1b6fecefd5bbd6a33a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/23",
+      "lite:sha256": "c78a743f67307e433a36aae4b60a30d13495b4be817e60facc30e2cb0c32ab7d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/24",
+      "lite:sha256": "af22d1d9d7b6e4ac53e27deec0b1be39ad5054b8461c46e4fc83ff3a0465277f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/25",
+      "lite:sha256": "0d03c49e8aabd179835163753d6baa4e3409246f07bf3836f1c8bded50d617b8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/26",
+      "lite:sha256": "8308e19502ff9735ad5a851350e83d31547615dd5da3ee55c92fa42e8928e69b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/27",
+      "lite:sha256": "8645621091a6e18b64d094ec68fece22433e6c7eaa833f674f96ae1a587cd841"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/28",
+      "lite:sha256": "aebf1a8f3bfef1c9bcdc97782f12f0bd00b7b085d04bd1853c3d5951df6b5bbd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/29",
+      "lite:sha256": "44698b06062c65ed5503ee772e7d8cd13d46c5115e9168f2ef51506fbf8917b0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/30",
+      "lite:sha256": "00e906580e3847fadf8732f077233a3a9c449dfd7e131d1e7ce27008a033c0a6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-6/31",
+      "lite:sha256": "10bf60a96927229cb320f802d2c3e35df9b83e636c5fddc7a1fc66090bb50b0b"
+    }
+  ]
+}

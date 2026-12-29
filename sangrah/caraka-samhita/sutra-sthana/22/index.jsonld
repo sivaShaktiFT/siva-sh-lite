@@ -1,0 +1,770 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22",
+  "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22",
+  "lite:kind": "chapter",
+  "position": 22,
+  "name": "Langhanabrimhaniya Adhyaya (Reduction and nourishing therapies)",
+  "alternativeHeadline": "लङ्घनबृंहणीयोऽध्यायः ",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 44,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/1",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो लङ्घनबृंहणीयमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter “Langhanabrimhaniya\" (Reducing and nourishing therapies). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/2",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इति ह स्माह भगवानात्रेयः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Atreya. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/3",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "तपःस्वाध्यायनिरतानात्रेयः शिष्यसत्तमान्|  षडग्निवेशप्रमुखानुक्तवान् परिचोदयन् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Six types of therapies] To initiate a discussion, Lord Atreya addressed to his six disciples, who are dedicated to a life of penance and learning and who are led by Agnivesha, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/4",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "लङ्घनं बृंहणं काले रूक्षणं स्नेहनं तथा|  स्वेदनं स्तम्भनं चैव जानीते यः स वै भिषक् ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“He indeed is the true physician who knows the timely use of therapies to produce lightness, strength, dryness, unctuous, sweating and astringent effects.” "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/5",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "तमुक्तवन्तमात्रेयमग्निवेश उवाच ह ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Once Lord Atreya had spoken, Agnivesha asked the following questions,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/6",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "भगवँल्लङ्घनं किंस्विल्लङ्घनीयाश्च कीदृशाः|  बृंहणं बृंहणीयाश्च रूक्षणीयाश्च रूक्षणम् ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " “O Thou, our worshipful preceptor, Sir, what are the therapies that are Langhana (reducing), Brimhana (nourishing), Rukshana (dryness-causing), "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/7",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "के स्नेहाः स्नेहनीयाश्च स्वेदाः स्वेद्याश्च के मताः|  स्तम्भनं स्तम्भनीयाश्च वक्तुमर्हसि तद्गुरो! ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Snehana (oleation) and, Swedana (sudation), and Stambhana (astringent/styptic)? Who are ﬁt for this, O beloved teacher? "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/8",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "लङ्घनप्रभृतीनां च षण्णामेषां समासतः|  कृताकृतातिवृत्तानां लक्षणं वक्तुमर्हसि ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "You may kindly tell us all about them, and you may also tell brieﬂy about the symptoms of proper application, improper application, and over-application of these six therapies.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/9",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "तदग्निवेशस्य वचो निशम्य गुरुरब्रवीत्|  यत् किञ्चिल्लाघवकरं देहे तल्लङ्घनं स्मृतम् ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Definitions] Hearing these words of Agnivesha, the mentor (Atreya) explained the therapies thus.  -Whatever produces lightness or reduction in the body is known as Langhana (reducing/lightening) therapy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/10",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "बृहत्त्वं यच्छरीरस्य जनयेत्तच्च बृंहणम्|  रौक्ष्यं खरत्वं वैशद्यं यत् कुर्यात्तद्धि रूक्षणम् ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "-Whatever increases the bulk of the body and makes it strong is known as Brimhana (nourishing therapy). -Rukshana(dryness causing) therapy is that which causes dryness, roughness, and coarseness. -Whatever moisturizes and smoothens, causes unction, fluidity, and ooziness is called Snehana (oleation) therapy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/11",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "स्नेहनं स्नेहविष्यन्दमार्दवक्लेदकारकम् |  स्तम्भगौरवशीतघ्नं स्वेदनं स्वेदकारकम् ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "-Swedana (sudation) therapy is that which produces sweat, abolishes rigidity, heaviness, and coldness. The therapy which results in inhibition of mobility and flow of bodily substances and stabilizes is called Stambhana (astringent or styptic therapy). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/12",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "स्तम्भनं स्तम्भयति यद्गतिमन्तं चलं ध्रुवम्| लघूष्णतीक्ष्णविशदं रूक्षं सूक्ष्मं खरं सरम् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Pharmaco-therapeutic properties behind these effects] -The drug or substance that possesses light, hot, sharply acting, clearing, dry, minute (subtle), rough, flowing (unstable) and hard qualities are used for langhana."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/13",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "कठिनं चैव यद्द्रव्यं प्रायस्तल्लङ्घनं स्मृतम्|  गुरु शीतं मृदु स्निग्धं बहलं स्थूलपिच्छिलम् ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "-The drug or substance that is used for brimhana (nourishing) therapy possesses heavy, cold, soft, unctuous, thick, gross, slimy, sluggish, stable and smooth qualities."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/14",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "प्रायो मन्दं स्थिरं श्लक्ष्णं द्रव्यं बृंहणमुच्यते|  रूक्षं लघु खरं तीक्ष्णमुष्णं स्थिरमपिच्छिलम् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The drug or substance that possesses dry, light, rough, sharply acting, hot, stable, non-slimy and primarily hard qualities is used for rukshana (drying) therapy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/15",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "प्रायशः कठिनं चैव यद्द्रव्यं तद्धि रूक्षणम्|  द्रवं सूक्ष्मं सरं स्निग्धं पिच्छिलं गुरु शीतलम्|  प्रायो मन्दं मृदु च यद्द्रव्यं तत्स्नेहनं मतम् ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "-Snehana (oleation) therapy requires the drug or substance that possess liquid, minute (subtle), flowing (unstable), unctuous, slimy, heavy, cold, sluggish and soft qualities. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/16",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "उष्णं तीक्ष्णं सरं स्निग्धं रूक्षं सूक्ष्मं द्रवं स्थिरम्|  द्रव्यं गुरु च यत् प्रायस्तद्धि स्वेदनमुच्यते ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The drug or substance that is used for swedana (sudation) therapy possesses hot, acute, flowing (unstable), unctuous, dry, minute (subtle), liquid, stable and heavy qualities."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/17",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "यद्द्रव्यं लघु चोद्दिष्टं प्रायस्तत् स्तम्भनं स्मृतम् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Finally,stambhana requires the drugs to possess cold, sluggish, soft, smooth, dry, minute (subtle), liquid, stable and light qualities."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/18",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "चतुष्प्रकारा संशुद्धिः पिपासा मारुतातपौ|  पाचनान्युपवासश्च व्यायामश्चेति लङ्घनम् ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Langhana (reducing or lightening) therapy]  Methods of langhana (reducing/lightening) therapy:  The four purification therapies viz. vamana (emesis), virechana (purgation), Niruha basti (non-unctuous enema) and Nasya (nasal drug administration). Six other procedures viz. pipasa (control of thirst), maruta (exposure to wind/breathing exercises), aatapa (exposure to sunlight), pachana (applications of digestive measures), upawasa (fasting) and vyayama (exercise) are the ten methods of langhana (reducing) therapy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/19",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "प्रभूतश्लेष्मपित्तास्रमलाः संसृष्टमारुताः| बृहच्छरीरा बलिनो लङ्घनीया विशुद्धिभिः ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Indications of langhana] Those who are suffering from excessive vitiation of kapha, pitta,blood and waste products, are afflicted with obstructed vata and who have bulky and strong bodies should be treated using shodhana (purificatory) procedures of Langhana."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/20",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "येषां मध्यबला रोगाः कफपित्तसमुत्थिताः| वम्यतीसारहृद्रोगविसूच्यलसकज्वराः ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who are suffering from diseases caused by moderate increase of kapha and pitta such as vomiting, diarrhea, heart disease, acute intestinal irritation (cholera), intestinal sluggishness (alasaka),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/21",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "विबन्धगौरवोद्गारहृल्लासारोचकादयः| पाचनैस्तान् भिषक् प्राज्ञः प्रायेणादावुपाचरेत् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "fever, constipation, heaviness of body, eructation, nausea, anorexia and similar conditions should first be treated with applications of digestive measures by wise physician."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/22",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "एत एव यथोद्दिष्टा येषामल्पबला गदाः| पिपासानिग्रहैस्तेषामुपवासैश्च ताञ्जयेत् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Above mentioned diseases, with mild intensity, should be mitigated by the restraint from food and drink (fasting and control of thirst)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/23",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "रोगाञ्जयेन्मध्यबलान् व्यायामातपमारुतैः| बलिनां किं पुनर्येषां रोगाणामवरं बलम् ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In a strong person with diseases of moderate intensity, any treatment measure should include physical exercise and exposure to sunlight and the wind. Further, strong patients suffering from mild disease or a little imbalance of dosha should be treated in the same manner i.e. exercise and exposure to the sun and the wind."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/24",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "त्वग्दोषिणां प्रमीढानां स्निग्धाभिष्यन्दिबृंहिणाम्| शिशिरे लङ्घनं शस्तमपि वातविकारिणाम् ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who are suffering from skin disorders, urinary disorders, those consuming excess of unctuous food, with excess discharges in the body and undergone excess nourishing therapy should be treated with langhana therapy. In a season of shishira (winter), langhana is suitable for patients with vata-dominant disorders also (in addition to above)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/25",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "अदिग्धविद्धमक्लिष्टं वयस्थं सात्म्यचारिणाम्|  मृगमत्स्यविहङ्गानां मांसं बृंहणमुच्यते ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Brimhana (nourishing) therapy] The meat of adult (mature) animals, fish, and birds which are found roaming in their suitable natural surroundings, which are healthy (or disease-free) and have not been killed by poisonous weapons and is unspoiled, is considered to be ideal for brimhana(nourishing therapy). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/26",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "क्षीणाः क्षताः कृशा वृद्धा दुर्बला नित्यमध्वगाः|  स्त्रीमद्यनित्या ग्रीष्मे च बृंहणीया नराः स्मृताः ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The persons requiring such therapy are those suffering from wasting of the body, wounded, consumptive, emaciated, old, weak, weary of long journeys, and excessively indulged in sexual intercourse, alcohol addiction, and for all persons in the summer season."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/27",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "शोषार्शोग्रहणीदोषैर्व्याधिभिः कर्शिताश्च ये|  तेषां क्रव्यादमांसानां बृंहणा लघवो रसाः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Light to digest soup made up of meat of carnivorous animals and birds is nourishing to persons who have been weakened due to diseases such as consumption, piles, assimilation disorders (grahani dosha), or have been wasted by other (similar) diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/28",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "स्नानमुत्सादनं स्वप्नो मधुराः स्नेहबस्तयः|  शर्कराक्षीरसर्पींषि सर्वेषां विद्धि बृंहणम् ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bath, unction, sleep, medicated enema with sweet drugs, unctuous enema, sugar mixed milk, and ghee are considered ideal for brimhana (nourishing). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/29",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "कटुतिक्तकषायाणां सेवनं स्त्रीष्वसंयमः|  खलिपिण्याकतक्राणां मध्वादीनां च रूक्षणम् ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Rukshana (drying) therapy] Regular use of substances having pungent, bitter and astringent tastes, indulgence in women, use of oil-cakes of mustard and tila(sesame), buttermilk, honey and similar things tend to induce dryness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/30",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "अभिष्यण्णा महादोषा मर्मस्था व्याधयश्च ये|  ऊरुस्तम्भप्रभृतयो रूक्षणीया निदर्शिताः ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Rukshana is indicated in diseases caused by blocking of bodily channels by excess discharges or in cases of greater morbidity of dosha diseases of vital organs, in stiffening of thighs (urustambha), and in similar conditions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/31",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "स्नेहाः स्नेहयितव्याश्च स्वेदाः स्वेद्याश्च ये नराः|  स्नेहाध्याये मयोक्तास्ते स्वेदाख्ये च सविस्तरम् ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Unctuousness, persons suitable for oleation therapy, and suitable for sudation therapy have been described in detail in earlier chapters concerned. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/32",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "द्रवं तन्वसरं यावच्छीतीकरणमौषधम्|  स्वादु तिक्तं कषायं च स्तम्भनं सर्वमेव तत् ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Stambhana (astringent/styptic) therapy] All the drugs that are characterized by liquid, thin, stable, cold properties and possessing sweet, bitter and astringent tastes are used for Stambhana (astringent/styptic) therapy. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/33",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "पित्तक्षाराग्निदग्धा ये वम्यतीसारपीडिताः|  विषस्वेदातियोगार्ताः स्तम्भनीया निदर्शिताः ||३३|",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Stambhana is indicated in patients afflicted with pitta, burned with kshara (alkali) and ﬁre, those who are afflicted with vomiting, diarrhea, and those who are suffering from complications of excess sudation and poisoning. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/34",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "वातमूत्रपुरीषाणां विसर्गे गात्रलाघवे|  हृदयोद्गारकण्ठास्यशुद्धौ तन्द्राक्लमे गते ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Signs of adequate and excess langhana]  The signs of proper administration of langhana include thorough elimination of flatus, urine, and feces, feeling of lightness in body, cleansing in heart, eructation, throat and mouth, the disappearance of drowsiness and exhaustion, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/35",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "स्वेदे जाते रुचौ चैव क्षुत्पिपासासहोदये|  कृतं लङ्घनमादेश्यं निर्व्यथे चान्तरात्मनि ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " the appearance of perspiration and reappearance of taste, hunger and thirst along with a feeling of well-being."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/36",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "पर्वभेदोऽङ्गमर्दश्च कासः शोषो मुखस्य च|  क्षुत्प्रणाशोऽरुचिस्तृष्णा दौर्बल्यं श्रोत्रनेत्रयोः ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The signs of excessive administration of langhana include pain in the joints, body aches, cough, dryness of the mouth, complete loss of hunger, anorexia, thirst, weakness of hearing and vision,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/37",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "मनसः सम्भ्रमोऽभीक्ष्णमूर्ध्ववातस्तमो हृदि|  देहाग्निबलनाशश्च लङ्घनेऽतिकृते भवेत् ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "confusion of mind, frequent eructation, fainting, frequent upward movement of vata, feeling of darkness in the heart (tamo hridi), loss of body weight, loss of digestive power and strength."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/38",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "बलं पुष्ट्युपलम्भश्च कार्श्यदोषविवर्जनम्|  लक्षणं बृंहिते स्थौल्यमति चात्यर्थबृंहिते ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Signs of adequate and excess brimhana (nourishing) therapy]  Through the proper administration of brimhana, one gets strength, robustness, and freedom from the diseases of emaciation. On excessive application of brimhana, one suffers from corpulence (obesity)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/39",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "कृतातिकृतलिङ्गं यल्लङ्घिते तद्धि रूक्षिते | स्तम्भितः स्याद्बले लब्धे यथोक्तैश्चामयैर्जितैः ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms of proper and excessive administration of rukshana are the same as those of langhana.  [Signs of adequate and excess stambhana (astringent/styptic) therapy]  Properly administered stambhana helps the patient to regain his strength and get rid of afflicted diseases as told earlier."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/40",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "श्यावता स्तब्धगात्रत्वमुद्वेगो हनुसङ्ग्रहः|  हृद्वर्चोनिग्रहश्च स्यादतिस्तम्भितलक्षणम् ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Excessive administration of stambhana causes blackish discoloration, stiffness in body parts, uneasiness, the stiffness of jaw, feeling of constriction in cardiac region, and constipation. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/41",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "लक्षणं चाकृतानां स्यात् षण्णामेषां समासतः|  तदौषधानां धातूनामशमो वृद्धिरेव च ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The signs and symptoms of all these six therapies, if inadequately administered, leave the dosha unpaciﬁed. Rather, they get aggravated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/42",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "इति षट् सर्वरोगाणां प्रोक्ताः सम्यगुपक्रमाः|  साध्यानां साधने सिद्धा मात्राकालानुरोधिनः ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, these six most useful therapies, if administrated properly in all diseases which have been described, with due consideration of time and dosage, are sure to accomplish the cure of all curable disorders. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/43",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "भवति चात्र-  दोषाणां बहुसंसर्गात् सङ्कीर्यन्ते ह्युपक्रमाः|  षट्त्वं तु नातिवर्तन्ते त्रित्वं वातादयो यथा ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Summary] As there are many combinations of dosha, these therapies also have multiple variations. However, the number of these therapies do not exceed than six, just like dosha are three in number."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/44",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/22/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "तत्र श्लोकाः-  इत्यस्मिँलङ्घनाध्याये व्याख्याताः षडुपक्रमाः|  यथाप्रश्नं भगवता चिकित्सा यैः प्रवर्तते ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now the (re-capitulatory) verse –  Thus in the chapter titled “Reducing and nourishing therapies,\" the six therapies which comprise the entire field of therapeutics have been expounded by the Lord Atreya (teacher) as per the inquiries of the disciples. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/22"
+      }
+    }
+  ]
+}

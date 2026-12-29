@@ -1,0 +1,44 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/arthashastra/aupanisadika",
+  "url": "https://www.siva.sh/arthashastra/aupanisadika",
+  "lite:kind": "book",
+  "position": 14,
+  "name": "Secret Means",
+  "alternativeHeadline": "औपनिषदिक",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/arthashastra"
+  },
+  "lite:totalChapters": 4,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/aupanisadika/1",
+      "lite:sha256": "9bdac0ec83160268f572e434e7acfa1b1acc20c7c2084e5c3fb1a705c736c69d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/aupanisadika/2",
+      "lite:sha256": "bf7506f71b89762a7f914942cb5b21d5833dd61b3ba4b927a244bdef60ff1884"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/aupanisadika/3",
+      "lite:sha256": "9d650cf819d0d92402209814829841b82f85360f574ef9bd8b3a86a8daef9adb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/aupanisadika/4",
+      "lite:sha256": "d2e70310e68796b4e0abb10f3e1d37c0a2b66bb6f2f862ec1e1fa299f5f4ec3f"
+    }
+  ]
+}

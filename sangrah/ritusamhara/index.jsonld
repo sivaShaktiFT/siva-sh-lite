@@ -1,0 +1,50 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/ritusamhara",
+  "url": "https://www.siva.sh/ritusamhara",
+  "lite:kind": "book",
+  "name": "Ṛtusaṃhāra",
+  "alternativeHeadline": "ऋतुसंहार",
+  "lite:totalChapters": 6,
+  "lite:totalVerses": 158,
+  "lite:chapterLabel": "सर्ग",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ritusamhara/1",
+      "lite:sha256": "56c476fb4f3fb6413c0e7f644d207df5fd0dfa37497cde9e74478dc11f8b8d47"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ritusamhara/2",
+      "lite:sha256": "ac8f598346acaa8a6896f6dd92351672506ec35acd040288b51627d8d557b867"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ritusamhara/3",
+      "lite:sha256": "7534076b3208d3ead664065dada31d7d7c0b2bf910968388f5823fd21e9c55c4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ritusamhara/4",
+      "lite:sha256": "fdf4868003f819d9416134cdd568fa783c2f320a1d2cf14880442e858697f647"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ritusamhara/5",
+      "lite:sha256": "ae4f56065312d09352f7fb6d46cb3091cc30060209dbc865e9b1ec3469d9ccb9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ritusamhara/6",
+      "lite:sha256": "5717ba1544c0ecd6936145fa0d7ed8b1e488b778294b9539bc9488ac020cda11"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana",
+  "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana",
+  "lite:kind": "book",
+  "position": 1,
+  "name": "Sutra Sthana",
+  "alternativeHeadline": "सूत्रस्थानम् ",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/astanga-hrudaya"
+  },
+  "lite:totalChapters": 30,
+  "lite:totalVerses": 1587,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/1",
+      "lite:sha256": "2cb6cd4ab263dc4e3959769c7b8383db1e8872869618e8f753ca379b0fcf0f83"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/2",
+      "lite:sha256": "6bc783e69eb687e2eb2d472d65453d90c937ba76a9ebff310da56c9b86cbd58e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/3",
+      "lite:sha256": "5886c8d4cf9dd4da5a500eb375f8b146fa3bc0d82720131c889e8aa5749d6564"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/4",
+      "lite:sha256": "92c6cae10b4ffcc7daedc7272176b727b3d9c0fcdf391a3dc4c25bfd1c4f3498"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/5",
+      "lite:sha256": "b557975eb0b580a609d4c5b1ceb12a51ca633bd4f738a2a6b65df015f7d7e13a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/6",
+      "lite:sha256": "aafc954472e8669b3702062cb70ffdb41845d8f5263afad15a66e808dd1dc399"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/7",
+      "lite:sha256": "7e2fdd6b725640fd66057c528d633f05f3e68646bc17682329504f898637863c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/8",
+      "lite:sha256": "81180d7801ac1bf9970b8ecb831ae9cc943fc62d896686f1563dbca85afc9305"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/9",
+      "lite:sha256": "6aaf0071f24a2d7e57e16e28679da98927878ee718c5f2e766cd81e429fe9cba"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10",
+      "lite:sha256": "3c01036d016115255652f8a5d73ffbc98b65355ad2ab319c535a607842e733ff"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/11",
+      "lite:sha256": "e2cde5c1cf52c7b13dba71228ed0b7a8028b36f3086306b7c93b67148611da2e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/12",
+      "lite:sha256": "dafdccf4d9c7bac7dbd1506de8fcca5d9ca3590eb0820ecbe98ce284cc3a3e33"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/13",
+      "lite:sha256": "d68149b84bce7321a386350c35bfa1604171bca0d77da2f64d34e54f39672355"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/14",
+      "lite:sha256": "e9aa78aaeae92304553a563301b987e3646a81d134cce6cfea053274ee00a468"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/15",
+      "lite:sha256": "ea3776c69b770e71886761f79eaf1ffe85af09924a4187d4a47dfe621bcf3260"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/16",
+      "lite:sha256": "87cda2bfdb6b3ba294529d8f7e7d398fd25ca04b0b9a6992a6c5f56a0fe46d1b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/17",
+      "lite:sha256": "7b96b615791d218ccf87a0e81a7ff577b32a853aa441c675eba1dfdf0b855e36"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/18",
+      "lite:sha256": "b0d240b02240322c22104db8c72a628f52a7623118289ed077f03c2b76dab15c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/19",
+      "lite:sha256": "3019832b40395be460f625bbd2eb6705db9d9cedaf5c09398ab2f3c9be7c29c0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/20",
+      "lite:sha256": "ece5d441aa0f94c1e33a1f8d5683bbbc5a5acb481d22b2cd8486c894c2c9fb6e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/21",
+      "lite:sha256": "db22fca8c0dbd347b87b5b87f802ff8ca09ccb3ec1807ff649a6da0ffc062374"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/22",
+      "lite:sha256": "049152c9b7a39d0ec54518209513845062edb8eb20291dea13b8e64c66c2ca8a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/23",
+      "lite:sha256": "23c3385df547dd91b749d6bfd13ee69cdfc3da15b8eadd4ee49bf6d029e8ebf8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/24",
+      "lite:sha256": "927793cba19468d261d83407536f86c04c04223193b1e812cdc742f6cde2df7f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/25",
+      "lite:sha256": "4f873a74f9965607709cfb6cdac17fec7fe949c357ca6379723e00793a9972b2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/26",
+      "lite:sha256": "523e6feac86e7d251756351d456f607aa9744ff3494de2295fdd14aa1de27567"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/27",
+      "lite:sha256": "4a61302868fafdfbcde3e690631e87bab26f2ed8e7d74146895632ea3848fcdf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/28",
+      "lite:sha256": "74b9297c8dedb776c802e8f1769615220e5fa65edc26d2782640f32aa57ddbe8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/29",
+      "lite:sha256": "15267830deb3b30e002cc0bb1331ce9d6b294e46e0b42c0e42a1af6f44490451"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/30",
+      "lite:sha256": "4abd20bd334ac13da1971a883c674a9cbee17d01aaa6048e8ebee20c48dde9b0"
+    }
+  ]
+}

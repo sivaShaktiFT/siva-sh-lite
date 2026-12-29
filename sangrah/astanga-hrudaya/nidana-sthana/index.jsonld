@@ -1,0 +1,103 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana",
+  "url": "https://www.siva.sh/astanga-hrudaya/nidana-sthana",
+  "lite:kind": "book",
+  "position": 3,
+  "name": "Nidana Sthana",
+  "alternativeHeadline": "निदानस्थानम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/astanga-hrudaya"
+  },
+  "lite:totalChapters": 16,
+  "lite:totalVerses": 785,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/1",
+      "lite:sha256": "5a343a88a48ba8287a4abc1d2496586c66937c693ae3f16007849900f9116188"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/2",
+      "lite:sha256": "aefa04c378709a3dce9f37ecb07c894d2d45ffd89edd3e71f25281ded88648a6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/3",
+      "lite:sha256": "bac8111ec6193bbd812423f214f749fb0c9a7ac3f7691e621ba0aa963d5989c7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/4",
+      "lite:sha256": "f4e84489de9a16de5488be40d6506c06ec600d17f6b39df941a7c6647985e0c4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/5",
+      "lite:sha256": "c6a61736c5a8884cc195db0402dfe7a14ffef833d17d306ae1743b8c96874bbf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/6",
+      "lite:sha256": "52fef680ad75d8ec63f23744311362d4be3e0f9f7521c56e6cb397b482082609"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/7",
+      "lite:sha256": "dc7a4c8ba0519d8be7338aca6346431d00ef23877015029768fb11174de34567"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/8",
+      "lite:sha256": "ce885ef28e3ccc63a3e137f251c3e1a83714497613aaa4168005a923cbb175fb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/9",
+      "lite:sha256": "7a3ef70adb1992d263b1b40f3f1f4f4b186c3233563928517cf74963ae95aeb3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/10",
+      "lite:sha256": "5677ace8ef124c9f0114dfdfd2d93d6c02bc597c060fa269e308edb33bf5e5dc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/11",
+      "lite:sha256": "7a5cee90eb06654412a144aa223a29674c1b9451aed97112073dae8d483e7613"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/12",
+      "lite:sha256": "574884a81f53d520fe2ff4f1f7a424b9fdde43cfc677725293388eef2c586ec6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/13",
+      "lite:sha256": "a90bbcfc84e9f2e38fc2f634a31836d6fb423963d4d5745b71210b78faf4fd26"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/14",
+      "lite:sha256": "7d7a61b740798673d880b61a30ed778ff14f499761ac277db4d9bce2107ffecf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/15",
+      "lite:sha256": "1f529e2781263a35c1673977da6c7d21c311acf773741160e62b8294129e35ba"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/nidana-sthana/16",
+      "lite:sha256": "7e76f19e0e94ca482c88c32cb3ddf27214f0fd6a5b929b64155a31f3dc91bdbe"
+    }
+  ]
+}

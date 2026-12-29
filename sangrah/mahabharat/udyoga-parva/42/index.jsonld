@@ -1,0 +1,564 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42",
+  "url": "https://www.siva.sh/mahabharat/udyoga-parva/42",
+  "lite:kind": "chapter",
+  "position": 42,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/mahabharat/udyoga-parva"
+  },
+  "lite:totalVerses": 32,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/1",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "वैशंपायन उवाच । ततो राजा धृतराष्ट्रो मनीषी संपूज्य वाक्यं विदुरेरितं तत् । सनत्सुजातं रहिते महात्मा पप्रच्छ बुद्धिं परमां बुभूषन् ||५-४२-१|| ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vaiśaṃpāyana said: Then King Dhṛtarāṣṭra, a man of reflection, having duly honored the counsel spoken by Vidura, questioned the great-souled Sanatsujāta in private, wishing to know the highest understanding."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/2",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "धृतराष्ट्र उवाच । सनत्सुजात यदीदं शृणोमि मृत्युर्हि नास्तीति तवोपदेशम् । देवासुरा ह्याचरन्ब्रह्मचर्यममृत्यवे तत्कतरन्नु सत्यम्॥५-४२-२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dhṛtarāṣṭra said: Sanatsujāta, when I hear this instruction of yours—that death does not exist—yet I also hear that gods and asuras practiced brahmacarya for the sake of deathlessness; which of these is true?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/3",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "सनत्सुजात उवाच । अमृत्युः कर्मणा केचिन्मृत्युर्नास्तीति चापरे । शृणु मे ब्रुवतो राजन्यथैतन्मा विशङ्किथाः॥५-४२-३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sanatsujāta said: Some hold that deathlessness is attained through action, while others say that death does not exist. Listen as I explain, O king, so that you may not doubt this matter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/4",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "उभे सत्ये क्षत्रियाद्यप्रवृत्ते मोहो मृत्युः संमतो यः कवीनाम् । प्रमादं वै मृत्युमहं ब्रवीमि सदाप्रमादममृतत्वं ब्रवीमि॥५-४२-४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Both statements can be upheld in their respective domains of practice beginning with the kṣatriya way of life: the sages regard delusion as ‘death’. I declare heedlessness (pramāda) to be death, and constant non-heedlessness to be deathlessness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/5",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "प्रमादाद्वै असुराः पराभवन्नप्रमादाद्ब्रह्मभूता भवन्ति । न वै मृत्युर्व्याघ्र इवात्ति जन्तून्न ह्यस्य रूपमुपलभ्यते ह॥५-४२-५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Indeed, through heedlessness the asuras meet defeat; through non-heedlessness one becomes established in brahman-like being. Death does not consume creatures like a tiger; for its form is not directly apprehended."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/6",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "यमं त्वेके मृत्युमतोऽन्यमाहुरात्मावसन्नममृतं ब्रह्मचर्यम् । पितृलोके राज्यमनुशास्ति देवः शिवः शिवानामशिवोऽशिवानाम्॥५-४२-६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some call Yama “death”, while others say that death is something else. Brahmacarya is said to be deathless when the Self is not cast down. In the world of the ancestors, the Deity administers sovereignty—benevolent to the benevolent, adverse to the adverse."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/7",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "आस्यादेष निःसरते नराणां क्रोधः प्रमादो मोहरूपश्च मृत्युः । ते मोहितास्तद्वशे वर्तमाना इतः प्रेतास्तत्र पुनः पतन्ति॥५-४२-७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From the mouths of human beings issue these: anger, heedlessness, and death in the form of delusion. Deluded and acting under its sway, they depart from here and fall again there, into repeated states of suffering."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/8",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "ततस्तं देवा अनु विप्लवन्ते अतो मृत्युर्मरणाख्यामुपैति । कर्मोदये कर्मफलानुरागास्तत्रानु यान्ति न तरन्ति मृत्युम्॥५-४२-८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then the gods follow after that disturbance; thus death comes to be called “dying”. When karma ripens, those attached to the fruits of action follow along there; they do not cross beyond death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/9",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "योऽभिध्यायन्नुत्पतिष्णून्निहन्यादनादरेणाप्रतिबुध्यमानः । स वै मृत्युर्मृत्युरिवात्ति भूत्वा एवं विद्वान्यो विनिहन्ति कामान्॥५-४२-९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who, through vigilant contemplation, strikes down impulses as they arise—remaining wakeful and not negligent—becomes, as it were, a “death” that consumes death. In this manner, a knower eliminates desires."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/10",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "कामानुसारी पुरुषः कामाननु विनश्यति । कामान्व्युदस्य धुनुते यत्किंचित्पुरुषो रजः॥५-४२-१०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person who follows desires perishes in accordance with those desires. Casting desires aside, one shakes off whatever trace of rajas—agitating passion—still remains."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/11",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "तमोऽप्रकाशो भूतानां नरकोऽयं प्रदृश्यते । गृह्यन्त इव धावन्ति गच्छन्तः श्वभ्रमुन्मुखाः॥५-४२-११॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For embodied beings, this state appears as a darkness without light, like a hellish condition. They rush onward as though seized, moving with their faces turned toward a pit."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/12",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "अभिध्या वै प्रथमं हन्ति चैनं कामक्रोधौ गृह्य चैनं तु पश्चात् । एते बालान्मृत्यवे प्रापयन्ति धीरास्तु धैर्येण तरन्ति मृत्युम्॥५-४२-१२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Covetous fixation strikes a person down first; thereafter desire and anger seize him. These drive the immature toward death, whereas the steady-minded cross beyond death through fortitude."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/13",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "अमन्यमानः क्षत्रिय किंचिदन्यन्नाधीयते तार्ण इवास्य व्याघ्रः । क्रोधाल्लोभान्मोहमयान्तरात्मा स वै मृत्युस्त्वच्छरीरे य एषः॥५-४२-१३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When a kṣatriya becomes self-conceited, he no longer attends to anything else; like a tiger, he turns predatory. From anger and greed, his inner self becomes constituted of delusion—this indeed is the ‘death’ that resides within your body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/14",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "एवं मृत्युं जायमानं विदित्वा ज्ञाने तिष्ठन्न बिभेतीह मृत्योः । विनश्यते विषये तस्य मृत्युर्मृत्योर्यथा विषयं प्राप्य मर्त्यः॥५-४२-१४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Knowing thus how ‘death’ arises, one who stands firm in knowledge does not fear death here. For that person, death is nullified within its own domain—just as death is effective only when a mortal enters its range."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/15",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "धृतराष्ट्र उवाच । येऽस्मिन्धर्मान्नाचरन्तीह केचित्तथा धर्मान्केचिदिहाचरन्ति । धर्मः पापेन प्रतिहन्यते स्म उताहो धर्मः प्रतिहन्ति पापम्॥५-४२-१५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dhṛtarāṣṭra said: Some in this world do not practice Dharma, while others do practice Dharma. Is Dharma obstructed by wrongdoing, or does Dharma obstruct wrongdoing?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/16",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "सनत्सुजात उवाच । उभयमेव तत्रोपभुज्यते फलं धर्मस्यैवेतरस्य च । धर्मेणाधर्मं प्रणुदतीह विद्वान्धर्मो बलीयानिति तस्य विद्धि॥५-४२-१६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "anatsujāta said: In this matter, the fruits of both are experienced—of Dharma and of its opposite. The wise repel adharma through Dharma; know from this that Dharma is the stronger."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/17",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "धृतराष्ट्र उवाच । यानिमानाहुः स्वस्य धर्मस्य लोकान्द्विजातीनां पुण्यकृतां सनातनान् । तेषां परिक्रमान्कथयन्तस्ततोऽन्यान्नैतद्विद्वन्नैव कृतं च कर्म॥५-४२-१७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dhṛtarāṣṭra said: Those worlds are spoken of as eternal—belonging to one’s own Dharma—for the twice-born who perform meritorious acts. People describe their gradations and then other worlds; yet I do not understand this, nor the action that leads to it."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/18",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "सनत्सुजात उवाच । येषां बले न विस्पर्धा बले बलवतामिव । ते ब्राह्मणा इतः प्रेत्य स्वर्गलोके प्रकाशते॥५-४२-१८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sanatsujāta said: Those brāhmaṇas in whom there is no rivalry grounded in strength—unlike the competitive strength of the powerful—after departing from here, shine in the heavenly realm."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/19",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "यत्र मन्येत भूयिष्ठं प्रावृषीव तृणोलपम् । अन्नं पानं च ब्राह्मणस्तज्जीवन्नानुसंज्वरेत्॥५-४२-१९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Where a brāhmaṇa considers food and drink to be abundant—like grass and water in the rainy season—living on that, he should not be anxious."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/20",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "यत्राकथयमानस्य प्रयच्छत्यशिवं भयम् । अतिरिक्तमिवाकुर्वन्स श्रेयान्नेतरो जनः॥५-४२-२०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Where, for one who does not speak out, an inauspicious fear is produced, the person who speaks—acting as though adding what is needed—is better than the other."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/21",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "यो वाकथयमानस्य आत्मानं नानुसंज्वरेत् । ब्रह्मस्वं नोपभुञ्जेद्वा तदन्नं संमतं सताम्॥५-४२-२१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who, while speaking, does not inflame his own inner self, and who does not appropriate what belongs to a brāhmaṇa—his food is regarded as acceptable by the virtuous."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/22",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "यथा स्वं वान्तमश्नाति श्वा वै नित्यमभूतये । एवं ते वान्तमश्नन्ति स्ववीर्यस्योपजीवनात्॥५-४२-२२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Just as a dog repeatedly consumes its own vomit to its detriment, so too do those people consume what is ‘already expelled’—living off their own mere force rather than disciplined merit."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/23",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "नित्यमज्ञातचर्या मे इति मन्येत ब्राह्मणः । ज्ञातीनां तु वसन्मध्ये नैव विद्येत किंचन॥५-४२-२३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A brāhmaṇa should think, ‘Let my conduct remain continually unobtrusive, not performed for display.’ Living among one’s relatives, one should not become conspicuous in any way."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/24",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "को ह्येवमन्तरात्मानं ब्राह्मणो हन्तुमर्हति । तस्माद्धि किंचित्क्षत्रिय ब्रह्मावसति पश्यति॥५-४२-२४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For who would deem it proper to harm a brāhmaṇa who is thus inwardly self-governed? Therefore, O kṣatriya, one should recognize that something of Brahman is seen to dwell within him."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/25",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "अश्रान्तः स्यादनादानात्संमतो निरुपद्रवः । शिष्टो न शिष्टवत्स स्याद्ब्राह्मणो ब्रह्मवित्कविः॥५-४२-२५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By not accepting improper gifts, he remains unwearied, esteemed, and free from disturbance. A brāhmaṇa—cultivated, a knower of Brahman, and a poet-sage—should not behave in a manner unworthy of the cultivated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/26",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "अनाढ्या मानुषे वित्ते आढ्या वेदेषु ये द्विजाः । ते दुर्धर्षा दुष्प्रकम्प्या विद्यात्तान्ब्रह्मणस्तनुम्॥५-४२-२६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those twice-born who are not wealthy in human riches but are wealthy in the Vedas—know them to be hard to overpower and hard to unsettle; understand them as embodying the very form of Brahman."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/27",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "सर्वान्स्विष्टकृतो देवान्विद्याद्य इह कश्चन । न समानो ब्राह्मणस्य यस्मिन्प्रयतते स्वयम्॥५-४२-२७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whoever here understands all the deities as ‘well-sacrificed-to’—properly honored—knows that, in the domain in which the brāhmaṇa strives by his own effort, none is equal to him."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/28",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "यमप्रयतमानं तु मानयन्ति स मानितः । न मान्यमानो मन्येत नामानादभिसंज्वरेत्॥५-४२-२८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If people honor one who is not striving, he is merely honored. But one who is not being honored should not brood over it, nor become inwardly inflamed due to lack of recognition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/29",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "विद्वांसो मानयन्तीह इति मन्येत मानितः । अधर्मविदुषो मूढा लोकशास्त्रविशारदाः । न मान्यं मानयिष्यन्ति इति मन्येदमानितः॥५-४२-२९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who is honored may think, “The learned honor me here.” One who is not honored may think, “Fools—though skilled in worldly treatises yet ignorant of dharma—will not honor what is truly worthy of honor.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/30",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "न वै मानं च मौनं च सहितौ चरतः सदा । अयं हि लोको मानस्य असौ मानस्य तद्विदुः॥५-४२-३०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Honor-seeking and silence do not always move together. For this world is oriented toward honor, and that other world is also oriented toward honor—so the discerning understand."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/31",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "श्रीः सुखस्येह संवासः सा चापि परिपन्थिनी । ब्राह्मी सुदुर्लभा श्रीर्हि प्रज्ञाहीनेन क्षत्रिय॥५-४२-३१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Śrī (prosperity) is, in this world, the dwelling-place of comfort; yet it is also an obstacle upon the path. The higher, Brahmic Śrī is indeed very difficult to attain for a kṣatriya who lacks prajñā (discernment)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42/32",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/42/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "द्वाराणि तस्या हि वदन्ति सन्तो बहुप्रकाराणि दुरावराणि । सत्यार्जवे ह्रीर्दमशौचविद्याः षण्मानमोहप्रतिबाधनानि॥५-४२-३२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The wise declare that the gateways to that (higher prosperity) are many in kind and difficult to pass. Truthfulness, straightforwardness, hṛī (moral shame), self-restraint, purity, and knowledge—these six counteract pride and delusion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/42"
+      }
+    }
+  ]
+}

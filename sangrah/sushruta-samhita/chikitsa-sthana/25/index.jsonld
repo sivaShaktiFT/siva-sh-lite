@@ -1,0 +1,753 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25",
+  "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25",
+  "lite:kind": "chapter",
+  "position": 25,
+  "name": "The medical treatment of a variety of diseases",
+  "alternativeHeadline": " मिश्रकचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 43,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/1",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो मिश्रकचिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the medical treatment of a variety of diseases (Mishraka-Chikitsita)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/2",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/3",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "पाल्यामयास्तु विस्राव्या इत्युक्तं प्राङ्निबोध तान् | परिपोटस्तथोत्पात उन्मन्थो दुःखवर्धनः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Blood-letting has been previously recommended for diseases of the Pali (ear-lobes). Now, listen as I describe the conditions confined to the lobes of the ears, which are of five types: Paripota, Utpata, Unmantha, Duhkha-Vardhana. ||3||"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/4",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "पञ्चमः परिलेही च कर्णपाल्यां गदाः स्मृताः | सौकुमार्याच्चिरोत्सृष्टे सहसाऽभिप्रवर्धिते ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The fifth condition is called Parilehi. These ailments are known to affect the ear-lobes, arising due to extreme delicacy or sudden growth from prolonged pulling. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/5",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "कर्णशोफो भवेत् पाल्यां सरुजः परिपोटवान् | कृष्णारुणनिभः स्तब्धः स वातात् परिपोटकः ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A firm, blackish-red, numb, and painful swelling occurs in the ear-lobe, known as Paripotaka, arising from the vitiated Vata."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/6",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "गुर्वाभरणसंयोगात्ताडनाद्धर्षणादपि | शोफः पाल्यां भवेच्छ्यावो दाहपाकरुनान्वितः ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to the contact with heavy ornaments, impact, or friction, a dark swelling with burning and pain occurs in the ear-lobe."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/7",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "रक्तो वा रक्तपित्ताभ्यामुत्पातः स गदो मतः | बलाद्वर्धयतः कर्णं पाल्यां वायुः प्रकुप्यति ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This disorder is believed to arise from vitiation of blood or both blood and bile. When the ear is forcibly pulled, it aggravates the Vayu, leading to a disorder in the ear-lobe."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/8",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "गृहीत्वा सकफं कुर्याच्छोफं तद्वर्णवेदनम् | उन्मन्थकः सकण्डूको विकारः कफवातजः ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This disorder arises from Kapha and Vata, causing swelling along with color changes and pain by holding Kapha. Known as Unmanthaka, it also involves itching."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/9",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "वर्धमाने यदा कर्णे कण्डूदाहरुगन्वितः | शोफो भवति पाकश्च त्वक्स्थोऽसौ दुःखवर्धनः ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As this disorder progresses in the ear, it causes swelling with itching, burning, and pain. Located in the skin, this affliction increases discomfort and tends to suppurate."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/10",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "कफासृक्कृमयः कुर्युः सर्षपाभा विकारिणीः | स्राविणीः पिडकाः पाल्यां कण्डूदाहरुगन्विताः ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The disorders arising from phlegm, blood, and parasites resemble mustard. These are the pruritic conditions found in the ear, and they produce discharges."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/11",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "कफासृक्कृमिसम्भूतः स विसर्पन्नितस्ततः | लिह्यात् सशष्कुलीं पालीं परिलेहीति स स्मृतः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This condition, arising from phlegm, blood, and parasites, is known as 'Visarpa' (a spreading disease). It should be treated by applying a paste."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/12",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "पाल्यामया ह्यमी घोरा नरस्याप्रतिकारिणः | मिथ्याहारबिहारस्य पालिं हिंस्युरुपेक्षिताः ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is indeed dreadful for the ear (Karna) and is for a person who does not resist it. It harms those who indulge in improper diet and lifestyle."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/13",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "तस्मादाशु भिषक् तेषु स्नेहादिक्रममाचरेत् | तथाऽभ्यङ्गपरीषेकप्रदेहासृग्विमोक्षणम् ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore, the physician should promptly perform oleation and other procedures on them. Similarly, by performing anointing and ablution, the blood in the body should be released."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/14",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "सामान्यतो विशेषाच्च वक्ष्याम्यभ्यञ्जनं प्रति | खरमञ्जरियष्ट्याह्वसैन्धवामरदारुभिः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Generally and specifically, I will describe the applications using Khara manjarī, Yashṭī, Āhvā, Saindhavā, Amara dāru, and other herbs for anointing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/15",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "सुपिष्टैः साश्वगन्धैश्च मूलकावल्गुजैः फलैः | सर्पिस्तैलवसामज्जमधूच्छिष्टानि पाचयेत् ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Using well-cooked, fragrant herbs such as Ashvagandha, root vegetables, and fruits, they should be cooked in the residue of ghee, oil, and honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/16",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "सक्षीराण्यथ तैः पालिं प्रदिह्यात् परिपोटके | मञ्जिष्ठातिलयष्ट्याह्वसारिवोत्पलपद्मकैः ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mixture should be combined with the ghee using manjistha, sesame, licorice, sariva, lotus, and padma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/17",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "सरोध्रैः सकदम्बैश्च बलाजम्ब्वाम्रपल्लवैः | सिद्धं धान्याम्लसंयुक्तं तैलमुत्पातनाशनम् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The oil, made from combining saroḍhra, sakadamba, bala, jambū, and the leaves of amra with processed grains and acids, should be used to eliminate the disturbance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/18",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "तालपत्र्यश्वगन्धार्कबाकुचीफलसैन्धवैः | तैलं कुलीरगोधाभ्यां वसया सह पाचितम् ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Oil prepared by cooking talapatra, ashwagandha, arka, bakuchi fruit, and saindhava with kulira and godha together."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/19",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "सरलालाङ्गलीभ्यां च हितमुन्मन्थनाशनम् | तथाऽश्मन्तकजम्ब्वाम्रपत्रक्वाथेन सेचनम् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Beneficial churn and nourishment with simple fingers, and sprinkling with the decoction of ashmantaka, jambū, and mango leaves."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/20",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "प्रपौण्डरीकमधुकमञ्जिष्ठारजनीद्वयैः | चूर्णैरुद्वर्तनैः पालीं तैलाक्तामवचूर्णयेत् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By using powders of prapaundarika, honey, manjistha, and the two varieties of rajani, one should anoint the ear with oil."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/21",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "लाक्षाविडङ्गकल्केन तैलं पक्त्वाऽवचारयेत् | स्विन्नां गोमयपिण्डेन प्रदिह्यात् परिलेहिके ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After preparing the oil with lacquer, vidanga, and a paste, apply it with a warmed cow dung ball on the ear."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/22",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "पिष्टैर्विडङ्गैरथवा त्रिवृच्छ्यामार्कसंयुतैः | करञ्जेङ्गुदिबीजैर्वा कुटजारग्वधायुतैः ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Use a mixture prepared from powdered vidanga, trivrit, shyamarka, karanja, janggudi seeds, or kutaja and gavadha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/23",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "सर्वैर्वा सार्षपं तैलं सिद्धं मरिचसंयुतम् | सनिम्बपत्रैरभ्यङ्गे मधूच्छिष्टान्वितं हितम् ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Use all types of mustard oil, which is mixed with maricha, in the oil massage, along with nimba leaves, which are infused with remnants of honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/24",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "पालीषु व्याधियुक्तासु तन्वीषु कठिनासु च | पुष्ट्यर्थं मार्दवार्थं च कुर्यादभ्यञ्जनं त्विदम् ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This application should be done for slender and hard bodies afflicted with disease, for the purposes of nourishment and softness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/25",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "लोपाकानूपमज्जानं वसां तैलं नवं घृतम् | पचेद्दशगुणं क्षीरमावाप्य मधुरं गणम् ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Prepare a sweet mixture by cooking fresh ghee with the lopa kanupamajjana, using ten times the quantity of milk."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/26",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "अपामार्गाश्वगन्धे च तथा लाक्षारसं शुभम् | तत्सिद्धं परिपूतं च स्वनुगुप्तं निधापयेत् ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Using apamārga, ashwagandha, and lakṣhārasa, prepare it to be perfected and purified, then store it while being carefully guarded."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/27",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "तेनाभ्यञ्ज्यात् सदा पालीं सुस्विन्नामतिमर्दिताम् | एतेन पाल्यो वर्धन्ते निरुजो निरुपद्रवाः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With this, always anoint the pāli, well-oiled and thoroughly massaged. By this, the pāli is enhanced, free from ailments and obstacles."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/28",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "मृद्व्यः पुष्टाः समाः स्निग्धा जायन्ते भूषणक्षमाः |  नीलीदलं भृङ्गरजोऽर्जुनत्वक् पिण्डीतकं कृष्णमयोरजश्च | बीजोद्भवं साहचरं च पुष्पं पथ्याक्षधात्रीसहितं विचूर्ण्य ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The soft ones are robust, uniform, and smooth, fit for ornamentation. The blue petals, brinjal, the bark of Arjuna, the black pindi-taka, and the offspring of Raj, are ground together with the medicinal herb, Pathya-aksadhatri."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/29",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "एकीकृतं सर्वमिदं प्रमाय पङ्केन तुल्यं नलिनीभवेन | संयोज्य पक्षं कलशे निधाय लौहे घटे  सद्मनि सापिधाने ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All this is combined, akin to the mud of a lotus, and then placed in a pot, joined with iron, and kept in the house along with sapidhana."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/30",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "अनेन तैलं विपचेद्विमिश्रं रसेन भृङ्गत्रिफलाभ  वेन | आसन्नपाके च परीक्षणार्थं पत्रं बलाकाभवमाक्षिपेच्च ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With this, the oil should be prepared, mixed with the juice of Bhringatriphala. Near the end of cooking, add the leaf of Balaka for testing purposes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/31",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "भवेद्यदा तद्भ्रमराङ्गनीलं तदा विपक्वं विनिधाय पात्रे | कृष्णायसे मासमवस्थितं तदभ्यङ्गयोगात् पलितानि हन्यात् ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When it becomes the color of a bee, it should be placed in a vessel and kept for a month in a black iron container. By applying this oil, it will eliminate gray hair."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/32",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "सैरीयजम्ब्वर्जुनकाश्मरीजं पुष्पं तिलान्मार्कवचूतबीजे | पुनर्नवे कर्दमकण्टकार्यौ कासीसपिण्डीतकबीजसारम् ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The flowers of Sairiya, Jambv, Arjuna, and Kashmari, along with sesame, Markava, and Chutabija, when mixed with the fresh soil of the Kundakari plant and the essence of Kasisa and Pinditaka seeds, should be prepared."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/33",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "फलत्रयं लोहरजोऽञ्जनं च यष्ट्याह्वयं नीरजसारिवे च | पिष्ट्वाऽथ सर्वं सह मोदयन्त्या साराम्भसा बीजकसम्भवेन ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The three fruits, loharaja, anjana, yashti, neera, and sarive should be ground together, and then everything should be combined to make modaka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/34",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "साराम्भसः सप्तभिरेव पश्चात् प्रस्थैः समालोड्य दशाहगुप्तम् | लौहे सुपात्रे विनिधाय तैलमक्षोद्भवं तच्च पचेत् प्रयत्नात् ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After grinding the seven ingredients with the modaka, the oil produced from akshodbhava should be carefully cooked in a suitable iron vessel."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/35",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "पक्वं च लौहेऽभिनवे निधाय नस्यं विदध्यात् परिशुद्धकायः | अभ्यङ्गयोगैश्च नियुज्यमानं भुञ्जीत माषान् कृशरामथो वा ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When cooked, the oil should be placed in a new iron container and used for nasal application by a person with a clean body. It can be applied along with anointment, and the person should consume mung beans or barley."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/36",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "मासोपरिष्टाद्धनकुञ्चिताग्राः केशा भवन्ति भ्रमराञ्जनाभाः | केशास्तथाऽन्ये खलतौ भवेयुर्जरा न चैनं सहसाऽभ्युपैति ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The hair that is curled at the ends resembles the color of a bee. Similarly, other hair may also turn gray, but old age does not come upon them suddenly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/37",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "बलं परं सम्भवतीन्द्रियाणां भवेच्च वक्त्रं वलिभिर्विमुक्तम् | नाकामिनेऽनर्थिनि नाकृताय नैवारये तैलमिदं प्रदेयम् ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Strength can be attained by those who are freed from the constraints of the senses. This oil should not be given to the unworthy, for it is not to be given to one who is of undesirable character."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/38",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "लाक्षा  रोध्रं द्वे हरिद्रे शिलाले कुष्ठं नागं गैरिका वर्णकाश्च | मञ्जिष्ठोग्रा स्यात् सुराष्ट्रोद्भवा च पत्तङ्गं वै रोचना चाञ्जनं च ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Lac, two types of resin, yellow myrobalan, stone, leprosy, snake, earth, and various shades of color; madder should be strong, and it is derived from Suraashtra; the insect, as well as the coloring substance and collyrium, should be included."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/39",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "हेमाङ्गत्वक् पाण्डुपत्रं वटस्य कालीयं स्यात् पद्मकं पद्ममध्यम् | रक्तं श्वेतं चन्दनं पारदं च काकोल्यादिः क्षीरपिष्टश्च वर्गः ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bark of the golden tree (Hemanga), pale leaves, black of the Banyan, the middle of the lotus, red, white sandalwood, and mercury; the kākolya (black-berry) along with milk and powdered substances form a category."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/40",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "मेदो मज्जा सिक्थकं गोघृतं च दुग्धं क्वाथः क्षीरिणां च द्रुमाणाम् | एतत् सर्वं पक्वमैकध्यतस्तु वक्त्राभ्यङ्गे सर्पिरुक्तं प्रधानम् ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Fat, marrow, ghee made from cow's milk, decoction, and milk from trees; all these, when cooked together, are considered the primary ingredients for the application to the mouth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/41",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "हन्याद् व्यङ्गं नीलिकां चातिवृद्धां वक्त्रे जाताः स्फोटिकाश्चापि काश्चित् | पद्माकारं निर्वलीकं च वक्त्रं कुर्यादेतत् पीनगण्डं मनोज्ञम् ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mouth should be made attractive by eliminating black spots and excessive swelling, and by applying certain types of variegated powders. It should take on a lotus-like shape, becoming pleasing and rounded."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/42",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "राज्ञामेतद्योषितां चापि नित्यं कुर्याद्वैद्यस्तत्समानां नृणां च | कुष्ठघ्नं वै सर्पिरेतत् प्रधानं येषां पादे सन्ति वैपादिकाश्च ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This oil should be used regularly by kings and women, as it is considered the principal remedy for those suffering from leprosy and other ailments, especially those with foot diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/43",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": " हरीतकीचूर्णमरिष्टपत्रं चूतत्वचं दाडिमपुष्पवृन्तम् | पत्रं च दद्यान्मदयन्तिकाया लेपोऽङ्गरागो नरदेवयोग्यः ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A paste made from haritaki powder, marishta, and the leaves of the pomegranate flower should be applied. This red ointment is suitable for the body of a man."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/25"
+      }
+    }
+  ]
+}

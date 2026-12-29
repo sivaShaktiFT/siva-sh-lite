@@ -1,0 +1,838 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52",
+  "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52",
+  "lite:kind": "chapter",
+  "position": 52,
+  "name": "Symptoms and Treatment of Cough (Kasa)",
+  "alternativeHeadline": "कासप्रतिषेधाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra"
+  },
+  "lite:totalVerses": 48,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/1",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः कासप्रतिषेधमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the chapter which deals with the (symptoms and) medical treatment of cough. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/2",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/3",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": " उक्ता ये हेतवो नॄणां रोगयोः श्वासहिक्कयोः | कासस्यापि च विज्ञेयास्त एवोत्पत्तिहेतवः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These are the causes (hetus) of the diseases of humans, namely, cough and hiccup, and the same causes are to be understood as the causes of the onset of cough."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/4",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "धूमोपघाताद्रजसस्तथैव व्यायामरूक्षान्ननिषेवणाच्च | विमार्गगत्वादपि भोजनस्य वेगावरोधात् क्षवथोस्तथैव ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The causes of cough also include the inhalation of smoke, dust, excessive physical exertion, consumption of dry food, improper food intake, and the suppression of natural urges such as sneezing. These factors, when they disturb the body's balance, lead to the onset of cough."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/5",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "प्राणो ह्युदानानुगतः प्रदुष्टः सम्भिन्नकांस्यस्वनतुल्यघोषः | निरेति वक्त्रात् सहसा सदोषः कासः स विद्वद्भिरुदाहृतस्तु ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the Prana (vital air) is disturbed, along with the Udana-Vayu, it causes a disruption, leading to a sound similar to that of a broken bell. This sound is emitted suddenly from the mouth, and this condition is recognized as cough (Kasa) by learned physicians."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/6",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": " स वातपित्तप्रभवः कफाच्च क्षतात्तथाऽन्यः क्षयजोऽपरश्च | पञ्चप्रकारः कथितो भिषग्भिर्विवर्धितो यक्ष्मविकारकृत् स्यात् ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The disease of cough (Kasa) is classified into five types, as identified by physicians. It may originate from the derangement of Vata, Pitta, or Kapha, or it could be caused by ulcers (Kshata) or a wasting process (Kshayaja). When fully developed, it can lead to phthisis (tuberculosis)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/7",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "भविष्यतस्तस्य तु कण्ठकण्डूर्भोज्योपरोधो गलतालुलेपः | स्वशब्दवैषम्यमरोचकोऽग्निसादश्च  लिङ्गानि भवन्त्यमूनि ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the future, the person affected by cough will experience symptoms such as itching in the throat, difficulty in swallowing, a feeling of obstruction in the throat, a sticky sensation in the throat, hoarseness of voice, loss of appetite, and indigestion. These are the indications or signs of the condition as it progresses."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/8",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "हृच्छङ्खमूर्धोदरपार्श्वशूली क्षामाननः क्षीणबलस्वरौजाः | प्रसक्तमन्तःकफमीरणेन  कासेत्तु शुष्कं स्वरभेदयुक्तः ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms of cough caused by Vata include pain in the heart, temples, stomach, and sides, along with a pale complexion, weak voice, and diminished strength. The person becomes weak, experiences dryness in the body, and suffers from hoarseness, with dry cough and no expectoration of mucus. The cough is often associated with a change in voice and a sensation of obstruction in the throat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/9",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "उरोविदाहज्वरवक्त्रशोषैरभ्यर्दितस्तिक्तमुखस्तृषार्तः | पित्तेन पीतानि वमेत् कटूनि कासेत् स पाण्डुः परिदह्यमानः ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms of a cough caused by Pitta include a burning sensation in the chest, fever, dryness of the mouth, and a bitter taste. The patient experiences excessive thirst and may vomit bitter or acidic substances. The cough is often accompanied by a yellowish or pungent expectoration, and the person may also experience a burning sensation in the body. The individual appears pale and is in a state of physical discomfort, feeling internally heated or inflamed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/10",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "प्र(वि)लिप्यमानेन मुखेन सीदन् शिरोरुजार्तः कफपूर्णदेहः | अभक्तरुग्गौरवसादयुक्तः कासेत  ना सान्द्रकफं कफेन ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms of a cough caused by Kapha include a feeling of heaviness and fullness in the body, as well as congestion. The person may have a pale, bloated appearance, with the head feeling heavy due to sinus congestion or nasal blockage. The patient experiences a dull headache and a sensation of fatigue, along with a cough that is frequent and often accompanied by thick, sticky mucus. The cough is not intense but persistent, and the individual may also feel sluggish or lethargic, with a reduced appetite and a general sense of discomfort."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/11",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "वक्षोऽतिमात्रं विहतं तु यस्य व्यायामभाराध्ययनाभिघातैः | विश्लिष्टवक्षाः स नरः सरक्तं ष्ठीवत्यभीक्ष्णं क्षतजं  तमाहुः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person whose chest is excessively afflicted by physical exercise, heavy loads, study, or injury, and whose chest is displaced or injured, is said to suffer from an ulcerated cough, which is often accompanied by a bloody expectoration. This condition is referred to as Kshataja Kasa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/12",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "स गात्रशूलज्वरदाहमोहान् प्राणक्षयं चोपलभेत कासी | शुष्यन् विनिष्ठीवति दुर्बलस्तु प्रक्षीणमांसो रुधिरं सपूयम् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person afflicted with this type of cough (Kshataja Kasa) experiences body pain, fever, burning sensation, delirium, and depletion of vital energy (Prana). They feel dry, weak, and exhausted, with emaciation of the body and expectoration of blood."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/13",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "ससर्वलिङ्गं  भृशदुश्चिकित्स्यं चिकित्सितज्ञाः क्षयजं वदन्ति |  वृद्धत्वमासाद्य भवेत्तु  यो वै याप्यं तमाहुर्भिषजस्तु कासम् ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Physicians who are skilled in treatment say that cough resulting from wasting (Kshayaja) is accompanied by all its characteristic symptoms and is very difficult to treat. They also state that cough in old age is considered to be incurable and requires only palliative care."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/14",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "शृङ्गीवचाकट्फलकत्तृणाब्दधान्याभयाभार्ग्यमराह्वविश्वम् | उष्णाम्बुना हिङ्गुयुतं तु पीत्वा बद्धास्यमप्याशु जहाति कासम् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By drinking a warm decoction mixed with Shringi, Vaca, Katphala, Kattura, and other medicinal herbs like Abhaya, Bhargya, Mara, and Vishva, the cough is quickly relieved. The addition of Hingu enhances the effectiveness, and the patient soon expels the cough."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/15",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "फलत्रिकव्योषविडङ्गशृङ्गीरास्नावचापद्मकदेवकाष्ठैः | लेहः समैः क्षौद्रसिताघृताक्तः कासं निहन्यादचिरादुदीर्णम् ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A remedy made from equal parts of fruits of Trikatu, Vyosha, Vidanga, Shringi, Rasna, Vaca, Padmaka, and Deva-kashta, when mixed with honey and clarified butter, will quickly relieve the cough and cure it in a short time."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/16",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "पथ्यां सितामामलकानि लाजां समागधीं चापि विचूर्ण्य शुण्ठीम् | सर्पिर्मधुभ्यां विलिहीत कासी ससैन्धवां वोष्णजलेन कृष्णाम् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The cough can be treated by mixing powdered Amla (Indian gooseberry), Laja (rice husk), and Shunthi (dried ginger) with clarified butter and honey. This mixture should be licked and consumed with warm water and a pinch of Saindhava (rock salt) to relieve the symptoms of cough."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/17",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "खादेद्गुडं नागरपिप्पलीभ्यां द्राक्षां च सर्पिर्मधुनाऽवलिह्यात् | द्राक्षां सितां मागधिकां च तुल्यां सशृङ्गवेरं मधुकं तुगां च ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The cough can be treated by consuming a mixture of jaggery, ginger (Nagara), long pepper (Pippali), and grapes (Draksha), along with clarified butter and honey. Additionally, a combination of dried grapes, white sugar, Magadhika (a type of sugar), and equal amounts of Shringavera (a plant) and Tuga (another medicinal substance) should also be consumed for effective treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/18",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "लिह्याद्घृतक्षौद्रयुतां समांशां सितोपलां वा मरिचांशयुक्ताम् | धात्रीकणाविश्वसितोपलाश्च सञ्चूर्ण्य मण्डेन पिबेच्च दध्नः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment for cough includes licking a mixture of clarified butter (ghee) and sugar, or a combination with white opal (a mineral) or black pepper (Maricha). Additionally, consuming a mixture of dried dates (Dhatrika), opal, and powdered Mandana with curd (dahi) can also be beneficial for relieving cough."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/19",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "हरेणुकां मागधिकां च तुल्यां  दध्ना पिबेत् कासगदाभिभूतः | उभे हरिद्रे सुरदारुशुण्ठीं गायत्रिसारं च पिबेत् समांशम् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment for cough includes drinking a mixture of Harenuja (a plant), Madhu (honey), and equal amounts of curd (dahi) for someone affected by the cough. Additionally, a mixture of both turmeric (Haridra) and the herbs Suradara (a medicinal plant), along with dry ginger (Shunthi), and Gayatri-sara (a medicinal preparation), should be consumed in equal portions to relieve the symptoms of cough."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/20",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "बस्तस्य मूत्रेण सुखाम्बुना वा दन्तीं द्रवन्तीं च सतिल्वकाख्याम्  | भृष्टानि सर्पींष्यथ बादराणि खादेत् पलाशानि ससैन्धवानि ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With the urine of a cow or with sweet water, he should eat the leaves of dantī, dravantī, and tilvaka, fried with ghee, and the leaves of badarā and palāśa with salt."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/21",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "कोलप्रमाणं प्रपिबेद्धि हिङ्गु सौवीरकेणाम्लरसेन वाऽपि |  क्षौद्रेण लिह्यान्मरिचानि वाऽपि भार्गीवचाहिङ्गुकृता च वर्तिः ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He should drink the size of a kola (fruit) with hing (asafoetida), or with sour liquid, or lick it with honey or take marica (black pepper) mixed with honey, or use the paste of bhargī (a medicinal herb) and hing (asafoetida)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/22",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "धूमे प्रशस्ता घृतसम्प्रयुक्ता वेणुत्वगेलालवणैः कृता वा |  मुस्तेङ्गुदीत्वङ्मधुकाह्वमांसीमनःशिलालैश्छगलाम्बुपिष्टैः ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Smoke made with ghee and proper ingredients, mixed with the juice of a reed or salt, or the powder of musta (a medicinal herb) and tinguda (another herb), mixed with honey and the paste of minerals, or with the water of a goat and prepared with the help of certain stone powders, should be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/23",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "विधाय वर्तीश्च पयोऽनुपानं धूमं पिबेद्वातबलासकासी |  पिबेच्च सीधुं मरिचान्वितं वा तेनाशु कासं जयति प्रसह्य ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After preparing a proper regimen, one should drink milk as a beverage and inhale smoke for a cough caused by wind and phlegm. One should also drink a drink mixed with pepper, which will quickly overcome the cough with great strength."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/24",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "द्राक्षाम्बुमञ्जिष्ठपुराह्वयाभिः क्षीरं शृतं  माक्षिकसम्प्रयुक्तम् |  निदिग्धिकानागरपिप्पलीभिः खादेच्च मुद्गान्मधुना सुसिद्धान् ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should eat grapes, water, and the juice of the herb called Mañjiṣṭhā mixed with milk, along with the preparations of roasted ginger and pepper. Additionally, one should consume well-prepared mung beans with honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/25",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "उत्कारिकां सर्पिषि नागराढ्यां पक्त्वा समूलैस्त्रुटिकोलपत्रैः | एभिर्निषेवेत कृतां च पेयां तन्वीं सुशीतां मधुना विमिश्राम् ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should prepare and consume the dish made with Utkarikā, fried in ghee and mixed with roots and leaves of the Trutika plant. This should be consumed as a beverage, cooled and mixed with honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/26",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "यत् प्लीह्नि सर्पिर्विहितं षडङ्गं तद्वातकासं जयति प्रसह्य | विदारिगन्धादिकृतं घृतं वा रसेन वा वासकजेन पक्वम् ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That ghee which is prepared with six ingredients, including the ghee mixed with the fragrance of Vidārī (Indian turnip), or ghee mixed with juice, or ghee prepared with the essence of Vāsaka (Malabar nut), when consumed, will overpower the Vāta-related cough (Vātakāsa)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/27",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "विरेचनं स्नैहिकमत्र चोक्तमास्थापनं चाप्यनुवासनं च | धूमं पिबेत् स्नैहिकमप्रमत्तः पिबेत् सुखोष्णं घृतमेव चात्र ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Purging (Virechana), the use of unctuous substances (Snāhika), the application of medicated oils (Āsthāpana), and the practice of anointing (Anuvāsana) have been mentioned here. One should drink medicated smoke (Dhūma) and unctuous substances (Snāhika) without negligence. He should drink warm ghee with comfort."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/28",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "हिता यवाग्वश्च रसेषु सिद्धाः पयांसि लेहाः सघृतास्तथैव |  प्रच्छर्दनं कायशिरोविरेकास्तथैव धूमाः कवलग्रहाश्च ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Barley gruel and preparations (Lehā) that are perfected with juices (Rasa), milk, and ghee are beneficial. Likewise, purgation (Pracchardana), emesis (Kāyaśirovireka), medicated smoke (Dhūma), and mouth gargles (Kavala) should be used in the same manner."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/29",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "उष्णाश्च लेहाः कटुका निहन्युः कफं विशेषेण विशोषणं च | कटुत्रिकं चापि वदन्ति पथ्यं घृतं कृमिघ्नस्वरसे विपक्वम् ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hot and pungent Lehas (medicated pastes) are specifically effective in destroying Kapha and in causing its depletion. They also mention the beneficial use of bitter trifala (Katrika) and clarified butter (Ghee) prepared with juices that are anti-parasitic and well-cooked."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/30",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "निर्गुण्डिपत्रस्वरसे च पक्वं सर्पिः कफोत्थं विनिहन्ति कासम् | पाठाविडव्योषविडङ्गसिन्धुत्रिकण्टरास्नाहुतभुग्बलाभिः ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clarified butter (Ghee) prepared with the juice of Nirgundi leaves, when properly cooked, destroys Kapha-induced cough. It is also effective when combined with herbs like Patha, Vidava (Vidanga), and Sindhu (Sindhuri), along with strengthening and potentifying ingredients."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/31",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "शृङ्गीवचाम्भोधरदेवदारुदुरालभाभार्ग्यभयाशटीभिः | सम्यग्विपक्वं द्विगुणेन सर्पिर्निदिग्धिकायाः स्वरसेन चैतत् ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clarified butter (Ghee), properly prepared with Shringavacā (Shringi), Ambo-Dara, Devadāru, Durālabha, Bhārgyā, Bhayāśaṭī, and other ingredients, when cooked to perfection and doubled in quantity, mixed with the juice of the Nigdhika plant, becomes highly effective in curing diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/32",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "श्वासाग्निसादस्वरभेदभिन्नान्निहन्त्युदीर्णानपि  पञ्च कासान् |  विदारिगन्धोत्पलसारिवादीन् निष्क्वाथ्य वर्गं  मधुरं च कृत्स्नम् ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By using five types of Kasa (cough), including those caused by disturbed digestive fire, altered voice, and others, the diseases can be eliminated. These include Vidārī (Indian yam), Gandhottpala (fragrant lotus), Sārivā (Sarasvatī), and the water decoction of the group of medicines, which is sweet and complete."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/33",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "घृतं पचेदिक्षुरसाम्बुदुग्धैः काकोलिवर्गे च सशर्करं तत् | प्रातः पिबेत् पित्तकृते च कासे रतिप्रसूते क्षतजे च कासे ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By using five types of Kasa (cough), including those caused by disturbed digestive fire, altered voice, and others, the diseases can be eliminated. These include Vidārī (Indian yam), Gandhottpala (fragrant lotus), Sārivā (Sarasvatī), and the water decoction of the group of medicines, which is sweet and complete."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/34",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": " खर्जूरभार्गीमगधाप्रियालमधूलिकैलामलकैः समांशैः | चूर्णं सिताक्षौद्रघृतप्रगाढं त्रीन् हन्ति कासानुपयुज्यमानम् ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By using five types of Kasa (cough), including those caused by disturbed digestive fire, altered voice, and others, the diseases can be eliminated. These include Vidārī (Indian yam), Gandhottpala (fragrant lotus), Sārivā (Sarasvatī), and the water decoction of the group of medicines, which is sweet and complete."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/35",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": " रक्ताहरिद्राञ्जनवह्निपाठामूर्वोपकुल्या विलिहेत् समांशाः | क्षौद्रेण कासे क्षतजे क्षयोत्थे पिबेद्घृतं चेक्षुरसे विपक्वम् ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should lick equal portions of Rakta-Haridrā, Aṅjana, and Agni-Pāṭha along with Uruvaka leaves. For Kasa caused by injury or wasting, one should drink clarified butter mixed with sugarcane juice, which is matured."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/36",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "चूर्णं पिबेदामलकस्य वाऽपि क्षीरेण पक्वं सघृतं हिताशी |  चूर्णानि गोधूमयवोद्भवानि काकोलिवर्गश्च कृतः सुसूक्ष्मः ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should drink a powder of Amla (or) mixed with milk and clarified butter for benefit. Powders made from wheat, barley, or other grains, as well as a finely prepared mixture of the Kakoli group, are also beneficial."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/37",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "कासेषु पेयस्त्रिषु कासवद्भिः क्षीरेण सक्षौद्रघृतेन वाऽपि |  गुडोदकं वा क्वथितं पिबेद्धि क्षौद्रेण शीतं मरिचोपदंशम् ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of cough, one should drink the following three kinds of beverages: milk mixed with sugar and clarified butter, or a decoction of jaggery and water, or cold water mixed with sugar and pepper for relief from the effects of cold."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/38",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "प्रस्थत्रयेणामलकीरसस्य शुद्धस्य दत्त्वाऽर्धतुलां गुडस्य | चूर्णीकृतैर्ग्रन्थिकचव्यजीरव्योषेभकृष्णाहपुषाजमोदैः ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By giving half a tala (unit of weight) of jaggery mixed with three prāsthas (units) of purified amalaki (Indian gooseberry) juice, and mixing it with powdered medicinal herbs like granthika, chavyajīra, vyosha, black mustard, and ajamodā (carom seeds), the cough is treated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/39",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "विडङ्गसिन्धुत्रिफलायवानीपाठाग्निधान्यैश्च पिचुप्रमाणैः | दत्त्वा त्रिवृच्चूर्णपलानि चाष्टावष्टौ च तैलस्य पचेद्यथावत् ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By giving the fruits of vidanga, sindhutrī, phala-āyavānī, pāṭha, agni-dhānya, and pichu, in proper quantities, along with the powder of trivr̥c (three-spoked plant), and eight or six oils, it should be cooked as required."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/40",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "तं भक्षयेदक्षफलप्रमाणं यथेष्टचेष्टस्त्रिसुगन्धियुक्तम् | अनेन सर्वे ग्रहणीविकाराः सश्वासकासस्वरभेदशोथाः ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He should consume it in the quantity of an Aksha (a small measure), prepared with desired actions, and mixed with three types of fragrances. With this, all diseases of the intestines, such as those caused by the wind, and symptoms like shortness of breath, cough, voice disorders, and swelling, will be cured."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/41",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "शाम्यन्ति चायं चिरमन्तरग्नेर्हतस्य पुंस्त्वस्य च वृद्धिहेतुः | स्त्रीणां च वन्ध्यामयनाशनः स्यात् कल्याणको नाम गुडः प्रतीतः ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "  \"This (substance) pacifies the internal fire and is the cause of long-lasting life. It is the remedy for those whose vitality is destroyed, and it is beneficial for women, preventing infertility. It is called the Kalyaṇako, meaning the one that brings auspiciousness, and is made from Guda (jaggery), which is also praised for its properties.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/42",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "द्विपञ्चमूलेभकणात्मगुप्ताभार्गीशटीपुष्करमूलविश्वान् | पाठामृताग्रन्थिकशङ्खपुष्पीरास्नाग्न्यपामार्गबलायवासान् ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From the roots of Dvipa (coconut), Panchamoola, and from the hidden parts of the Bhargī, Shatī, Pushkara, Moola, and all the other mentioned plants, including the root of Pāṭhā, Amṛta, Granthi, Shankha flowers, and Rāsa from the Agni and Apāmārga, the powerful substances can be obtained."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/43",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "द्विपालिकान् न्यस्य  यवाढकं च हरीतकीनां च शतं गुरूणाम् | द्रोणे जलस्याढकसंयुते च क्वाथे कृते पूतचतुर्थभागे ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Place the roots of Dvipālika, Yavāḍhaka, and one hundred of Harītakī, along with the heavy roots, in a vessel mixed with water. After boiling, prepare a decoction with a fourth part of pure liquid."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/44",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "पचेत्तुलां शुद्धगुडस्य दत्त्वा पृथक् च तैलात् कुडवं घृताच्च | चूर्णं च तावन्मगधोद्भवाया देयं च तस्मिन्मधु सिद्धशीते ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Prepare one tola of pure jaggery, separately adding oil, a vessel, and ghee. Then, give the powder, which is made from the product of Magadha, in that mixture with honey when it is properly cooled and prepared."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/45",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "रसायनात् कर्षमतो विलिह्याद्द्वे चाभये नित्यमथाशु हन्यात् | तद्राजयक्ष्मग्रहणीप्रदोषशोफाग्निमान्द्यस्वरभेदकासान् ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By licking the medicinal substance from a karsa (a small measure), two in number, it should be taken daily. It quickly cures the ailments such as Rajayakṣma, Grahaṇī, Pradōṣa, Śopha, Agni-manda (low digestion), Svāra-bheda (voice changes), and Kāsa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/46",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "पाण्ड्वामयश्वासशिरोविकारान् हृद्रोगहिक्काविषमज्वरांश्च | मेधाबलोत्साहमतिप्रदं च चकार चैतद्भगवानगस्त्यः ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bhagawan Agastya, by preparing this remedy, cured ailments such as Pandu (anemia), Amaya (consumption), Shvāsa (dyspnea), Shirōvikāra (head disorders), Hṛdroga (heart diseases), Hikka (hiccups), Vishamajvara (intermittent fever), and also improved mental strength, vigor, and energy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/47",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "कुलीरशुक्तीचटकैणलावान्निष्क्वाथ्य वर्गं मधुरं च कृत्स्नम् | पचेद्घृतं तत्तु निषेव्यमाणं हन्यात् क्षतोत्थं क्षयजं च कासम् ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By boiling Kulīra (a type of grain), Shuktī (oysters), and Chataka (a type of bird), along with Lāvana (salt), the sweetened mixture should be prepared. This preparation, when mixed with ghee and consumed, can cure Kṣhata (wounds), Kṣhaya (tuberculosis), and also treat Kas (cough)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/48",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "शतावरीनागबलाविपक्वं घृतं विधेयं च हिताय कासिनाम् ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shatavari, Nāga, and Balā (herbs) should be boiled to prepare ghee, which is to be used for the benefit of those suffering from Kās (cough)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/52"
+      }
+    }
+  ]
+}

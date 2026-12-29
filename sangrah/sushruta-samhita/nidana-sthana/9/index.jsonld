@@ -1,0 +1,634 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9",
+  "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9",
+  "lite:kind": "chapter",
+  "position": 9,
+  "name": "Diagnosis of abscess",
+  "alternativeHeadline": "विद्रधिनिदानम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana"
+  },
+  "lite:totalVerses": 38,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/1",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो विद्रधीनां निदानं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the Nidana of Vidradhi (abscess etc.)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/2",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/3",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "सर्वामरगुरुः श्रीमान्निमित्तान्तरभूमिपः | शिष्यायोवाच निखिलमिदं विद्रधिलक्षणम् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The venerable Acharya, the all-knowing, spoke to his disciple, detailing the entire characteristics of Vidradhi (abscess)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/4",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": " त्वग्रक्तमांसमेदांसि प्रदूष्यास्थिसमाश्रिताः | दोषाः शोफं शनैर्घोरं जनयन्त्युच्छ्रिता भृशम् ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The deranged Doshas, vitiating the skin, blood, flesh, and fat, gradually produce a severe and terrible swelling."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/5",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "महामूलं रुजावन्तं वृत्तं चा(वाऽ)प्यथवाऽऽयतम् | तमाहुर्विद्रधिं धीरा, विज्ञेयः स च षड्विधः ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The wise describe it as Vidradhi, which is painful and exhibits a rounded or extended shape; it is known to be of six types."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/6",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "पृथग्दोषैः समस्तैश्च क्षतेनाप्यसृजा तथा | षण्णामपि हि तेषां तु लक्षणं सम्प्रवक्ष्यते ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The characteristics of all six types, whether caused by different doshas or by trauma or blood, will now be described."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/7",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": " कृष्णोऽरुणो वा परुषो भृशमत्यर्थवेदनः | चित्रोत्थानप्रपाकश्च विद्रधिर्वातसम्भवः ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vidradhi originating from Vata is characterized by black or reddish color, is very painful, and has varied forms of swelling."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/8",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "पक्वोदुम्बरसङ्काशः श्यावो वा ज्वरदाहवान् | क्षिप्रोत्थानप्रपाकश्च विद्रधिः पित्तसम्भवः ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vidradhi originating from Pitta is characterized by a color resembling ripe Audumvara, is dark, and is accompanied by fever and burning sensations."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/9",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "शरावसदृशः पाण्डुः शीतः स्तब्धोऽल्पवेदनः | चिरोत्थानप्रपाकश्च सकण्डुश्च कफोत्थितः ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vidradhi originating from Kapha is pale, cold, firm, and exhibits mild pain, with a prolonged duration of swelling and suppuration."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/10",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": " तनुपीतसिताश्चैषामास्रावाः क्रमशः स्मृताः | नानावर्णरुजास्रावो घाटालो विषमो महान् ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The secretions from these (types of abscesses) are thin, pale, and sequentially observed, characterized by various colors, pain, and profuse discharge, and are highly intense and severe."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/11",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "विषमं पच्यते चापि विद्रधिः सान्निपातिकः | तैस्तैर्भावैरभिहते क्षते वाऽपथ्यसेविनः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Sannipatika type of abscess also undergoes a painful maturation. It is affected by the deranged doshas and is seen in individuals indulging in improper regimens."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/12",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "क्षतोष्मा वायुविसृतः सरक्तं पित्तमीरयेत् | ज्वरस्तृष्णा च दाहश्च जायते तस्य देहिनः ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Kshataja type of abscess releases hot and vitiated Vayu, producing a reddish bile. This results in fever, thirst, and burning sensations for the affected individual."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/13",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "एष विद्रधिरागन्तुः पित्तविद्रधिलक्षणः | कृष्णस्फोटावृतः श्यावस्तीव्रदाहरुजाज्वरः  ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is the Agantu type of abscess characterized by the features of Pittaja Vidradhi. It appears with dark spots, a bluish color, and is accompanied by intense pain and fever."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/14",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "पित्तविद्रधिलिङ्गस्तु रक्तविद्रधिरुच्यते | उक्ता विद्रधयो ह्येते तेष्वसाध्यस्तु सर्वजः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms of Pittaja Vidradhi are characterized by redness, and it is known as Raktaja Vidradhi. These types of abscesses are considered generally incurable."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/15",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "आभ्यन्तरानतस्तूर्ध्वं विद्रधीन् परिचक्षते | गुर्वसात्म्यविरुद्धान्नशुष्कसंसृष्टभोजनात् ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Abscesses originating from within and extending upwards are observed in those who consume heavy, incompatible, and dry food."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/16",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "अतिव्यवायव्यायामवेगाघातविदाहिभिः | पृथक् सम्भूय वा दोषाः कुपिता गुल्मरूपिणम् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Excessive exertion, physical strain, and heat can separately aggravate the doshas, leading to the formation of a tumor-like mass."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/17",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "वल्मीकवत्समुन्नद्धमन्तः कुर्वन्ति विद्रधिम् | गुदे बस्तिमुखे नाभ्यां कुक्षौ वङ्क्षणयोस्तथा ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Just like a termite, they (the doshas) create an abscess internally, manifesting in the rectum, bladder, navel, abdomen, and flanks."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/20",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "गुदे वातनिरोधस्तु बस्तौ कृच्छ्राल्पमूत्रता | नाभ्यां हिक्का तथाऽऽटोपः कुक्षौ मारुतकोपनम् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the rectum, it is characterized by the obstruction of Vata, in the bladder by difficulty and scanty urination, in the umbilicus by hiccups and rumbling sounds, and in the abdomen by aggravation of Vata."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/21",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "कटीपृष्ठग्रहस्तीव्रो वङ्क्षणोत्थे तु विद्रधौ | वृक्कयोः पार्श्वसङ्कोचः प्लीह्न्युच्छ्वासावरोधनम् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In severe cases, when there is an abscess in the lower back, there is contraction of the sides of the kidneys, and it leads to difficulty in breathing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/22",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "सर्वाङ्गप्रग्रहस्तीव्रो हृदि शूलश्च दारुणः | श्वासो यकृति तृष्णा च पिपासाक्लोमजेऽधिका ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of abscess affecting the entire body, there is intense stiffness, severe pain in the heart, and symptoms like breathlessness, excessive thirst, and severe pain near the liver and spleen."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/23",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "आमो वा यदि वा पक्वो महान् वा यदि वेतरः | सर्वो मर्मोत्थितश्चापि  विद्रधिः कष्ट उच्यते ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whether the abscess is unripe, ripe, large, or otherwise, and especially if it originates in vital parts, it is considered difficult to treat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/24",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "नाभेरुपरिजाः पक्वा यान्त्यूर्ध्वमितरे त्वधः | जीवत्यधो निःस्रुतेषु स्रुतेषूर्ध्वं न जीवति ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Abscesses forming above the navel, if ripened, spread upwards, while others spread downwards. If the discharge flows downward, the person survives, but if it flows upward, survival is unlikely."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/25",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "हृन्नाभिबस्तिवर्ज्या ये तेषु भिन्नेषु बाह्यतः | जीवेत् कदाचित् पुरुषो नेतरेषु कदाचन ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the external abscesses, except those located in the heart, navel, and bladder, rupture, a person may survive occasionally. However, in abscesses in those areas, survival is never possible."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/26",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "स्त्रीणामपप्रजातानां प्रजातानां तथाऽहितैः | दाहज्वरकरो घोरो जायते रक्तविद्रधिः ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In women, whether they have given birth or not, a severe blood-related abscess arises due to harmful factors, causing burning sensations and fever."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/27",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "अपि सम्यक्प्रजातानामसृक् कायादनिःसृतम् | रक्तजं विद्रधिं कुर्यात् कुक्षौ मक्कल्लसञ्ज्ञितम् ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even in women who have given birth properly, the blood that does not leave the body causes a blood-related abscess in the abdomen, known as \"Makkalla.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/28",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "सप्ताहान्नोपशान्तश्चेत्ततोऽसौ सम्प्रपच्यते | विशेषमथ वक्ष्यामि स्पष्टं विद्रधिगुल्मयोः ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If it does not subside within a week, then it matures. Now, I will clearly explain the specific differences between an abscess and a tumor."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/29",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "गुल्मदोषसमुत्थानाद्विद्रधेर्गुल्मकस्य च | कस्मान्न पच्यते गुल्मो विद्रधिः पाकमेति च ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to the imbalance of doshas, both a tumor (Gulma) and an abscess (Vidradhi) arise. Why does a tumor not mature, while an abscess goes through the maturation process?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/30",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "न निबन्धोऽस्ति गुल्मानां विद्रधिः सनिबन्धनः | गुल्माकाराः स्वयं दोषा विद्रधिर्मांसशोणिते ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A tumor (Gulma) has no internal binding, while an abscess (Vidradhi) is bound internally. The doshas themselves take the form of a tumor, whereas an abscess forms in the muscle and blood."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/31",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "विवरानुचरो ग्रन्थिरप्सु बुद्बुदको यथा | एवम्प्रकारो गुल्मस्तु तस्मात् पाकं न गच्छति ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A tumor (Gulma) moves through cavities like a bubble in water, and because of this nature, it does not undergo maturation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/32",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "मांसशोणितबाहुल्यात् पाकं गच्छति विद्रधिः | मांसशोणितहीनत्वाद्गुल्मः पाकं न गच्छति ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When there is an abundance of flesh and blood, the tumor matures, but when there is a deficiency of flesh and blood, the tumor does not mature."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/33",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "गुल्मस्तिष्ठति दोषे स्वे विद्रधिर्मांसशोणिते | विद्रधिः पच्यते तस्माद्गुल्मश्चापि न पच्यते ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The tumor persists in its own dosha, and the tumor does not mature because the tumor matures in the flesh and blood."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/34",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": " हृन्नाभिबस्तिजः पक्वो वर्ज्यो यश्च त्रिदोषजः | अथ मज्जपरीपाको घोरः समुपजायते ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The tumor in the heart, navel, and bladder that is mature and of the three doshas, then a terrible maturation of the marrow arises."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/35",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "सोऽस्थिमांसनिरोधेन द्वारं न लभते यदा | ततः स व्याधिना तेन ज्वलनेनेव दह्यते ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the door is not attained due to the obstruction of bone and flesh, then it is burned by the disease like being set ablaze."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/36",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "अस्थि(थ) मज्जोष्मणा तेन शीर्यते दह्यमानवत् | विकारः शल्यभूतोऽयं क्लेशयेदातुरं चिरम् ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to the heat of the bone and marrow, it decays like being burnt; this condition, being a type of wound, torments the patient for a long time."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/37",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "अथास्य कर्मणा व्याधिर्द्वारं तु लभते यदा | ततो मेदःप्रभं स्निग्धं शुक्लं शीतमथो गुरु ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the disease is treated, the door (to health) is opened, then the fat becomes moist, white, cold, and heavy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/38",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "भिन्नेऽस्थ्नि निःस्रवेत्  पूयमेतदस्थिगतं विदुः | विद्रधिं शास्त्रकुशलाः सर्वदोषरुजावहम् ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the bones are fractured, the pus flows from the affected area; the knowledgeable in scriptures understand this as a form of disease that causes all types of ailments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/9"
+      }
+    }
+  ]
+}

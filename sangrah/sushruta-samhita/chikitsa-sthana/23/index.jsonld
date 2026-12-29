@@ -1,0 +1,243 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23",
+  "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23",
+  "lite:kind": "chapter",
+  "position": 23,
+  "name": "The medical treatment of swellings",
+  "alternativeHeadline": "शोफचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 13,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/1",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः शोफानां चिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the (symptoms and) medical treatment of swellings (Shopha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/2",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/3",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "षड्विधोऽवयवसमुत्थः शोफोऽभिहितो लक्षणतः प्रतीकारतश्च; सर्वसरस्तु पञ्चविधः, तद्यथा- वातपित्तश्लेष्मसन्निपातविषनिमित्तः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The swelling (Shopha) is of six types based on its origin, described with their specific symptoms and treatments. However, the general swelling (Sarva-sara) can be divided into five types: those due to Vata, Pitta, Kapha, the combined effect of all three doshas (Sannipata), and that caused by poison (Visha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/4",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "तत्रापतर्पितस्याध्वगमनादतिमात्रमभ्यवहरतो वा पिष्टान्नहरितकशाकलवणानि क्षीणस्य वाऽतिमात्रमम्लमुपसेवमानस्य मृत्पक्वलोष्टकटशर्करानूपौदकमांससेवनादजीर्णिनो वा ग्राम्यधर्मसेवनाद्विरुद्धाहारसेवनात् वा हस्त्यश्वोष्ट्ररथपदातिसङ्क्षोभणादयो सितस्य दोषा धातून् प्रदूष्य श्वयथुमापादयन्त्यखिले शरीरे ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Excessive intake of fried or heavy foods, such as pounded rice, and excessive use of Harita vegetables, salt, or sour substances by a weakened individual, or the consumption of clay, baked or unbaked, lime, or the flesh of aquatic or swampy animals, excessive sexual intercourse, or the consumption of incompatible foods, as well as the jolting movements caused by riding elephants, horses, camels, or vehicles—all these cause the Doshas to become aggravated, leading to swelling (Shvayathu) throughout the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/5",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "तत्र वातश्वयथुररुणः कृष्णो वा मृदुरनवस्थितास्तोदादयश्चात्र वेदनाविशेषाः; पित्तश्वयथुः पीतः सरक्तो वा मृदुः शीघ्रानुसार्यूषादयश्चात्र वेदनाविशेषाः; श्लेष्मश्वयथुः पाण्डुः शुक्लो वा स्निग्धः कठिनः शीतो मन्दानुसारी, कण्ड्वादयश्चात्र वेदनाविशेषाः; सन्निपातश्वयथुः सर्ववर्णवेदनः; विषनिमित्तस्तु गरोपयोगाद्दुष्टतोयसेवनात् प्रकुथितोदकावगाहनात् सविषसत्त्वदिग्धचूर्णेनावचूर्णनाद्वा सविषमूत्रपुरीषशुक्रस्पृष्टानां वा तृणकाष्ठादीनां संस्पर्शनात्, स तु मृदुः क्षिप्रोत्थानोऽवलम्बी चलोऽचलो वा दाहपाकरागप्रायश्च भवति ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of Vata-type swelling, it may appear red or black, and may be soft or accompanied by specific types of pain; in Pittaja swelling, it may present as yellow or red, soft, and associated with quick movement or burning pain; in Kaphaja swelling, it may appear pale or white, soft or hard, and associated with slow movements, coldness, and specific pain sensations; in Sannipata swelling, it exhibits all types of pain irrespective of color.  When swelling occurs due to poison, it can arise from the use of contaminated water, bathing in polluted water, or contact with poisonous substances or excreta of poisonous animals. This type of swelling can be soft and may expand quickly, accompanied by a burning sensation and can have a painful, hard, or uncomfortable quality, presenting with various symptoms of discomfort."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/6",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "भवन्ति चात्र- दोषाः श्वयथुमूर्ध्वं हि कुर्वन्त्यामाशयस्थिताः | पक्वाशयस्था मध्ये च वर्चःस्थानगतास्त्वधः ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The doshas (bodily humors) cause the swelling (shvayathu) in different areas. Those located in the upper region (head) create pain and discomfort. Those located in the middle (digestive tract) produce effects from the accumulated waste. Those situated in the lower region (rectum) lead to various symptoms affecting that area."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/7",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "कृत्स्नं देहमनुप्राप्ताः कुर्युः सर्वसरं तथा |  श्वयथुर्मध्यदेशे यः स कष्टः सर्वगश्च यः ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who have reached the entire body should take the entirety of the essence. The swelling located in the middle region is painful, while the one that is general (affecting the entire body) is also painful."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/8",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "अर्धाङ्गेऽरिष्टभूतश्च यश्चोर्ध्वं परिसर्पति | श्वासः पिपासा दौर्बल्यं ज्वरश्च्छर्दिररोचकः ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the half-body, the one that becomes critical and spreads upwards causes dyspnea, thirst, weakness, fever, and is associated with vomiting and aversion to food."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/9",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "हिक्कातीसारकासाश्च शूनं सङ्क्षपयन्ति हि | सामान्यतो विशेषाच्च तेषां वक्ष्यामि भेषजम् ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hiccups, diarrhea, and vomiting indeed compress the hollow organs. I shall now describe the remedies for them in general and specifically."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/10",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "शोफिनः सर्व एव परिहरेयुरम्ललवणदधिगुडवसापयस्तैलघृतपिष्टमयगुरूणि ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All types of swelling should be avoided by refraining from sour, salty, curd, jaggery, sugar, oil, clarified butter, and heavy foods."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/11",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "तत्र वातश्वयथौ त्रैवृतमेरण्डतैलं वा मासमर्धमासं वा पाययेत्, न्यग्रोधादिककषायसिद्धं सर्पिः पित्तश्वयथौ, आरग्वधादिसिद्धं सर्पिः श्लेष्मश्वयथौ, सन्निपातश्वयथौ स्नुहीक्षीरपात्रं द्वादशभिरम्लपात्रैः प्रतिसंसृज्य दन्तीद्रवन्तीप्रतीवापं सर्पिः पाचयित्वा पाययेत्, विषनिमित्तेषु कल्पेषु प्रतीकारः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For Vata-type pain, one should drink either Trevrit (a medicinal herb) or half a month old oil or a decoction made from Nyagrodha and other herbs. For Pitta-type pain, one should use clarified butter prepared with Arogya Vardhini and similar herbs. For Kapha-type pain, clarified butter prepared with the likes of Aragwadha should be used. In case of Sannipata-type pain, one should prepare a milk decoction with twelve sour herbs, mix it with the decoction of Danti and other herbs, and consume it. Remedies are also suggested for poisoning."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/12",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "अत ऊर्ध्वं सामान्यचिकित्सितमुपदेक्ष्यामः- तिल्वकघृतचतुर्थानि यान्युक्तान्युदरेषु ततोऽन्यतममुपयुज्यमानं श्वयथुमपहन्ति, मूत्रवर्तिक्रियां वा सेवेत, नवायसं वाऽहरहर्मधुना, विडङ्गातिविषाकुटजफलभद्रदारुनागरमरिचचूर्णं वा धरणमुष्णाम्बुना, त्रिकटुक्षारायश्चूर्णानि वा त्रिफलाकषायेण, मूत्रं वा तुल्यक्षीरं, हरीतकीं वा तुल्यगुडामुपयुञ्जीत, देवदारुशुण्ठीं वा, गुग्गुलुं वा मूत्रेण वर्षाभूकषायानुपानं वा, तुल्यगुडं शृङ्गवेरं वा, वर्षाभूकषायं मूलकल्कं वा सशृङ्गवेरं पयोऽनुपानमहरहर्मासं, व्योषवर्षाभूकषायसिद्धेन वा सर्पिषा मुद्गोलुम्बान् भक्षयेत्, पिप्पलीपिप्पलीमूलचव्यचित्रकमयूरकवर्षाभूसिद्धं वा क्षीरं पिबेत्, सहौषधमुरङ्गीमूलसिद्धं वा, त्रिकटुकैरण्डश्यामामूलसिद्धं वा, वर्षाभूशृङ्गवेरसहादेवदारुसिद्धं वा, तथाऽलाबूबिभीतकफलकल्कं वा तण्डुलाम्बुना; क्षारपिप्पलीमरिचशृङ्गवेरानुसिद्धेन च मुद्गयूषेणालवणेनाल्पस्नेहेन भोजयेद्यवान्नं गोधूमान्नं वा; वृक्षकार्कनक्तमालनिम्बवर्षाभूक्वाथैश्च परिषेकः; सर्षपसुवर्चलासैन्धवशार्ङ्गेष्टाभिश्च प्रदेहः कार्यः; यथादोषं च वमनविरेचनास्थापनानि तीक्ष्णान्यजस्रमुपसेवेत, स्नेहस्वेदोपनाहांश्च; सिराभिश्चाभीक्ष्णं शोणितमवसेचयेदन्यत्रोपद्रवशोफादिति ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall describe the general treatment for upper (abdominal) ailments: the fourth part of Tilvaka ghee, when used in the abdomen, alleviates any type of pain. One may also use urination therapy, consuming fresh honey daily, or a mixture of Vidanga, Ativisha, Kutaja fruit, Bhadradarva, Nagaradam, and black pepper powder with warm water. One can also use powders of Trikatu, Kshara, and Trifala decoction. Urine or Tulsi milk, Haritaki or its equivalent sweetener can also be employed, along with Devadaru, Ginger, or Guggulu with urine, or take decoctions prepared with roots and Shringavera. Daily, one may consume Mudga with clarified butter, drink milk prepared with Pippali, Pippali root, Chavyadi, and Chitraka or its equivalent with Visha Bhushaka. Similarly, one can utilize Alabu with rice water, Kshara Pippali, Maricha, and Shringavera for Mudga soup. One may also apply decoctions of Vrksha Karaka, Nakta Malika, Nimba, and Visha Bhushaka. A paste of mustard, Suvarchala, rock salt, and Sharanga should be applied as a plaster. Depending on the dosha, treatments like emesis, purgation, or local applications should be employed. Strong and warming treatments like fomentation and oil applications should also be used. Finally, one should frequently sprinkle the blood from the veins where there are swellings or other disturbances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/13",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": " भवति चात्र- पिष्टान्नमम्लं लवणानि मद्यं मृदं दिवास्वप्नमजाङ्गलं च | स्त्रियो घृतं तैलपयोगुरूणि शोफं जिघांसुः परिवर्जयेत्तु ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The following should be avoided by one suffering from swelling: sour gruels, salty foods, alcohol, soft foods, daytime sleeping, and excess indulgence. Women should also avoid ghee, oils, and heavy foods to prevent worsening the swelling."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/23"
+      }
+    }
+  ]
+}

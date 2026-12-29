@@ -1,0 +1,153 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/devi-suktam",
+  "url": "https://www.siva.sh/devi-suktam",
+  "lite:kind": "hymn",
+  "name": "Devīsūktam",
+  "alternativeHeadline": "देवीसूक्तम्",
+  "lite:totalVerses": 8,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devi-suktam/1",
+      "url": "https://www.siva.sh/devi-suktam/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ॐ अ॒हं रु॒द्रेभि॒र्वसु॑भिश्चराम्य॒हमा॑दि॒त्यैरु॒त वि॒श्वदे॑वैः । अ॒हं मि॒त्रावरु॑णो॒भा बि॑भर्म्य॒हमि॑न्द्रा॒ग्नी अ॒हम॒श्विनो॒भा ॥ १॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I move along with Rudras, the Vasus, the Adityas, also with the Vishvadevas. I hold both Mitra and Varuna, both Indra and Agni, and both the Asvin brothers."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devi-suktam/2",
+      "url": "https://www.siva.sh/devi-suktam/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "अ॒हं सोम॑माह॒नसं॑ बिभर्म्य॒हं त्वष्टा॑रमु॒त पू॒षणं॒ भग॑म् । अ॒हं द॑धामि॒ द्रवि॑णं ह॒विष्म॑ते सुप्रा॒व्ये॒३॒॑ यज॑मानाय सुन्व॒ते ॥ २॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I cherish and sustain high-swelling Soma, and Tvashṭar I support, Pūshan, and Bhaga. I load with wealth the zealous sacrificer who pours the juice and offers his oblation."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devi-suktam/3",
+      "url": "https://www.siva.sh/devi-suktam/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अ॒हं राष्ट्री॑ सं॒गम॑नी॒ वसू॑नां चिकि॒तुषी॑ प्रथ॒मा य॒ज्ञिया॑नाम् । तां मा॑ दे॒वा व्य॑दधुः पुरु॒त्रा भूरि॑स्थात्रां॒ भूर्या॑ वे॒शय॑न्तीम् ॥ ३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I am the Queen, the gatherer of vasus (treasures), knower of Brahman, the first (chief) of the object of yagna (worship). The gods have dispersed me in many places, having many abodes, causing me to pervade (or overpower) many."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devi-suktam/4",
+      "url": "https://www.siva.sh/devi-suktam/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "मया॒ सोऽअन्न॑मत्ति॒ यो वि॒पश्य॑ति॒ यः प्राणि॑ति॒ य ईं॑ शृ॒णोत्यु॒क्तम् । अ॒म॒न्तवो॒मां त उप॑क्षियन्ति श्रु॒धिश्रु॑त श्रद्धि॒वं ते॑ वदामि ॥ ४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Through me alone all eat the food that feeds them,—each man who sees, breathes, hears the word outspoken. They know it not, but yet they dwell beside me. Hear, one and all, the truth as I declare it."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devi-suktam/5",
+      "url": "https://www.siva.sh/devi-suktam/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "अ॒हमे॒व स्व॒यमि॒दं व॑दामि॒ जुष्टं॑ दे॒वेभि॑रु॒त मानु॑षेभिः । यं का॒मये॒ तं त॑मु॒ग्रं कृ॑णोमि॒ तं ब्र॒ह्माणं॒ तमृषिं॒ तं सु॑मे॒धाम् ॥ ५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I speak this myself, which is liked by both gods and men alike; whomever I wish, I make him powerful, well versed in knowledge, a sage and a wise one."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devi-suktam/6",
+      "url": "https://www.siva.sh/devi-suktam/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "  अ॒हं रु॒द्राय॒ धनु॒रात॑नोमि ब्रह्म॒द्विषे॒ शर॑वे॒हन्त॒ वा उ॑ । अ॒हं जना॑य स॒मदं॑ कृणोम्य॒हं द्यावा॑पृथि॒वी आवि॑वेश ॥ ६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bow I stretch for the arrow for Rudra is for the purpose of killing the hater of Brahman. I do battle for people. I have pervaded heaven and earth."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devi-suktam/7",
+      "url": "https://www.siva.sh/devi-suktam/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "अ॒हं सु॑वे पि॒तर॑मस्य मू॒र्धन् मम॒ योनि॑र॒प्स्व१॒॑न्तः स॑मु॒द्रे । ततो॒ विति॑ष्ठे॒ भुव॒नानु॒ विश्वो॒ तामूं द्यां व॒र्ष्मणोप॑स्पृशामि ॥ ७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On the world's summit I bring forth the Father: my home is in the waters, in the ocean. Thence I extend o’er all existing creatures, and touch even yonder heaven with my forehead."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/devi-suktam/8",
+      "url": "https://www.siva.sh/devi-suktam/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "अ॒हमे॒व वात॑ऽइव॒ प्रवा॑म्या॒रभ॑माणा॒ भुव॑नानि॒ विश्वा॑ । प॒रो दि॒वा प॒रए॒ना पृ॑थि॒व्यै ताव॑ती महि॒ना सम्ब॑भूव ॥ ८॥ ॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I breathe a strong breath like the wind and tempest, the while I hold together all existence. Beyond this wide earth and beyond the heavens I have become so mighty in my grandeur."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/devi-suktam"
+      }
+    }
+  ]
+}

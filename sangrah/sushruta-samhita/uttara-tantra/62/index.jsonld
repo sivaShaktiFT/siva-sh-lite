@@ -1,0 +1,617 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62",
+  "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62",
+  "lite:kind": "chapter",
+  "position": 62,
+  "name": "Symptoms and Treatment of Insanity (Unmada)",
+  "alternativeHeadline": "उन्मादप्रतिषेधाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra"
+  },
+  "lite:totalVerses": 35,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/1",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": " अथात उन्मादप्रतिषेधमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the chapter which deals with the (symptoms and) medical treatment of Insanity."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/2",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/3",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": " मदयन्त्युद्ध(द्ग)ता दोषा यस्मादुन्मार्गमाश्रिताः  | मानसोऽयमतो व्याधिरुन्माद इति कीर्तितः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The doshas, when aggravated, cause disturbances, and when they follow the path of the mind, they lead to the disease called Unmada (Insanity), as it is known."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/4",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "एकैकशः  समस्तैश्च दोषैरत्यर्थमूर्च्छितैः | मानसेना च दुःखेन स पञ्चविध उच्यते ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Each type of insanity, when afflicted by the various doshas, causes extreme unconsciousness. It is said to be of five types, due to the suffering of the mind."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/5",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "विषाद्भवति षष्ठश्च यथास्वं तत्र भेषजम् | स चाप्रवृद्धस्तरुणो मदसञ्ज्ञां बिभर्ति च ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The sixth type of insanity arises from grief, and the treatment for it is as per its specific nature. If it does not progress further, the person may be diagnosed with Mada (a preliminary stage of insanity)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/6",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "मोहोद्वेगौ स्वनः श्रोत्रे गात्राणामपकर्षणम् | अत्युत्साहोऽरुचिश्चान्ने स्वप्ने कलुषभोजनम्  ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Delusion and agitation, sounds in the ears, weakness of the limbs, excessive enthusiasm, aversion to food, and eating impure things in dreams are some of the symptoms that indicate the onset of insanity."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/7",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "वायुनोन्मथनं चापि भ्रमश्चक्रगतस्य  वा | यस्य स्यादचिरेणैव उन्मादं सोऽधिगच्छति ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The agitation of the Vayu (air) and confusion due to spinning (or dizziness) are also signs that, if persistent, will lead to insanity."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/8",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "रूक्षच्छविः परुषवाग्धमनीततो वा शीतातुरः  कृशतनुः स्फुरिताङ्गसन्धिः | आस्फोटयत्यटति गायति नृत्यशीलो विक्रोशति भ्रमति चाप्यनिलप्रकोपात् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person with a dry complexion, harsh speech, a body with rough skin, and a thin body with tense joints, who exhibits symptoms such as sudden outbursts, walking in an erratic manner, singing, dancing, shouting, or wandering, is affected by the agitation of the Vayu (air element). These are the signs of insanity caused by the disturbance of the air element."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/9",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "तृट्स्वेददाहबहुलो बहुभुग्विनिद्रश्छायाहिमानिलजलान्तविहारसेवी | तीक्ष्णो हिमाम्बुनिचयेऽपि स वह्निशङ्की पित्ताद्दिवा नभसि पश्यति तारकाश्च ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person who experiences frequent sweating, is intensely thirsty, suffers from excessive heat, is often drowsy, and seeks coolness such as shade, water, or places near water, and who may even have a tendency to mistake the stars for fire during the day due to the disturbance of Pitta (bile), is displaying signs of insanity arising from an aggravated Pitta dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/10",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "छर्द्यग्निसादसदनारुचिकासयुक्तो योषिद्विविक्तरतिरल्पमतिप्रचारः | निद्रापरोऽल्पकथनोऽल्पभुगुष्णसेवी रात्रौ भृशं भवति चापि कफप्रकोपात् ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A woman who suffers from vomiting, loss of appetite, and an aversion to food, who experiences excessive sexual desire, speaks little, eats less, and indulges in warmth, especially at night, and shows signs of aggravated Kapha dosha, will likely exhibit symptoms of insanity resulting from this dosha's disturbance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/11",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "सर्वात्मके पवनपित्तकफा यथास्वं संहर्षिता इव च लिङ्गमुदीरयन्ति ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms of insanity manifest in individuals who are influenced by the disturbance of all three doshas—Vata, Pitta, and Kapha—each showing their respective signs. These signs appear as if the person is overwhelmed or excited by the specific imbalance of these doshas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/12",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "चौरैर्नरेन्द्रपुरुषैररिभिस्तथाऽन्यैर्वित्रासितस्य धनबान्धवसङ्क्षयाद्वा | गाढं क्षते मनसि च प्रियया रिरंसोर्जायेत चोत्कटतरो मनसो विकारः ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mind of a person who is severely disturbed due to fear—whether from thieves, royal officials, enemies, or the loss of wealth and loved ones—undergoes a deep, intense change. This mental disturbance arises from grief or separation, causing an overwhelming disorder in the mind, which may manifest as insanity."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/13",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": " चित्रं स जल्पति मनोनुगतं विसञ्ज्ञो गायत्यथो हसति रोदिति मूढसञ्ज्ञः |  रक्तेक्षणो हतबलेन्द्रियभाः सुदीनः श्यावाननो विषकृतेऽथ  भवेत् परासुः ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person with insanity, who is deprived of his senses, speaks incoherently, sings, laughs, or weeps without control. His eyes become red, his vital energies are weakened, his body turns pale or blackish, and his physical strength is depleted, possibly due to poisoning, which leads to a worse condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/14",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "स्निग्धं स्विन्नं तु मनुजमुन्मादार्तं विशोधयेत् | तीक्ष्णैरुभयतोभागैः शिरसश्च विरेचनैः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person suffering from insanity should be treated with a detoxifying process using oily and sweat-inducing therapies. Sharp purgatives should be administered both orally and through the head to cleanse the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/15",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "विविधैरवपीडैश्च सर्षपस्नेहसंयुतैः | योजयित्वा तु तच्चूर्णं घ्राणे तस्य प्रयोजयेत् ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Various types of powders mixed with mustard oil should be used in treatment. These should be applied through the nose (as snuff) to the patient suffering from insanity."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/16",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "सततं धूपयेच्चैनं श्वगोमांसैः सुपूतिभिः | सर्षपानां च तैलेन नस्याभ्यङ्गौ हितौ सदा ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should be constantly fumigated with well-cooked dog meat or beef, and mustard oil should be used for nasal administration and body massage. These methods are always beneficial for treating the condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/17",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "दर्शयेदद्भुतान्यस्य वदेन्नाशं प्रियस्य वा | भीमाकारैर्नरैर्नागैर्दान्तैर्व्यालैश्च निर्विषैः ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should be shown terrifying sights, such as the destruction of a loved one, or images of fierce men, snakes, lions, and poisonous creatures. This can help induce a response in the patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/18",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "भीषयेत् संयतं पाशैः कशाभिर्वाऽथ ताडयेत् | यन्त्रयित्वा सुगुप्तं वां त्रासयेत्तं तृणाग्निना ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should be frightened by binding them with ropes or cords, or by beating them. They should also be terrorized secretly using a fire from dry grass, in order to induce fear."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/19",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "जलेन तर्जयेद्वाऽपि रज्जुघातैर्विभावयेत् | बलवांश्चापि संरक्षेत् जलेऽन्तः परिवासयेत् | प्रतुदेदारया चैनं मर्माघातं विवर्जयेत् | वेश्मनोऽन्तः प्रविश्यैनं रक्षंस्तद्वेश्म दीपयेत् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should be frightened by water or by striking with ropes, and their fears should be intensified. The person should also be protected by strong measures, and a fire should be lit inside their house. The practitioner should avoid striking vital points and should be cautious of causing harm. The patient should be kept inside a secure dwelling, where they are shielded and watched over."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/20",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "सापिधाने जरत्कूपे  सततं वा निवासयेत् |  त्र्यहात्त्र्यहाद्यवागूश्च तर्पणान्  वा प्रदापयेत् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should be kept in a well-closed place or a deep pit (jarat-kupa) for continuous monitoring. After three days, three additional days, and another three days, they should be treated with nourishing substances or given appropriate therapeutic offerings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/21",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "केवलानम्बुयुक्तान् वा कुल्माषान् वा बहुश्रुतः | हृद्यं यद्दीपनीयं च तत्पथ्यं तस्य भो(यो)जयेत् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should be given only water-based (or aqueous) preparations or medicinal substances that are well-known and proven, such as kulmasha (a specific herb or formulation), and those that are considered heart-nourishing and stimulating. These substances should be administered to them according to the prescribed guidelines."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/22",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "(विडङ्गत्रिफलामुस्तमञ्जिष्ठादाडिमोत्पलैः | श्यामैलवालुकैलाभिश्चन्दनामरदारुभिः ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The verse lists several herbs and substances used in traditional medicine for treatment, particularly for conditions like insanity: Vidanga (Embelia ribes), Triphala (a mixture of three fruits: Amalaki, Bibhitaki, and Haritaki), Musta (Cyperus rotundus), Manjishtha (Rubia cordifolia), Dadima (Pomegranate), Utpala (Blue lotus), Shyama (likely referring to a specific type of herb), Valuka (perhaps referring to sand or a specific type of herb), Chandana (Sandalwood), and Amaradharu (likely referring to a specific plant or herbal resin). These are used in preparation for medicinal formulations that could help in conditions like insanity, as indicated in the traditional medical context."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/23",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "बर्हिष्ठरजनीकुष्ठपर्णिनीसारिवाद्वयैः | हरेणुकात्रिवृद्दन्तीवचातालीसकेशरैः ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The verse mentions various medicinal plants and substances used in Ayurvedic treatments. These include Barhistha (likely a type of plant), Rajani (another plant, commonly used in traditional medicine), Kushta (Saussurea lappa, known for its therapeutic properties), Parnini (a specific herb), Sariva (Hemidesmus indicus, recognized for its cooling and detoxifying effects), Dwaya (likely referring to a combination of two herbs), Harenuka (a medicinal plant), Trivrit (Operculina turpethum, used for purging and detoxification), Danti (Plumbago zeylanica, a herb known for its medicinal properties), Vaca (Acorus calamus, used to clarify the mind and improve cognition), and Talisakesara (likely referring to a plant related to the Talisa tree). These herbs are often utilized in Ayurvedic formulations for their healing and detoxifying effects, particularly for mental clarity and rejuvenation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/24",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "द्विक्षीरं साधितं सर्पिर्मालतीकुसुमैः सह | गुल्मकासज्वरश्वासक्षयोन्मादनिवारणम् ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The clarified butter prepared with two kinds of milk, along with Malatikusuma flowers, Is used for the removal of Gulma, cough, fever, asthma, emaciation, and madness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/25",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "एतदेव हि सम्पक्वं जीवनीयोपसम्भृतम् | चतुर्गुणेन दुग्धेन महाकल्याणमुच्यते ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This, when fully ripened and properly prepared with the life-giving ingredients, Is called Maha-Kalyana when mixed with four times the amount of milk."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/26",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "अपस्मारं ग्रहं शोषं क्लैब्यं कार्श्यमबीजताम् | घृतमेतन्निहन्त्याशु ये चादौ गदिता गदाः ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This clarified butter quickly destroys conditions such as epilepsy, possession (by spirits), emaciation, impotence, and loss of vitality. It also alleviates the symptoms of giddiness and confusion, especially when used at the start of the condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/27",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "बर्हिष्ठकुष्ठमञ्जिष्ठाकटुकैलानिशाह्वयैः | तगरत्रिफलाहिङ्गुवाजिगन्धामरद्रुमैः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is prepared with the best Kushta, Manjistha, bitter-tasting herbs, and with the addition of Tagara, Triphala, Hing, Vaji (horse gram), Gandha-mada, and Amara tree."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/28",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "वचाऽजमोदाकाकोलीमेदामधुकपद्मकैः | सशर्करं हितं सर्पिः पक्वं क्षीरचतुर्गुणम् ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is prepared with Vaca, Ajmoda, Akakoli, Meda, Madhuka, and Padmaka, along with sugar and clarified butter, and is mixed with milk that is four times as much in quantity. This preparation is considered beneficial."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/29",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "बालानां ग्रहजुष्टानां पुंसा दुष्टाल्परेतसाम् | ख्यातं फलघृतं स्त्रीणां वन्ध्यानां चाशु गर्भदम्) ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The fruit-based clarified butter is known to be beneficial for children afflicted by planetary influences, for men suffering from evil spirits, and for women who are barren, as it quickly promotes conception."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/30",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "ब्राह्मीमैन्द्रीं विडङ्गानि व्योषं हिङ्गु सुरां जटाम् | विषघ्नीं लशुनं रास्नां विशल्यां सुरसां वचाम् ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Brahmi, Aindri, Vidanga, Vyoṣa, Hingu, Sura, Jatamamsi, Vishaghni, Garlic, Rasna, Vishalya, Surasa, and Vacha are all used in various treatments, especially in cases of poisoning, and are beneficial in medicinal preparations."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/31",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "ज्योतिष्मतीं नागरं  च अनन्तामभयां तथा | सौराष्ट्रीं च समांशानि गजमूत्रेण [१३] पेषयेत् ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Jyotishmati, Nagar, Ananta, Abhaya, and Saurashtri, along with the various components, should be crushed and mixed with elephant urine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/32",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "छायाविशुष्कास्तद्वर्तीर्योजयेद्विधिकोविदः | अवपीडेऽञ्जनेऽभ्यङ्गे नस्ये धूमे प्रलेपने ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The wise practitioner should combine the dry and shadowed substances with Avapida for snuff, anointment, and application of smoke and paste."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/33",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": " उरोपाङ्गललाटेषु सिराश्चास्य विमोक्षयेत् |  अपस्मारक्रियां चापि ग्रहोद्दिष्टां च कारयेत् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The practitioner should release the blockages in the chest, shoulders, and forehead, as well as the veins. He should also treat the symptoms of forgetfulness and induce the actions prescribed for the possession by a spirit."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/34",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "शान्तदोषं विशुद्धं च स्नेहबस्तिभिराचरेत् |  उन्मादेषु च सर्वेषु कुर्याच्चित्तप्रसादनम् | मृदुपूर्वां मदेऽप्येवं क्रियां मृद्वीं प्रयोजयेत ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of insanity, when the doshas are calm and purified, one should administer oleation and enema treatments. In all types of insanity, the mind should be pacified. Even in cases of mild madness, one should perform the treatment gently and gradually."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/35",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "शोकशल्यं व्यपनयेदुन्मादे पञ्चमे भिषक् | विषजे मृदुपूर्वां च विषघ्नीं कारयेत् क्रियाम् ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should remove the pain caused by grief in cases of insanity, especially in the fifth type. In cases of poisoning, the physician should perform mild treatments using anti-toxic measures."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/62"
+      }
+    }
+  ]
+}

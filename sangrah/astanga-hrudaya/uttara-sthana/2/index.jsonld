@@ -1,0 +1,1331 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2",
+  "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2",
+  "lite:kind": "chapter",
+  "position": 2,
+  "name": "Balamaya Pratishedham (Treatment of diseases of children)",
+  "alternativeHeadline": "बालामयप्रतिशेधाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana"
+  },
+  "lite:totalVerses": 77,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/1",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "त्रिविधः कथितो बालः क्षीरान्नोभयवर्तनः|\nस्वास्थ्यं ताभ्यामदुष्टाभ्यां दुष्टाभ्यां रोगसम्भवः||१||\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Children are said to be of three kinds, viz, Ksira Vartana (drinking milk only), Annavartana (eating solid food) and Ubhayavrtana (consuming both). Their health depends when these (milk and solid food) are not vitiated (contaminated), whereas diseases develop when these are vitiated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/2",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यदद्भिरेकतां याति न च दोषैरधिष्ठितम् ।\nतद्विशुद्धं पयो वाताद्दुष्टं तु प्लवतेऽम्भसि ॥ २ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Adushta and Dushta Stanya Lakshana: Properties of non-vitiated and vitiated breast milk: That which becomes completely homogeneous (mixes uniformly) when poured into water and is not afflicted by the vitiated Doshas is recognized as pure (non-vitiated) breast milk. Conversely, breast milk vitiated by Vata floats on the surface of water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/3",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "कषायं फेनिलं रूक्षं वर्चोमूत्रविबन्धकृत् ।\nपित्तादुष्णाम्लकटुकं पीतराज्यप्सु दाहकृत् ॥ ३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Breast milk vitiated by Vata is astringent in taste, frothy, dry (non-unctuous), and causes obstruction of feces and urine in the child. That vitiated by Pitta is hot, sour, and pungent, forms yellow-colored streaks when dropped into water, and gives rise to a burning sensation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/4",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "कफात्सलवणं सान्द्रं जले मज्जति पिच्छिलम् ।\nसंसृष्टलिङ्गं संसर्गात्त्रिलिङ्गं सान्निपातिकम् ॥ ४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Breast milk vitiated by Kapha is slightly salty, thick, slimy, and sinks to the bottom of the water. When vitiated by a combination of two Doshas, it exhibits mixed symptoms (Samsargaja); when all three Doshas are simultaneously involved (Sannipataja), characteristics of all three Doshas are present."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/5",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "यथास्वलिङ्गांस्तद्व्याधीन् जनयत्युपयोजितम्| शिशोस्तीक्ष्णमभीक्ष्णं च रोदनाल्लक्षयेद्रुजम्||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "when consumed it gives rise to diseases arising from the corresponding Dosha (or Doshas) vitiating the milk, Pain in an infant (who cannot speak) must be diagnosed and understood through its intense, sharp, and continuous crying."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/6",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "स यं स्पृशेद्भृशं देशं यत्र च स्पर्शनाक्षमः ।\nतत्र विद्याद्रुजं मूर्ध्नि रुजं चाक्षिनिमीलनात् ॥ ६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The specific part of the body that the infant repeatedly touches, or does not allow to be touched due to tenderness, should be recognized as the site of the pain. Furthermore, pain in the head (headache) is indicated specifically by the continuous, tight closing of the eyelids."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/7",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "हृदि जिह्वौष्ठदशनश्वासमुष्टिनिपीडनैः ।\nकोष्ठे विबन्धवमथुस्तनदंशान्त्रकूजनैः ॥ ७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pain in the heart (chest area) is indicated by the biting of the tongue and lips, difficult breathing (dyspnea), and clenching of the fists. Pain in the abdomen (alimentary tract) is indicated by constipation, vomiting, biting of the breast during feeding, and intestinal gurgling (borborygmi)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/8",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "आध्मानपृष्ठनमनजठरोन्नमनैरपि ।\nवस्तौ गुह्ये च विण्मूत्रसङ्गोत्त्रासदिगीक्षणैः ॥ ८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Abdominal pain is further indicated by flatulent distension (ādhmāna), backward bending of the spine, and upward arching of the abdomen. Pain in the urinary bladder and genitals is indicated by the retention of feces and urine, a frightened look, and looking wildly in all directions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/9",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "अथ धात्र्याः क्रियां कुर्याद्यथादोषं यथामयम् । तत्र वातात्मके स्तन्ये दशमूलं त्र्यहं पिबेत् ॥ ९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Having diagnosed the underlying vitiation in the infant,) the physician should then administer appropriate treatment to the wet-nurse (or mother), matching the specific Dosha and disease involved. In the case of breast milk vitiated by Vata, the mother (or wet-nurse) should drink the decoction of Daśamūla for three days."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/10",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "अथवाऽग्निवचापाठाकटुकाकुष्ठदीप्यकम् ।\nसभार्गीदारुसरलवृश्चिकालीकणोषणम् ॥ १० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Alternatively, she may drink the decoction prepared from agni (Plumbago zeylanica), vacā (Acorus calamus), pāṭhā (Cissampelos pareira), kaṭukā (Picrorhiza kurrooa), kuṣṭha (Saussurea lappa), dīpyaka (Trachyspermum ammi), bhārgī (Clerodendrum serratum), dāru (Cedrus deodara), sarala (Pinus roxburghii), vṛścikālī (Heliotropium indicum), kaṇā (Piper longum), and ūṣaṇa (Piper nigrum)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/11",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "ततः पिबेदन्यतमं वातव्याधिहरं घृतम् । अनु चाच्छसुरामेवं स्निग्धां मृदु विरेचयेत् ॥ ११ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Following this, she should consume any medicated ghee indicated for curing Vata disorders. After taking the medicated ghee, she should drink clear wine (accha-surā) and be administered a mild, unctuous purgative."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/12",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "वस्तिकर्म ततः कुर्यात्स्वेदादींश्चानिलापहान् । रास्नाजमोदासरलदेवदारुरजोऽन्वितम् ॥ १२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thereafter, enema therapy (vasti) along with sudation (sveda) and other Vata-alleviating measures should be employed. The infant should be made to lick the powder of rāsnā (Pluchea lanceolata), ajamodā (Trachyspermum ammi), sarala (Pinus roxburghii), and devadāru (Cedrus deodara) mixed with ghee;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/13",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "बालो लिह्याद्घृतं तैर्वा विपक्वं ससितोपलम् । पित्तदुष्टेऽमृताभीरुपटोलीनिम्बचन्दनम् ॥ १३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or the infant may consume ghee medicated with these same herbs and sweetened with sugar candy (sitopalā). If the breast milk is vitiated by Pitta, then the decoction of amṛtā (Tinospora cordifolia), abhīru (Asparagus racemosus), paṭolī (Trichosanthes dioica), nimba (Azadirachta indica), and candanam (Santalum album) should be administered."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/14",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "धात्री कुमारश्च पिबेत्क्वाथयित्वा सशारिवम् । अथवा त्रिफलामुस्तभूनिम्बकटुरोहिणीः ॥ १४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Alternatively, they should drink the decoction of triphalā (Haritaki, Vibhitaki, and Amalaki), mustā (Cyperus rotundus), bhūnimba (Andrographis paniculata), and kaṭurohiṇī (Picrorhiza kurroa)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/15",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "शारिवादिं पटोलादिं पद्मकादिं तथा गणम् ।\nघृतान्येभिश्च सिद्धानि पित्तघ्नं च विरेचनम् ॥ १५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly, the decoctions of the Śārivādi, Paṭolādi, or Padmakādi groups of herbs (Gaṇa) may be used. Medicated ghees prepared with these specific groups of herbs, along with Pitta-alleviating purgatives (virecana), should be administered."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/16",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "शीतांश्चाभ्यङ्गलेपादीन् युञ्ज्याच्छ्लेष्मात्मके पुनः । यष्ट्याह्वसैन्धवयुतं कुमारं पाययेद्घृतम् ॥ १६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Cooling body massages (abhyaṅga), pastes (lepa), and other refreshing treatments should be applied. Next, for breast milk vitiated by Kapha (Śleṣmā). In the case of Kapha-vitiated breast milk, the child should be given medicated ghee mixed with the powder of yaṣṭyāhva (Glycyrrhiza glabra) and saindhava (rock salt)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/17",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "सिन्धूत्थपिप्पलीमद्वा पिष्टैः क्षौद्रयुतैरथ ।\nराठपुष्पैः स्तनौ लिम्पेच्छिशोश्च दशनच्छदौ ॥ १७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Alternatively, a paste made from saindhava (rock salt) and pippalī (Piper longum), or the paste of rāṭha-puṣpa (flowers of Randia dumetorum) mixed with honey, should be smeared over the breasts of the mother and the lips (daśanacchada) of the infant."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/18",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "सुखमेवं वमेद्बालः तीक्ष्णैर्धात्रीं तु वामयेत् ।\nअथाचरितसंसर्गी मुस्तादिं क्वथितं पिबेत् ॥ १८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By this method, the child vomits easily (thereby expelling the vitiated Kapha). The wet-nurse (or mother), however, should be given a strong emetic therapy (vāmana). After undergoing emesis and following the graduated dietary regimen (saṃsarjana krama), she should drink the decoction of the Mustādi group of herbs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/19",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "तद्वत्तगरपृथ्वीकासुरदारुकलिङ्गकान् ।\nअथवाऽतिविषामुस्तषड्ग्रन्थापञ्चकोलकम् ॥ १९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly, she may drink the decoction of tagara (Valeriana wallichii), pṛthvīkā (Nigella sativa), suradāru (Cedrus deodara), and kaliṅgaka (Holarrhena antidysenterica); or a decoction of ativiṣā (Aconitum heterophyllum), mustā (Cyperus rotundus), ṣaḍgranthā (Acorus calamus), and the Pañcakola group (pippalī, pippalīmūla, cavya, citraka, and śuṇṭhī)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/20",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "स्तन्ये त्रिदोषमलिने दुर्गन्ध्यामं जलोपमम् ।\nविबद्धमच्छं विच्छिन्नं फेनिलं चोपवेश्यते ॥ २० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the breast milk is contaminated by all three Doshas (Sannipata), it becomes foul-smelling, raw/undigested (āma), and watery. Upon drinking it, the child passes feces that is constipated (hard), thin, fragmented, and frothy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/21",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "शकृन्नानाव्यथावर्णं मूत्रं पीतं सितं घनम् ।\nज्वरारोचकतृट्छर्दिशुष्कोद्गारविजृम्भिकाः ॥ २१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The child's stool exhibits various abnormal colors and is accompanied by multiple types of pain, while the urine becomes yellow, white, and thick. Additionally, fever, anorexia (loss of appetite), morbid thirst, vomiting, dry belching, and excessive yawning develop."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/22",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "अङ्गभङ्गोऽङ्गविक्षेपः कूजनं वेपथुर्भ्रमः ।\nघ्राणाक्षिमुखपाकाद्या जायन्तेऽन्येऽपि तं गदम् ॥ २२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Body-ache (breaking pain in limbs), involuntary tossing of limbs, moaning or intestinal gurgling, tremors, dizziness, and inflammation/ulceration (pāka) of the nose, eyes, and mouth manifest, along with various other complications."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/23",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "क्षीरालसकमित्याहुरत्ययं चातिदारुणम् ।\nतत्राशु धात्रीं बालं च वमनेनोपपादयेत् ॥ २३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This highly dangerous and severe disorder is designated by sages as Kṣīrālasaka. In this condition, the physician must immediately administer emetic therapy (vāmana) to both the wet-nurse (or mother) and the child."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/24",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "विहितायां च संसर्ग्या वचादिं योजयेद्गणम् ।\nनिशादिं वाऽथवा माद्रीपाठातिक्ताघनामयान् ॥ २४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After completing the graduated post-emesis dietary regimen (saṃsarjana), the Vacādi group or Niśādi group of herbs should be administered. Alternatively, a combination of mādrī (Aconitum heterophyllum), pāṭhā (Cissampelos pareira), tiktā (Swertia chirayita), ghanā (Cyperus rotundus), and āmaya (Saussurea lappa) may be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/25",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "पाठाशुण्ठ्यमृतातिक्ततिक्तादेवाह्वशारिवाः ।\nसमुस्तमूर्वेन्द्रयवाः स्तन्यदोषहराः परम् ॥ २५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A formulation consisting of pāṭhā (Cissampelos pareira), śuṇṭhī (Zingiber officinale), amṛtā (Tinospora cordifolia), tiktā (Andrographis paniculata), katukā (Picrorhiza kurroa), devāhva (Cedrus deodara), śārivā (Hemidesmus indicus), along with mustā (Cyperus rotundus), mūrvā (Marsdenia tenacissima), and indrayava (seeds of Holarrhena antidysenterica) serves as an excellent purifier of breast milk."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/26",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "अनुबन्धे यथाव्याधि प्रतिकुर्वीत कालवित् । दन्तोद्भेदश्च रोगाणां सर्वेषामपि कारणम् ॥ २६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Any remaining secondary complications should be treated by a physician who is well-versed in timing (kālavit) according to the specific disease. The eruption of teeth (dentition) acts as a provocative cause for all types of diseases in children."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/27",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "विशेषाज्ज्वरविड्भेदकासच्छर्दिशिरोरुजाम् ।\nअभिष्यन्दस्य पोथक्या विसर्पस्य च जायते ॥ २७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It especially gives rise to conditions such as fever (jvara), diarrhea (viḍbheda), cough (kāsa), vomiting (chardi), headache (śirorujā), conjunctivitis (abhiṣyanda), pustules on the eyelids (pothakī), and herpes/erysipelas (visarpa)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/28",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "पृष्ठभङ्गे बिडालानां बर्हिणां च शिखोद्भवे ।\nदन्तोद्भेदे च बालानां न हि किञ्चिन्न दूयते ॥ २८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Just as during the bending/straightening of the spine in kittens, and during the growth of the crest in young peacocks, no part of their body remains free from discomfort—similarly, during the process of teething in children, there is not a single part of the body that does not suffer from pain or affliction."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/29",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "यथादोषं यथारोगं यथोद्रेकं यथाभयम् ।\nविभज्य देशकालादींस्तत्र योज्यं भिषग्जितम् ॥ २९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should carefully analyze and administer appropriate medical treatment based on the specific Dosha involved, the nature of the disease, the severity or predominance of the symptoms (udreka), and the degree of complications (bhaya), while carefully considering factors like habitat (deśa) and season (kāla)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/30",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "त एव दोषा दूष्याश्च ज्वराद्या व्याधयश्च यत् ।\nअतस्तदेव भैषज्यं मात्रा त्वस्य कनीयसी ॥ ३० ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\nThe same are the Doshas, tissues and waste products, diseases such as fever etc. (in both children and adults). Therefore the methods of treatment / medicines are also the same (in both the children and adults) whereas the dose (of medicines and of therapies) are "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/31",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "सौकुमार्याल्पकायत्वात्सर्वान्नानुपसेवनात् । स्निग्धा एव सदा बाला घृतक्षीरनिषेवणात् ॥ ३१ ॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "the minimum for children since they are tender and small physical body and not indulging in all kinds of food. Children are always unctuous since they consume ghee and milk only."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/32",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "सद्यस्तान् वमनं तस्मात्पाययेन्मतिमान् मृदु । स्तन्यस्य तृप्तं वमयेत्क्षीरक्षीरान्नसेविनम् ॥ ३२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hence the wise physician can give them (to consume) mild emetics (herbs producing vomiting) straight away (without giving oleation therapy). Child subsisting on milk only and subsisting on milk and solid food should be made to vomit after making them content with breastmilk (feeding them to their satisfaction). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/33",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "पीतवन्तं तनुं पेयामन्नादं घृतसंयुताम् ।\nवस्तिं साध्ये विरेकेण मर्शेन प्रतिमर्शनम् ॥ ३३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The child who is subsisting on solid food, after making him drink thin peya (gruel) added with ghee (to his satisfaction). Enema should be given (for children) in diseases which require purgative therapy for their cure;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/34",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "युञ्ज्याद्विरेचनादींस्तु धात्र्या एव यथोदितान् । मूर्वाव्योषवराकोलजम्बूत्वग्दारुसर्षपाः ॥ ३४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "pratimarsa (nasal therapy) in diseases which require Marsa nasal therapies, purgation and others (therapies) indicated should be administered only to the mother, as previously stated.  Powder of mūrvā – Marsdenia tenacissima, vyoṣa – Vyosa (Black pepper – Piper nigrum, Long pepper fruit – Piper longum and Ginger – Zingiber officinale), Vara (Haritaki – Terminalia chebula, Vibhitaki – Terminalia bellerica, Amalaki – Emblica officinalis), kola – Ziziphus jujuba, jambūtvak – bark of Syzygium cumini, dāru – Cedrus deodara, sarṣapāḥ – Brassica juncea"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/35",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "सपाठा मधुना लीढाः स्तन्यदोषहराः परम् । दन्तपालीं समधुना चूर्णेन प्रतिसारयेत् ॥ ३५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "sapāṭhā – and Cissampelos pareira licked with honey cures diseases caused by vitiated breast-milk effectively. The ear lobe / gum of the child should be smeared with the powder of"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/36",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "पिप्पल्या धातकीपुष्पधात्रीफलकृतेन वा ।  लावतित्तिरिवल्लूररजः पुष्परसद्रुतम् ॥ ३६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " pippalyā – Piper longum mixed with honey or with the powder of flowers of Woodfordia fruticosa and juice of fruits of Emblica officinalis. Powder of dried meat of common quail and black partridge mixed with Pusparasa (honey) and if applied"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/37",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "द्रुतं करोति बालानां दन्तकेसरवन्मुखम् । वचाद्विबृहतीपाठाकटुकातिविषाघनैः ॥ ३७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "makes the face of the child resemble the stamen of lotus flower (light red in colour) very soon. Medicated ghee prepared with vacā – Acorus calamus, dvi bṛhatī – the two Brhati (Bruhati – Solanum indicum & Shveta Brihati – Solanum torvum Swartz (white coloured flower), pāṭhā – Cissampelos pareira, kaṭukā – Picrorhiza kurroa, ativiṣā – Aconitum heterophyllum, ghanaiḥ – Cyperus rotundus,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/38",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "मधुरैश्च घृतं सिद्धं सिद्धं दशनजन्मनि रजनीदारुसरलश्रेयसीबृहतीद्वयम् ॥ ३८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and Madhura (sugar, milk, honey) is efficient for providing good eruption of teeth. Powder of rajanī – Curcuma longa, dāru – Cedrus deodara, sarala – Pinus longifolia, śreyasī – Scindapsus officinalis bṛhatī dvayam – the two Brhati (Bruhati – Solanum indicum & Shveta Brihati – Solanum torvum Swartz – white coloured flower),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/39",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "पृश्निपर्णी शताह्वा च लीढं माक्षिकसर्पिषा ।\nग्रहणीदीपनं श्रेष्ठं मारुतस्यानुलोमनम् ॥ ३९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "pṛśniparṇī – Uraria picta and śatāhvā -Anethum sowa and licked with honey and ghee is best for stimulating the duodenum, causing downward movement of Mruta (vata);"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/40",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "अतीसारज्वरश्वासकामलापाण्डुकासनुत् ।\nबालस्य सर्वरोगेषु पूजितं बलवर्णदम् ॥ ४० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "cures diarrhoea, fever, dyspnoea, jaundice, anaemia, and cough, reputed remedy in all the diseases of children and confers strength and complexion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/41",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "समङ्गाधातकीलोध्रकुटन्नटबलाद्वयैः ।\nमहासहाक्षुद्रसहामुद्गबिल्वशलाटुभिः ॥ ४१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Medicated ghee prepared with the decoction of samaṅgā – Rubia cordifolia, dhātakī – Woodfordia fruticosa, lodhra – Symplocos racemosa, kuṭannaṭa – Oroxylum indicum balādvayaiḥ – the two Bala (bala – Sida cordifolia & Atibala – Abutilon indicum) mahāsahā – Teramnus labialis, kṣudrasahā – Phaseolus trilobus, mudga – Vigna radiata, bilva śalāṭubhiḥ – Tender fruit of Aegle marmelos"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/42",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "सकार्पासीफलैस्तोये साधितैः साधितं घृतम् ।\nक्षीरमस्तुयुतं हन्ति शीघ्रं दन्तोद्भवोद्भवान् ॥ ४२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and fruits of sakārpāsī – Gossypium herbaceum processed in water, added with milk and mastu (water of curds) cures quickly all the diseases arising from eruption of teeth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/43",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "विविधान् आमयान् एतद्वृद्धकाश्यपनिर्मितम् । दन्तोद्भवेषु रोगेषु न बालमतियन्त्रयेत् ॥ ४३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This was formulated by Vrddha Kasyapa. In diseases caused by the eruption of teeth the child should not be restrained too much "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/44",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "स्वयमप्युपशाम्यन्ति जातदन्तस्य यद्गदाः । अत्यहःस्वप्नशीताम्बुश्लैष्मिकस्तन्यसेविनः ॥ ४४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(regarding food and other activities) those diseases caused by eruption of teeth subside even by their own accord after the teeth erupt. Sleeping too much during day, drinking cold water, drinking breast milk vitiated by Kapha by these,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/45",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "शिशोः कफेन रुद्धेषु स्रोतःसु रसवाहिषु ।\nअरोचकः प्रतिश्यायो ज्वरः कासश्च जायते ॥ ४५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "the channels of Rasa (first fluid tissue) gets blocked by kapha in the child. Then the child develops loss of taste / appetite, Nasal catarrh, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/46",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "कुमारः शुष्यति ततः स्निग्धशुक्लमुखेक्षणः । सैन्धवव्योषशार्ङ्गष्टापाठागिरिकदम्बकान् ॥ ४६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "fever, cough, the child becomes emaciated with its face and eyes being unctuous (greasy) and white. Powder of Rock salt, vyosa (Black pepper – Piper nigrum, Long pepper fruit – Piper longum, Ginger – Zingiber officinale) śārṅgaṣṭā – Marsdenia volubilis, pāṭhā – Cissampelos pareira and girikadambakān -Sphaeranthus indicus,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/47",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "शुष्यतो मधुसर्पिर्भ्यामरुच्यादिषु योजयेत् । अशोकरोहिणीयुक्तं पञ्चकोलं च चूर्णितम् ॥ ४७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "mixed with honey and ghee should be given to the emaciated child having loss of taste etc. Powder of Pancakola -Pippali- Piper longum Pippalimula – Root of Piper longum Chavya – Piper retrofractum Chitraka- Plumbago zeylanica and Shunti – Zingiber officinale along with Asokarohini -Picrorhiza Kurroa"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/48",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "बदरीधातकीधात्रीचूर्णं वा सर्पिषा द्रुतम् । स्थिरावचाद्विबृहतीकाकोलीपिप्पलीनतैः ॥ ४८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or the powder of badarī – Ziziphus mauritiana, dhātakī – Woodfordia fruticosa dhātrī – and Emblica officinalis boiled in ghee should be given soon. Medicated ghee prepared with one Karsa (12 grams) each of sthirā – Desmodium gangeticum, vacā – Acorus calamus dvibṛhatī – the two Brhati (Bruhati – Solanum indicum, Shveta Brihati – Solanum torvum Swartz – white coloured flower), kākolī – Fritillaria roylei, pippalī – Piper longum, nataiḥ – Valeriana wallicii,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/49",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "निचुलोत्पलवर्षाभूभार्गीमुस्तैश्च कार्षिकैः ।\nसिद्धं प्रस्थार्धमाज्यस्य स्रोतसां शोधनं परम् ॥ ४९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "nicula – Barringtonia accuntangula, utpala – Nymphaea alba, varṣābhū – Boerhavia diffusa, bhārgī – Clerodendrum serratum, and mustai – Cyperus rotundus (made into decoction) half Prastha (384 grams) of ghee is best to clear the channels."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/50",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "सिंह्यश्वगन्धासुरसाकणागर्भं च तद्गुणम् । यष्ट्याह्वपिप्पलीलोध्रपद्मकोत्पलचन्दनैः ॥ ५० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That (medicate ghee) containing / prepared with siṃhī – Solanum indicum, aśvagandhā – Withania somnifera, surasā – Ocimum sanctum and kaṇāgarbhaṃ – Piper longum possesses the same properties. Medicated ghee prepared with yaṣṭyāhva – Glycyrrhiza glabra, pippalī – Piper longum, lodhra – Symplocos racemosa, padmaka – Prunus cerasoides, utpala – Nymphaea alba, candanaiḥ – Santalum album,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/51",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "तालीशशारिवाभ्यां च साधितं शोषजिद्घृतम् ।  शृङ्गीमधूलिकाभार्गीपिप्पलीदेवदारुभिः ॥ ५१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "tālīśa – Abies webbiana and śārivābhyāṃ -Hemidesmus indicus cures emaciation. Medicated ghee prepared with decoction of the head of a rabbit, added with the paste of śṛṅgī – Pistacia chinensis, madhūlikā – Marsdenia tenacissima, bhārgī – Clerodendrum serratum, pippalī – Piper longum, devadārubhiḥ – Cedrus deodara,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/52",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "अश्वगन्धाद्विकाकोलीरास्नर्षभकजीवकैः ।शूर्पपर्णीविडङ्गैश्च कल्कितैः साधितं घृतम् ॥ ५२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "aśvagandhā – Withania somnifera, dvikākolī – the two Kakoli (Kakoli – Fritillaria roylei & KshiraKakoli – Roscoea purpurea), rāsnā – Pluchea lanceolata, ṛṣabhaka – Manilkara hexandra, jīvakaiḥ – Malaxis acuminata, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/53",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "शशोत्तमाङ्गनिर्यूहे शुष्यतः पुष्टिकृत्परम् । वचावयःस्थातगरकायस्थाचोरकैः शृतम् ॥ ५३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(and Ghrta / ghee) is best to nourish the child who is becoming emaciated. Medicated oil prepared with the decoction of vacā – Acorus calamus, vayaḥsthā – Emblica officinalis, tagara – Valeriana wallichii, kāyasthā – Terminalia chebula ¬and "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/54",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "बस्तमूत्रसुराभ्यां च तैलमभ्यञ्जने हितम् । लाक्षारससमं तैलप्रस्थं मस्तु चतुर्गुणम् ॥ ५४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "corakaiḥ – Angelica glauca, with the addition of Goat’s urine and wine for massaging and bath is beneficial. Medicated oil prepared with one Prastha (768 ml) of sesame oil equal quantity of Solution of Laccifer lacca four times that quantity of water of curd,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/55",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "अश्वगन्धानिशादारुकौन्तीकुष्ठाब्दचन्दनैः ।\nसमूर्वारोहिणीरास्नाशताह्वामधुकैः समैः ॥ ५५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "equal quantity of decoction of equal parts of aśvagandhā – Withania somnifera, niśā – Curcuma longa, dāru – Cedrus deodara, kauntī – Vitex agnus-castus, kuṣṭha – Saussurea lappa, abda – Cyperus rotundus, candanaiḥ – Santalum album, mūrvā – Marsdenia tenacissima, rohiṇī – Picrorhiza kurroa, rāsnā – Pluchea lanceolata, śatāhvā – Anethum sowa madhukaiḥ – and Glycyrrhiza glabra"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/56",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "सिद्धं लाक्षादिकं नाम तैलमभ्यञ्जनादिदम् ।\nबल्यं ज्वरक्षयोन्मादश्वासापस्मारवातनुत् ॥ ५६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "the prepared oil is known as Laksadi Taila, used for massage and bath. It bestows strength, cures fever, consumption, insanity, dyspnoea, epilepsy and mitigates Vata"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/57",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "यक्षराक्षसभूतघ्नं गर्भिणीनां च शस्यते । मधुनाऽतिविषाशृङ्गीपिप्पलीर्लेहयेच्छिशुम् ॥ ५७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and wards off Yaksa, Raksas and Dhatus (all are evil spirits). It is good even for pregnant women. The child suffering from cough, fever and vomiting should be made to lick the powder of ativiṣā – Aconitum heterophyllum, śṛṅgī – Pistacia chinensis pippalī: – Piper longum madhunā – mixed with honey"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/58",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "एकां वाऽतिविषां कासज्वरच्छर्दिरुपद्रुतम् । पीतं पीतं वमति यः स्तन्यं तं मधुसर्पिषा ॥ ५८ ॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or the powder of ativiṣāṃ -Aconitum heterophyllum alone. The child which vomits the breast milk every time it drinks, should be made to lick with honey and ghee"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/59",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "द्विवार्ताकीफलरसं पञ्चकोलं च लेहयेत् ।\nपिप्पलीपञ्चलवणं कृमिजित्पारिभद्रकम् ॥ ५९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "the fruit juice of the two Vartaki (Bruhati – Solanum indicum Shveta Brihati – Solanum torvum Swartz, white coloured flower) and powder of Pippali (Piper longum), Pippalimula (roots of Piper longum), Chavya (Piper retrofractum), Chitraka (Plumbago zeylanica) and Nagara (Shunti – Zingiber officinale) and (powder of) Piper longum Pancalavana – 1. Saindhava Lavana – Rock salt 2. Souvarchala Lavana – Sochal salt 3. Bida / Vida Lavana – A type of black salt / Sodium sulphate 4. Samurda Lavana – Common salt (Sodium Chloride) 5. Romaka / Sambhara Lavana – Earthen salt, kṛmijit – Embelia ribes, pāribhadrakam – Erythrina variegate may be licked;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/60",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "तद्वल्लिह्यात्तथा व्योषं मषीं वा रोमचर्मणाम् ।\nलाभतः शल्यकश्वाविद्गोधर्क्षशिखिजन्मनाम् ॥ ६० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "similarly, charcoal powder (?) Vyosa (Black pepper – Piper nigrum, long pepper fruit – Piper longum and Ginger – Zingiberofficinale), and hairs and skin and also the ash of porcupine, hedgehog, iguana lizard, bear, or peacock whichever is available."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/61",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "खदिरार्जुनतालीशकुष्ठचन्दनजे रसे ।\nसक्षीरं साधितं सर्पिर्वमथुं विनियच्छति ॥ ६१ ॥ हनुमूलगतो वायुर्दन्तदेशास्थिगोचरः ।\nयदा शिशोः प्रकुपितो नोत्तिष्ठन्ति तदा द्विजाः ॥ ६१+ (१) ॥\nरूक्षाशिनो वातिकस्य चालयत्यनिलः सिराः ।\nहन्वाश्रयाः प्रसुप्तस्य दन्तैः शब्दं करोत्यतः ॥ ६१+ (२) ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Medicated ghee prepared with the decoction of khadira – Acacia catechu, arjuna – Terminalia arjuna, tālīśa – Abies webbiana, kuṣṭha – Saussurea lappa candanaje – and Santalum album, along with milk cures vomiting. Vata located at the root of the lower jaw moving (functioning) in the region of the bones of the teeth, when aggravated in children, then the teeth does not erupt in children who consume dry foods (which increase Vata) and in children of Vata consititution, the vata causes movement of the siras (veins); getting located in the jaws, because of this children grind their teeth during sleep."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/62",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "सदन्तो जायते यस्तु दन्ताः प्राग्यस्य चोत्तराः ।\nकुर्वीत तस्मिन्नुत्पाते शान्तिं तं च द्विजातये ॥ ६२ ॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The child is born with erupted teeth, or the child which develops teeth first in the upper jaw in both cases a Santi (propitiatory rite) should be performed. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/63",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "दद्यात्सदक्षिणं बालं नैगमेषं च पूजयेत् ।  तालुमांसे कफः क्रुद्धः कुरुते तालुकण्टकम्||६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " The child should gift with Daksina (money) to the twice born (Brahman) and Naigmesa (an evil spirit) should be worshipped. Kapha getting increased in the muscles of the palate, produces the disease Talukantaka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/64",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "तेन तालुप्रदेशस्य निम्नता मूर्ध्नि जायते|\nतालुपातः स्तनद्वेषः कृच्छ्रात्पानं शकृद्द्रवम्||६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " In this, there is depression on the skull at the region of the palate, prolapse of mucous layer of palate, aversion to the breast, difficulty in sucking, elimination of watery faceces, thirst, irritation / itch in the mouth, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/65",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "तृडास्यकण्ड्वक्षिरुजा ग्रीवादुर्धरता वमिः ।  तत्रोत्क्षिप्य यवक्षारक्षौद्राभ्यां प्रतिसारयेत् ॥ ६५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "pain in the eyes, inability to hold the neck straight and vomiting. For that, the palate should be elevated and smeared with alkali prepared of Hordeum vulgare mixed with honey"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/66",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "तालु तद्वत्कणाशुण्ठीगोशकृद्रससैन्धवैः ।\nशृङ्गवेरनिशाभृङ्गं कल्कितं वटपल्लवैः ॥ ६६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "similarly with powder of kana – Piper longum, śuṇṭhī – Zingiber officinale, juice of fresh cowdung added with rock salt The bolus of the paste of śṛṅgavera – Zingiber officinale, niśā – Curcuma longa bhṛṅgaṃ – and Eclipta Alba covered with tender leaves of Vata,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/67",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "बद्ध्वा गोशकृता लिप्तं कुकूले स्वेदयेत्ततः ।\nरसेन लिम्पेत्ताल्वास्यं नेत्रे च परिषेचयेत् ॥ ६७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "given a coating of cow dung and subjected to cooking in a burning heap of husk. It is later removed and juice taken out from the paste. It is applied to the palate and mouth and poured into the eye."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/68",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "हरीतकीवचाकुष्ठकल्कं माक्षिकसंयुतम् ।\nपीत्वा कुमारः स्तन्येन मुच्यते तालुकण्टकात् ॥ ६८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Paste of Harītakī – Terminalia chebula, vacā – Acorus calamus, kuṣṭha – and Saussurea lappa added with mākṣika – honey and consumed along with breast-milk. By this, the child gets cured of Talukantaka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/69",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "मलोपलेपात्स्वेदाद्वा गुदे रक्तकफोद्भवः ।\nताम्रो व्रणोऽन्तः कण्डूमान् जायते भूर्युपद्रवः ॥ ६९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Either due to coating / sticking of the feces or of sweat, ulcers arising from rakta (blood) and Kapha which are coppery in colour, itching ,accompanied with many complications / secondary diseases, develop inside the rectum of the child. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/70",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "केचित्तं मातृकादोषं वदन्त्यन्येऽहिपूतनम् ।\nपृष्ठारुर्गुदकुट्टं च केचिच्च तमनामिकम् ॥ ७० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some authorities call this as Matraka Dosha, some other as ahiputana yet others as Prstaru, Gudakutta and even as anamaka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/71",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/71",
+      "position": 71,
+      "inLanguage": "sa",
+      "text": "तत्र धात्र्याः पयः शोध्यं पित्तश्लेष्महरौषधैः । शृतशीतं च शीताम्बुयुक्तमन्तरपानकम् ॥ ७१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this disease, breast milk of the mother should be purified by use of herbs which mitigate Pitta and Kapha.  Water boiled and cooled, and made still colder with addition of Emerald mixed with honey should be used as a drink"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/72",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/72",
+      "position": 72,
+      "inLanguage": "sa",
+      "text": "सक्षौद्रतार्क्ष्यशैलेन व्रणं तेन च लेपयेत् ।\nत्रिफलाबदरीप्लक्षत्वक्क्वाथपरिषेचितम् ॥ ७२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and also for application to the rectal ulcer. The rectum should be bathed by pouring the decoction of triphala (Haritaki – Terminalia chebula, Vibhitaki – Terminalia bellerica & Amalaki – Emblica officinalis), tvak – barks of badarī – Ziziphus mauritiana plakṣa – and Ficus lacor,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/73",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/73",
+      "position": 73,
+      "inLanguage": "sa",
+      "text": "कासीसरोचनातुत्थमनोह्वालरसाञ्जनैः ।\nलेपयेदम्लपिष्टैर्वा चूर्णितैर्वावचूर्णयेत् ॥ ७३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "kāsīsa – then either the paste of ferrous sulphate, rocanā – Cow bezoar, Purified Copper Sulphate, Realgar, āla – Arsenii trisulphidum and extract of Berberis aristate macerated with any sour liquid should be applied or the fine powder of these should be sprinkled over the ulcer;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/74",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/74",
+      "position": 74,
+      "inLanguage": "sa",
+      "text": "सुश्लक्ष्णैरथवा यष्टीशङ्खसौवीरकाञ्जनैः ।\nशारिवाशङ्खनाभिभ्यामसनस्य त्वचाऽथवा ॥ ७४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or the powder of Glycyrrhia glabra, Convolvulus pluricaulis, Sauvirakanjana – collyrium is prepared with Antimony Sulphide or of Hemidesmus indicus, Conch shell or of bark of Pterocarpus marsupium (may be sprinkled)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/75",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/75",
+      "position": 75,
+      "inLanguage": "sa",
+      "text": "रागकण्डूत्कटे कुर्याद्रक्तस्रावं जलौकसा ।\nसर्वं च पित्तव्रणजिच्छस्यते गुदकुट्टके ॥ ७५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When redness and itching are severe, blood should be let out by using leeches. All treatments prescribed for the cure of ulcer of Pitta origin are beneficial in Gudakutta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/76",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/76",
+      "position": 76,
+      "inLanguage": "sa",
+      "text": "पाठावेल्लद्विरजनीमुस्तभार्गीपुनर्नवैः ।\nसबिल्वत्र्यूषणैः सर्पिः वृश्चिकालीयुतैः शृतम् ॥ ७६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Medicated ghee prepared with the decoction of pāṭhā – Cissampelos pareira, vella – Embelia ribes dvi rajanī – the two Rajani (Haridra – Curcuma longa & Daruharidra – Berberis aristata), musta – Cyperus rotundus, bhārgī – Clerodendrum serratum, punarnavaiḥ – Boerhavia diffusa, bilva – Aegle marmelos, tryūṣaṇaiḥ – Tryusana (Black pepper – Piper nigrum, Long pepper fruit – Piper longum and Ginger – Zingiber officinale) and Gymnema sylvestre"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/77",
+      "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2/77",
+      "position": 77,
+      "inLanguage": "sa",
+      "text": "लिहानो मात्रया रोगैर्मुच्यते मृत्तिकोद्भवैः| व्याधेर्यद्यस्य भैषज्यं स्तनस्तेन प्रलेपितः|\nस्थितो मुहूर्तं धौतोऽनु पीतस्तं तं जयेद्गदम्||७७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "licked in appropriate doses cures the child of diseases produced by eating mud. The herbs which cure specific diseases should be applied (in the form of juice or nice paste) over the breasts of the mother, allowed to remain there for a Muhurta (48 minutes) and then washed, the child made to suckle milk from that breast gets cured of the concerned diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,974 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51",
+  "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51",
+  "lite:kind": "chapter",
+  "position": 51,
+  "name": "Symptoms and Treatment of Asthma (Shvasa)",
+  "alternativeHeadline": "शोषप्रतिषेधाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra"
+  },
+  "lite:totalVerses": 56,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/1",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः श्वासप्रतिषेधं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the chapter which deals with the (symptoms and) medical treatment of Asthma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/2",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/3",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "यैरेव कारणैर्हिक्का बहुभिः सम्प्रवर्तते | तैरेव कारणैः श्वासो घोरो भवति देहिनाम् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By the very same causes that trigger hiccups, asthma arises, and it becomes a dreadful affliction for the body of the person."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/4",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": " विहाय प्रकृतिं वायुः प्राणोऽथ कफसंयुतः | श्वासयत्यूर्ध्वगो भूत्वा तं श्वासं परिचक्षते ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the vital air (Prana-Vayu) abandons its normal function and, together with the Kapha, rises upwards, it causes difficult breathing, which is called asthma (Shvasa)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/5",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "क्षुद्रकस्तमकश्छिन्नो महानूर्ध्वश्च पञ्चधा | भिद्यते स महाव्याधिः श्वास एको विशेषतः ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The five types of asthma are: Kshudra, Tamaka, Chinna, Maha, and Urddhva. This one disease, asthma, manifests in these five distinct forms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/6",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "प्राग्रूपं तस्य हृत्पीडा भक्तद्वेषोऽरतिः परा | आनाहः पार्श्वयोः शूलं वैरस्यं वदनस्य च ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The premonitory symptoms of asthma include pain in the heart, aversion to food and other activities, suppression of stool and urine, a bad taste in the mouth, and a feeling of discomfort in the sides and stomach."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/7",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "किञ्चिदारभमाणस्य यस्य श्वासः प्रवर्तते | निषण्णस्यैति शान्तिं च स क्षुद्र इति सञ्ज्ञितः ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the breathing starts with slight exertion and the patient feels relief when sitting down, it is called Kshudra-Shvasa (mild asthma)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/8",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "तृट्स्वेदवमथुप्रायः कण्ठघुर्घुरिकान्वितः | विशेषाद्दुर्दिने ताम्येच्छ्वासः स तमको मतः ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the patient experiences thirst, sweating, a rattling sound in the throat, and difficulty breathing, especially on bad days, this type of asthma is called Tamaka-Shvasa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/9",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "घोषेण महताऽऽविष्टः सकासः सकफो नरः | यः श्वसित्यबलोऽन्नद्विट् सुप्तस्तमकपीडितः  ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person afflicted with Tamaka-Shvasa, who is overwhelmed by a loud wheezing sound, experiences difficulty breathing even while sleeping. The breath is labored, and the individual feels weak, with an aversion to food."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/10",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "स शाम्यति कफे हीने स्वपतश्च विवर्धते | मूर्च्छाज्वराभिभूतस्य ज्ञेयः प्रतमकस्तु सः ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In a case of Tamaka-Shvasa, when the Kapha is subdued, the breathing improves while the patient is asleep. However, if the person experiences fainting and fever, it is called Pratamaka-Shvasa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/11",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "आध्मातो दह्यमानेन बस्तिना सरुजं नरः | सर्वप्राणेन विच्छिन्नं श्वस्याच्छिन्नं तमादिशेत् ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When a person experiences intense pain and a burning sensation in the abdomen, along with difficulty breathing and a feeling of suffocation, this type of asthma is called Chinna-Shvasa. The breathing is irregular, detached, and painful."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/12",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": " निःसञ्ज्ञः पार्श्वशूलार्तः शुष्ककण्ठोऽतिघोषवान् | संरब्धनेत्रस्त्वायम्य यः श्वस्यात् स महान् स्मृतः ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When a person is unconscious, suffers from severe pain in the sides, has a dry throat, loud wheezing, strained eyes, and experiences rigid body posture while breathing, this type of asthma is called Maha-Shvasa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/13",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": " मर्मस्वायम्यमानेषु श्वसन्मूढो मुहुश्च यः | ऊर्ध्वप्रेक्षी हतरवस्तमूर्ध्वश्वासमादिशेत् ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When a person is breathing in a disturbed and strained manner, is unconscious, repeatedly gasps for breath, and has upward gazing eyes with a rigid body, this type of asthma is called Urddhva-Shvasa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/14",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "क्षुद्रः साध्यतमस्तेषां तमकः कृच्छ्र उच्यते | त्रयः श्वासा न सिध्यन्ति तमको दुर्बलस्य च ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among these types, Kshudra-Shvasa is the easiest to cure, while Tamaka-Shvasa is considered difficult to treat. The other three types of asthma, as well as Tamaka in weak or debilitated individuals, are regarded as incurable."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/15",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "स्नेहबस्तिं विना  केचिदूर्ध्वं चाधश्च शोधनम् | मृदु प्राणवतां श्रेष्ठं श्वासिनामादिशन्ति हि ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some experts recommend upward and downward cleansing (Shodhana) without the use of medicated enemas (Sneha-Vasti) as the best treatment for asthma. This method is particularly effective for those with strong vitality and normal breath."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/16",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "श्वासे कासे च हिक्कायां हृद्रोगे चापि पूजितम् | घृतं पुराणं संसिद्धमभयाविडरामठैः ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Old and matured clarified butter, prepared with Abhaya, Vit-salt, and Hingu, or with Sauvarchala, Abhaya, and Vilva, is beneficial in the treatment of cough, asthma, hiccups, and heart disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/17",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "सौवर्चलाभयाबिल्वैः संस्कृतं  वाऽनवं घृतम् | पिप्पल्यादिप्रतीवापं सिद्धं वा प्रथमे गणे ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clarified butter prepared with Sauvarchala, Abhaya, and Bilva, or fresh (unaged) clarified butter, when cooked with the medicinal herbs of the Pippalyadi group and other ingredients, proves effective in treating cough and asthma, especially when prepared according to the first category of treatments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/18",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "सपञ्चलवणं सर्पिः श्वासकासौ व्यपोहति |  हिंस्राविडङ्गपूतीकत्रिफलाव्योषचित्रकैः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clarified butter mixed with five types of salt (Panchalavana) helps alleviate asthma and cough. It is further enhanced when cooked with Himsra, Vidanga, Putika, Triphala, Vyosha, and Citraka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/19",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "द्विक्षीरं साधितं सर्पिश्चतुर्गुणजलाप्लुतम् | कोलमात्रैः पिबेत्तद्धि  श्वासकासौ व्यपोहति ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clarified butter, prepared with two parts of clarified butter and soaked in four times the amount of water, should be consumed in small amounts (as Kola). This helps alleviate asthma and cough."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/20",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "अर्शांस्यरोचकं गुल्मं शकृद्भेदं क्षयं तथा | कृत्स्ने वृषकषाये वा पचेत् सर्पिश्चतुर्गुणे ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clarified butter, when cooked with the decoction of Vṛṣa (or any other appropriate herbs), can treat conditions like hemorrhoids, loss of appetite, abdominal lumps, frequent vomiting, and emaciation. It should be prepared in four times the amount of water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/21",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "तन्मूलकुसुमावापं शीतं क्षौद्रेण योजयेत् |  शृङ्गीमधूलिकाभार्गीशुण्ठीतार्क्ष्यसिताम्बुदैः ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It should be mixed with the roots, flowers, and cold preparations of the plants, and combined with honey, sugar, Shringi, Madhulika, Bhargi, Shunthi, Tarkshya, and Amruta for enhanced efficacy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/22",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "सहरिद्रैः सयष्ट्याह्वैः समैरावाप्य योगतः | घृतप्रस्थं पचेद्धीमान् शीततोये चतुर्गुणे ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clarified butter should be prepared by combining it with turmeric, Yastimadhu, and similar herbs, and then cooked with four times the amount of cold water. The resulting mixture should be used for therapeutic purposes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/23",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "श्वासं कासं तथा हिक्कां सर्पिरेतन्नियच्छति |  सुवहा कालिका भार्गी शुकाख्या नैचुलं फलम् ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clarified butter prepared with Suvaha, Kalika, Bhargi, and the fruits of Shuka (Nichula) helps alleviate asthma, cough, and hiccups."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/24",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "काकादनी शृङ्गवेरं वर्षाभूर्बृहतीद्वयम् | कोलमात्रैर्घृतप्रस्थं पचेदेभिर्जलद्विकम् ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clarified butter should be prepared with Kakadani, Shringavera, Varshabhu, and the two types of Vrihati, and then cooked with twice the amount of water. This mixture should be consumed in small amounts (as Kola) for therapeutic benefit."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/25",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "कटूष्णं पीतमेतद्धि श्वासामयविनाशनम् |  सौवर्चलयवक्षारकटुकाव्योषचित्रकैः ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This preparation, when consumed, is effective in eliminating asthma and respiratory ailments. It should be made with a pungent and hot mixture, along with Sauvarchala, Yavakshara, Katuka, Vyosha, and Citraka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/26",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "वचाभयाविडङ्गैश्च  साधितं श्वासशान्तये | गोपवल्ल्युदके सिद्धं स्यादन्यद्द्विगुणे घृतम् ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clarified butter prepared with Vaca, Abhaya, and Vidanga is effective in relieving asthma. It should be cooked with the decoction of Gopa-valli (Sariva) in twice the amount of clarified butter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/27",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "पञ्चैतानि हवींष्याहुर्भिषजः श्वासकासयोः |  तालीशतामलक्युग्राजीवन्तीकुष्ठसैन्धवैः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The five medicinal ingredients used by physicians for treating asthma and cough include Talisha, Tamalaki, Ugra, Jivanti, Kushtha, and Saindhava (salt)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/28",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "बिल्वपुष्करभूतीकसौवर्चलकणाग्निभिः | पथ्यातेजोवतीयुक्तैः सर्पिर्जलचतुर्गुणम् ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clarified butter prepared with Bilva, Pushkara, Bhutika, Sauvarchala, Kana, and Agni, along with Pathya, Tejovati, and water in four times its quantity, is beneficial for treating asthma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/29",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "हिङ्गुपादयुतं सिद्धं सर्वश्वासहरं परम् | वासाघृतं षट्पलं वा घृतं चात्र हितं भवेत् ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clarified butter prepared with Hing (asafoetida) and other medicinal ingredients is highly effective in treating all types of asthma. Additionally, Vasa-ghrita (clarified butter with Vasa) or six palas of this clarified butter is also beneficial for the condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/30",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "तैलं दशगुणे सिद्धं भृङ्गराजरसे शुभे | सेव्यमानं यथान्यायं श्वासकासौ व्यपोहति ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Oil prepared with ten times its quantity of Bhringraj juice is auspicious. When used appropriately, it relieves asthma and cough."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/31",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "फलाम्ला विष्किररसाः स्निग्धाः प्रव्यक्तसैन्धवाः | एणादीनां शिरोभिर्वा कौलत्था वा सुसंस्कृताः ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Fruits that are sour, of the Vishkira variety, oily, and mixed with fine salt, along with the heads of animals like Ena, or the Kulattha, when properly prepared, are beneficial."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/32",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "हन्युः श्वासं च कासं च संस्कृतानि पयांसि च |  तिमिरस्य  च बीजानि कर्कटाख्या च चूर्णिता ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "They (the substances) destroy cough, asthma, and also the prepared milks, along with the seeds of Timira and the powdered Karkataka (crab) variety."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/33",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "दुरालभाऽथ पिप्पल्यः कटुकाख्या हरीतकी | श्वाविन्मयूररोमाणि कोला मागधिकाकणाः ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The difficult-to-obtain Pippali (long pepper), the bitter Haritaki, feathers of a peacock, and the seeds of the Koala and Magadhika (two types of plants) are also mentioned."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/34",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "भार्गीत्वक् शृङ्गवेरं च शर्करा शल्लकाङ्गजम् | नृत्तकौण्डकबीजानि  चूर्णितानि तु केवलम् ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bark of the Bhargī tree, Shṛṅgavēra (a type of plant), sugar, the fruit of Shalakaṅgaja, and the seeds of Nṛttakauṇḍika, when powdered, are all mentioned."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/35",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "पञ्च श्लोकार्धिकास्त्वेते लेहा ये सम्यगीरिताः | सर्पिर्मधुभ्यां ते लेह्याः कासश्वासार्दितैर्नरैः ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These five half-verses (presumably referring to medicinal preparations) are well-described. They should be mixed with clarified butter and honey and taken as a paste by those afflicted with cough and breathlessness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/36",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "सप्तच्छदस्य पुष्पाणि पिप्पलीश्चापि मस्तुना | पिबेत् सञ्चूर्ण्य मधुना धानाश्चाप्यथ भक्षयेत् ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should consume the flowers of the seven-leafed plant and also pippali (long pepper) with honey after grinding them into a powder. Additionally, one should eat rice along with it."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/37",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "अर्काङ्कुरैर्भावितानां यवानां साध्वनेकशः | तर्पणं वा पिबेदेषां सक्षौद्रं श्वासपीडितः ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who is afflicted with breathlessness (shwasa) should drink a preparation of the sprouts of the Ark plant, which are processed with various medicinal herbs and honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/38",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "शिरीषकदलीकुन्दपुष्पं मागधिकायुतम् | तण्डुलाम्बुयुतं पीत्वा जयेच्छ्वासानशेषतः ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who suffers from breathlessness (shwasa) should drink a mixture of Shirisha, banana, jasmine flowers, and the fruit of the Magadhi plant, along with rice water, for complete relief from the condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/39",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "कोलमज्जां तालमूलमृष्यचर्ममसीमपि | लिह्यात् क्षौद्रेण भार्गीं वा सर्पिर्मधुसमायुताम् ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should lick a mixture of Kolamajja (a type of fruit or seed), Taalamula (the root of the palm tree), Rishyacharma (leather of an animal), and Maseema (possibly a medicinal substance) along with honey and clarified butter, or with sugar and the herb Bhargi, for relief from breath-related ailments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/40",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "नीचैःकदम्बबीजं वा सक्षौद्रं तण्डुलाम्बुना |  द्राक्षां हरीतकीं कृष्णां कर्कटाख्यां दुरालभाम् ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should take the seeds of the low Kadamba (a type of tree), along with sugar and rice water, and mix them with grapes, black Haritaki, and the rare Karkataka (a type of medicinal substance) for effective treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/41",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "सर्पिर्मधुभ्यां विलिहन् हन्ति श्वासान् सुदारुणान् |  हरिद्रां मरिचं द्राक्षां गुडं रास्नां कणां शटीम् ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By licking clarified butter mixed with honey, one can eliminate severe types of breathlessness. The ingredients include turmeric, pepper, grapes, jaggery, Rasna (a medicinal herb), and small pieces of ginger."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/42",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "लिह्यात्तैलेन तुल्यानि श्वासार्तो हितभोजनः |  गवां पुरीषस्वरसं मधुसर्पिःकणायुतम् ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person suffering from breathlessness should lick an equal quantity of ghee mixed with honey and the essence of cow's dung. This mixture should be taken along with beneficial food."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/43",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "लिह्याच्छ्वासेषु कासेषु वाजिनां वा शकृद्रसम् |  पाण्डुरोगेषु शोथेषु ये योगाः सम्प्रकीर्तिताः ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The remedies that have been mentioned for conditions like breathlessness, cough, or for those with weak vitality, and for diseases such as jaundice and edema, should be licked."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/44",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "श्वासकासापहास्तेऽपि कासघ्ना ये च कीर्तिताः |  भार्गीत्वक् त्र्यूषणं तैलं हरिद्रां कटुरोहिणीम् ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The remedies that are described to relieve cough and breathlessness, such as those with Bhringitvak, Trikatu, oil, turmeric, and bitter ginseng, are beneficial for treating these conditions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/45",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "पिप्पलीं मरिचं चण्डां गोशकृद्रसमेव च |  तलकोटस्य बीजेषु पचेदुत्कारिकां शुभाम् ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pepper, black pepper, ginger, the essence of cow's urine, and the seeds of Talakota should be cooked together to prepare a beneficial and effective preparation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/46",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "सेव्यमाना निहन्त्येषा श्वासानाशु सुदुस्तरान् |  पुराणसर्पिः पिप्पल्यः कौलत्था जाङ्गला रसाः ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When consumed, this preparation quickly relieves even the most severe forms of breathlessness. It consists of old clarified butter, pepper, Kaulttha, and Jangala juices."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/47",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "सुरा सौवीरकं हिङ्गुः मातुलुङ्गरसो मधु | द्राक्षामलकबिल्वानि शस्तानि श्वासिहिक्किनाम् ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The combination of liquor, Soyvera, Hing, the juice of Matulunga (citron), grapes, amla, and bilva, along with medicines, is effective in treating cough and hiccups."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/48",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "श्वासहिक्कापरिगतं स्निग्धैः स्वेदैरुपाचरेत् | आक्तं  लवणतैलाभ्यां तैरस्य ग्रथितः कफः ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For the treatment of cough and hiccups, one should apply oily, soothing treatments using warm oil and salt, which will help to alleviate the accumulated mucus (Kapha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/49",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "खस्थो विलयनं याति मारुतश्च प्रशाम्यति |  स्विन्नं  ज्ञात्वा ततश्चैव भोजयित्वा रसौदनम् ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the wind (Vata) is pacified and the obstruction is dissolved, the person should be given food with medicinal herbs and liquids, knowing that the condition is relieved and the digestion is restored."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/50",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "वातश्लेष्मविबन्धे वा भिषग् धूमं प्रयोजयेत् | मनःशिलादेवदारुहरिद्राच्छदनामिषैः ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of obstruction caused by wind and mucus, the physician should use smoke made from the wood of the Manahshila tree, mixed with turmeric, and cover the affected area with it."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/51",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "लाक्षोरुबूकमूलैश्च कृत्वा वर्तीर्विधानतः |  सर्पिर्यवमधुच्छिष्टशालनिर्यासजं  तथा ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By preparing a paste with the roots of lac (laksha), rubuka, and other specific herbs, and mixing it with clarified butter, honey, and leftover rice, one can create a medicinal formulation that helps treat the condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/52",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "शृङ्गबालखुरस्नायुत्वक् समस्तं गवामपि |  तुरुष्कशल्लकीनां च गुग्गुलोः पद्मकस्य च ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The entire formulation, including the bark of the shringabala, the nails, the skin, and even cow's products, along with the herbs Turushka, Shalaki, Guggulu, and Padmaka, should be prepared for therapeutic use."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/53",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "एते सर्वे ससर्पिष्का धूमाः कार्या विजानता |  बलीयसि कफग्रस्ते वमनं सविरेचनम् ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All these (remedies) are to be prepared with clarified butter and used as fumigations, knowing that they are effective. In case of a person suffering from excess phlegm, vomiting and purgation should be performed as a stronger treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/54",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "दुर्बले चैव रूक्षे च तर्पणं हितमुच्यते | जाङ्गलोरभ्रजैर्मांसैरानूपैर्वा सुसंस्कृतैः ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of weakness and roughness, tarpana (nourishing treatment) is recommended. This should be done using well-prepared meats, either from forest animals or domestic animals, that are properly cooked."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/55",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": " निदिग्धिकां चामलकप्रमाणां हिङ्ग्वर्धयुक्तां मधुना सुयुक्ताम् | लिहन्नरः श्वासनिपीडितो हि श्वासं जयत्येव बलात्र्यहेण ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person suffering from difficulty in breathing should lick a mixture made of Nidigdhika, Amalaki (Indian gooseberry) in the proper quantity, Hing (asafoetida), and Honey, all mixed together. By doing so, they can overcome the discomfort caused by the breath-related distress."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/56",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": " यथाऽग्निरिद्धः पवनानुविद्धो  वज्रं यथा वा सुरराजमुक्तम् | रोगास्तथैते खलु दुर्निवाराः श्वासश्च कासश्च विलम्बिका च ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Just as fire, when fuelled by wind, can easily melt a diamond or the most precious gems, similarly, diseases, particularly those related to breathing (such as asthma and cough), are difficult to cure and delay, making them resistant to treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/51"
+      }
+    }
+  ]
+}

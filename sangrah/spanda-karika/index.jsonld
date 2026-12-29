@@ -1,0 +1,40 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/spanda-karika",
+  "url": "https://www.siva.sh/spanda-karika",
+  "lite:kind": "book",
+  "name": "Spandakārikā",
+  "alternativeHeadline": "स्पन्दकारिका",
+  "lite:totalChapters": 4,
+  "lite:totalVerses": 53,
+  "lite:chapterLabel": "निःष्यन्द",
+  "lite:verseLabel": "कारिका",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/spanda-karika/1",
+      "lite:sha256": "fe9cb44cc625c4b7b20639fe33201bf4f8a6d2f65311b51c9c908c91239260fa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/spanda-karika/2",
+      "lite:sha256": "0467cc0a6284a831345974edb1d32af9bce88a097fec2dd3d20a80c512778f79"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/spanda-karika/3",
+      "lite:sha256": "c3b324a50b0f636828b8312c4a7497312bcb04feba3d85e8b22a647a3e31cefa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/spanda-karika/4",
+      "lite:sha256": "f9081ae64699b5ce6f546f17cbe06755ab2bfe7ba878e7ca30d2159b520f74aa"
+    }
+  ]
+}

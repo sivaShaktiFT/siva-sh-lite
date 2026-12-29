@@ -1,0 +1,107 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/natyashastra",
+  "url": "https://www.siva.sh/natyashastra",
+  "lite:kind": "book",
+  "name": "Natyashastra ",
+  "alternativeHeadline": "नाट्यशास्त्र",
+  "lite:totalChapters": 37,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/1",
+      "lite:sha256": "877825bdc9cda83de7bd82563751ddd35a650d3204f16aefd84d816743f12f57"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/2",
+      "lite:sha256": "8ccc990e5b79dee49c0ac832a82f06975b9e7aec94e146ce924807b7c1ce6341"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/3",
+      "lite:sha256": "0e3b60a74ed96a8860f5520e50c121d2b12734d1aaf285e9cc0a99e5e9333a05"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/4",
+      "lite:sha256": "05255bbae3788726083cc8fd0cf6b955a2218a48ae9258c342332623c20dfaa7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/5",
+      "lite:sha256": "7a33425fd2ce48e3cf037c04ec96a38bc4181af933b8d5c2ca020bb2cb39bf3e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/6",
+      "lite:sha256": "cb0b9febf5191659471aa7ab2cd21c02fef5f68c0cbfd57abe42fe7afea814a1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/7",
+      "lite:sha256": "e01fd3d366580850227f9f73d99ea254916ebf571e0d449b75b9697416cd4c08"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/8",
+      "lite:sha256": "23b9c74570aef6d97e7721d94d48a66daf3256c491c0c1ddc2c44129c0f01a40"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/9",
+      "lite:sha256": "8bad3db45ed5ca4731bd582118e1a4ef3eb9a08ed62808bab949cd7d9235ec20"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/10",
+      "lite:sha256": "732d1984fc7c911013251fa8e3489daa172a45f37a25f15cd5db53f354ac7701"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/11",
+      "lite:sha256": "d48408e6ec4df617bfb6133a5b4b7467d6d34aaf954547d30d9fe16e283a12b3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/12",
+      "lite:sha256": "14dab715825407be60b7094cee3915d906d848d6beffb30bda982da00ca2ac8c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/13",
+      "lite:sha256": "2e54df85c95ab36c17ec796c31ecd3a866e1e7939e2f8db9a53fee51d0546e78"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/30",
+      "lite:sha256": "12f3262195b3c0a872424448ab6e9bcfdc61d82f5dbd0284d26af9b585e9ecad"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/31",
+      "lite:sha256": "d35ba7be38ec6dd203ddba45d256a90fd43a6b99d3d914ca81aaac4e7e8390df"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/32",
+      "lite:sha256": "e0f98b293dd95d7c946172a6eb621a133eccc4d3b6e353f3e05295de12a28e33"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/36",
+      "lite:sha256": "76bd44e2886ef4215190daeb9103bc64f5bdb7879e3195bb77f80047bc15a0c4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/37",
+      "lite:sha256": "9aaf1b491db0597eaaf67aab53c12660b6cc1e01e6d0c505befbd1c11d097499"
+    }
+  ]
+}

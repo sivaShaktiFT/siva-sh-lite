@@ -1,0 +1,204 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara",
+  "url": "https://www.siva.sh/arthashastra/adhyaksa-pracara",
+  "lite:kind": "book",
+  "position": 2,
+  "name": "The duties of Government Superintendents",
+  "alternativeHeadline": "अध्यक्षप्रचार",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/arthashastra"
+  },
+  "lite:totalChapters": 36,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/1",
+      "lite:sha256": "fb1e5051ec54416cad5ef7b12ea821fbd352fc77e22cee237b3180cd3c0d46ee"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/2",
+      "lite:sha256": "e1d964551a0e59a3ead24542cc513cc3b596a47395c188df0a48f8904bd1bf41"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/3",
+      "lite:sha256": "3b6777f83d94206f1b8d8c84381bc4e83a58de588a45aa8b0d49adb0eaad6e9f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/4",
+      "lite:sha256": "e49baf48de66ee5e390ac8038a3525f1d32faf9d4af7391b7256b387cfb7f505"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/5",
+      "lite:sha256": "b85ef726762c3f85b0034075d286ed69922875fcfdaf0acca0ad417f82f5e117"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/6",
+      "lite:sha256": "d50a30299dc62ec476c8b32ab671738e91abfa185306954d1425fcfb41a7a485"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/7",
+      "lite:sha256": "528faa33415d4addf337046ab357226ad44c1599736a9019e511d9ac07fdae62"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/8",
+      "lite:sha256": "8320fc2e5d811b8866fe1bb3ec89962340fa369bac29eaba99cb6c357fcbfd14"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/9",
+      "lite:sha256": "b4058184bf548dde743ef9dac8234645b29146a8db9e88ffeb1aee359a4082ad"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/10",
+      "lite:sha256": "584dbbe217caf251019a5d7bd64e9dc07c4d232606f83fbe01ebdfbcdc45ba92"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/11",
+      "lite:sha256": "86e05e4820d18b822dad02ffa4e68a523e459c2db3362a9190adc761bee0009d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/12",
+      "lite:sha256": "8deeb801cf2afcdb95009658da372ef2194e621d073cb9f1299240a56c97d527"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/13",
+      "lite:sha256": "c98ec9ef1073ecbaf511e611d0378b920acd05b82d9c8084a9d8e0d0e76df8eb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/14",
+      "lite:sha256": "dcb6990e5f860efe496e47cd5527f9f619e9442d34a298a1d36fdac90ddfa98c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/15",
+      "lite:sha256": "89005328fbda34ead23d11750f3aab0f87010f1c6e871e1925b31c2a1ea8dde6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/16",
+      "lite:sha256": "3e3ef57504c17d99afcb7de117d0b18500f32552974de34d7865157b3c39c84b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/17",
+      "lite:sha256": "790d52f417ed5ab4dc27aa1412031280b590027d9e6c9a562f2d742d8e37abdb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/18",
+      "lite:sha256": "25818733ada5dde4868b0ce0383009894d4dc64f432e568aa8145785bdb5844f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/19",
+      "lite:sha256": "92dd70c1d545926b07603b940039d999885bdb92fe138cbdc75a8743389c2346"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/20",
+      "lite:sha256": "9d96a1f987e9b1187b2be62bf25f3e8493d3119e44b4a91155a7f9896584d828"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/21",
+      "lite:sha256": "9a69ace903408fe4acc11ddaaaf9b3623550d0f6ebcc72894355ff7d22fdce4d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/22",
+      "lite:sha256": "911c64965745e78142de7e289dbca709783a84b841606599627082b08cd1b913"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/23",
+      "lite:sha256": "6e63d095b2da8815dfc11fd97f29c88cfa8d6bf03bc57e84aa9a41671eeaf1c1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/24",
+      "lite:sha256": "a09a37c4f2d9a7ff56b83fb1c88ffaf61d84085dc3470c870cc40e96db85635f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/25",
+      "lite:sha256": "98a8f5d9bfad22540187b31909acb1fccfa324569362fb651824b7bd2252f328"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/26",
+      "lite:sha256": "123e6a49ba8ec1f3ea5c490708dbe9d4fb2bdfa4aedd10dc6283f1e4bada3ca5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/27",
+      "lite:sha256": "13f2bb2c6b14e3386e5cb386dd67bf7a96a432e45214498911692e6ef0cfbc18"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/28",
+      "lite:sha256": "9d5bffdebca7358862a7533adac7309380c1a2bfc2c525fe646c939ded644e7a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/29",
+      "lite:sha256": "11a05c11a0a6b5c4213e81884993487869d097e6c423100ab1f1ff42b4f3ba70"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/30",
+      "lite:sha256": "25dab0a3a302fda5107eba83bcae910d08423f88a0d7ea415a44f8c8d9d2cca9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/31",
+      "lite:sha256": "531502d22b320937b2df643999e12024038e476e7fba679325769fac34e12b89"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/32",
+      "lite:sha256": "d1e47d5c7f39d23fc3e43ff5c767f1fc0b11121cd90f319cb2eaca9ab6e7fced"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/33",
+      "lite:sha256": "eefd45e9bc5e3c74240060ded32bdde3d603870c12ef22b5aa56dc34568ef796"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/34",
+      "lite:sha256": "cbe27316afc25e28c2f9a1b7b07c10d97f9600c4e9c46ea36ea966c11d4184cd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/35",
+      "lite:sha256": "091900ac009da20a40f843374f7e5131f4cd864310384dcec2c64f4479dae714"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara/36",
+      "lite:sha256": "cd1bd1a908157f245da5df32aa7f4c9b087466c23829e05987a8de9517823731"
+    }
+  ]
+}

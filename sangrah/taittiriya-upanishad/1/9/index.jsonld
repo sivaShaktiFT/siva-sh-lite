@@ -1,0 +1,56 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/taittiriya-upanishad/1/9",
+  "url": "https://www.siva.sh/taittiriya-upanishad/1/9",
+  "lite:kind": "section",
+  "position": 9,
+  "name": "Anuvāka 9 · Upāsaka’s Duties",
+  "alternativeHeadline": "अनुवाक ९",
+  "isPartOf": {
+    "@type": "Chapter",
+    "@id": "https://www.siva.sh/taittiriya-upanishad/1"
+  },
+  "lite:totalVerses": 2,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/9/1",
+      "url": "https://www.siva.sh/taittiriya-upanishad/1/9/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ऋतं च स्वाध्यायप्रवचने च । सत्यं च स्वाध्यायप्रवचने च । तपश्च स्वाध्यायप्रवचने च । दमश्च स्वाध्यायप्रवचने च । शमश्च स्वाध्यायप्रवचने च । अग्नयश्च स्वाध्यायप्रवचने च । अग्निहोत्रं च स्वाध्यायप्रवचने च । अतिथयश्च स्वाध्यायप्रवचने च । मानुषं च स्वाध्यायप्रवचने च । प्रजा च स्वाध्यायप्रवचने च । प्रजनश्च स्वाध्यायप्रवचने च । प्रजातिश्च स्वाध्यायप्रवचने च",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The right, as well as study and teaching; the true, as well as study and teaching; penance, as well as study and teaching; restraint, as well as study and teaching; peace, as well as study and teaching; the fires, as well as study and teaching; offering to fires, as well as study and teaching; guests, as well as study and teaching; the human, as well as study and teaching; the offspring, as well as study and teaching; begetting, as well as study and teaching; propagation of the race, as well as study and teaching."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/1/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/9/2",
+      "url": "https://www.siva.sh/taittiriya-upanishad/1/9/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "सत्यमिति सत्यवचा राथीतरः । तप इति तपोनित्यः पौरुशिष्टिः । स्वाध्यायप्रवचने एवेति नाको मौद्गल्यः । तद्धि तपस्तद्धि तपः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The true, as Satya-vachas, the son of Rathitara holds; penance, as Tapo-nitya, the son of Purusishta holds; study and teaching alone, as Naka, the son of Mudgala, holds; that, verly, is penance, aye that is penance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/1/9"
+      }
+    }
+  ]
+}

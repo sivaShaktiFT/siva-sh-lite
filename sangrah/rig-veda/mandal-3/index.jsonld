@@ -1,0 +1,335 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/rig-veda/mandal-3",
+  "url": "https://www.siva.sh/rig-veda/mandal-3",
+  "lite:kind": "book",
+  "position": 3,
+  "name": "Mandal 3",
+  "alternativeHeadline": "मण्डल ३",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/rig-veda"
+  },
+  "lite:totalChapters": 62,
+  "lite:totalVerses": 617,
+  "lite:chapterLabel": "सूक्त",
+  "lite:verseLabel": "ऋचाएँ",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/1",
+      "lite:sha256": "7e82cfd84eaf55aa6aa1524e0ae904962c23c6ee5f4cb13c2c3eb7e2344aa81f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/2",
+      "lite:sha256": "578cfdfebbdca7dbff01bc329de4dd560d2cf4931a4778ea81d25c81cefbffdb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/3",
+      "lite:sha256": "427c11333b79e3f8c4a631ea5f57717bd937cd0e910324aa8147b4fae0e2e447"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/4",
+      "lite:sha256": "7abeb22b994b3aab4315a6eea16401082d4a4fb82032a8dc1fd4b52646a00590"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/5",
+      "lite:sha256": "44575d0dc77845d5813197a2474d19cc7da073ce05fbe1afd10fdb9cb92c39dc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/6",
+      "lite:sha256": "e339bc063d6c6bd7a12e548f9fbd187a25b2804603ec701d1a6b49e1e99f88cd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/7",
+      "lite:sha256": "37adc46111804589a613e917eb6ea13f73eb523f31629510c054a2df10c1d694"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/8",
+      "lite:sha256": "057e3ab40ee2fc299d7e230a82c09d0ab741b1a1a10ce72b58a5fa989b9a379a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/9",
+      "lite:sha256": "dcc175587aedc3026b6b43128876331a937618b0f4b11d4fe0f7992309b28b45"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/10",
+      "lite:sha256": "765811328c205414801b6eee95a60f80a278ee4f10207be2da9c2b602dd2266d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/11",
+      "lite:sha256": "481369b14fc6bb5ad34122e8757a2feb29f06cbfcef2b74b3dcf37e5f6a5ff97"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/12",
+      "lite:sha256": "6414bc6978b4702e836f8eb8aa5c321165a90bcae10bb96bdcd3533fd75a9aae"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/13",
+      "lite:sha256": "9657236d425f587813663d79813165df8abbb707090d7c45527bbfcde10b769a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/14",
+      "lite:sha256": "167ac2b746fa497be5a3bff65716b88634ffb63fc9396f6913b7e03c7104e53d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/15",
+      "lite:sha256": "d96e6a6ffc0da10b3032c38422cddecf29382e2e00a99214baf537610a7ecdec"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/16",
+      "lite:sha256": "364a7fbd147799261c5396d3b2445ff4cf17e2341a6264b0cb5904138f22ad4d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/17",
+      "lite:sha256": "3ed17ef9ac646ee11ab36a0ca5d6339341f61e1e8d7be2fa4a667f786535c3d9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/18",
+      "lite:sha256": "7a904fae3014c09a9a4e67a72be86631de1a60ac1366399d3b08dd966c58f48d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/19",
+      "lite:sha256": "5a48fa8b65515b8847e5ef7d5be37bbac0c242e24cfb4e2d44079c2b9b6bb8b4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/20",
+      "lite:sha256": "2458ddb4dbd859def74038772e980bac383a877eab566fcf9ca5efc0b20cada3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/21",
+      "lite:sha256": "bde769c91cf9f87a2b77a02596d6509309c26893424ab3c8dc2bdb88b6b1b8f6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/22",
+      "lite:sha256": "55e9db6c5b07ac3f2a53807e4df7b85b9153e153b9819bc12dd2b8d8245106fc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/23",
+      "lite:sha256": "e0d611bb4a5da6e44c10c82448cc739e352fcef4cd61406a91da937150300f4a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/24",
+      "lite:sha256": "1ee3576790e5ded709fdd20665be161b23d8a6fed259e190b13739caa80d2d8e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/25",
+      "lite:sha256": "bc90fce3f5566b01f652029bda6333c29e6f0d5fdf539e2226b8cfcf203f49ca"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/26",
+      "lite:sha256": "08e4cf80304f06d5f99600c8475768a6fd5e30efb1ce1f498e3db51a7301f34a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/27",
+      "lite:sha256": "b173d1047e5fe9e0c5a14c557d39e39c6b1d9893151ff16375f407609432a9e4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/28",
+      "lite:sha256": "f59fc30d00d383649f93b36f0d3b88a20f59018d16955a85e7510b1d282da89b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/29",
+      "lite:sha256": "9ed75d47b7646fe17aee6030c32723952e586b6d7b0647a446b64ac275054e70"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/30",
+      "lite:sha256": "f83787a02e505c5ac2f5bcd1cda25eb361a89d8cbafa4ef8257cffc1fd86c327"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/31",
+      "lite:sha256": "2c67c3bd642186941f9c570e8f1eff22dcc892397023689f912249f5fc9f8a02"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/32",
+      "lite:sha256": "22f37cf592229678b088b0e27dce30e65004f08360d2d4a15408e5e2a3d3a6cb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/33",
+      "lite:sha256": "2dad213e0770e473343c5a27825cf2de728778c02741551f9f6a48ea24bac041"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/34",
+      "lite:sha256": "3362fab0c75a89ba8644e487e9b117ad2d7b2a20ef5d86511cea22f8be7e0eb3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/35",
+      "lite:sha256": "88d757112e3c74dd51ed025d2b7ec3d92678998f0db8c8d94dec937b4d3aea2b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/36",
+      "lite:sha256": "87e172444a636dfd77ee7b0051fab7f5ac2b031fd26e42b6993e965926bf17cd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/37",
+      "lite:sha256": "d185aa359a64d0f5b9c4515159a2b3c028ded53d0e781fe15517fd9f97a0c9e7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/38",
+      "lite:sha256": "508fcfcb8813e3b1b2d81a89fc63b1e8d8941164a5e6a8c5b3978e96123bc121"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/39",
+      "lite:sha256": "51bb401e23c47843d47e6d8089059510126bf5a5d8a1df453db691ce32c7e31f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/40",
+      "lite:sha256": "0006d5b1c5eef28bc9aca1e796215af5f4447620f03961b54a67625b21ba3cec"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/41",
+      "lite:sha256": "c3971ab8d5d7d2734c6909ef6d7952c17c151efc2caa820f621b7af3ad23dd03"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/42",
+      "lite:sha256": "67355a99f27799026d263f8dfe0fa1a667f0c3e45ca8c9f8d38f12fc16611142"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/43",
+      "lite:sha256": "71a82c3c6b4753c7bbe03a0f1b5165a12a1ed45b9dcc1e0f63b0ddc8ac82bfa2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/44",
+      "lite:sha256": "a3033e097f93783dfd1cfb6bc53b796b59ac7546e096f195d72576a863da429c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/45",
+      "lite:sha256": "f548d7a44619db58988c172db81a4fd67af847782fcd17e07bf4748a817ba4c1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/46",
+      "lite:sha256": "6c88bc446609e913b63a9ec443a87b7bb7ca59b4fc03f2ce8fc76c77cf1a3e32"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/47",
+      "lite:sha256": "2a05f9eb8c91a4c2814aa41589f74a56452db291f024c8d943fbeb37c36a7692"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/48",
+      "lite:sha256": "e26fdfbdea02e5be33cd09c1247676b70ab26abad01fe8930c757ec4826bf47c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/49",
+      "lite:sha256": "1c030e6021a66e2cec8130b93476f10e604b93f0179e831bcfb5c60fd3c6fdbf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/50",
+      "lite:sha256": "1abdf2d961d151005261227a913c662b6cbc545bb71577adf20ad52a4daa8f42"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/51",
+      "lite:sha256": "74c54cb35cdf6541491de9cd97e9e9ed1e686723814744371ffed66f015b1d40"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/52",
+      "lite:sha256": "3adb571fa7671300471f45e2c974beaa62314169ad2ab25cc4fb79a2e8c41f7a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/53",
+      "lite:sha256": "bb8ab920233e65c747442b17f2d041a2e0e70523a004fd742e15a833a12a7d25"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/54",
+      "lite:sha256": "a260f73ce0fcd9aacace6ac6f10d3aea74c6abe18d2bd0348b805aa75316f8c4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/55",
+      "lite:sha256": "75c03330ceb04b077546a4733a3a888b810684ccd6e2173516ce7e72cc1dcffb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/56",
+      "lite:sha256": "1dcef490f63d09c3f7bd7ffb6e91b5c7ffdbeb94d94a4cdc0a10eab54b76259e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/57",
+      "lite:sha256": "e03bd80b96f601c54beb2972c42c5af80968db49a34db88e117029bf28221533"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/58",
+      "lite:sha256": "f874f54a645dc720be61ffc30b54047cce3786f0c3a3de1309c597273aba8cda"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/59",
+      "lite:sha256": "80b09bc2f980e14a332e837e550118629b63ac941a873d08b5ae5c251dee89d7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/60",
+      "lite:sha256": "699dc395fae0a38b34c6cec78fa7158cc1ca97658e317501e08c95f05b7a9524"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/61",
+      "lite:sha256": "1e2e5fa94cd937658872e2e2beeb754eead769fe35143b62cccccbf6e5b28664"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/rig-veda/mandal-3/62",
+      "lite:sha256": "675aff674d0c58604c694bf4d5ea19f40641332cffe7c8a3e1734bfafd39152c"
+    }
+  ]
+}

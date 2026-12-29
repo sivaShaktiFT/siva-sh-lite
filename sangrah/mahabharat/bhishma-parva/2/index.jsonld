@@ -1,0 +1,581 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2",
+  "url": "https://www.siva.sh/mahabharat/bhishma-parva/2",
+  "lite:kind": "chapter",
+  "position": 2,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/mahabharat/bhishma-parva"
+  },
+  "lite:totalVerses": 33,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/1",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "वैशंपायन उवाच । ततः पूर्वापरे संध्ये समीक्ष्य भगवानृषिः । सर्ववेदविदां श्रेष्ठो व्यासः सत्यवतीसुतः||६-२-१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vaiśaṃpāyana said: Then, at the juncture of dawn and dusk, the revered seer—Vyāsa, son of Satyavatī, foremost among all knowers of the Vedas—surveyed the situation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/2",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "भविष्यति रणे घोरे भरतानां पितामहः । प्रत्यक्षदर्शी भगवान्भूतभव्यभविष्यवित् ।। ६-२-२ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "the grandsire of the Bharatas, the blessed direct seer (pratyakṣadarśī) who knows past, present, and future, as the dreadful battle was about to occur,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/3",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "वैचित्रवीर्यं राजानं स रहस्यं ब्रवीदिदम् । शोचन्तमार्तं ध्यायन्तं पुत्राणामनयं तदा॥६-२-३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then to Dhṛtarāṣṭra, son of King Vaicitravīrya, he spoke this confidential matter, as the king grieved in distress, reflecting on the impending misfortune of his sons."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/4",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "व्यास उवाच । राजन्परीतकालास्ते पुत्राश्चान्ये च भूमिपाः । ते हनिष्यन्ति संग्रामे समासाद्येतरेतरम्॥६-२-४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vyāsa said: O King, your sons and the other rulers are encompassed by time’s turning. Meeting one another in battle, they will bring about each other’s destruction."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/5",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "तेषु कालपरीतेषु विनश्यत्सु च भारत । कालपर्यायमाज्ञाय मा स्म शोके मनः कृथाः॥६-२-५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Bhārata, when they are overtaken by time and are perishing, understanding the cycle of time, do not set your mind in grief."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/6",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "यदि त्विच्छसि संग्रामे द्रष्टुमेनं विशां पते । चक्षुर्ददानि ते हन्त युद्धमेतन्निशामय॥६-२-६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If you wish to see this battle, O lord of the people, I shall grant you sight; then observe this conflict."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/7",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "धृतराष्ट्र उवाच । न रोचये ज्ञातिवधं द्रष्टुं ब्रह्मर्षिसत्तम । युद्धमेतत्त्वशेषेण शृणुयां तव तेजसा॥६-२-७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dhṛtarāṣṭra said: O best of the brahmarṣis, I do not wish to behold the slaughter of my kinsmen. By your spiritual power, I would rather hear of this war in its entirety."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/8",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "वैशंपायन उवाच । तस्मिन्ननिच्छति द्रष्टुं संग्रामं श्रोतुमिच्छति । वराणामीश्वरो दाता संजयाय वरं ददौ॥६-२-८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vaiśaṃpāyana said: Since he did not wish to see the battle but wished to hear it, the Lord, giver of boons, granted a boon to Sañjaya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/9",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "व्यास उवाच । एष ते संजयो राजन्युद्धमेतद्वदिष्यति । एतस्य सर्वं संग्रामे नपरोक्षं भविष्यति॥६-२-९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vyāsa said: O King, this Sañjaya will describe this war to you. For him, everything in the battle will be not indirect, but as though directly perceived."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/10",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "चक्षुषा संजयो राजन्दिव्येनैष समन्वितः । कथयिष्यति ते युद्धं सर्वज्ञश्च भविष्यति॥६-२-१०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O King, Sañjaya will be endowed with divine sight. He will recount the war to you and will know all its events."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/11",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "प्रकाशं वा रहस्यं वा रात्रौ वा यदि वा दिवा । मनसा चिन्तितमपि सर्वं वेत्स्यति संजयः॥६-२-११॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whether openly or in secrecy, whether at night or by day—even what is merely conceived in the mind—Sañjaya will know everything."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/12",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "नैनं शस्त्राणि भेत्स्यन्ति नैनं बाधिष्यते श्रमः । गावल्गणिरयं जीवन्युद्धादस्माद्विमोक्ष्यते॥६-२-१२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Weapons will not pierce him, nor will exertion afflict him. This Gāvalgaṇi will be released alive from this strategically ordered engagement."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/13",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "अहं च कीर्तिमेतेषां कुरूणां भरतर्षभ । पाण्डवानां च सर्वेषां प्रथयिष्यामि मा शुचः॥६-२-१३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And I too will spread the fame of these Kurus, O bull among the Bharatas, and of all the Pāṇḍavas—do not grieve."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/14",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "दिष्टमेतत्पुरा चैव नात्र शोचितुमर्हसि । न चैव शक्यं संयन्तुं यतो धर्मस्ततो जयः॥६-२-१४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This was already ordained earlier; you ought not to grieve over it. Nor can it be restrained—for where dharma is, there is victory."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/15",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "वैशंपायन उवाच । एवमुक्त्वा स भगवान्कुरूणां प्रपितामहः । पुनरेव महाबाहुं धृतराष्ट्रमुवाच ह॥६-२-१५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vaiśaṃpāyana said: Having spoken thus, that venerable great-grandsire of the Kurus again addressed the mighty-armed Dhṛtarāṣṭra."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/16",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "इह युद्धे महाराज भविष्यति महान्क्षयः । यथेमानि निमित्तानि भयायाद्योपलक्षये॥६-२-१६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this battle, O great king, there will be vast destruction, for today I behold these portents that foretell danger."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/17",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "श्येना गृध्राश्च काकाश्च कङ्काश्च सहिता बलैः । संपतन्ति वनान्तेषु समवायांश्च कुर्वते॥६-२-१७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hawks, vultures, crows, and herons, gathered in flocks, descend upon the forest margins and form assemblies."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/18",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "अत्युग्रं च प्रपश्यन्ति युद्धमानन्दिनो द्विजाः । क्रव्यादा भक्षयिष्यन्ति मांसानि गजवाजिनाम्॥६-२-१८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The twice-born, who take satisfaction in war, foresee an exceedingly severe engagement; flesh-eating creatures will consume the bodies of elephants and horses."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/19",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "खटाखटेति वाशन्तो भैरवं भयवेदिनः । कह्वाः प्रयान्ति मध्येन दक्षिणामभितो दिशम्॥६-२-१९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Uttering ‘khaṭākhaṭa’ cries in a dreadful manner, the kahvā birds—sensing danger—move through the middle toward the southern direction."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/20",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "उभे पूर्वापरे संध्ये नित्यं पश्यामि भारत । उदयास्तमने सूर्यं कबन्धैः परिवारितम्॥६-२-२०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "At both twilights—morning and evening—I continually see, O Bhārata, the sun at rising and setting surrounded by headless forms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/21",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "श्वेतलोहितपर्यन्ताः कृष्णग्रीवाः सविद्युतः । त्रिवर्णाः परिघाः संधौ भानुमावारयन्त्युत॥६-२-२१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "At twilight, tri-colored halos—white and red at the edges, black-necked, and accompanied by lightning—appear and seem to obscure the sun."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/22",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "ज्वलितार्केन्दुनक्षत्रं निर्विशेषदिनक्षपम् । अहोरात्रं मया दृष्टं तत्क्षयाय भविष्यति॥६-२-२२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I have beheld the sun, the moon, and the stars as though aflame, with day and night made indistinguishable. This will lead to destruction."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/23",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "अलक्ष्यः प्रभया हीनः पौर्णमासीं च कार्त्तिकीम् । चन्द्रोऽभूदग्निवर्णश्च समवर्णे नभस्तले॥६-२-२३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On the Kārttikī full-moon night, the moon became scarcely visible, bereft of radiance; and in the sky it appeared fire-colored, blending into a uniform hue."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/24",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "स्वप्स्यन्ति निहता वीरा भूमिमावृत्य पार्थिवाः । राजानो राजपुत्राश्च शूराः परिघबाहवः॥६-२-२४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Warriors will lie as if asleep, fallen upon the earth—kings and princes, heroic men with arms like iron bars."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/25",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "अन्तरिक्षे वराहस्य वृषदंशस्य चोभयोः । प्रणादं युध्यतो रात्रौ रौद्रं नित्यं प्रलक्षये॥६-२-२५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the mid-air I repeatedly perceive, at night, a fierce roaring as if of a boar and a bull locked in combat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/26",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "देवताप्रतिमाश्चापि कम्पन्ति च हसन्ति च । वमन्ति रुधिरं चास्यैः स्विद्यन्ति प्रपतन्ति च॥६-२-२६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even the images of the deities tremble and seem to laugh; they appear to spew blood, to sweat, and to fall down."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/27",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "अनाहता दुन्दुभयः प्रणदन्ति विशां पते । अयुक्ताश्च प्रवर्तन्ते क्षत्रियाणां महारथाः॥६-२-२७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O lord of the people, drums resound though unstruck, and the great chariot-warriors of the kṣatriyas set forth even without being properly harnessed or made ready."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/28",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "कोकिलाः शतपत्राश्च चाषा भासाः शुकास्तथा । सारसाश्च मयूराश्च वाचो मुञ्चन्ति दारुणाः॥६-२-२८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Cuckoos, śatapatra-birds, cāṣas, bhāsas, and parrots—as well as cranes and peacocks—utter harsh and dreadful cries."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/29",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "गृहीतशस्त्राभरणा वर्मिणो वाजिपृष्ठगाः । अरुणोदयेषु दृश्यन्ते शतशः शलभव्रजाः॥६-२-२९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "At dawn, swarms of locusts are seen in the hundreds, as if armored and bearing weapons, riding upon horses’ backs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/30",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "उभे संध्ये प्रकाशेते दिशां दाहसमन्विते । आसीद्रुधिरवर्षं च अस्थिवर्षं च भारत॥६-२-३०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Both twilights appeared luminous, with the quarters seeming scorched; and there occurred a rain of blood and a rain of bones, O Bhārata."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/31",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "या चैषा विश्रुता राजंस्त्रैलोक्ये साधुसंमता । अरुन्धती तयाप्येष वसिष्ठः पृष्ठतः कृतः ।। ६-२-३१ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even she who is famed throughout the three worlds and revered by the virtuous—Arundhatī—has left Vasiṣṭha behind her (pṛṣṭhataḥ kṛtaḥ)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/32",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "रोहिणीं पीडयन्नेष स्थितो राजञ्शनैश्चरः । व्यावृत्तं लक्ष्म सोमस्य भविष्यति महद्भयम्॥६-२-३२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O King, Śanaiścara (Saturn) stands afflicting Rohiṇī; and the sign of Soma (the Moon) appears distorted—this will become a cause of great fear."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2/33",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/2/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "अनभ्रे च महाघोरं स्तनितं श्रूयतेऽनिशम् । वाहनानां च रुदतां प्रपतन्त्यश्रुबिन्दवः॥६-२-३३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even when the sky is cloudless, a very dreadful thunder-like sound is heard continuously; and from the weeping mounts, tear-drops are seen to fall."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/2"
+      }
+    }
+  ]
+}

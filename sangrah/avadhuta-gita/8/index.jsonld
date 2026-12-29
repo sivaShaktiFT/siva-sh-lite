@@ -1,0 +1,173 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/avadhuta-gita/8",
+  "url": "https://www.siva.sh/avadhuta-gita/8",
+  "lite:kind": "chapter",
+  "position": 8,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/avadhuta-gita"
+  },
+  "lite:totalVerses": 10,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/avadhuta-gita/8/2",
+      "url": "https://www.siva.sh/avadhuta-gita/8/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "कामैरहतधीदन्तो मृदुः शुचिरकिञ्चनः। अनीहो मितभुक् शान्तः स्थिरो मच्छरणो मुनिः ॥२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " He whose intellect is not agitated by desires, and whose sense organs are controlled; he who is gentle, pure, without possessions, not covetous, not greedy for food, serene, and steadfast; he who has taken refuge in the Self-he alone is a sage."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/avadhuta-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/avadhuta-gita/8/3",
+      "url": "https://www.siva.sh/avadhuta-gita/8/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अप्रमत्तो गभीरात्मा धृतिमान्जितषगुणः। अमानी मानदः कल्पो मैत्रः कारुणिकः कविः ॥३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The sage is vigilant, profound, and steady, and has conquered the mind and the senses. He is humble and gives honour to all. He is well mannered, friendly, compassionate, and farsighted."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/avadhuta-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/avadhuta-gita/8/4",
+      "url": "https://www.siva.sh/avadhuta-gita/8/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "कृपालुरकतद्रोहस्तितिक्षः सर्वदेहिनाम्। सत्यसारोऽनवद्यात्मा समः सर्वोपकारकः ॥४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The sage is merciful, non-violent and enduring of all. He is pure hearted and is the essence of truth; he is the same to all and beneficent to all."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/avadhuta-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/avadhuta-gita/8/5",
+      "url": "https://www.siva.sh/avadhuta-gita/8/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "अवधूतलक्षणं वर्णैर्ज्ञातव्यं भगवतमैः । वेदवर्णार्थतत्त्वज्ञैर्वेदवेदान्तवादिभिः ॥५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should learn the characteristics of a supreme A-VA-DHU-TA, syllable by syllable, from the teachers of the Vedas and Vedanta who are adept in understanding the syllables and the meaning of the Vedas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/avadhuta-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/avadhuta-gita/8/6",
+      "url": "https://www.siva.sh/avadhuta-gita/8/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "आशापाशविनिर्मुक्त आदिमध्यान्तनिर्मलः । आनन्दे वर्तते नित्यमकारं तस्य लक्षणम् ॥६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The syllable A of Avadhuta indicates that he is free from the snare of hopes and expectations. His life is pure from its beginning, through its middle, to its end; and he always dwells in bliss."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/avadhuta-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/avadhuta-gita/8/7",
+      "url": "https://www.siva.sh/avadhuta-gita/8/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "वासना वजिता येन वक्तव्यं च निरामयम्। वर्तमानेषु वर्तेत वकारं तस्य लक्षणम् ॥७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " The syllable VA of Avadhuta indicates that he has uprooted all desires. His speech is purifying, and he always lives in the ever-present Brahman."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/avadhuta-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/avadhuta-gita/8/8",
+      "url": "https://www.siva.sh/avadhuta-gita/8/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "धूलिधूसरगात्राणि धूतचित्तो निरामयः। धारणाध्याननिर्मुक्तो धूकारस्तस्य लक्षणम् ॥८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The syllable DHU of Avadhuta indicates that, though his body is besmeared with grey dust from lack of body-consciousness, his mind is pure and healthy. He no longer needs to practise concentration and meditation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/avadhuta-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/avadhuta-gita/8/9",
+      "url": "https://www.siva.sh/avadhuta-gita/8/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "तत्त्वचिन्ता धृता येन चिन्ताचेष्टाविवजितः। तमोऽहंकारनिर्मुक्तस्तकारस्तस्य लक्षणम् ॥९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The syllable TA of Avadhuta indicates that he is absorbed in the thought of Brahman, and that he does not suffer from anxiety or feel obliged to exert himself. He is completely free from both egotism and ignorance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/avadhuta-gita/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/avadhuta-gita/8/10",
+      "url": "https://www.siva.sh/avadhuta-gita/8/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "दत्तात्रेयावधूतेन निर्मितानन्दरूपिणा। ये पठन्ति च शृण्वन्ति तेषां नैव पुनर्भवः ॥१०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " This is the blissful song composed by Dattatreya Avadhuta. Those who read it or hear it become free from rebirth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/avadhuta-gita/8"
+      }
+    }
+  ]
+}

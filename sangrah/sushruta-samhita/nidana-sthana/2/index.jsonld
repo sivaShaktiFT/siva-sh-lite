@@ -1,0 +1,464 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2",
+  "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2",
+  "lite:kind": "chapter",
+  "position": 2,
+  "name": "Diagnosis of haemorrhoids",
+  "alternativeHeadline": "अर्शोनिदानम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana"
+  },
+  "lite:totalVerses": 26,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/1",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातोऽर्शसां निदानं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, we shall discourse on the Nidana (pathology) of Arshas (Hemorrhoids)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/2",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/3",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": " षडर्शांसि भवन्ति वातपित्तकफशोणितसन्निपातैः सहजानि चेति ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are six types of hemorrhoids, caused by Vata, Pitta, Kapha, vitiated blood, Sannipata (combined imbalance of Vata, Pitta, and Kapha), and congenital factors."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/4",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": " तत्रानात्मवतां यथोक्तैः प्रकोपणैर्विरुद्धाध्यशनस्त्रीप्रसङ्गोत्कटुकासनपृष्ठयानवेगविधारणादिभिर्विशेषैः प्रकुपिता दोषा एकशो द्विशः समस्ताः शोणितसहिता वा यथोक्तं प्रसृताः प्रधानधमनीरनुप्रपद्याधो गत्वा गुदमागम्य प्रदूष्य गुदवलीर्मांसप्ररोहाञ्जनयन्ति विशेषतो मन्दाग्नेः, तथा तृणकाष्ठोपललोष्ठवस्त्रादिभिः शीतोदकसंस्पर्शनाद्वा कन्दाः परिवृद्धिमासादयन्ति, तान्यर्शांसीत्याचक्षते ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In persons lacking self-control, the doshas get aggravated due to factors such as consuming incompatible food, indulgence in excessive sexual activities, sitting for long periods, traveling by rough vehicles, suppression of natural urges, etc. These vitiated doshas, individually or together, sometimes mixed with vitiated blood, spread as mentioned and reach the major blood vessels. Moving downwards, they reach the rectum, infect the folds of the anus, and generate fleshy growths, especially in individuals with weak digestion. Additionally, contact with cold water, or materials like grass, wood, stones, clay, or cloth, can lead to the growth of these swellings. These are known as hemorrhoids."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/5",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "तत्र स्थूलान्त्रप्रतिबद्धमर्धपञ्चाङ्गुलं गुदमाहुः, तस्मिन् वलयस्तिस्रोऽध्यर्धाङ्गुलान्तरसम्भूताः प्रवाहणी विसर्जनी संवरणी चेति चतुरङ्गुलायताः  ; सर्वास्तिर्यगेकाङ्गलोच्छ्रिताः ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this context, the large intestine is said to be connected to the rectum, which is approximately four and a half fingers in length. In this, three folds arise at intervals of one and a half fingers. These are called Pravahani (expulsive), Visarjani (evacuative), and Samvarani (retentive), each extending about four fingers in length, and all of them are spread transversely and raised by one finger in height."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/6",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "शङ्खावर्तनिभाश्चापि उपर्युपरि संस्थिताः | गजतालुनिभाश्चापि वर्णतः सम्प्रकीर्त्तिताः | रोमान्तेभ्यो यवाध्यर्धो गुदौष्ठः परिकीर्तितः ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These folds are said to resemble the shape of a conch shell, situated one above the other. They are also compared to the palate of an elephant in appearance. Additionally, the rectal orifice is said to extend about one and a half barley grains beyond the surrounding skin."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/7",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": " प्रथमा तु गुदौष्ठादङ्गुलमात्रे ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The first fold is located just one finger's width from the rectal orifice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/8",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "तेषां तु भविष्यतां पूर्वरूपाणि- अन्नेऽश्रद्धा कृच्छ्रात् पक्तिरम्लीका परिदाहो विष्टम्भः पिपासा सक्थिसदनमाटोपः कार्श्यमुद्गारबाहुल्यमक्ष्णोः श्वयथुरन्त्रकूजनं गुदपरिकर्तनमाशङ्का पाण्डुरोगग्रहणीदोषशोषाणां  कासश्वासौ बलहानिर्भ्रमस्तन्द्रा निद्रेन्द्रियदौर्बल्यं च ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The premonitory symptoms of impending hemorrhoids include loss of appetite, difficulty in digestion, sour belching, burning sensation, constipation, excessive thirst, weakness in thighs, bloating, emaciation, frequent belching, swelling of the eyes, gurgling sounds in the intestines, cutting pain in the anus, fear, symptoms of anemia, malabsorption, wasting, cough, difficulty breathing, loss of strength, dizziness, drowsiness, and weakness of the sense organs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/9",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "जातेष्वेतान्येव लक्षणानि प्रव्यक्ततराणि भवन्ति ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Once hemorrhoids have developed, the same symptoms become more pronounced."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/10",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "तत्र मारुतात् परिशुष्कारुणविवर्णानि विषममध्यानि कदम्बपुष्पतुण्डिकेरीनाडीमुकुलसूचीमुखाकृतीनि  च भवन्ति; तैरुपद्रुतः सशूलं संहतमुपवेश्यते कटीपृष्ठपार्श्वमेढ्रगुदनाभिप्रदेशेषु चास्य वेदना भवन्ति, गुल्माष्ठीलाप्लीहोदराणि चास्य तन्निमित्तान्येव भवन्ति, कृष्णत्वङ्नखनयनदशनवदनमूत्रपुरीषश्च पुरुषो भवति ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In such cases, the hemorrhoids, caused by Vata, become dry, rough, and discolored, and present with irregularities resembling the Kadamba flower, Tundikeri flower, and Nadi Mukula. Due to these, the patient suffers from sharp pain, which is felt in the lower back, buttocks, sides, waist, and abdomen. The pain is often associated with symptoms of Gulma (abdominal tumors), Ashthila (hard tumors), enlarged spleen, and ascites. The patient exhibits a dark complexion, and their nails, eyes, teeth, face, urine, and stool may also become dark."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/11",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": " पित्तान्नीलाग्राणि तनूनि विसर्पीणि पीतावभासानि यकृत्प्रकाशानि शुकजिह्वासंस्थानानि यवमध्यानि जलौकोवक्रसदृशानि प्रक्लिन्नानि च भवन्ति; तैरुपद्रुतः सदाहं सरुधिरमतिसार्यते, ज्वरदाहपिपासामूर्च्छाश्चास्योपद्रवा भवन्ति, पीतत्वङ्नखनयनदशनवदनमूत्रपुरीषश्च पुरुषो भवति ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The hemorrhoids caused by Pitta are blue, thin, spreading, yellowish, and appear like liver or jaundice. They are similar in shape to the tongue of a parrot or a water lily, and are often moist. Due to these, the patient experiences continuous burning pain, excessive bleeding, fever, burning sensation, thirst, and fainting. The patient’s skin, nails, eyes, teeth, face, urine, and stool turn yellow."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/12",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "कफ के कारण उत्पन्न अर्श सफेद, बड़े, कठोर, गोल, चिकने, पीले, और करीर, पनस, या हड्डियों के आकार के होते हैं। ये फटते नहीं हैं या किसी प्रकार का स्राव नहीं करते और इनमें तीव्र खुजली होती है। इनसे मरीज को अधिक श्लेष्मा, मल त्याग में कठिनाई, शरीर में भारीपन, और सूजन, ठंड, बुखार, भूख की कमी, और पाचन समस्याओं के लक्षण होते हैं। मरीज की त्वचा, नाखून, आंखें, दांत, चेहरा, मूत्र और मल पीले हो जाते हैं।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The hemorrhoids caused by Kapha are white, large, firm, rounded, smooth, pale, and resemble the shape of Karira, Panasa, or bones. They do not burst or exude any secretion and are accompanied by intense itching. Due to these, the patient experiences excess mucus, difficulty in passing stools, heaviness in the body, and symptoms of swelling, chill, fever, loss of appetite, and digestive issues. The patient's skin, nails, eyes, teeth, face, urine, and stool become pale."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/13",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "रक्तजानि न्यग्रोधप्ररोहविद्रुमकाकणन्तिकाफलसदृशानि  पित्तलक्षणानि च, यदाऽवगाढपुरीषप्रपीडितानि भवन्ति तदाऽत्यर्थं दुष्टमनल्पमसृक् सहसा विसृजन्ति, तस्य चातिप्रवृत्तौ शोणितातियोगोपद्रवा भवन्ति ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The hemorrhoids caused by Rakta (blood) are similar to the fruits of the Nyagrodha tree, red corals, or blackberries. They have the characteristics of Pitta. When they are severely disturbed by a strong bowel movement, they suddenly bleed profusely. Excessive bleeding leads to complications related to the excess of blood."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/14",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "सन्निपातजानि सर्वदोषलक्षणयुक्तानि ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The hemorrhoids caused by Sannipata (the combined influence of all three doshas) exhibit the characteristics of all the doshas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/15",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "सहजानि दुष्टशोणितशुक्रनिमित्तानि, तेषां दोषत एव प्रसाधनं कर्त्तव्यम्, विशेषतश्चैतानि दुर्दर्शनानि परुषाणि पांसूनि  दारुणान्यन्तर्मुखानि; तैरुपद्रुतः कृशोऽल्पभुक् सिरासन्ततगात्रोऽल्पप्रजः क्षीणरेताः क्षामस्वरः क्रोधनोऽल्पाग्निप्राणः  परमलसश्च, तथा घ्राणशिरोऽक्षिनासाश्रवणरोगी, सततमन्त्रकूजाटोपहृदयोपलेपारोचकप्रभृतिभिः पीड्यते ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hemorrhoids caused by the combination of aggravated blood, semen, and other doshas need to be treated according to the specific dosha involved. Particularly, these are often severe, hard, and difficult to observe. The affected person will be emaciated, have a poor appetite, constant body ache, reduced vitality, pale complexion, and a weakened voice. They may also suffer from sensory organ disorders such as those affecting the nose, head, eyes, and ears. Additionally, the person will experience discomfort from fever, excessive thirst, heart pain, and other related symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/16",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "भवति चात्र- बाह्यमध्यवलिस्थानां प्रतिकुर्याद्भिषग्वरः | अन्तर्वलिसमुत्थानां प्रत्याख्यायाचरेत् क्रियाम् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases where hemorrhoids are located externally or in the middle part of the rectum, the physician should apply treatment methods specifically for these conditions. For those that arise from internal rectal structures, the physician should reject the use of certain treatments and proceed accordingly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/17",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "प्रकुपितास्तु दोषा मेढ्रमभिप्रपन्ना मांसशोणिते प्रदूष्य कण्डूं जनयन्ति, ततः कण्डूयनात् क्षतं समुपजायते, तस्मिंश्च क्षते दुष्टमांसजाः प्ररोहाः पिच्छिलरुधिरस्राविणो जायन्ते कूर्चकिनोऽभ्यन्तरमुपरिष्टाद्वा, ते तु शेफो विनाशयन्त्युपघ्नन्ति च पुंस्त्वं; योनिमभिप्रपन्नाः सुकुमारान् दुर्गन्धान् पिच्छिलरुधिरस्राविणश्छत्राकारान् करीराञ्जनयन्ति, ते तु योनिमुपघ्नन्त्यार्तवं च; नाभिमभिप्रपन्नाः सुकुमारान् दुर्गन्धान् पिच्छिलान् गण्डूपदमुखसदृशान् करीराञ्जनयन्ति; त एवोर्ध्वमागताः श्रोत्राक्षिघ्राणवदनेष्वर्शांस्युपनिर्वर्तयन्ति; तत्र कर्णजेषु बाधिर्यं शूलं पूतिकर्णता च, नेत्रजेषु वर्त्मावरोधो वेदना स्रावो दर्शननाशश्च, घ्राणजेषु प्रतिश्यायोऽतिमात्रं क्षवथुः कृच्छ्रोच्छ्वासता पूतिनस्यं सानुनासिकवाक्यत्वं शिरोदुःखं च; वक्रजेषु कण्ठौष्ठतालूनामन्यतमस्मिंस्तैर्गद्गदवाक्यता रसाज्ञानं मुखरोगाश्च भवन्ति ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the doshas become aggravated and enter the rectal region, they contaminate the flesh and blood, leading to the production of itching. This itching may result in wounds, which, in turn, lead to the formation of pus and internal growths. These growths can severely damage the genital area and overall health. If these growths are localized in the genital region, they cause unpleasant symptoms such as foul odor and pus. If they are in the abdominal region, they produce similar effects in terms of foul odor and pus. In cases where these growths are present in the ear, nose, or mouth, they can cause hearing loss, nasal congestion, and loss of taste or smell, respectively. Additionally, if the growths are in the throat or mouth, they can lead to difficulties in speaking and other throat-related issues."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/18",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "व्यानस्तु प्रकुपितः श्लेष्माणं परिगृह्य बहिःस्थिराणि कीलवदर्शांसि निर्वर्तयति, तानि चर्मकीलान्यर्शांसीत्याचक्षते ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the Vyana dosha is aggravated, it collects the excess mucus and causes the formation of external, firm lumps that resemble keels. These lumps are referred to as 'skin keels' or 'lesions' in medical terms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/19",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "भवन्ति चात्र- तेषु कीलेषु निस्तोदो मारुतेनोपजायते | श्लेष्मणा तु सवर्णत्वं ग्रन्थित्वं च विनिर्दिशेत् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In these keels, the symptoms are due to a lack of discharge, which is caused by the Vata dosha. The mucus, however, will show uniformity and will be characterized by the formation of lumps."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/20",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "पित्तशोणितजं रौक्ष्यं  कृष्णत्वं श्लक्ष्णता तथा | समुदीर्णखरत्वं चर्मकीलस्य लक्षणम् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms of a keela (lump) caused by Pitta and blood include dryness, blackness, smoothness, and a rough texture."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/21",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "अर्शसां लक्षणं व्यासादुक्तं सामान्यतस्तु  यत् | तत्सर्वं प्राग्विनिर्दिष्टात्साधयेद्भिषजां वरः ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The characteristics of hemorrhoids as described by Vyasa are generally as mentioned earlier. The best physician should treat all these symptoms as previously described."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/22",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "अर्शःसु दृश्यते रूपं यदा दोषद्वयस्य  तु | संसर्गं तं विजानीयात् संसर्गः स च षड्विधः ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The appearance of hemorrhoids is observed when both doshas are present. One should recognize that there are six types of interactions or complications involved."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/23",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "त्रिदोषाण्यल्पलिङ्गानि याप्यानि तु विनिर्दिशेत् | द्वन्द्वजानि द्वितीयायां वलौ यान्याश्रितानि च ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The minor signs of the three doshas should be recognized, as well as those caused by the two doshas, which are secondary and depend on the respective types."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/24",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "कृच्छ्रसाध्यानि तान्याहुः परिसंवत्सराणि च | सन्निपातसमुत्थानि सहजानि तु वर्जयेत् ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those that are difficult to cure are referred to as those that occur in the context of a year, and those arising from a tri-doshic condition should be avoided."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/25",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "सर्वाः स्युर्वलयो येषां दुर्नामभिरुपद्रुताः | तैस्तु प्रतिहतो वायुरपानः सन्निवर्तते ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All those with a type of anus that are afflicted by difficult-to-define disorders are those in which the aggravated wind is removed by the treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/26",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "ततो व्यानेन सङ्गम्य ज्योतिर्मृद्नाति देहिनाम् ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, by joining with Vyana (one of the five vital airs), it (the treatment) relieves the body of its sufferings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/2"
+      }
+    }
+  ]
+}

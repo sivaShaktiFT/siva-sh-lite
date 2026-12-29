@@ -1,0 +1,821 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/bhagavad-gita/6",
+  "url": "https://www.siva.sh/bhagavad-gita/6",
+  "lite:kind": "chapter",
+  "position": 6,
+  "name": "The Yoga of Meditation",
+  "alternativeHeadline": " आत्मसंयमयोगः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/bhagavad-gita"
+  },
+  "lite:totalVerses": 47,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/1",
+      "url": "https://www.siva.sh/bhagavad-gita/6/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": " श्रीभगवानुवाच ।  अनाश्रितः कर्मफलं कार्यं कर्म करोति यः । स संन्यासी च योगी च न निरग्निर्न चाक्रियः ॥ ६-१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shri Bhagvan said: He who performs an action which is his duty, without depending on the result of action, he is a sannyasi (monk) and a yogi; (but) not (so in) he who does not keep a fire and is actionless."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/2",
+      "url": "https://www.siva.sh/bhagavad-gita/6/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": " यं संन्यासमिति प्राहुर्योगं तं विद्धि पाण्डव । न ह्यसंन्यस्तसङ्कल्पो योगी भवति कश्चन ॥ ६-२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "What [the learned] call renunciation, O son of Pandu, know that to be [the same as] the Yoga. For without renouncing intention [for fruit], one does not become a man of Yoga."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/3",
+      "url": "https://www.siva.sh/bhagavad-gita/6/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "आरुरुक्षोर्मुनेर्योगं कर्म कारणमुच्यते । योगारूढस्य तस्यैव शमः कारणमुच्यते ॥ ६-३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For the sage who wishes to ascend to (Dhyana-) yoga, action is said to be the means. For that person, when he has ascended to (Dhyana-)yoga, inaction alone is said to be the means."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/4",
+      "url": "https://www.siva.sh/bhagavad-gita/6/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "यदा हि नेन्द्रियार्थेषु न कर्मस्वनुषज्जते । सर्वसङ्कल्पसंन्यासी योगारूढस्तदोच्यते ॥ ६-४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person is said to have attained to yoga when, having renounced all material desires, he neither acts for sense gratification nor engages in fruitive activities."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/5",
+      "url": "https://www.siva.sh/bhagavad-gita/6/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत् । आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥ ६-५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A man must elevate himself by his own mind (self), not degrade himself. The mind is the friend of the conditioned soul, and his enemy as well."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/6",
+      "url": "https://www.siva.sh/bhagavad-gita/6/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "बन्धुरात्मात्मनस्तस्य येनात्मैवात्मना जितः । अनात्मनस्तु शत्रुत्वे वर्तेतात्मैव शत्रुवत् ॥ ६-६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For him who has conquered the self, the mind is the best of friends; but for one who has failed to do so, his very mind will be the greatest enemy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/7",
+      "url": "https://www.siva.sh/bhagavad-gita/6/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "जितात्मनः प्रशान्तस्य परमात्मा समाहितः । शीतोष्णसुखदुःखेषु तथा मानापमानयोः ॥ ६-७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For one who has conquered the self, 'the great self' (Paramatma) is already reached, for he has attained tranquility. To such a man happiness and distress, heat and cold, honor and dishonor are all the same."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/8",
+      "url": "https://www.siva.sh/bhagavad-gita/6/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "ज्ञानविज्ञानतृप्तात्मा कूटस्थो विजितेन्द्रियः । युक्त इत्युच्यते योगी समलोष्टाश्मकाञ्चनः ॥ ६-८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Yogi who is satisfied with the knowledge and the wisdom (of the Self), who has conquered the senses, and to whom a clod of earth, a piece of stone and gold are the same, is said to be harmonied (i.e., is said to have attained Nirvikalpa Samadhi)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/9",
+      "url": "https://www.siva.sh/bhagavad-gita/6/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु । साधुष्वपि च पापेषु समबुद्धिर्विशिष्यते ॥ ६-९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He excels (i.e. he is the best among all those who are established in Yoga) who has sameness of view with regard to a benefactor, a friend, a foe [Ari (foe) is one who does harm behind one's back], a neutral, an arbiter, the hateful, [Dvesyah is one who is openly hateful] a relative, good people and even sinners."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/10",
+      "url": "https://www.siva.sh/bhagavad-gita/6/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "योगी युञ्जीत सततमात्मानं रहसि स्थितः । एकाकी यतचित्तात्मा निराशीरपरिग्रहः ॥ ६-१० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " A yogi should try constantly to keep the mind steady, remaining in solitude, alone, with the mind and the body controlled, and free from hope and covetousness (or feelings of possessiveness)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/11",
+      "url": "https://www.siva.sh/bhagavad-gita/6/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "शुचौ देशे प्रतिष्ठाप्य स्थिरमासनमात्मनः । नात्युच्छ्रितं नातिनीचं चैलाजिनकुशोत्तरम् ॥ ६-११ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having established for himself, in a clean spot, a firm seat, which is neither too high nor too low, and covering it with Kusa grass, deer-skin and then cloth one over the other."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/12",
+      "url": "https://www.siva.sh/bhagavad-gita/6/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "तत्रैकाग्रं मनः कृत्वा यतचित्तेन्द्रियक्रियः । उपविश्यासने युञ्ज्याद्योगमात्मविशुद्धये ॥ ६-१२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " The yogi should then sit on it very firmly and should practice yoga by controlling the mind and the senses, purifying the soul and fixing the mind on one point."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/13",
+      "url": "https://www.siva.sh/bhagavad-gita/6/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "समं कायशिरोग्रीवं धारयन्नचलं स्थिरः । सम्प्रेक्ष्य नासिकाग्रं स्वं दिशश्चानवलोकयन् ॥ ६-१३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Holding the body, the head and the neck erect and motionless; remaining firm; looking properly at his own nose-tip; and not looking at [different] directions;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/14",
+      "url": "https://www.siva.sh/bhagavad-gita/6/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "प्रशान्तात्मा विगतभीर्ब्रह्मचारिव्रते स्थितः । मनः संयम्य मच्चित्तो युक्त आसीत मत्परः ॥ ६-१४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He should remain seated with a placid mind, free from fear, firm in the vow of a celibate (a Brahmachari), and with the mind fixed on Me by controlling it through concentration, having Me as the supreme Goal."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/15",
+      "url": "https://www.siva.sh/bhagavad-gita/6/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "युञ्जन्नेवं सदात्मानं योगी नियतमानसः । शान्तिं निर्वाणपरमां मत्संस्थामधिगच्छति ॥ ६-१५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Concentrating the mind thus for ever, the yogi of controlled mind achieves the Peace which culminates in Liberation (Param Nirvana) and which abides in Me."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/16",
+      "url": "https://www.siva.sh/bhagavad-gita/6/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः । न चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन ॥ ६-१६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Yoga is neither for him who eats too much; nor for him who totally abstains from eating; nor for him who is prone to sleep too much; and nor for him who keeps awake too much."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/17",
+      "url": "https://www.siva.sh/bhagavad-gita/6/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "युक्ताहारविहारस्य  युक्तचेष्टस्य कर्मसु । युक्तस्वप्नावबोधस्य योगो भवति दुःखहा ॥ ६-१७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who is temperate in his habits of eating, sleeping, working and recreation can mitigate all material pains by practicing the yoga."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/18",
+      "url": "https://www.siva.sh/bhagavad-gita/6/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "यदा विनियतं चित्तमात्मन्येवावतिष्ठते । निःस्पृहः सर्वकामेभ्यो युक्त इत्युच्यते तदा ॥ ६-१८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the perfectly controlled mind rests in the Self only, free from longing for all the objects of desires, then it is said, \"He rests in the Self alone\"."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/19",
+      "url": "https://www.siva.sh/bhagavad-gita/6/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता । योगिनो यतचित्तस्य युञ्जतो योगमात्मनः ॥ ६-१९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As a lamp placed in a windless spot does not flicker to such is compared the Yogi of controlled mind, practising Yoga in the Self (or absorbed in the Yoga of the Self)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/20",
+      "url": "https://www.siva.sh/bhagavad-gita/6/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "यत्रोपरमते चित्तं निरुद्धं योगसेवया । यत्र चैवात्मनात्मानं पश्यन्नात्मनि तुष्यति ॥ ६-२० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "At the time when the mind restrained through the practice of Yoga gets withdrawn, and just when by seeing the Self by the self; one remains contented in the Self alone."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/21",
+      "url": "https://www.siva.sh/bhagavad-gita/6/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "सुखमात्यन्तिकं यत्तद् बुद्धिग्राह्यमतीन्द्रियम् । वेत्ति यत्र न चैवायं स्थितश्चलति तत्त्वतः ॥ ६-२१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When he (the Yogi) feels that Infinite Bliss which can be grasped by the (pure) intellect and which transcends the senses, and established wherein he never moves from the Reality."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/22",
+      "url": "https://www.siva.sh/bhagavad-gita/6/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "यं लब्ध्वा चापरं लाभं मन्यते नाधिकं ततः । यस्मिन्स्थितो न दुःखेन गुरुणापि विचाल्यते ॥ ६-२२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Obtaining which one does not think of any other acquisition to be superior to that, and being established in which one is not perturbed even by great sorrow;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/23",
+      "url": "https://www.siva.sh/bhagavad-gita/6/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "तं विद्याद् दुःखसंयोगवियोगं योगसंज्ञितम् । स निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा ॥ ६-२३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should know that severance of contact with sorrow to be what is called Yoga (which is goal of Dhyana-yoga or meditation). That Yoga has to be practiced with perseverance and with a mind free from despondency."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/24",
+      "url": "https://www.siva.sh/bhagavad-gita/6/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "सङ्कल्पप्रभवान्कामांस्त्यक्त्वा सर्वानशेषतः । मनसैवेन्द्रियग्रामं विनियम्य समन्ततः ॥ ६-२४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Abandoning without reserve all desires born of Sankalpa (thought and imagination) and completely restraining the whole group of the senses by the mind from all sides."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/25",
+      "url": "https://www.siva.sh/bhagavad-gita/6/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "शनैः शनैरुपरमेद् बुद्ध्या धृतिगृहीतया । आत्मसंस्थं मनः कृत्वा न किञ्चिदपि चिन्तयेत् ॥ ६-२५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Very slowly remain iet, keeping the mind well established in the Self by means of the intellect held in steadiness; and lest him not think of anything (object)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/26",
+      "url": "https://www.siva.sh/bhagavad-gita/6/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् । ततस्ततो नियम्यैतदात्मन्येव वशं नयेत् ॥ ६-२६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(The yogi) should bring (this mind) under the subjugation of the Self Itself, by restraining it from all those causes whatever due to which the restless, unsteady mind wanders away."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/27",
+      "url": "https://www.siva.sh/bhagavad-gita/6/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "प्रशान्तमनसं ह्येनं योगिनं सुखमुत्तमम् । उपैति शान्तरजसं ब्रह्मभूतमकल्मषम् ॥ ६-२७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Supreme Bliss comes to this yogi alone whose mind has become perfectly tranquil, whose (ality of) rajas has been eliminated, who has become identified with Brahman, and is taintless."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/28",
+      "url": "https://www.siva.sh/bhagavad-gita/6/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "युञ्जन्नेवं सदात्मानं योगी विगतकल्मषः । सुखेन ब्रह्मसंस्पर्शमत्यन्तं सुखमश्नुते ॥ ६-२८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Yogi, always engaging the mind thus (in the practice of Yoga), freed from sins, easily enjoys the Infinite Bliss of contact with Bramh (the Eternal)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/29",
+      "url": "https://www.siva.sh/bhagavad-gita/6/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि । ईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः ॥ ६-२९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who has his mind Self-absorbed through Yoga, and who has the vision of sameness every-where, see this Self existing in everything, and every-thing in his Self."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/30",
+      "url": "https://www.siva.sh/bhagavad-gita/6/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति । तस्याहं न प्रणश्यामि स च मे न प्रणश्यति ॥ ६-३० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who sees Me everywhere and sees everything in Me, he never becomes separated from Me, nor do I become separated from him."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/31",
+      "url": "https://www.siva.sh/bhagavad-gita/6/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "सर्वभूतस्थितं यो मां भजत्येकत्वमास्थितः । सर्वथा वर्तमानोऽपि स योगी मयि वर्तते ॥ ६-३१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The yogi who,  fixed in the state of Yoga in oneness, adores Me as one and immanent in all; he abides in Me, howsoever he may live."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/32",
+      "url": "https://www.siva.sh/bhagavad-gita/6/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन । सुखं वा यदि वा दुःखं स योगी परमो मतः ॥ ६-३२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " O Arjuna, that yogi is considered the best who judges what is happiness and sorrow in all beings by the same standard as he would apply to himself."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/33",
+      "url": "https://www.siva.sh/bhagavad-gita/6/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": " अर्जुन उवाच ।  योऽयं योगस्त्वया प्रोक्तः साम्येन मधुसूदन । एतस्याहं न पश्यामि चञ्चलत्वात्स्थितिं स्थिराम् ॥ ६-३३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Arjuna said: O Madhusudana (Krishna)! This Yoga that has been spoken of by You as sameness (samya-yoga), I do not see its steady continuance, owing to the restlessness (of the mind)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/34",
+      "url": "https://www.siva.sh/bhagavad-gita/6/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "चञ्चलं हि मनः कृष्ण प्रमाथि बलवद् दृढम् । तस्याहं निग्रहं मन्ये वायोरिव सुदुष्करम् ॥ ६-३४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Krishna! The mind verily is restless, turbulent, strong and obstinate, I deem it as difficult to restrain it as to control the wind."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/35",
+      "url": "https://www.siva.sh/bhagavad-gita/6/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "श्रीभगवानुवाच ।  असंशयं महाबाहो मनो दुर्निग्रहं चलम् । अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ॥ ६-३५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shri Bhagvan said: Undoubtedly, O mighty-armed! the mind is difficult to subdue and restless; but O Arjuna ! by practice and by dispassion it may be restrained."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/36",
+      "url": "https://www.siva.sh/bhagavad-gita/6/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "असंयतात्मना योगो दुष्प्राप इति मे मतिः । वश्यात्मना तु यतता शक्योऽवाप्तुमुपायतः ॥ ६-३६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In my opinion Yoga is hard to attain by a person of unrestrained self (mind). However, it can be attained through right means by him, who strives for it and has a subdued self (mind)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/37",
+      "url": "https://www.siva.sh/bhagavad-gita/6/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "  अर्जुन उवाच ।  अयतिः श्रद्धयोपेतो योगाच्चलितमानसः । अप्राप्य योगसंसिद्धिं कां गतिं कृष्ण गच्छति ॥ ६-३७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Arjuna said: O Krsna! Failing to achieve perfection in Yoga, what goal does one attain who, though possessed of faith, is not diligent and whose mind becomes deflected from Yoga?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/38",
+      "url": "https://www.siva.sh/bhagavad-gita/6/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "कच्चिन्नोभयविभ्रष्टश्छिन्नाभ्रमिव नश्यति । अप्रतिष्ठो महाबाहो विमूढो ब्रह्मणः पथि ॥ ६-३८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Mighty-armed (Shri Krsna)! One, fallen from both, without support, deluded on the path to Bramh, does he not get ruined like a scattered cloud?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/39",
+      "url": "https://www.siva.sh/bhagavad-gita/6/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "एतन्मे संशयं कृष्ण छेत्तुमर्हस्यशेषतः । त्वदन्यः संशयस्यास्य छेत्ता न ह्युपपद्यते ॥ ६-३९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Krsna, You are the only one who can totally eradicate this doubt of mine. For, none other than Yourself can be the destroyer of this doubt!"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/40",
+      "url": "https://www.siva.sh/bhagavad-gita/6/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "श्रीभगवानुवाच ।  पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते । न हि कल्याणकृत्कश्चिद् दुर्गतिं तात गच्छति ॥ ६-४० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shri Bhagvan said: O Partha! There is certainly no ruin for him, neither here (in this world) nor there (in the next). For, no one engaged in good meets with a deplorable end, My son!"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/41",
+      "url": "https://www.siva.sh/bhagavad-gita/6/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "प्राप्य पुण्यकृतां लोकानुषित्वा शाश्वतीः समाः । शुचीनां श्रीमतां गेहे योगभ्रष्टोऽभिजायते ॥ ६-४१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Attaining the worlds of the righteous, and residing there for eternal years, the man fallen from Yoga is born in the house of the pious and the prosperous."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/42",
+      "url": "https://www.siva.sh/bhagavad-gita/6/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "अथवा योगिनामेव कुले भवति धीमताम् । एतद्धि दुर्लभतरं लोके जन्म यदीदृशम् ॥ ६-४२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Or he is born in a family of even the wise Yogis; verily a birth like this is very difficult to obtain in this world."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/43",
+      "url": "https://www.siva.sh/bhagavad-gita/6/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "तत्र तं बुद्धिसंयोगं लभते पौर्वदेहिकम् । यतते च ततो भूयः संसिद्धौ कुरुनन्दन ॥ ६-४३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " There he becomes endowed with that wisdom acquired in the previous body. and he strives more than before for perfection, O scion of the Kuru dynasty."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/44",
+      "url": "https://www.siva.sh/bhagavad-gita/6/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "पूर्वाभ्यासेन तेनैव ह्रियते ह्यवशोऽपि सः । जिज्ञासुरपि योगस्य शब्दब्रह्मातिवर्तते ॥ ६-४४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By the power of his earlier practice, he is carried forward even against his will. Even he who merely wishes to know Yoga transcends the result of the performance of Vedic rituals! and goes beyond the Bramhic word."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/45",
+      "url": "https://www.siva.sh/bhagavad-gita/6/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "प्रयत्नाद्यतमानस्तु योगी संशुद्धकिल्बिषः । अनेकजन्मसंसिद्धस्ततो याति परां गतिम् ॥ ६-४५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But the Yogi who strives with assiduity, purified of sins and perfected gradually through many births, reaches the highest goal (Param-gati)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/46",
+      "url": "https://www.siva.sh/bhagavad-gita/6/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "तपस्विभ्योऽधिको योगी ज्ञानिभ्योऽपि मतोऽधिकः । कर्मिभ्यश्चाधिको योगी तस्माद्योगी भवार्जुन ॥ ६-४६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Yogi is thought to be superior to the ascetics and even superior to men of knowledge (obtained through the study of scriptures); he is also superior to men of action. Therefore, O Arjuna, do you become a yogi."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/6/47",
+      "url": "https://www.siva.sh/bhagavad-gita/6/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "योगिनामपि सर्वेषां मद्गतेनान्तरात्मना । श्रद्धावान्भजते यो मां स मे युक्ततमो मतः ॥ ६-४७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And among all the Yogis he who, full of faith and devotion and with his inner self merged in Me, is considered by Me to be the best of the yogis."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/6"
+      }
+    }
+  ]
+}

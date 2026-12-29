@@ -1,0 +1,717 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89",
+  "url": "https://www.siva.sh/mahabharat/bhishma-parva/89",
+  "lite:kind": "chapter",
+  "position": 89,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/mahabharat/bhishma-parva"
+  },
+  "lite:totalVerses": 41,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/1",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "संजय उवाच । विमुखीकृत्य तान्सर्वांस्तावकान्युधि राक्षसः । जिघांसुर्भरतश्रेष्ठ दुर्योधनमुपाद्रवत्||६-८९-१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sañjaya said: Having driven back all your forces in the battle, the rākṣasa—intent on slaying—rushed upon Duryodhana, O best of the Bhāratas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/2",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "तमापतन्तं संप्रेक्ष्य राजानं प्रति वेगितम् । अभ्यधावञ्जिघांसन्तस्तावका युद्धदुर्मदाः॥६-८९-२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Seeing him rushing swiftly toward the king, your warriors—intoxicated with the fury of battle—ran forward, intent on killing him."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/3",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "तालमात्राणि चापानि विकर्षन्तो महाबलाः । तमेकमभ्यधावन्त नदन्तः सिंहसंघवत्॥६-८९-३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Drawing bows as long as palm-trees, the mighty warriors rushed at that lone fighter, roaring like a troop of lions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/4",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अथैनं शरवर्षेण समन्तात्पर्यवारयन् । पर्वतं वारिधाराभिः शरदीव बलाहकाः॥६-८९-४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then they hemmed him in on every side with a rain of arrows, like autumn clouds encircling a mountain with cascading streams of water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/5",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "स गाढविद्धो व्यथितस्तोत्त्रार्दित इव द्विपः । उत्पपात तदाकाशं समन्ताद्वैनतेयवत्॥६-८९-५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Deeply struck and distressed—like an elephant tormented by the goad—he sprang up into the sky on every side, like Vainateya (Garuḍa)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/6",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "व्यनदत्सुमहानादं जीमूत इव शारदः । दिशः खं प्रदिशश्चैव नादयन्भैरवस्वनः॥६-८९-६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He emitted a very great roar, like an autumnal thundercloud, making the directions, the sky, and the intermediate quarters resound with a formidable sound."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/7",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "राक्षसस्य तु तं शब्दं श्रुत्वा राजा युधिष्ठिरः । उवाच भरतश्रेष्ठो भीमसेनमिदं वचः॥६-८९-७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On hearing that sound of the Rākṣasa, King Yudhiṣṭhira—the foremost of the Bharatas—spoke these words to Bhīmasena."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/8",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "युध्यते राक्षसो नूनं धार्तराष्ट्रैर्महारथैः । यथास्य श्रूयते शब्दो नदतो भैरवं स्वनम् । अतिभारं च पश्यामि तत्र तात समाहितम्॥६-८९-८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“The Rākṣasa is surely engaged with the Dhārtarāṣṭra great chariot-warriors, for such is the formidable sound heard as he roars. And, dear one, I perceive that a heavy concentration of force is assembled there.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/9",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "पितामहश्च संक्रुद्धः पाञ्चालान्हन्तुमुद्यतः । तेषां च रक्षणार्थाय युध्यते फल्गुनः परैः॥६-८९-९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“And the Grandfather (Bhīṣma), enraged, is intent on neutralizing the Pāñcālas; and for their protection Phalguna (Arjuna) is engaged with the opposing forces.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/10",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "एतच्छ्रुत्वा महाबाहो कार्यद्वयमुपस्थितम् । गच्छ रक्षस्व हैडिम्बं संशयं परमं गतम्॥६-८९-१०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having heard this, O mighty-armed one, a twofold duty has arisen. Go—protect Haiḍimba (Ghaṭotkaca), who has fallen into the utmost peril."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/11",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "भ्रातुर्वचनमाज्ञाय त्वरमाणो वृकोदरः । प्रययौ सिंहनादेन त्रासयन्सर्वपार्थिवान् । वेगेन महता राजन्पर्वकाले यथोदधिः॥६-८९-११॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Understanding his brother’s command, Vṛkodara hurried forth with a lion-like roar, striking fear into all the kings; and with mighty speed, O King, like the ocean at the time of the tides."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/12",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "तमन्वयात्सत्यधृतिः सौचित्तिर्युद्धदुर्मदः । श्रेणिमान्वसुदानश्च पुत्रः काश्यस्य चाभिभूः॥६-८९-१२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Satyadhṛti, the son of Saucitti—intoxicated with the arrogance of battle—followed him; and also Śreṇimān, Vasudāna, and Abhibhū, the son of Kāśya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/13",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "अभिमन्युमुखाश्चैव द्रौपदेया महारथाः । क्षत्रदेवश्च विक्रान्तः क्षत्रधर्मा तथैव च॥६-८९-१३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And the great chariot-warriors among the Draupadeyas, with Abhimanyu at their head; and also the valiant Kṣatradeva, and likewise Kṣatradharmā."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/14",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "अनूपाधिपतिश्चैव नीलः स्वबलमास्थितः । महता रथवंशेन हैडिम्बं पर्यवारयन् ।। ६-८९-१४ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and Nīla, lord of Anūpa, marching at the head of his own host. With a vast array of chariots, they surrounded and shielded Hiḍimbā's son."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/15",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "कुञ्जरैश्च सदा मत्तैः षट्सहस्रैः प्रहारिभिः । अभ्यरक्षन्त सहिता राक्षसेन्द्रं घटोत्कचम्॥६-८९-१५॥\n\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Together they formed a protective screen around Ghaṭotkaca, lord of the Rākṣasas, with six thousand elephants ever in musth, trained to strike with crushing force."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/16",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "सिंहनादेन महता नेमिघोषेण चैव हि । खुरशब्दनिनादैश्च कम्पयन्तो वसुंधराम्॥६-८९-१६॥\n\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With a mighty lion-like roar, with the rumbling of wheel-rims, and with the reverberation of hoofbeats, they seemed to make the earth itself tremble."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/17",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "तेषामापततां श्रुत्वा शब्दं तं तावकं बलम् । भीमसेनभयोद्विग्नं विवर्णवदनं तथा । परिवृत्तं महाराज परित्यज्य घटोत्कचम्॥६-८९-१७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hearing the thunder of their onrush, your army—shaken by fear of Bhīmasena, faces drained of color—fell back, O great king, turning away and abandoning Ghaṭotkaca."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/18",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "ततः प्रववृते युद्धं तत्र तत्र महात्मनाम् । तावकानां परेषां च संग्रामेष्वनिवर्तिनाम्॥६-८९-१८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, in many places, battle was joined among the great-souled champions—both yours and the opposing side—unyielding in combat and unwilling to withdraw from the contest."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/19",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "नानारूपाणि शस्त्राणि विसृजन्तो महारथाः । अन्योन्यमभिधावन्तः संप्रहारं प्रचक्रिरे । व्यतिषक्तं महारौद्रं युद्धं भीरुभयावहम्॥६-८९-१९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The great chariot-warriors, hurling weapons of many kinds and charging at one another, entered close combat—an entangled, fiercely dreadful battle that bred fear in the timid."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/20",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "हया गजैः समाजग्मुः पादाता रथिभिः सह । अन्योन्यं समरे राजन्प्रार्थयाना महद्यशः॥६-८९-२०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Horsemen and elephant-units converged, together with infantry and chariot-warriors; in the engagement, O king, they sought great renown against one another."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/21",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "सहसा चाभवत्तीव्रं संनिपातान्महद्रजः । रथाश्वगजपत्तीनां पदनेमिसमुद्धतम्॥६-८९-२१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Suddenly, from the collision of forces, a dense and massive cloud of dust arose—kicked up by the feet and wheel-rims of chariots, horses, elephants, and infantry."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/22",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "धूम्रारुणं रजस्तीव्रं रणभूमिं समावृणोत् । नैव स्वे न परे राजन्समजानन्परस्परम् ।। ६-८९-२२ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That dense, smoky-red dust completely shrouded the field of battle, O King, so that neither friend nor foe could recognize one another."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/23",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "पिता पुत्रं न जानीते पुत्रो वा पितरं तथा । निर्मर्यादे तथा भूते वैशसे लोमहर्षणे॥६-८९-२३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A father did not recognize his son, nor a son his father, as the situation became boundaryless and chaotic—an appalling condition that caused horror."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/24",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "शस्त्राणां भरतश्रेष्ठ मनुष्याणां च गर्जताम् । सुमहानभवच्छब्दो वंशानामिव दह्यताम्॥६-८९-२४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O best of the Bharatas, the sound became exceedingly great—of weapons and of men shouting—like the crackling roar of bamboos as they burn."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/25",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "गजवाजिमनुष्याणां शोणितान्त्रतरङ्गिणी । प्रावर्तत नदी तत्र केशशैवलशाद्वला॥६-८९-२५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There, a river flowed, its waves made of the blood and entrails of elephants, horses, and men, with hair serving as its moss and grass."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/26",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "नराणां चैव कायेभ्यः शिरसां पततां रणे । शुश्रुवे सुमहाञ्शब्दः पततामश्मनामिव॥६-८९-२६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As heads fell from the bodies of men in battle, a tremendous sound was heard, like that of falling stones."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/27",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "विशिरस्कैर्मनुष्यैश्च छिन्नगात्रैश्च वारणैः । अश्वैः संभिन्नदेहैश्च संकीर्णाभूद्वसुंधरा॥६-८९-२७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The earth became covered with headless men, elephants with severed limbs, and horses with shattered bodies."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/28",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "नानाविधानि शस्त्राणि विसृजन्तो महारथाः । अन्योन्यमभिधावन्तः संप्रहारं प्रचक्रिरे॥६-८९-२८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Great chariot-warriors, unleashing weapons of many kinds, charged at one another and engaged in fierce combat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/29",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "हया हयान्समासाद्य प्रेषिता हयसादिभिः । समाहत्य रणेऽन्योन्यं निपेतुर्गतजीविताः ।। ६-८९-२९ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Urged on by their riders, war-horses slammed headlong into war-horses in battle and fell lifeless to the ground."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/30",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "नरा नरान्समासाद्य क्रोधरक्तेक्षणा भृशम् । उरांस्युरोभिरन्योन्यं समाश्लिष्य निजघ्निरे॥६-८९-३०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Men, their eyes intensely reddened with anger, closed with other men; pressing chest to chest, they struck one another down."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/31",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "प्रेषिताश्च महामात्रैर्वारणाः परवारणाः । अभिघ्नन्ति विषाणाग्रैर्वारणानेव संयुगे॥६-८९-३१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Elephants, urged on by their commanders, met opposing elephants and struck them in the engagement with the tips of their tusks."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/32",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "ते जातरुधिरापीडाः पताकाभिरलंकृताः । संसक्ताः प्रत्यदृश्यन्त मेघा इव सविद्युतः॥६-८९-३२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those elephants, streaming with blood and adorned with banners, appeared as they pressed together like clouds charged with lightning."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/33",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "केचिद्भिन्ना विषाणाग्रैर्भिन्नकुम्भाश्च तोमरैः । विनदन्तोऽभ्यधावन्त गर्जन्तो जलदा इव॥६-८९-३३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some, pierced by tusk-tips and with their temples split by lances, rushed forward making loud cries, roaring like rain-clouds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/34",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "केचिद्धस्तैर्द्विधा छिन्नैश्छिन्नगात्रास्तथापरे । निपेतुस्तुमुले तस्मिंश्छिन्नपक्षा इवाद्रयः॥६-८९-३४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some fell with their trunks cut in two; others with limbs severed fell in that tumult, like mountains with broken wings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/35",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "पार्श्वैस्तु दारितैरन्ये वारणैर्वरवारणाः । मुमुचुः शोणितं भूरि धातूनिव महीधराः॥६-८९-३५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some excellent elephants, their flanks torn by other elephants, released copious blood—like mountains exuding mineral ores."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/36",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "नाराचाभिहतास्त्वन्ये तथा विद्धाश्च तोमरैः । हतारोहा व्यदृश्यन्त विशृङ्गा इव पर्वताः॥६-८९-३६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Others, struck by iron arrows and likewise pierced by javelins, were seen with their riders neutralized—like mountains with broken peaks."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/37",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "केचित्क्रोधसमाविष्टा मदान्धा निरवग्रहाः । रथान्हयान्पदातांश्च ममृदुः शतशो रणे॥६-८९-३७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some, seized by anger, intoxication-blinded and unrestrained, trampled chariots, horses, and infantry by the hundreds in the engagement."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/38",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "तथा हया हयारोहैस्ताडिताः प्रासतोमरैः । तेन तेनाभ्यवर्तन्त कुर्वन्तो व्याकुला दिशः॥६-८९-३८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Likewise, horses struck by mounted warriors with lances and javelins veered in various directions, throwing the quarters into confusion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/39",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "रथिनो रथिभिः सार्धं कुलपुत्रास्तनुत्यजः । परां शक्तिं समास्थाय चक्रुः कर्माण्यभीतवत्॥६-८९-३९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Chariot-warriors, together with other chariot-warriors—noble-born men who relinquished their bodies—having assumed supreme resolve, performed their duties without fear."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/40",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "स्वयंवर इवामर्दे प्रजह्रुरितरेतरम् । प्रार्थयाना यशो राजन्स्वर्गं वा युद्धशालिनः॥६-८९-४०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As if in a svayaṃvara, those skilled in war struck one another in that contest, seeking fame, O King, or else heaven."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89/41",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/89/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "तस्मिंस्तथा वर्तमाने संग्रामे लोमहर्षणे । धार्तराष्ट्रं महत्सैन्यं प्रायशो विमुखीकृतम्॥६-८९-४१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "While that hair-raising engagement proceeded in that manner, the great Dhārtarāṣṭra host was, for the most part, turned back."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/89"
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/saraswati-vandana",
+  "url": "https://www.siva.sh/saraswati-vandana",
+  "lite:kind": "hymn",
+  "name": "Sarasvatī Vandanā",
+  "alternativeHeadline": "सरस्वती वंदना",
+  "lite:totalVerses": 2,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/saraswati-vandana/1",
+      "url": "https://www.siva.sh/saraswati-vandana/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "या कुन्देन्दुतुषारहारधवला या शुभ्रवस्त्रावृता या वीणावरदण्डमण्डितकरा या श्वेतपद्मासना। या ब्रह्माच्युत शंकरप्रभृतिभिर्देवैः सदा वन्दिता सा मां पातु सरस्वती भगवती निःशेषजाड्यापहा॥१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "She who wears a garland of white lilies and is adorned with white clothing; whose hands are adorned by a vīṇā and making the gesture of protection (varadaṇḍa); the one who is seated on a white lotus; she who is always worshipped by Brahmāji, Acyuta, Śaṅkara, and the other devatās, and who completely removes ignorance; may that Goddess Sarasvatī protect me (by giving me knowledge)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/saraswati-vandana"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/saraswati-vandana/2",
+      "url": "https://www.siva.sh/saraswati-vandana/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "शुक्लां ब्रह्मविचार सार परमामाद्यां जगद्व्यापिनीं वीणा-पुस्तक-धारिणीमभयदां जाड्यान्धकारापहाम्। हस्ते स्फटिकमालिकां विदधतीं पद्मासने संस्थिताम् वन्दे तां परमेश्वरीं भगवतीं बुद्धिप्रदां शारदाम्॥२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "She who is glowing in Her white complexion, Who is the Supreme essence of Self-enquiry, Who is All-pervading; She Who is holding the veenā (lute) and the sacred book in Her hands, Who saves us from all fear, Who destroys the darkness of ignorance, Who seated atop a lotus flower, holds a rosary of crystal beads in one hand; She Who endows us with wisdom –I bow down to such Goddess Saraswati, the Primordial Supreme Mother Divine."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/saraswati-vandana"
+      }
+    }
+  ]
+}

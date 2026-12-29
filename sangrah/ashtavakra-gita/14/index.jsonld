@@ -1,0 +1,88 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/ashtavakra-gita/14",
+  "url": "https://www.siva.sh/ashtavakra-gita/14",
+  "lite:kind": "chapter",
+  "position": 14,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/ashtavakra-gita"
+  },
+  "lite:totalVerses": 4,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/14/1",
+      "url": "https://www.siva.sh/ashtavakra-gita/14/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "जनक उवाच - प्रकृत्या शून्यचित्तो यः प्रमादाद् भावभावनः। निद्रितो बोधित इव क्षीण- संस्मरणो हि सः॥१४- १॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sri Janaka says - He, who is thoughtless by nature and desires only very rarely becomes mostly free from the past memories as if a person from a dream when he wakes up."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/14/2",
+      "url": "https://www.siva.sh/ashtavakra-gita/14/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "क्व धनानि क्व मित्राणि क्व मे विषयदस्यवः। क्व शास्त्रं क्व च विज्ञानं यदा मे गलिता स्पृहा॥१४- २॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When I do not have any desires left, what will I do of wealth, friends, sensual satisfaction, scriptures or knowledge."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/14/3",
+      "url": "https://www.siva.sh/ashtavakra-gita/14/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "विज्ञाते साक्षिपुरुषे परमात्मनि चेश्वरे। नैराश्ये बंधमोक्षे च न चिंता मुक्तये मम॥१४- ३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Realizing the witness who is called God or Lord, I became indifferent to bondage or liberation and do not worry for my liberation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/14"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/14/4",
+      "url": "https://www.siva.sh/ashtavakra-gita/14/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अंतर्विकल्पशून्यस्य बहिः स्वच्छन्दचारिणः। भ्रान्तस्येव दशास्तास्तास्- तादृशा एव जानते॥१४- ४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The state which is without desires within, and is carefree outwardly just like a mad man, can only be recognized by someone in the same enlightened state."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/14"
+      }
+    }
+  ]
+}

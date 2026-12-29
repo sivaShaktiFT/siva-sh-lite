@@ -1,0 +1,1 @@
+import{x,B,O}from"../../index-ab174qsk.js";import{t}from"../../index-skdrw5pc.js";var r=t("parse"),o=t("bracket"),s=t("discourse");export{O as DeicticRoles,x as DependencyParser,B as LongAAgreement,o as bracket,s as discourse,r as parse};

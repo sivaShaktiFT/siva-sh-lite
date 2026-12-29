@@ -1,0 +1,59 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/avadhuta-gita",
+  "url": "https://www.siva.sh/avadhuta-gita",
+  "lite:kind": "book",
+  "name": "Avadhuta Gita",
+  "alternativeHeadline": "अवधूत गीता",
+  "lite:totalChapters": 8,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/avadhuta-gita/1",
+      "lite:sha256": "5c0d6fd6bb1d9b278f352c1aecc05b27110bfeb0538ab19424dc74a8f5fa0029"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/avadhuta-gita/2",
+      "lite:sha256": "e7823c448e7c5dca64d9d54d65305488ffd3a7856edca7d60aff22a366ff6062"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/avadhuta-gita/3",
+      "lite:sha256": "1e243a0d800f4481f636b153e912b3268876f103440277f75a5f5f1c06b41aa4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/avadhuta-gita/4",
+      "lite:sha256": "91e6abe90263d52498191346efc6025f70d35a0e91f29ac189e103948691f558"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/avadhuta-gita/5",
+      "lite:sha256": "dc2166c7f44798400a5b19954dc04c29a15debd9ddc2a77388b19b22bfed0204"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/avadhuta-gita/6",
+      "lite:sha256": "4c4e08094a667a7d094cd6a715582290eb1311d71a266267661d1ea92038c016"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/avadhuta-gita/7",
+      "lite:sha256": "2b00a029ce639da530c13e84b34e3d6288d15ae9a56e19dfafddd7f2278b9fca"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/avadhuta-gita/8",
+      "lite:sha256": "44c10a217b76d76c19bc67384999123a4fc82afb492cf804f00cc4eeee6d3996"
+    }
+  ]
+}

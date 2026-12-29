@@ -1,0 +1,479 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123",
+  "url": "https://www.siva.sh/mahabharat/udyoga-parva/123",
+  "lite:kind": "chapter",
+  "position": 123,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/mahabharat/udyoga-parva"
+  },
+  "lite:totalVerses": 27,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/1",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "वैशंपायन उवाच । ततः शांतनवो भीष्मो दुर्योधनममर्षणम् । केशवस्य वचः श्रुत्वा प्रोवाच भरतर्षभ||५-१२३-१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vaiśaṃpāyana said: Then Bhīṣma, son of Śāṃtanu, having heard Keśava’s words, addressed Duryodhana—who was intolerant of restraint—O bull among the Bharatas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/2",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "कृष्णेन वाक्यमुक्तोऽसि सुहृदां शममिच्छता । अनुपश्यस्व तत्तात मा मन्युवशमन्वगाः॥५-१२३-२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "You have been addressed by Kṛṣṇa, who seeks reconciliation for the well-wishers. Reflect upon that, dear one; do not proceed under the control of anger."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/3",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अकृत्वा वचनं तात केशवस्य महात्मनः । श्रेयो न जातु न सुखं न कल्याणमवाप्स्यसि॥५-१२३-३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If you do not act upon the words of the great-souled Keśava, dear one, you will never attain what is beneficial, nor happiness, nor well-being."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/4",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "धर्म्यमर्थं महाबाहुराह त्वां तात केशवः । तमर्थमभिपद्यस्व मा राजन्नीनशः प्रजाः॥५-१२३-४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Keśava, the mighty-armed, has counseled you, dear prince, toward an aim both righteous and beneficial. Embrace that course, O king; do not bring your subjects to ruin."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/5",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "इमां श्रियं प्रज्वलितां भारतीं सर्वराजसु । जीवतो धृतराष्ट्रस्य दौरात्म्याद्भ्रंशयिष्यसि॥५-१२३-५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This Bharata prosperity—now radiant among all kings—you will cause to collapse through your own moral distortion, even while Dhṛtarāṣṭra yet lives."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/6",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "आत्मानं च सहामात्यं सपुत्रपशुबान्धवम् । सहमित्रमसद्बुद्ध्या जीविताद्भ्रंशयिष्यसि॥५-१२३-६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Through unsound judgment you will forfeit your own life, along with your ministers, your sons, dependents and kin, and even your allies."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/7",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "अतिक्रामन्केशवस्य तथ्यं वचनमर्थवत् । पितुश्च भरतश्रेष्ठ विदुरस्य च धीमतः ।। ५-१२३-७ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Transgressing the truthful, purposeful counsel of Keśava, of your father, and of the wise Vidura, O foremost of the Bharatas,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/8",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "मा कुलघ्नोऽन्तपुरुषो दुर्मतिः कापथं गमः । पितरं मातरं चैव वृद्धौ शोकाय मा ददः॥५-१२३-८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Do not become a destroyer of your lineage, a corrupter of the inner court, a man of perverse judgment who takes a wrong path. Do not consign your aged father and mother to grief."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/9",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "अथ द्रोणोऽब्रवीत्तत्र दुर्योधनमिदं वचः । अमर्षवशमापन्नं निःश्वसन्तं पुनः पुनः ।। ५-१२३-९ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vaiśampāyana said: Next, Droṇa spoke these words there to Duryodhana, who had fallen under the sway of wrath and was sighing heavily again and again (niḥśvasantaṃ punaḥ punaḥ):"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/10",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "धर्मार्थयुक्तं वचनमाह त्वां तात केशवः । तथा भीष्मः शांतनवस्तज्जुषस्व नराधिप॥५-१२३-१०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Keśava has spoken to you, dear prince, words grounded in dharma and in practical welfare; likewise Bhīṣma, the son of Śāntanu. Accept that counsel, O ruler of men."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/11",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "प्राज्ञौ मेधाविनौ दान्तावर्थकामौ बहुश्रुतौ । आहतुस्त्वां हितं वाक्यं तदादत्स्व परंतप॥५-१२३-११॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Two discerning, intelligent, self-restrained, well-informed authorities—concerned with practical welfare—have spoken beneficial words to you. Receive them, O subduer of foes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/12",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "अनुतिष्ठ महाप्राज्ञ कृष्णभीष्मौ यदूचतुः । मा वचो लघुबुद्धीनां समास्थास्त्वं परंतप॥५-१२३-१२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Carry out, O greatly discerning one, what Kṛṣṇa and Bhīṣma have stated. Do not align yourself with the talk of the shallow-minded, O subduer of foes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/13",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "ये त्वां प्रोत्साहयन्त्येते नैते कृत्याय कर्हिचित् । वैरं परेषां ग्रीवायां प्रतिमोक्ष्यन्ति संयुगे॥५-१२३-१३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who are inciting you are never acting for what ought to be done. In the stratagems of battle they will shift the enmity onto the necks of others, making others bear the consequence."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/14",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "मा कुरूञ्जीघनः सर्वान्पुत्रान्भ्रातॄंस्तथैव च । वासुदेवार्जुनौ यत्र विद्ध्यजेयं बलं हि तत्॥५-१२३-१४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Do not seek the destruction of all the Kurus—your sons and your brothers as well. Where Vāsudeva (Kṛṣṇa) and Arjuna stand, know that force to be unconquerable."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/15",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "एतच्चैव मतं सत्यं सुहृदोः कृष्णभीष्मयोः । यदि नादास्यसे तात पश्चात्तप्स्यसि भारत॥५-१२३-१५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This indeed is the true judgment of your well-wishers—Kṛṣṇa and Bhīṣma. If you do not accept it, dear one, you will later experience remorse, O Bhārata."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/16",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "यथोक्तं जामदग्न्येन भूयानेव ततोऽर्जुनः । कृष्णो हि देवकीपुत्रो देवैरपि दुरुत्सहः॥५-१२३-१६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As Jāmadagnya (Paraśurāma) has declared, Arjuna is superior even to that. And Kṛṣṇa, the son of Devakī, is indeed formidable—difficult to withstand even for the gods."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/17",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "किं ते सुखप्रियेणेह प्रोक्तेन भरतर्षभ । एतत्ते सर्वमाख्यातं यथेच्छसि तथा कुरु । न हि त्वामुत्सहे वक्तुं भूयो भरतसत्तम॥५-१२३-१७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "What is the use of speaking further here to one who is attached to comfort, O bull among the Bharatas? All this has been explained to you; act as you wish. I am not able to speak to you again, O best of the Bharatas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/18",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "तस्मिन्वाक्यान्तरे वाक्यं क्षत्तापि विदुरोऽब्रवीत् । दुर्योधनमभिप्रेक्ष्य धार्तराष्ट्रममर्षणम्॥५-१२३-१८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the interval of that exchange, Vidura too—the chamberlain—spoke, looking toward Duryodhana, the Dhārtarāṣṭra, who was intolerant of restraint."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/19",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "दुर्योधन न शोचामि त्वामहं भरतर्षभ । इमौ तु वृद्धौ शोचामि गान्धारीं पितरं च ते ।। ५-१२३-१९ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Duryodhana, O bull of the Bharatas, I do not grieve for you (na śocāmi tvām aham)! Rather, I grieve for these two aged ones—Gāndhārī and your father!"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/20",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "यावनाथौ चरिष्येते त्वया नाथेन दुर्हृदा । हतमित्रौ हतामात्यौ लूनपक्षाविव द्विजौ॥५-१२३-२०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "So long as those two, having you—an ill-intentioned protector—as their support, will they wander without refuge: their allies lost, their ministers lost, like two birds with clipped wings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/21",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "भिक्षुकौ विचरिष्येते शोचन्तौ पृथिवीमिमाम् । कुलघ्नमीदृशं पापं जनयित्वा कुपूरुषम्॥५-१२३-२१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "They will move about as mendicants, lamenting upon this earth, having brought forth such a sinful person—one who destroys his own lineage."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/22",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "अथ दुर्योधनं राजा धृतराष्ट्रोऽभ्यभाषत । आसीनं भ्रातृभिः सार्धं राजभिः परिवारितम्॥५-१२३-२२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then King Dhṛtarāṣṭra addressed Duryodhana, who was seated together with his brothers and surrounded by kings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/23",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "दुर्योधन निबोधेदं शौरिणोक्तं महात्मना । आदत्स्व शिवमत्यन्तं योगक्षेमवदव्ययम् ।। ५-१२३-२३ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Duryodhana, attend closely to what has been spoken by the high-souled Śauri (Kṛṣṇa)! Accept this utterly auspicious peace (śivam atyantam), imperishable and bringing security and well-being (yogakṣemavad avyayam)!"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/24",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "अनेन हि सहायेन कृष्णेनाक्लिष्टकर्मणा । इष्टान्सर्वानभिप्रायान्प्राप्स्यामः सर्वराजसु॥५-१२३-२४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With this ally—Kṛṣṇa, whose deeds are unwearied—we shall fulfill every cherished intention among all the kings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/25",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "सुसंहितः केशवेन गच्छ तात युधिष्ठिरम् । चर स्वस्त्ययनं कृत्स्नं भारतानामनामयम्॥५-१२३-२५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Well instructed by Keśava, go, dear one, to Yudhiṣṭhira. Perform in full the auspicious rite of assurance for the Bhāratas, that they may be free from distress."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/26",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "वासुदेवेन तीर्थेन तात गच्छस्व संगमम् । कालप्राप्तमिदं मन्ये मा त्वं दुर्योधनातिगाः॥५-१२३-२६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With Vāsudeva as your sacred guide, dear one, go to the place of meeting. I deem this the course that has come in its proper time; do not outpace or overstep Duryodhana in this matter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123/27",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/123/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "शमं चेद्याचमानं त्वं प्रत्याख्यास्यसि केशवम् । त्वदर्थमभिजल्पन्तं न तवास्त्यपराभवः॥५-१२३-२७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If you reject Keśava as he seeks conciliation, though he speaks for your good, then there will be no escaping your political defeat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/123"
+      }
+    }
+  ]
+}

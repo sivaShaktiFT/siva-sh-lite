@@ -1,0 +1,175 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana",
+  "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana",
+  "lite:kind": "book",
+  "position": 6,
+  "name": "Section on therapeutic principles (Chikitsa Sthana)",
+  "alternativeHeadline": "चिकित्सास्थानम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/caraka-samhita"
+  },
+  "lite:totalChapters": 30,
+  "lite:totalVerses": 5105,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/1",
+      "lite:sha256": "cd0ff33b5345119229fcfd3e03bd1bd8349c508f08784900ded10c0dc2507690"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/2",
+      "lite:sha256": "94e94685eb357ac0fe3b6d7f9f81d03ad7a85fd640406ec00945c869adc67d70"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/3",
+      "lite:sha256": "f890b8a5902d75a4fe2f899b1c474a366846e50f9f1b70c645528f137ab4b65d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/4",
+      "lite:sha256": "f6e69756eb10351c3b8d42999b34d4a1764fc450aa1646602e06e4bfcfa056bb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/5",
+      "lite:sha256": "a96c33cd1b0a935806d763c07ff09f11686356217d8cbc5d22d5f19de7410886"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/6",
+      "lite:sha256": "4a80d9a0496d397904f20086ca3d340deb65664c42720361756ea3f9d5c164d7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/7",
+      "lite:sha256": "5f44f45912da4c04546c57100548b238c38557bdef89254a48f2d54d280a7d5c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/8",
+      "lite:sha256": "3424df0eddea6eef205a3a59fa36522089015cb64e2a5ca69498e92825ef3b5c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/9",
+      "lite:sha256": "ff659b729e880d215074a8bd0a9819098880469658cebd25dabfdce4767c9070"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/10",
+      "lite:sha256": "d49d7f3b1b64cb578e3a6badd98d0ef8ff23fa20c9aa95de4255598faa3539c7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/11",
+      "lite:sha256": "362906ab178e9740c9da80f1fed620a08951a3a165e7c5fbae54841dad8e92df"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/12",
+      "lite:sha256": "c9309ceaafff2a837cabd4dbe5ccde47c74127bc714bac3803f2cad269e8e2ab"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/13",
+      "lite:sha256": "3012bef7bef2cf2a08f64bb418b7555fa304c24af75a73b02be623de350f0764"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/14",
+      "lite:sha256": "9a562c14c6fd219d518f92938750cd5fb1e235064c3380858d7d395d3dc2d7c2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/15",
+      "lite:sha256": "12622429ca6c5a0970809ac38fe629323938a2a2ee90225a2fa433dc849130bf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/16",
+      "lite:sha256": "35cbf4d8e329b76ef71386b4a0376655aa19cdae2161f9bb848973a38bc53b15"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/17",
+      "lite:sha256": "e9af808d069c0b9008c05eb0788c6845e420cffb5286a205bad98bfece7b327c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/18",
+      "lite:sha256": "e0fc4ae2b4f0c0638d0c88904926b5295041d81185c4644bddcb376748bd3074"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/19",
+      "lite:sha256": "348c0280fb1c5e4b6eff6df3cf7ac60c3f38f7b52df019520df2632eb103f3ad"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/20",
+      "lite:sha256": "45082456bc2f9031a7f5b7506f9ba57c0a6cf99f63e1d1300bb83d6d1080156f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/21",
+      "lite:sha256": "e4bfccca0d750f6094362df67c0e20d4eb3ef40eb4b57b43aae364a94ec8a37e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/22",
+      "lite:sha256": "6d030ed8abca47e1283770b998c2c57f1b490f629533135818e3de3eeea0f6a6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/23",
+      "lite:sha256": "f301b22257dc6c1d68e14486cadc25acf274e99203e6f814bf7ee2c05fd74e78"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/24",
+      "lite:sha256": "22fd4cb98741dce4deedc0099946145faef9476f2d70797627b387be81a6f156"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/25",
+      "lite:sha256": "8252631109c7de1cfc073319de9980494348bb69710c70bc874fc3b991ae239b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/26",
+      "lite:sha256": "8119fde78dadb66eaa9a86e4b07dfa776992e894e77ea39a01a4ebceacd3d631"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/27",
+      "lite:sha256": "059ab72c1e2ba9d1c85c409416081bdff7f11e6043b911b7e316a72a81fd36c2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/28",
+      "lite:sha256": "71319ebb59c442139a6bfc0581d89f9d3f7da91ed20cca93b403b1ea83f4b757"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/29",
+      "lite:sha256": "df65903834f501599007c7cb6e031f33b5b7fcd165bb2d0f3a8faacc142b990c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/30",
+      "lite:sha256": "a709aac82e5bfc77e6b8fddcee4fbdd307683efe953930d4c9c7179caebe2b74"
+    }
+  ]
+}

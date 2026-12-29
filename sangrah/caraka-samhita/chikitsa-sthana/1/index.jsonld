@@ -1,0 +1,44 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/1",
+  "url": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/1",
+  "lite:kind": "chapter",
+  "position": 1,
+  "name": "Rasayana Adhyaya (Rejuvenation therapy)",
+  "alternativeHeadline": "रसायन अध्याय:",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana"
+  },
+  "lite:totalSections": 4,
+  "lite:totalVerses": 234,
+  "lite:chapterType": "sectioned",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/1/1",
+      "lite:sha256": "9f85a7949f1f1c70f36ee9877d07542c4470f17587e0050c6fe4ef62dbad415a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/1/2",
+      "lite:sha256": "4b96255a7050e172e2abe9e341bda08441b3cb6195cf89ac64b43b0bf46810ce"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/1/3",
+      "lite:sha256": "3c8ad745ccd20d3b8745ddfb978ea3d92ea8a97b8491c04df595868f8decfceb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/chikitsa-sthana/1/4",
+      "lite:sha256": "cc70f1314dd2a180d3bfd752328670314f7449dd3913fae05620496e11a4a559"
+    }
+  ]
+}

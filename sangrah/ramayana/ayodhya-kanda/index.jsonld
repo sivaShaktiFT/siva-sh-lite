@@ -1,0 +1,620 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/ramayana/ayodhya-kanda",
+  "url": "https://www.siva.sh/ramayana/ayodhya-kanda",
+  "lite:kind": "book",
+  "position": 2,
+  "name": "Ayodhya Kanda",
+  "alternativeHeadline": "अयोध्याकाण्ड",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/ramayana"
+  },
+  "lite:totalChapters": 119,
+  "lite:totalVerses": 4302,
+  "lite:chapterLabel": "सर्ग",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/1",
+      "lite:sha256": "4ae67530c66963b3329cb8c636a87b8e5ea39c51d9ad63f77832962db4e5412e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/2",
+      "lite:sha256": "f25851605b90c055f36d13a0ea295960a760ccf99ef4c22539b60c079d66229f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/3",
+      "lite:sha256": "f76245d23a180b3c584a19dea67709aed71f141c39899baa4e52991b4ba81836"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/4",
+      "lite:sha256": "ed08a17ead2d716579d4feb92e5c8ac2da76c032cf726e70a11a1d3b9afd3092"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/5",
+      "lite:sha256": "4af7991744437a93708b9d2cd41ada5056440f59b6e2d7bd0a2560c86e6c5083"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/6",
+      "lite:sha256": "38affea6701bdad530500739bdf6287b018fdd41df88b81080e2b46d694440bd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/7",
+      "lite:sha256": "35b7f716ad66a83f89c8af17c99fef8886e09f78c897f33ecbdd0daf76f2c8f6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/8",
+      "lite:sha256": "e3afe1aeceb04b0b66bd8ccd9cc112f229440303025d99b19a408eacbd2400a1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/9",
+      "lite:sha256": "35c745430ea59bd259f3d94e25233eab78982f1c841c7ac411b51be6bce81993"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/10",
+      "lite:sha256": "dd0efa96396b9581d6e5d82bc01a381b4937be29fdd5c640388c78c5199e0091"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/11",
+      "lite:sha256": "d25f5ee3b6d7647388943b1fc7bbd22338b29e9139a54682541000b14951474c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/12",
+      "lite:sha256": "90a643ef9ec7a57ddde75e85c1a9becc3bad4cd3183aa96a35a5d3c90ea342f6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/13",
+      "lite:sha256": "aa776751bf1b079d0812ab9ab7aaabde628911222c4003c48d3365420449f784"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/14",
+      "lite:sha256": "77a0da54e6d930f11c600dd243bc285817afba5c51e776f5d4804ed752fe319f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/15",
+      "lite:sha256": "46ba98f1335a5381bb191678b354825a06fb807b2c81ad64d3b5f75f22d89e95"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/16",
+      "lite:sha256": "bdf4220dbee4ec2c8b714f3baf0c7678ac76b452085b4443a8c0a6debd0f3781"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/17",
+      "lite:sha256": "021f620eb04996ebb6127f024153884de3bec98e924790f83dd4ab4a4c6036ff"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/18",
+      "lite:sha256": "d40b79d23b7857e3fdcc81b8bcac24e67a6d26e281a3a4d6124e5abba4753c4c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/19",
+      "lite:sha256": "c991503375f5fd77e28501a4f7ad1f64049b57f655032b58d4ef75b8faacc830"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/20",
+      "lite:sha256": "0e2aa860b09351a8b4d52554c334b33f41a1f6eaf03a005b44c38c772c9cdda5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/21",
+      "lite:sha256": "780305657bf447b5a944320124b307d5402e9a96778159563ea15eb63b5d6d4c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/22",
+      "lite:sha256": "e10f7ac7ffad571a576137c78e99dec2415e7794a279e4fd06f2dc2746908c9d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/23",
+      "lite:sha256": "29a75835dad337a39745640f539a9f4c466b7daa2c8d5eaa414e4f25d329059b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/24",
+      "lite:sha256": "8a0cef7f7f0598cab018dd728837b34b6504bc1257543230f77172346e9fc903"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/25",
+      "lite:sha256": "78b72c8e6bc76f5de0a3c4545110cc9ef10352fe884d1e3e4ff372a5fb9da8bc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/26",
+      "lite:sha256": "b30e73cec9ec7474c6ee83b73294cfdf14e3b2d406e4ccf581aaa32020d4fe99"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/27",
+      "lite:sha256": "7cb571277aae8b800a98a9e5dd948e264afdd6da12f35a92539abfd5d0ac144a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/28",
+      "lite:sha256": "44afed998104a86fb218cba239e4dbb86887d78462f5d8deaaec70eb5b3015f3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/29",
+      "lite:sha256": "2d0a864909a4e977645307f5b5c961ddaf930949e932ad8518f68127bce8cfb9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/30",
+      "lite:sha256": "b65dc1e11b91b19e87e42d9ee912bbf8c73db29ce14201c29614e72db749cae5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/31",
+      "lite:sha256": "c95fd8678a5cefd347a621ceec7d92f35c4524625ed1999c1ae61880924dbd99"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/32",
+      "lite:sha256": "329bcee6b175771762be9b2142349017667e0b6f246a0f52d11c327d8f28f5e8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/33",
+      "lite:sha256": "3adfe78070546d7d5f7e8e774cd36e828cebc3e7f15ce62d6301a5544ef637e7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/34",
+      "lite:sha256": "22bd977eda94149b77935fd3dfb865ec5cb5b9ace2ab3cf098159144b4cc8963"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/35",
+      "lite:sha256": "fe1365210e670cd276e0db2e5d4fe10fbeeb08d3a4af9f5476b90f4a86b7e3ec"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/36",
+      "lite:sha256": "fe694bc32e1909f3bf9d207004d4929d0ab04445699ffc0c3261053337c8927e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/37",
+      "lite:sha256": "e325f3c5efcd37a54ecafec62e481e76808bce7436d21135b97249d292e9a558"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/38",
+      "lite:sha256": "60bf72a7225974e605016e8c3c88cb2764cf83837171b89241b6606830bf3d1e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/39",
+      "lite:sha256": "65b49e05a90db4dd7aa38e78e7901efb1870000faa2eb90ed62eda9e082c425a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/40",
+      "lite:sha256": "47e5768931ce73e9b151082402b713a511f2781cc54f7bd882a0acfca1e1e28b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/41",
+      "lite:sha256": "36aaf2a1590d004a0b06cbc50aad8f73e831697f66998447c069d81c3a6fb880"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/42",
+      "lite:sha256": "f80c4472ee231a00851f3a319ae950c124752429a86c90388e283e30f3248e3e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/43",
+      "lite:sha256": "91b40d5bae22ae919929852f3a5f2ba50ee6eb1ddfb8ae9bd27412df573be16c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/44",
+      "lite:sha256": "671f62a23de2bf0d294f093e9f4d7096b52f3ba7c4daa9b5aaf10a095f59d0f6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/45",
+      "lite:sha256": "1d8c319b7d1716607f2e7d1317e2bc8f29262e297bd1dcd91bfa78de70f6c7bd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/46",
+      "lite:sha256": "ae91bfa76fdf512cc3811b9ae794190c43ac4c1a0132ea51936f4f38464d1fce"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/47",
+      "lite:sha256": "d8e3be238ebaaf3769ea7ad6465221eb1cbe5eedbf98fe3b0266c57089eb20e5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/48",
+      "lite:sha256": "96ee740fac51d22e6fab46cb15c468802339ba78bd14ff8fb1c5db1c806f0694"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/49",
+      "lite:sha256": "2d4bf59e71c8de7fee4c692cd365178c9e2496e931102384a6e19d9acccc28be"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/50",
+      "lite:sha256": "47187c6ed3ed52ead4c6521da72cca4a6118621a0724201892c1a5eb8ceea342"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/51",
+      "lite:sha256": "c1183d9cb7cd49d4c5ed959eaa82d4c25cc3f846570359d74011e40699f98de5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/52",
+      "lite:sha256": "3ebf03751f287e3585568c4966686c04dc0fb8b6084ba2104420e931af5f384a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/53",
+      "lite:sha256": "16cb20514b500276663a15293359cc1889c1fb241f877601ed1a903208c31613"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/54",
+      "lite:sha256": "5b6373df91d04105ee7be4f335e3b2ebe665af94c1f0a4fa70c6bb63ef0b5e52"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/55",
+      "lite:sha256": "7c93548860d7e35ad02418703fe98f94dd707f83ed0f71c0792ab1a6de845ef0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/56",
+      "lite:sha256": "5b3a22826184f8623c52531bb9a2c0b3bdd2b15e69bf68fc4479590dacb54383"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/57",
+      "lite:sha256": "b8e74dde98091b23bf4acb19c5abe7147bb18b02810efb88a9d2ce7ce841fee9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/58",
+      "lite:sha256": "0b08b7ba595d49f9d839403a72c3dc953f9ac729db3dd21c00326cf1aa69a332"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/59",
+      "lite:sha256": "5b841b8554bed36141546f625a76e9bfba49e98ab546e17bf65a517a239df023"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/60",
+      "lite:sha256": "cb4d2833315ac7cb1e2dd38f76dd2095ebd3edb0c8b79c3f39a9ea1d578144d7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/61",
+      "lite:sha256": "11e0e7fba8441a4e66ff2c97dad5465a8617689cff9f97a06c253da30a499335"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/62",
+      "lite:sha256": "051dcabbde6b143752e41df607d55e8736275ecf7a759f323729d96d9ccbabb1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/63",
+      "lite:sha256": "cb37ea308ff7cf56f61b8ab0c545c045eca7259822c579412e537cf7422d80b7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/64",
+      "lite:sha256": "a4f4d2d82e414ceefa4bc48e35898de58416d836ffc234165fd30f17d4331963"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/65",
+      "lite:sha256": "7579c49603dbfabbad4c30be986b105a15a7d80823368cb2ea3d69e9fe7fd65d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/66",
+      "lite:sha256": "11ed090a1f50c1d61f92f61a21537f41eb0ca6c11d3b4f2b9870fd84c35d022e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/67",
+      "lite:sha256": "a4f038a08eac61f2b742916ae9a66fefc192f948f0f12cf31791bf2ab1dde76d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/68",
+      "lite:sha256": "a9827147ca456c633158c2bf830fdfe21ad7b8b7cc830121a6f5b967bb6da0dd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/69",
+      "lite:sha256": "2143adf2b320c30374d2532ed239d2b0a075f4d2576147b864686d5c5d5bcc22"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/70",
+      "lite:sha256": "b8bf3f30ed4b5bf5e9a97fa275042dd5a737ed5a4dec5af620707901405ee28b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/71",
+      "lite:sha256": "c3f9e2ada1ca83e648331a5f16dd5a5ef60cf7dbeeccbe1d88ee77b10aba62af"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/72",
+      "lite:sha256": "253c79b4f58d3de3b6b6b8e74630a25c102ccf9fcd2bc939221e729a9c5d1774"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/73",
+      "lite:sha256": "dc39587e16606e2d1f11ae53b940967be18ae29d1a07d88064b95bd2b0a5b959"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/74",
+      "lite:sha256": "db669616d078f188e952759e92a363373cbb4b2b4029a04d31bc3b9b335119cb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/75",
+      "lite:sha256": "15dd955ec567005c9d1cf1c3089535cce0883f28abec8c9abb45a1aae84bac48"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/76",
+      "lite:sha256": "454ac32a0ac8bd533542339c466ebb8c419707217d49685c9f915ebefe7a5f49"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/77",
+      "lite:sha256": "822f5e224655ef961c02ac93e1dee71e204177c4a6dea9ce598abc8897c1e439"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/78",
+      "lite:sha256": "f6a8cb9746465726aa98c9c757a91894fa228e06042f5e0f858ebaba7e3e0263"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/79",
+      "lite:sha256": "210f1fe6785876c25e01dba816f082d5086d564b62b1f52f8a8957d494bf7f5f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/80",
+      "lite:sha256": "3367576a04222de8df130e37aab5ec216660a7cd6f0d374f1df4f7999379a50b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/81",
+      "lite:sha256": "953df673e90c63764e33b638733812af12b140ec5f3d15e9fea13017b551a812"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/82",
+      "lite:sha256": "1f4d26b2a21c502d9568722c71c6e6a957266b380b982dd47c78acf376ea5363"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/83",
+      "lite:sha256": "0293456953af75d4846003bdc479e1955c317a51ad8b952f03430eb8e02d0b87"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/84",
+      "lite:sha256": "7ce80b014fb37bc4680d1f52f5a674e5dafa854d0cacc09798b655ee11221cde"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/85",
+      "lite:sha256": "bdbd681c3b14c2c489a814677db1732ac4b643d281af31a1dbbb5d65b4233725"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/86",
+      "lite:sha256": "c0208ddff3fa45bc9ea3c637c2622be18499017af47b78f723b0801ec24278aa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/87",
+      "lite:sha256": "6413a58b0d319fa587a41fb4e3dba22028e7ffcb75ad76aa27f9e668f71665b4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/88",
+      "lite:sha256": "73183371e0b3001d7fa6f42e478c828bcb57e717ff8871d0b599797f5f58ec30"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/89",
+      "lite:sha256": "7ab54b06a085e655e0b46837dab79d7a6aa974210edd4a1cd2ed9be8bc1d811b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/90",
+      "lite:sha256": "6fbd3ec6cfad12f337f8f4866dc27f062abfab7026d47d79604b0a25643b7151"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/91",
+      "lite:sha256": "f8ea74c7d7337eddf1e77ea2d14f429f6ab4ed458828f4edd147e13869ddca77"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/92",
+      "lite:sha256": "24c7f86bc646bd1b9379862777c9ece31f0d6ae26267be4101f803064424ac30"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/93",
+      "lite:sha256": "a04578d9eb54e6b80d818fb87e240447ea9521b7f676f44fd971ebdd00c26326"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/94",
+      "lite:sha256": "2ea1f048e0da7ee82910cfea391e419b96387ebd5a359068087ed093dd730d7b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/95",
+      "lite:sha256": "369f38cbd7fe35c264c94e512b5c2408c953c2294368f94a9c3fc746ba87dd87"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/96",
+      "lite:sha256": "ac04cb4372be7c2b83e4146c257935bcf355684a61068c3a446a48abfabc504d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/97",
+      "lite:sha256": "6576e049c27defa19c1b027792dbf77d2abc34a65cc727a1cb34e839bf27e3d5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/98",
+      "lite:sha256": "687e8a7c395e9e8590aedd29ccc80d392836f947d4a77f321f9941a44f2112ba"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/99",
+      "lite:sha256": "b52a34d05844f5b427a347d61663286e763a7c7e54411a8e64b70c30fe38dc29"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/100",
+      "lite:sha256": "40b310f79befec032bf5b0f60d6364d90c48eb0dbb35a6e2785a4d68e3e5a172"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/101",
+      "lite:sha256": "85104593dcdc1454376a83cf98c09e296f1c5424ed399a04d5b2b33f1a8c2945"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/102",
+      "lite:sha256": "90e06675e6cc768b1e8ee3f8db718c74225fb1bec2e150677bff02930b84f41a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/103",
+      "lite:sha256": "77ae6cae4277873b77178da9d3fd80e61cbefad563d6e8944a12b975c7a1f086"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/104",
+      "lite:sha256": "6d597587a7cb3bed6484f80b486207c3d5a555f684b2e531f2a21ad9b27b3557"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/105",
+      "lite:sha256": "a2a66a473fe88fcb3117362fb6edb4f1a0776ab11035b66bcd66e5e2fbf2218e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/106",
+      "lite:sha256": "70413fc785c796414af53b450fb3672c243f6d25128e7769e8f3727c1d36ea62"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/107",
+      "lite:sha256": "33182d6d6ab54ced2bfe5b381e69334f55c6a217a903b5ad2fbf830552141275"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/108",
+      "lite:sha256": "5abd118dab94a09871ed540eac1db52181b9406ce8da666576f588bb0eb88a3d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/109",
+      "lite:sha256": "95e887ee3b56f6be834499b57a934fc491818c786796c2d75131730dfaf87f62"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/110",
+      "lite:sha256": "51476504d2c814272b37d2dd151af756f3d779543a73be12e959ae52d8101965"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/111",
+      "lite:sha256": "e981073345a7fd6c2eeb459a5b9456ff2ac9b0089d46d4b50df3b254b764737b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/112",
+      "lite:sha256": "d607274b320debb7c69d7484388def2b2e5ab40015e30c39d8ac2584153a43dc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/113",
+      "lite:sha256": "6350b5f248b307bdc7f91d60bd7a0d52c5d7d0a603b11911d642bf5302f3da6f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/114",
+      "lite:sha256": "1a2cfacd199ebc35e262d7bd572b01a835a4e04ffd815230162989e78c073521"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/115",
+      "lite:sha256": "d70fcf2cca3eb8f3152e9aea57d5e07a0cc77fff908117edafbd57a7d07136d5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/116",
+      "lite:sha256": "c94f31317b115aaec4100e8940e193c28fb48b8df8c0b0c0611e6a006d4d4a4e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/117",
+      "lite:sha256": "a3572e5a70869c38ccfffb4b9e78f45027ec7c398f0a16a85e72daa53477caf6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/118",
+      "lite:sha256": "beb9d78325976379e6112a63261169cdcda9f0cf6e1b711bd77de0b964b3a978"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/ayodhya-kanda/119",
+      "lite:sha256": "5eee6a68018fadae5b591fa30060dcbe0717df617212a28fc6a0ea4d8c3a0620"
+    }
+  ]
+}

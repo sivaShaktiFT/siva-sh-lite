@@ -1,0 +1,336 @@
+.card-top,
+.card-top button,
+.source-link,
+.citation,
+.adjacent a,
+.layer,
+.crumbs a {
+  display: flex;
+  align-items: center;
+}
+.crumbs {
+  display: grid;
+  gap: 16px;
+  padding-inline: 8px;
+}
+.crumbs > a,
+.crumbs summary {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 14px;
+  font-weight: 600;
+}
+.crumbs > a {
+  gap: 16px;
+}
+.crumbs summary {
+  padding-block: 4px;
+}
+.crumbs summary > svg:last-child {
+  margin-left: auto;
+  color: var(--sub);
+}
+.crumbs a:hover {
+  text-decoration: underline;
+}
+.crumbs details div {
+  padding: 8px 0 4px 26px;
+}
+.crumbs details a {
+  width: fit-content;
+  gap: 8px;
+  color: var(--sub);
+  font-size: 12px;
+  line-height: 16px;
+}
+.crumbs details p {
+  margin-top: 16px;
+  line-height: 1.6;
+}
+.passage-picker,
+.picker-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--sub);
+  font-weight: 400;
+  cursor: pointer;
+}
+.picker-control {
+  position: relative;
+  justify-content: space-between;
+  white-space: nowrap;
+  height: 32px;
+  background: var(--line);
+  padding-inline: 8px;
+  border-radius: 6px;
+  width: 160px;
+  max-width: calc(100% - 20px);
+}
+.passage-picker select {
+  position: absolute;
+  inset: 0;
+  appearance: none;
+  color: var(--ink);
+  text-align: center;
+  width: 100%;
+  background: transparent;
+  text-overflow: ellipsis;
+  padding-inline: 58px 24px;
+}
+.picker-control > svg {
+  pointer-events: none;
+  transform: rotate(180deg);
+  opacity: 0.6;
+}
+.layer {
+  justify-content: space-between;
+  width: 100%;
+  min-height: 30px;
+  padding: 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-weight: 500;
+  line-height: 14px;
+  cursor: pointer;
+}
+.layer:not(:hover, :focus-within) {
+  color: var(--sub);
+}
+.layer + .layer {
+  margin-top: 12px;
+}
+.layer span {
+  color: var(--sub);
+  line-height: 20px;
+}
+.layer input {
+  appearance: none;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  padding: 3px;
+  background-clip: content-box;
+  cursor: pointer;
+}
+.layer:hover input,
+.layer input:checked {
+  border-color: var(--ink);
+}
+.layer input:checked {
+  background-color: var(--ink);
+}
+.reading {
+  display: flex;
+  max-width: 65ch;
+  margin-inline: auto;
+  flex-direction: column;
+  gap: 48px;
+}
+.progress {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 0 8px;
+  font-size: 14px;
+  color: var(--sub);
+  line-height: 20px;
+  font-weight: 400;
+}
+.progress > div {
+  flex: 1;
+  margin-top: 16px;
+}
+.progress strong {
+  margin-left: 8px;
+  color: var(--ink);
+}
+.progress a {
+  padding: 8px;
+  color: var(--ink);
+  border-radius: 6px;
+}
+.progress a:hover {
+  background: var(--hover);
+  color: var(--hot);
+}
+progress {
+  display: block;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border: 0;
+  border-radius: 3px;
+  margin-top: 8px;
+  background: color-mix(in srgb, var(--ink) 20%, transparent);
+  overflow: hidden;
+  color: var(--ink);
+}
+progress::-webkit-progress-bar {
+  background: transparent;
+}
+progress::-webkit-progress-value {
+  background: var(--ink);
+}
+progress::-moz-progress-bar {
+  background: var(--ink);
+}
+.verse-card {
+  padding: 0 16px;
+  width: 100%;
+  min-width: 0;
+  border-radius: 16px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+.card-top {
+  min-height: 60px;
+  padding-top: 16px;
+  gap: 4px;
+}
+.citation {
+  gap: 16px;
+  margin-right: auto;
+  padding-right: 4px;
+  min-width: 0;
+  color: var(--sub);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+}
+.citation > span:last-child {
+  display: flex;
+  flex-wrap: wrap;
+}
+.card-top button,
+.card-top .source-link {
+  flex-shrink: 0;
+  justify-content: center;
+  margin-bottom: 4px;
+  background: var(--bg);
+  border-radius: 999px;
+  width: 32px;
+  height: 32px;
+}
+.card-top .heart,
+.card-top .source-link {
+  color: color-mix(in srgb, var(--sub) 32%, transparent);
+  width: 40px;
+  height: 36px;
+}
+.card-top .heart[aria-pressed="true"],
+.card-top .heart:is(:hover, :focus-visible),
+.source-link:is(:hover, :focus-visible) .brand-arrow {
+  color: var(--red);
+}
+.heart[aria-pressed="true"] svg {
+  fill: currentColor;
+}
+.verse-link {
+  display: block;
+}
+.verse,
+.english {
+  white-space: pre-wrap;
+}
+.verse {
+  color: var(--ink);
+  font-weight: 400;
+  padding: 16px 0;
+  font-size: 1.5rem;
+  line-height: 2.5rem;
+  text-shadow: var(--brand-shadow);
+}
+.caption {
+  padding: 16px 0;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  color: var(--sub);
+}
+.source-caption {
+  padding-top: 0;
+  font-weight: 500;
+}
+.block {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.english {
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 600;
+}
+.adjacent {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  padding: 8px;
+}
+.adjacent a {
+  grid-row: 1;
+  min-width: 0;
+  justify-content: space-between;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: 0 4px 8px -2px #0000000d;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 8px;
+  gap: 8px;
+  line-height: 24px;
+  background: var(--bg);
+}
+.adjacent a > div {
+  display: grid;
+  gap: 8px;
+}
+.adjacent span,
+.adjacent svg {
+  color: var(--sub);
+}
+.adjacent span {
+  font-size: 14px;
+  line-height: 20px;
+}
+.adjacent .next {
+  grid-column: 2;
+  flex-direction: row-reverse;
+  text-align: right;
+}
+.adjacent a:hover {
+  background: var(--hover);
+  color: var(--ink);
+}
+.adjacent a:is(:hover, :focus-visible) svg {
+  color: var(--hot);
+}
+.mono .english {
+  opacity: 0.5;
+}
+.focus .block .caption {
+  display: none;
+}
+.focus .block {
+  padding-bottom: 16px;
+}
+@media (max-width: 639px) {
+  .verse-card {
+    padding: 0 8px;
+  }
+  .adjacent {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 0;
+  }
+  .adjacent a {
+    width: 75%;
+    grid-row: auto;
+  }
+  .adjacent .next {
+    grid-column: 1;
+    justify-self: end;
+  }
+}

@@ -1,0 +1,1088 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/bhumi-suktam",
+  "url": "https://www.siva.sh/bhumi-suktam",
+  "lite:kind": "hymn",
+  "name": "Bhūmisūktam",
+  "alternativeHeadline": "भूमि सुक्तम्",
+  "lite:totalVerses": 63,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/1",
+      "url": "https://www.siva.sh/bhumi-suktam/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "सत्यं बृहदृतमुग्रं दीक्षा तपो ब्रह्म यज्ञः पृथिवीं धारयन्ति । सा नो भूतस्य भव्यस्य पत्न्युरुं लोकं पृथिवी नः कृणोतु ॥ १॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Truth, high and potent Law, the Consecrating Rite, Fervour, Brahma, and Sacrifice uphold the Earth. May she, the Queen of all that is and is to be, may Prithivi make ample space and room for us."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/2",
+      "url": "https://www.siva.sh/bhumi-suktam/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "असंबाधं मध्यतो मानवानां यस्या उद्वतः प्रवतः समं बहु । नानावीर्या ओषधीर्या बिभर्ति पृथिवी नः प्रथतां राध्यतां नः ॥ २॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Unoppressedness in the midst of men (mānava). Whose are the ascents (udvat), the advances (pravat), the much plain (sama); who bears the herbs of various virtue (nānāvīrya) — let the earth be spread out for us, be prosperous for us."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/3",
+      "url": "https://www.siva.sh/bhumi-suktam/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "यस्यां समुद्र उत सिन्धुरापो यस्यामन्नं कृष्टयः संबभूवुः । यस्यामिदं जिन्वति प्राणदेजत्सा नो भूमिः पूर्वपेये दधातु ॥ ३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On whom [are] the ocean and the river (sindhu), the waters; on whom food, plowings, came into being; on whom quickens this that breathes, that stirs — let that earth (bhūmi) set us in first drinking."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/4",
+      "url": "https://www.siva.sh/bhumi-suktam/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "यस्याश्चतस्रः प्रदिशः पृथिव्या यस्यामन्नं कृष्टयः संबभूवुः । या बिभर्ति बहुधा प्राणदेजत्सा नो भूमिर्गोष्वप्यन्ने दधातु ॥ ४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The earth mother whose four quarters extend far and wide in space, where food is plenty and farmers and other people grow happy, which bears and sustains her living breathing children vibrant and happy in a variety of ways, may that motherland establish us in plenty of the wealth of cows and food."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/5",
+      "url": "https://www.siva.sh/bhumi-suktam/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "यस्यां पूर्वे पूर्वजना विचक्रिरे यस्यां देवा असुरानभ्यवर्तयन् । गवामश्वानां वयसश्च विष्ठा भगं वर्चः पृथिवी नो दधातु ॥ ५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On whom the people of eld (pūrvajana) formerly spread themselves (? vi-kṛ); on whom the gods overcame the Asuras; the station (? viṣṭhā) of kine, of horses, of birds (vayas) — let the earth assign us fortune (bhaga), splendor."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/6",
+      "url": "https://www.siva.sh/bhumi-suktam/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "विश्वंभरा वसुधानी प्रतिष्ठा हिरण्यवक्षा जगतो निवेशनी । वैश्वानरं बिभ्रती भूमिरग्निमिन्द्रऋषभा द्रविणे नो दधातु ॥ ६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All-bearing, good-holding, firm-standing, gold-backed (-vakṣas), reposer of moving things (jagat), bearing the universal (vaiśvānara) fire, let the earth (bhūmi), whose bull is Indra, set us in property."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/7",
+      "url": "https://www.siva.sh/bhumi-suktam/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "यां रक्षन्त्यस्वप्ना विश्वदानीं देवा भूमिं पृथिवीमप्रमादम् । सा नो मधु प्रियं दुहामथो उक्षतु वर्चसा ॥ ७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "She the earth (bhūmi pṛthivī), whom the gods, sleepless, defend all the time without failure — let her yield (duh) to us honey, what is dear; then let her sprinkle us with splendor."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/8",
+      "url": "https://www.siva.sh/bhumi-suktam/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "यार्णवेऽधि सलिलमग्र आसीद्यां मायाभिरन्वचरन्मनीषिणः । यस्या हृदयं परमे व्योमन्त्सत्येनावृतममृतं पृथिव्याः । सा नो भूमिस्त्विषिं बलं राष्ट्रे दधातूत्तमे ॥ ८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "She who in the beginning was sea (salila) upon the ocean (arṇava); whom the skilful (manīṣin) moved after with their devices (māyā); the earth whose immortal heart covered with truth is in the highest firmament (vyoman) — let that earth (bhūmi) assign to us brilliancy, strength, in highest royalty."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/9",
+      "url": "https://www.siva.sh/bhumi-suktam/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "यस्यामापः परिचराः समानीरहोरात्रे अप्रमादं क्षरन्ति । सा नो भूमिर्भूरिधारा पयो दुहामथो उक्षतु वर्चसा ॥ ९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On whom the circulating waters flow the same, night and day, without failure — let that earth (bhūmi), of many streams (-dhārā) yield (duh) us milk; then let her sprinkle [us] with splendor."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/10",
+      "url": "https://www.siva.sh/bhumi-suktam/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": " यामश्विनावमिमातां विष्णुर्यस्यां विचक्रमे । इन्द्रो यां चक्र आत्मनेऽनमित्रां शचीपतिः । सा नो भूमिर्वि सृजतां माता पुत्राय मे पयः ॥ १०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whom the Aśvins measured; on whom Viṣṇu strode out; whom Indra, lord of might (śacī-), made free from enemies for himself — let that earth (bhūmi) to us, a mother to a son, release (vi-sṛj) milk [to me]."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/11",
+      "url": "https://www.siva.sh/bhumi-suktam/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "गिरयस्ते पर्वता हिमवन्तोऽरण्यं ते पृथिवि स्योनमस्तु । बभ्रुं कृष्णां रोहिणीं विश्वरूपां ध्रुवां भूमिं पृथिवीमिन्द्रगुप्ताम् । अजीतोऽहतो अक्षतोऽध्यष्ठां पृथिवीमहम् ॥ ११॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Let thy hills (giri) [and] snowy mountains (parvata), let thy forest-land (araṇya), O earth, be pleasant (syona); upon the brown, black, red, all-formed, fixed (dhruva) earth (bhūmi), the earth guarded by Indra — I, unharassed, unsmitten, unwounded, have stood upon the earth."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/12",
+      "url": "https://www.siva.sh/bhumi-suktam/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "यत्ते मध्यं पृथिवि यच्च नभ्यं यास्त ऊर्जस्तन्वः संबभूवुः । तासु नो धेह्यभि नः पवस्व माता भूमिः पुत्रो अहं पृथिव्याः । पर्जन्यः पिता स उ नः पिपर्तु ॥ १२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "What is thy middle, O earth, and what thy navel, what refreshments (ūrj) arose (sam-bhū) out of thy body — in them do thou set us; be purifying (pū) toward us; earth (bhūmi) is mother, I am earth’s son; Parjanya is father — let him save (fill? pṛ) us."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/13",
+      "url": "https://www.siva.sh/bhumi-suktam/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": " यस्यां वेदिं परिगृह्णन्ति भूम्यां यस्यां यज्ञं तन्वते विश्वकर्माणः । यस्यां मीयन्ते स्वरवः पृथिव्यामूर्ध्वाः शुक्रा आहुत्याः पुरस्तात् । सा नो भूमिर्वर्धयद्वर्धमाना ॥ १३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On what earth (bhūmi) they enclose the sacrificial hearth; on what [earth] men of all works extend the sacrifice; on what earth are set up (mi) the sacrificial posts, erect, bright, before the oblation — let that earth (bhūmi), increasing, make us increase."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/14",
+      "url": "https://www.siva.sh/bhumi-suktam/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "यो नो द्वेषत्पृथिवि यः पृतन्याद्योऽभिदासान्मनसा यो वधेन । तं नो भूमे रन्धय पूर्वकृत्वरि ॥ १४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whoso shall hate us, O earth; whoso shall fight [us]; whoso shall vex [us] with mind, who with deadly weapon — him, O prior-acting earth (bhūmi), do thou put in our power."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/15",
+      "url": "https://www.siva.sh/bhumi-suktam/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "त्वज्जातास्त्वयि चरन्ति मर्त्यास्त्वं बिभर्षि द्विपदस्त्वं चतुष्पदः । तवेमे पृथिवि पञ्च मानवा येभ्यो ज्योतिरमृतं मर्त्येभ्य उद्यन्त्सूर्यो रश्मिभिरातनोति ॥ १५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Born from thee, mortals go about upon thee; thou bearest bipeds, thou quadrupeds; thine, O earth, are these five [races] of men, for whom, mortals, the rising sun extends with his rays immortal light."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/16",
+      "url": "https://www.siva.sh/bhumi-suktam/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "ता नः प्रजाः सं दुह्रतां समग्रा वाचो मधु पृथिवि धेहि मह्यम् ॥ १६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Let those creatures, without exception (samagra), together yield fruit (duh) to us; the honey of speech, O earth, do thou assign unto me."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/17",
+      "url": "https://www.siva.sh/bhumi-suktam/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": " विश्वस्वं मातरमोषधीनां ध्रुवां भूमिं पृथिवीं धर्मणा धृताम् । शिवां स्योनामनु चरेम विश्वहा ॥ १७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The all-producing (-sū) mother of herbs, the fixed earth (bhūmi), the earth maintained by ordinance, the auspicious, the pleasant, may we go about over always."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/18",
+      "url": "https://www.siva.sh/bhumi-suktam/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": " महत्सधस्थं महती बभूविथ महान्वेग एजथुर्वेपथुष्टे । महांस्त्वेन्द्रो रक्षत्यप्रमादम् । सा नो भूमे प्र रोचय हिरण्यस्येव संदृशि मा नो द्विक्षत कश्चन ॥ १८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thou hast become great, a great station (sadhastha); great is thy trembling, stirring, quaking; great Indra defends thee unremittingly. Do thou, O earth (bhūmi), make us to shine forth as in the aspect (saṃdṛś) of gold; let no one soever hate us."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/19",
+      "url": "https://www.siva.sh/bhumi-suktam/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "अग्निर् भूम्याम् ओषधीष्व् अग्निम् आपो बिभ्रत्य् अग्निर् अश्मसु । अग्निर् अन्तः पुरुषेषु गोष्व् अश्वेष्व् अग्नयः ॥ १९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Agni is in the earth (bhūmi), in the herbs; the waters bear Agni; Agni [is] in the stones (aśman); Agni is within men; in kine, in horses are Agnis."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/20",
+      "url": "https://www.siva.sh/bhumi-suktam/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "अग्निर् दिव आतपत्य् अग्नेर् देवस्योर्व् अन्तरिक्षम् । अग्निं मर्तास इन्धते हव्यवाहं घृतप्रियम् ॥ २०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Agni sends heat from the sky; the wide atmosphere is god Agni’s; mortals kindle Agni [as] oblation-bearer, ghee-lover."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/21",
+      "url": "https://www.siva.sh/bhumi-suktam/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "अग्निवासाः पृथिव्य् असितज्ञूस् त्विषीमन्तं संशितं मा कृणोतु ॥ २१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Let the earth, fire-clad, black-kneed, make me sharpened, brilliant (tviṣīmant)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/22",
+      "url": "https://www.siva.sh/bhumi-suktam/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "भूम्यां देवेभ्यो ददति यज्ञं हव्यम् अरंकृतम् । भूम्यां मनुष्या जीवन्ति स्वधयान्नेन मर्त्याः । सा नो भूमिः प्राणम् आयुर् दधातु जरदष्टिं मा पृथिवी कृणोतु ॥ २२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On the earth (bhūmi) they give to the gods the sacrifice, the oblation, duly prepared; on the earth (bhūmi) mortal men (manuṣyà) live by svadhā, by food; let that earth (bhūmi) assign us breath, life-time; let earth make me one who attains old age."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/23",
+      "url": "https://www.siva.sh/bhumi-suktam/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "यस् ते गन्धः पृथिवि संबभूव यं बिभ्रत्य् ओषधयो यम् आपः । यं गन्धर्वा अप्सरसश् च भेजिरे तेन मा सुरभिं कृणु मा नो द्विक्षत कश्चन ॥ २३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "What odor of thine, O earth, came into being, which the herbs, which the waters bear, which the Gandharvas and Apsarases shared — with that do thou make me odorous; let no one soever hate us."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/24",
+      "url": "https://www.siva.sh/bhumi-suktam/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "यस् ते गन्धः पुष्करम् आविवेश यं संजभ्रुः सूर्याया विवाहे । अमर्त्याः पृथिवि गन्धम् अग्रे तेन मा सुरभिं कृणु मा नो द्विक्षत कश्चन ॥ २४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "What odor of thine entered into the blue lotus; which they brought together at Sūryā’s wedding — the immortals, O earth, [what] odor in the beginning — with that do thou make me odorous; let no one soever hate us."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/25",
+      "url": "https://www.siva.sh/bhumi-suktam/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "यस् ते गन्धः पुरुषेषु स्त्रीषु पुंसु भगो रुचिः । यो अश्वेषु वीरेषु यो मृगेषूत हस्तिषु । कन्यायां वर्चो यद् भूमे तेनास्मां अपि संसृज मा नो द्विक्षत कश्चन ॥ २५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "What odor of thine is in human beings (puruṣa); in women, in men, [what] portion, pleasure; what in horses, in heroes, what in wild animals and in elephants; what splendor, O earth (bhūmi), in a maiden — with that do thou unite us also; let no one soever hate us."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/26",
+      "url": "https://www.siva.sh/bhumi-suktam/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "शिला भूमिर् अश्मा पांसुः सा भूमिः संधृता धृता । तस्यै हिरण्यवक्षसे पृथिव्या अकरं नमः ॥ २६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Rock [is?] earth (bhūmi), stone, dust; this earth (bhūmi) [is] held together, held; to that earth, gold-backed (-vakṣas) have I paid homage."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/27",
+      "url": "https://www.siva.sh/bhumi-suktam/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "यस्यां वृक्षा वानस्पत्या ध्रुवास् तिष्ठन्ति विश्वहा । पृथिवीं विश्वधायसं धृताम् अच्छावदामसि ॥ २७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On whom stand always fixed the trees, the forest trees (vānaspatya), the all-supporting earth that is held [together] do we address."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/28",
+      "url": "https://www.siva.sh/bhumi-suktam/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "उदीराणा उतासीनास् तिष्ठन्तः प्रक्रामन्तः । पद्भ्यां दक्षिणसव्याभ्यां मा व्यथिष्महि भूम्याम् ॥ २८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Arising (ud-ir), also sitting, standing, striding forth, with right and left feet, let us not stagger upon the earth."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/29",
+      "url": "https://www.siva.sh/bhumi-suktam/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "विमृग्वरीं पृथिवीम् आवदामि क्षमां भूमिं ब्रह्मणा वावृधानाम् । ऊर्जं पुष्टं बिभ्रतीम् अन्नभागं घृतं त्वाभिनिषीदेम भूमे ॥ २९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The cleansing (vimṛgvan) earth do I address, the patient (kṣamā) earth (bhūmi), increasing by worship (brahman); may we sit down, O earth (bhūmi), upon thee, that bearest refreshment, prosperity (puṣṭa), food-portion, ghee."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/30",
+      "url": "https://www.siva.sh/bhumi-suktam/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "शुद्धा न आपस् तन्वे क्षरन्तु यो नः स्येदुर् अप्रिये तं निदध्मः । पवित्रेण पृथिवि मोत्पुनामि ॥ ३०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Let cleansed (śuddha) waters flow for our body; what mucus (? syedu) is ours, that we deposit on him we love not (apriya); with a purifier (pavitra), O earth, do I purify myself."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/31",
+      "url": "https://www.siva.sh/bhumi-suktam/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "यास् ते प्राचीः प्रदिशो या उदीचीर् यास् ते भूमे अधराद् याश् च पश्चात् । स्योनास् ता मह्यं चरते भवन्तु मा निपप्तं भुवने शिश्रियाणः ॥ ३१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "What forward directions are thine, what upward, what are thine, O earth (bhūmi), downward, and what behind, let those be pleasant to me going about; let me not fall down [when] supported (śri) on creation (bhuvana)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/32",
+      "url": "https://www.siva.sh/bhumi-suktam/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "मा नः पश्चान् मा पुरस्तान् नुदिष्ठा मोत्तराद् अधराद् उत । स्वस्ति भूमे नो भव मा विदन् परिपन्थिनो वरीयो यावया वधम् ॥ ३२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Do not push (nud) us behind, nor in front, nor above and below; become thou welfare for us, O earth (bhūmi); let not the waylayers find [us]; keep very far off the deadly weapon."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/33",
+      "url": "https://www.siva.sh/bhumi-suktam/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "यावत् ते ऽभि विपश्यामि भूमे सूर्येण मेदिना । तावन् मे चक्षुर् मा मेष्टोत्तरामुत्तरां समाम् ॥ ३३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "How much of thee I look forth upon, O earth (bhūmi), with the sun for ally (medin), so far let my sight not fail (mi), from one year (samā) to another."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/34",
+      "url": "https://www.siva.sh/bhumi-suktam/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "यच् छयानः पर्यावर्ते दक्षिणं सव्यम् अभि भूमे पार्श्वम् उत्तानास् त्वा प्रतीचीं यत् पृष्टीभिर् अधिशेमहे । मा हिंसीस् तत्र नो भूमे सर्वस्य प्रतिशीवरि ॥ ३४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In that, lying, I turn myself about upon the right [or] the left side, O earth (bhūmi); in that we with our ribs lie stretched out upon thee that meetest us — do not in that case injure us, O earth, thou underlier of everything."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/35",
+      "url": "https://www.siva.sh/bhumi-suktam/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "यत् ते भूमे विखनामि क्षिप्रं तद् अपिरोहतु । मा ते मर्म विमृग्वरि मा ते हृदयम् अर्पिपम् ॥ ३५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "What of thee, O earth (bhūmi), I dig out, let that quickly grow over; let me not hit (arpay-) thy vitals nor thy heart, O cleansing one."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/36",
+      "url": "https://www.siva.sh/bhumi-suktam/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "ग्रीष्मस् ते भूमे वर्षाणि शरद्धेमन्तः शिशिरो वसन्तः । ऋतवस् ते विहिता हायनीर् अहोरात्रे पृथिवि नो दुहाताम् ॥ ३६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Let thy hot season, O earth (bhūmi), rainy season, autumn, winter, cool season, spring — let thine arranged seasons, years, let day-and-night, O earth, yield milk (duh) to us."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/37",
+      "url": "https://www.siva.sh/bhumi-suktam/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "याप सर्पं विजमाना विमृग्वरी यस्याम् आसन्न् अग्नयो ये अप्स्व् अन्तः । परा दस्यून् ददती देवपीयून् इन्द्रं वृणाना पृथिवी न वृत्रम् शक्राय दध्रे वृषभाय वृष्णे ॥ ३७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "She who, cleansing one, trembling away the serpent; on whom were the fires that are within the waters, abandoning the god-insulting barbarians, choosing, she the earth, Indra [and] not Vṛtra, kept herself (dhṛ) for the mighty one (śakra), the virile bull."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/38",
+      "url": "https://www.siva.sh/bhumi-suktam/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "यस्यां सदोहविर्धाने यूपो यस्यां निमीयते । ब्रह्माणो यस्याम् अर्चन्त्य् ऋग्भिः साम्ना यजुर्विदः युज्यन्ते यस्याम् ऋत्विजः सोमम् इन्द्राय पातवे ॥ ३८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On whom are the seat and oblation-holder; on whom the sacrificial post (yūpa) is planted; on whom worshipers (brahman) praise (arc) with verses, with the chant, knowing the sacrificial formulas; on whom are joined the priests (ṛtvij), for Indra to drink the soma; —"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/39",
+      "url": "https://www.siva.sh/bhumi-suktam/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "यस्यां पूर्वे भूतकृत ऋषयो गा उदानृच्छुः । सप्त सत्रेण वेधसो यज्ञेन तपसा सह ॥ ३९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On whom the former being-making seers sang out (ud-arc) the kine — the seven pious ones (vedhas), by their session, together with sacrifice [and] penance; —"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/40",
+      "url": "https://www.siva.sh/bhumi-suktam/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "सा नो भूमिर् आदिशतु यद् धनं कामयामहे । भगो अनुप्रयुङ्क्ताम् इन्द्र एतु पुरोगवः ॥ ४०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Let that earth (bhūmi) appoint unto us what riches we desire; let Bhaga join on after; let Indra go [as our] forerunner."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/41",
+      "url": "https://www.siva.sh/bhumi-suktam/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "यस्यां गायन्ति नृत्यन्ति भूम्यां मर्त्या व्यैलबाः । युध्यन्ते यस्याम् आक्रन्दो यस्याम् वदति दुन्दुभिः । सा नो भूमिः प्रणुदतां सपत्नान् असपत्नं मा पृथिवी कृणोतु ॥ ४१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On whom, the earth (bhūmi), mortals sing [and] dance with loud noises (? vyāilaba); on whom they fight; on whom speaks the shout (ākranda), the drum — let that earth (bhūmi) push forth our rivals; let earth make me free from rivals."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/42",
+      "url": "https://www.siva.sh/bhumi-suktam/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "यस्याम् अन्नं व्रीहियवौ यस्या इमाः पञ्च कृष्टयः । भूम्यै पर्जन्यपत्न्यै नमो ऽस्तु वर्षमेदसे ॥ ४२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On whom is food, rice-and-barley; whose are these five races (kṛṣṭi) — to the earth, whose spouse is Parjanya, fattened (-medas) by the rain, be homage."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/43",
+      "url": "https://www.siva.sh/bhumi-suktam/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "यस्याः पुरो देवकृताः क्षेत्रे यस्या विकुर्वते । प्रजापतिः पृथिवीं विश्वगर्भाम् आशामाशां रण्यां नः कृणोतु ॥ ४३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whose are the god-made strongholds; in whose field [men] fall out (? vi-kṛ) — the earth, womb of everything, let Prajāpati make pleasant (raṇya) to us, spot by spot."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/44",
+      "url": "https://www.siva.sh/bhumi-suktam/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "निधिं बिभ्रती बहुधा गुहा वसु मणिं हिरण्यं पृथिवी ददातु मे । वसूनि नो वसुदा रासमाना देवी दधातु सुमनस्यमाना ॥ ४४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bearing treasure [and] good in many places hiddenly, let the earth give me jewel (maṇi), gold; giver of good, bestowing good things on us, let the divine one assign [them to us] with favoring mind."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/45",
+      "url": "https://www.siva.sh/bhumi-suktam/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "जनं बिभ्रती बहुधा विवाचसं नानाधर्माणं पृथिवी यथौकसम् । सहस्रं धारा द्रविणस्य मे दुहां ध्रुवेव धेनुर् अनपस्फुरन्ती ॥ ४५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Let the earth, bearing in many places people of different speech, of diverse customs (-dharman), according to their homes, yield (duh) me a thousand streams of property, like a steady (dhruva) unresisting milch-cow."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/46",
+      "url": "https://www.siva.sh/bhumi-suktam/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "यस् ते सर्पो वृश्चिकस् तृष्टदंश्मा हेमन्तजब्धो भृमलो गुहा शये । क्रिमिर् जिन्वत् पृथिवि यद्यद् एजति प्रावृषि तन् नः सर्पन् मोपसृपद् यच् छिवं तेन नो मृड ॥ ४६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The serpent, the scorpion with thirsty fangs, that hibernating torpidly lies upon thee; the worm, and whatever living thing, O earth, moves in the rainy season, shall, when it creeps, not creep upon us: with what is auspicious (on thee) be gracious to us!"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/47",
+      "url": "https://www.siva.sh/bhumi-suktam/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "ये ते पन्थानो बहवो जनायना रथस्य वर्त्मानसश् च यातवे । यैः संचरन्त्य् उभये भद्रपापास् तं पन्थानं जयेमानमित्रम् अतस्करं यच् छिवं तेन नो मृड ॥ ४७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "What many roads thou hast, for people to go upon, a track (vartman) for the chariot, and for the going of the cart, by which (pl.) men of both kinds, excellent and evil, go about — that road, free from enemies, free from robbers, may we conquer; be thou gracious to us with that which is propitious."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/48",
+      "url": "https://www.siva.sh/bhumi-suktam/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "मल्वं बिभ्रती गुरुभृद् भद्रपापस्य निधनं तितिक्षुः । वराहेण पृथिवी संविदाना सूकराय विजिहीते मृगाय ॥ ४८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bearing the fool, bearer of what is heavy, enduring (titikṣu) the death (? nidhana) of the excellent and of the evil, the earth, in concord with the boar, opens itself to the wild (mṛga) hog."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/49",
+      "url": "https://www.siva.sh/bhumi-suktam/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "ये त आरण्याः पशवो मृगा वने हिताः सिंहा व्याघ्राः पुरुषादश् चरन्ति । उलं वृकं पृथिवि दुच्छुनाम् इत ऋक्षीकां रक्षो अपबाधयास्मत् ॥ ४९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "What forest animals of thine, wild beasts set in the woods, lions, tigers, go about man-eating — the jackal (? ula), the wolf, O earth, misfortune, the ṛkṣikā, the demon, do thou force (bādh) away from us here."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/50",
+      "url": "https://www.siva.sh/bhumi-suktam/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "ये गन्धर्वा अप्सरसो ये चारायाः किमीदिनः । पिशाचान्त् सर्वा रक्षांसि तान् अस्मद् भूमे यावय ॥ ५०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "What Gandharvas, Apsarases [there are], and what arāyas, kimīdins: the piśācas, all demons — them do thou keep away from us, O earth (bhūmi)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/51",
+      "url": "https://www.siva.sh/bhumi-suktam/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "यां द्विपादः पक्षिणः संपतन्ति हंसाः सुपर्णाः शकुना वयांसि । यस्यां वातो मातरिश्वेयते रजांसि कृण्वंश् च्यावयंश् च वृक्षान् । वातस्य प्रवाम् उपवाम् अनुवात्य् अर्चिः ॥ ५१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "She to whom two-footed winged-ones fly together, swans, eagles, hawks, birds; on whom the wind, Mātariçvan, goes about, making clouds of dust (? rajas) and setting in motion the trees — flame (arcis) blows after the forth-blowing, the toward-blowing, of the wind."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/52",
+      "url": "https://www.siva.sh/bhumi-suktam/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "यस्यां कृष्णम् अरुणं च संहिते अहोरात्रे विहिते भूम्याम् अधि । वर्षेण भूमिः पृथिवी वृतावृता सा नो दधातु भद्रया प्रिये धामनि धामनि ॥ ५२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On whom the black and the ruddy, combined, [namely] day-and-night, [are] disposed upon the earth (bhūmi); the broad (pṛthivī) earth (bhūmi), wrapped [and] covered with rain — let her kindly (bhadrayā) set us in each loved abode."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/53",
+      "url": "https://www.siva.sh/bhumi-suktam/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "द्यौश् च म इदं पृथिवी चान्तरिक्षं च मे व्यचः । अग्निः सूर्य आपो मेधां विश्वे देवाश् च संददुः ॥ ५३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Both heaven and earth and atmosphere [have given] me this expanse; fire, sun, waters, and all the gods have together given me wisdom (medhā)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/54",
+      "url": "https://www.siva.sh/bhumi-suktam/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "अहम् अस्मि सहमान उत्तरो नाम भूम्याम् । अभीषाड् अस्मि विश्वाषाड् आशामाशां विषासहिः ॥ ५४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I am overpowering, superior by name on the earth (bhūmi); I am subduing, all-overpowering, vanquishing in every region."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/55",
+      "url": "https://www.siva.sh/bhumi-suktam/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "अदो यद् देवि प्रथमाना पुरस्ताद् देवैर् उक्ता व्यसर्पो महित्वम् । आ त्वा सुभूतम् अविशत् तदानीम् अकल्पयथाः प्रदिशश् चतस्रः ॥ ५५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When yonder, O divine one, spreading thyself forward, told by the gods, thou didst expand (vi-sṛp) to greatness, then entered into thee well-being; thou didst make fit the four directions."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/56",
+      "url": "https://www.siva.sh/bhumi-suktam/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "ये ग्रामा यद् अरण्यं याः सभा अधि भूम्याम् । ये संग्रामाः समितयस् तेषु चारु वदेम ते ॥ ५६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the villages and in the wilderness, in the assembly-halls that are upon the earth; in the gatherings, and in the meetings, may we hold forth agreeably to thee!"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/57",
+      "url": "https://www.siva.sh/bhumi-suktam/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "अश्व इव रजो दुधुवे वि तान् जनान् य आक्षियन् पृथिवीं याद् अजायत । मन्द्राग्रेत्वरी भुवनस्य गोपा वनस्पतीनां गृभिर् ओषधीनाम् ॥ ५७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As a horse the dust, she has shaken apart those people who dwelt upon the earth since (yad) she was born — pleasing, going at the head, keeper of creation (bhuvana), container of forest trees, of herbs."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/58",
+      "url": "https://www.siva.sh/bhumi-suktam/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "यद् वदामि मधुमत् तद् वदामि यद् ईक्षे तद् वनन्ति मा । त्विषीमान् अस्मि जूतिमान् अवान्यान् हन्मि दोधतः ॥ ५८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whate’er I say I speak with honey-sweetness, whatever I behold for that they love me. Dazzling, impetuous am I: others who fiercely stir I slay."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/59",
+      "url": "https://www.siva.sh/bhumi-suktam/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "शन्तिवा सुरभिः स्योना कीलालोध्नी पयस्वती । भूमिर् अधिब्रवीतु मे पृथिवी पयसा सह ॥ ५९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Tranquil, fragrant, pleasant, with sweet drink in her udder, rich in milk, let earth (bhūmi) bless me, earth together with milk."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/60",
+      "url": "https://www.siva.sh/bhumi-suktam/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "याम् अन्वैच्छद्धविषा विश्वकर्मान्तर् अर्णवे रजसि प्रविष्टाम् । भुजिष्यं पात्रं निहितं गुहा यद् आविर् भोगे अभवन् मातृमद्भ्यः ॥ ६०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whom Visvakarman with oblation followed, when she was set in mid-air’s billowy ocean — A useful vessel, hid, when, for enjoyment, she was made manifest to those with mothers."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/61",
+      "url": "https://www.siva.sh/bhumi-suktam/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "त्वम् अस्य् आवपनी जनानाम् अदितिः कामदुघा पप्रथाना । यत् त ऊनं तत् त आपूरयाति प्रजापतिः प्रथमजा ऋतस्य ॥ ६१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thou art the vessel that containeth people, Aditi, granter of the wish, far-spreading. Prajapati, the first-born Son of Order, supplieth thee with whatsoe’er thou lackest."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/62",
+      "url": "https://www.siva.sh/bhumi-suktam/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "उपस्थास् ते अनमीवा अयक्ष्मा अस्मभ्यं सन्तु पृथिवि प्रसूताः । दीर्घं न आयुः प्रतिबुध्यमाना वयं तुभ्यं बलिहृतः स्याम ॥ ६२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thy laps, O earth, free from ailment, free from disease, shall be produced for us! May we attentively, through our long lives, be bearers of bali-offerings to thee!"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhumi-suktam/63",
+      "url": "https://www.siva.sh/bhumi-suktam/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "भूमे मातर् निधेहि मा भद्रया सुप्रतिष्ठितम् । संविदाना दिवा कवे श्रियां मा धेहि भूत्याम् ॥ ६३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O mother earth (bhūmi), do thou kindly set me down well established; in concord with the heaven, O sage (kavi), do thou set me in fortune, in prosperity (bhūti)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhumi-suktam"
+      }
+    }
+  ]
+}

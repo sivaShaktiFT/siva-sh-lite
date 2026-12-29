@@ -1,0 +1,617 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13",
+  "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13",
+  "lite:kind": "chapter",
+  "position": 13,
+  "name": "The medical treatment of Diabetes",
+  "alternativeHeadline": "मधुमेहचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 35,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/1",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो मधुमेहचिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the medical treatment of Diabetes (Madhu-Meha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/2",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/3",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "मधुमेहित्वमापन्नं भिषग्भिः परिवर्जितम् | योगेनानेन मतिमान् प्रमेहिणमुपाचरेत् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "An intelligent physician should treat a diabetic patient, who has been abandoned by other physicians, with this course of treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/4",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "मासे शुक्रे शुचौ चैव शैलाः सूर्यांशुतापिताः | जतुप्रकाशं स्वरसं शिलाभ्यः प्रस्रवन्ति हि ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the months of Jyeshtha and Ashadha, when the mountains are heated by the rays of the sun, a resinous substance with a luster like shellac exudes from the rocks."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/5",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "शिलाजत्विति विख्यातं सर्वव्याधिविनाशनम् |  त्रप्वादीनां तु लोहानां षण्णामन्यतमान्वयम् ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This substance is known as Shilajatu, the destroyer of all diseases. It originates from one or the other of the six metals, such as tin and others."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/6",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "ज्ञेयं स्वगन्धतश्चापि षड्योनि प्रथितं क्षितौ |  लोहाद्भवति तद्यस्माच्छिलाजतु जतुप्रभम् ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is recognized by its characteristic smell and is known on earth as Shad-Yoni (having six origins). Shilajatu, with the luster of shellac, originates from metals."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/7",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "तस्य लोहस्य तद्वीर्यं रसं चापि बिभर्ति तत्  |  त्रपुसीसायसादीनि प्रधानान्युत्तरोत्तरम् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shilajatu carries the potency and taste of the metal from which it originates. Metals like tin, lead, and others progressively increase in their efficacy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/8",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "यथा तथा प्रयोगेऽपि श्रेष्ठे श्रेष्ठगुणाः स्मृताः |  तत्सर्वं तिक्तकटुकं कषायानुरसं सरम् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly, in their use, the superior ones are considered to have superior qualities. All types of Shilajatu are bitter, pungent, with an astringent aftertaste, and fluid in nature."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/9",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "कटुपाक्युष्णवीर्यं च शोषणं छेदनं तथा |  तेषु यत् कृष्णमलघु स्निग्धं निःशर्करं च यत् ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is pungent in digestion, hot in potency, and has drying and cutting properties. Among them, the one that is black, not light, oily, and free from gritty particles is the best."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/10",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "गोमूत्रगन्धि यच्चापि तत् प्रधानं प्रचक्षते |  तद्भावितं सारगणैर्हृतदोषो दिनोदये ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The one that has the smell of cow urine is also considered the best. When infused with the decoction of potent herbs, it removes the bodily doshas when taken at sunrise."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/11",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "पिबेत् सारोदकेनैव श्लक्ष्णपिष्टं यथाबलम् | जाङ्गलेन रसेनान्नं तस्मिञ्जीर्णे तु भोजयेत् ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should drink it mixed with the decoction of Sarodaka, in a well-pounded form according to his strength. After the medicine is digested, he should consume a meal made with the soup of Jangala animals."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/12",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "उपयुज्य तुलामेवं गिरिजादमृतोपमात् | वपुर्वर्णबलोपेतो मधुमेहविवर्जितः ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When used in this manner, a Tula measure of this substance, resembling the essence of nectar from the mountains, enhances the strength and complexion of the body, while also curing the condition of Diabetes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/13",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "जीवेद्वर्षशतं पूर्णमजरोऽमरसन्निभः | शतं शतं तुलायां तु सहस्रं दशतौलिके ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who takes this medicine can live for a full hundred years, free from disease and decay, resembling the nectar of immortality. For each Tula measure, one adds a hundred years, while ten Tula measures extend life to a thousand years."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/14",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "भल्लातकविधानेन परिहारविधिः स्मृतः | मेहं कुष्ठमपस्मारमुन्मादं श्लीपदं गरम् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The method of application described in the Bhallataka treatment is noted for its effectiveness against Diabetes, leprosy, epilepsy, insanity, elephantiasis, and edema."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/15",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "शोषं शोफार्शसी गुल्मं पाण्डुतां विषमज्वरम् | अपोहत्यचिरात्कालाच्छिलाजतु निषेवितम् ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shilajatu, when used regularly, effectively eliminates chronic ailments such as dryness, swelling, internal tumors, pallor, and intermittent fever."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/16",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "न सोऽस्ति रोगो यं चापि निहन्यान्न शिलाजतु | शर्करां चिरसम्भूतां भिनत्ति च तथाऽश्मरीम् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There is no disease that cannot be cured by Shilajatu, which also effectively breaks down long-standing gravel and stone in the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/17",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "भावनालोडने चास्य कर्तव्ये भेषजैर्हितैः |  एवं च माक्षिकं धातुं तापीजममृतोपमम् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the process of preparation, this should be treated with appropriate medicinal substances. Likewise, the metal Makshika, known for its properties, should be used similarly, as it is comparable to nectar in its therapeutic qualities."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/18",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "मधुरं काञ्चनाभासमम्लं वा रजतप्रभम् | पिबन् हन्ति जराकुष्ठमेहपाण्ड्वामयक्षयान् ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who consume this sweet, gold-colored or silver-colored substance will be freed from the effects of aging, leprosy, diabetes, and all other ailments associated with pallor."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/19",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "तद्भावितः कपोतांश्च कुलत्थांश्च विवर्जयेत् |  पञ्चकर्मगुणातीतं श्रद्धावन्तं जिजीविषुम् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should avoid pigeon flesh and Kulattha pulse for those who are devoted to Panchakarma and wish to live with firm faith in its benefits."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/20",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "योगेनानेन मतिमान् साधयेदपि कुष्ठिनम् |  वृक्षास्तुवरका ये स्युः पश्चिमार्णवभूमिषु ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By using this method, an intelligent person can treat even a patient suffering from Kushtha. The Tuvaraka trees, which grow in the land near the western sea, are to be utilized."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/21",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "वीचीतरङ्गविक्षेपमारुतोद्धूतपल्लवाः | तेषां फलानि गृह्णीयात् सुपक्वान्यम्बुदागमे ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The fruits of the Tuvaraka trees, which are uprooted by the winds during the disturbance of the waves, should be collected when they are perfectly ripe and ready for consumption."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/22",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "मज्जां  तेभ्योऽपि संहृत्य शोषयित्वा विचूर्ण्य च | तिलवत् पीडयेद्द्रोण्यां स्रावयेद्वा कुसुम्भवत् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The marrow should be collected from them, dried, and then ground. It should be pressed in a manner similar to sesame seeds or squeezed out like Kusumbha flowers."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/23",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "तत्तैलं संहृतं भूयः पचेदातोयसम्क्षयात् | अवतार्य करीषे च पक्षमात्रं निधापयेत् ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The collected oil should be cooked with water until its inherent moisture is completely evaporated. It should then be cooled and stored in a container."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/24",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "स्निग्धः स्विन्नो हृतमलः पक्षादूर्ध्वं प्रयत्नवान् | चतुर्थभक्तान्तरितः शुक्लादौ दिवसे शुभे ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The anointed body should be cleansed, and on an auspicious day, when the moon is in the fourth phase, the patient should take the oil in adequate doses."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/25",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "मन्त्रपूतस्य तैलस्य पिबेन्मात्रां यथाबलम् | तत्र मन्त्रं प्रवक्ष्यामि येनेदमभिमन्त्र्यते ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should consume the oil, blessed with a mantra, in an adequate dose according to his strength. I will now explain the mantra by which this oil is consecrated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/26",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "‘मज्जसार महावीर्य सर्वान् धातून् विशोधय | शङ्खचक्रगदापाणिस्त्वामाज्ञापयतेऽच्युतः’ ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"O mighty one, who possesses the essence of marrow and great potency, cleanse all the elements. The one who holds the conch, discus, and mace commands you, O Achyuta.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/27",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "तेनास्योर्ध्वमधश्चापि दोषा यान्त्यसकृत्ततः | अस्नेहलवणां सायं यवागूं शीतलां पिबेत् ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Thus, the doshas (imbalances) go upward and downward; therefore, one should drink evening preparations made with barley, salt, and ghee.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/28",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "पञ्चाहं प्रपिबेत्तैलमनेन विधिना नरः | पक्षं परिहरेच्चापि मुद्गयूषौदनाशनः ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"A person should consume the oil in this manner for five days, and he should avoid eating the food prepared with mudga (green gram).\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/29",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "पञ्चभिर्दिवसैरेवं सर्वकुष्ठैर्विमुच्यते | तदेव खदिरक्वाथे त्रिगुणे साधु साधितम् ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Thus, by following this method for five days, one is freed from all forms of leprosy; the same procedure should be performed with a decoction of khadira thrice the quantity.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/30",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "निहितं पूर्ववत् पक्षात्  पिबेन्मासमतन्द्रितः | तेनाभ्यक्तशरीरश्च कुर्वीताहारमीरितम् ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should drink it as before from the side, without any delay for a month; thus, with a body endowed with vitality, one should take the prescribed food.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/31",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "भिन्नस्वरं रक्तनेत्रं विशीर्णं कृमिभक्षितम् | अनेनाशु प्रयोगेण साधयेत् कुष्ठिनं नरम् ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should quickly cure the person afflicted with leprosy, whose voice is hoarse, eyes are bloodshot, and whose body is emaciated due to the effects of worms, using this remedy.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/32",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "सर्पिर्मधुयुतं पीतं तदेव खदिराम्बुना | पक्षिमांसरसाहारं करोति द्विशतायुषम् ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Consuming ghee mixed with honey, and the water of khadira, gives longevity of two hundred years to the one who consumes it with the flesh of birds.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/33",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "तदेव नस्ये पञ्चाशद्दिवसानुपयोजितम् | वपुष्मन्तं श्रुतिधरं करोति त्रिशतायुषम् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"That same preparation, when used as a nasal application for fifty days, grants the one with a beautiful physique and good memory a lifespan of three hundred years.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/34",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "शोधयन्ति नरं पीता मज्जानस्तस्य मात्रया | महावीर्यस्तुवरकः कुष्ठमेहापहः परः ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The one who drinks the measured amount of this preparation purifies the body. The powerful medicinal plant Tuvaraka is a superior remedy for leprosy and diabetes.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/35",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "सान्तर्धूमस्तस्य मज्जा तु दग्धः क्षिप्तस्तैले सैन्धवं चाञ्जनं च | पैल्ल्यं हन्यादर्मनक्तान्ध्यकाचान् नीलीरोगं तैमिरं चाञ्जनेन ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The marrow is to be burned with smoke; the oil should be mixed with salt and soot. This remedy is said to destroy the diseases of darkness, such as night blindness and the blue disease, when applied with the prescribed soot.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/13"
+      }
+    }
+  ]
+}

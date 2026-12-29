@@ -1,0 +1,54 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/arthashastra/samgramika",
+  "url": "https://www.siva.sh/arthashastra/samgramika",
+  "lite:kind": "book",
+  "position": 10,
+  "name": "Relating to War",
+  "alternativeHeadline": "सांग्रामिक",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/arthashastra"
+  },
+  "lite:totalChapters": 6,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/samgramika/1",
+      "lite:sha256": "3d78e34f4d1ca6694af6096907f15c8eafe4f8d5cc534613962aba9ae2e67215"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/samgramika/2",
+      "lite:sha256": "03265b1300d33d39e0059e57b7de14e297b76a619e3cd662dc7c86bbb3a58c3d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/samgramika/3",
+      "lite:sha256": "41a84cbbf1e9f0143566067def97f216d688d87e0a2cfcc0b059c8af3089ad39"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/samgramika/4",
+      "lite:sha256": "d55118ce7cc9434ff2d1bc5c83518c203dd625f686cf94b71f6c31dd15bf575a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/samgramika/5",
+      "lite:sha256": "7c2ba6ae5d22028c9541188f55f3eaa096f98d356de70677f9729281fda34508"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/samgramika/6",
+      "lite:sha256": "77955112b5f548648e6b2657862d149e21ba89597f704d7ea88b7803010d6ec8"
+    }
+  ]
+}

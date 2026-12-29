@@ -1,0 +1,1150 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/mahabharat/adi-parva",
+  "url": "https://www.siva.sh/mahabharat/adi-parva",
+  "lite:kind": "book",
+  "position": 1,
+  "name": "The Book of the Beginning ",
+  "alternativeHeadline": "आदि पर्व",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/mahabharat"
+  },
+  "lite:totalChapters": 225,
+  "lite:totalVerses": 7900,
+  "lite:chapterLabel": "उप-पर्व",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/1",
+      "lite:sha256": "a2d7d217852e08fba5ea8b721ff4e0e3fa9a1044ac4963d688fa18bcccda42d8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/2",
+      "lite:sha256": "c06ab6d438a09082c8c44f1b89c6bc4ba5832392cf813c704bf43f7f8ae86243"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/3",
+      "lite:sha256": "b198943e254a6a67b6248cc739949c28539adaabc6cacc8600335e01f144f87d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/4",
+      "lite:sha256": "053c5b2fb020eead6933cb6b7107c0091edfefbedf6eb422f6780f69d7fef68f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/5",
+      "lite:sha256": "d56c629e34586d82964295eb351d35b8395c39c93a3f5e11d911ae296fcdd345"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/6",
+      "lite:sha256": "a46d703f65d422da54a713e1839c52f5f97e397c86400e70092e41e0cc31267f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/7",
+      "lite:sha256": "1d9bf2a39e261b33ad64c40673b03f8fac258811d04f5457e05bd10d670d943e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/8",
+      "lite:sha256": "435eca32f88ba3c2069d5a3a85b865861e33f959d8599b71ab7199f10cd8436b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/9",
+      "lite:sha256": "46265d1e96d1fd284a9300ef3cffa4d37ceea168c2b01dfd534e91b1e2a0b368"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/10",
+      "lite:sha256": "e421c36da7399d79f88fadfb02b8fc5c82facdb56953d93a16b60772316b902d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/11",
+      "lite:sha256": "e92683dc5c2d579f835d15d504156740a1d0f21afc1c060d79e48cd594e41ae0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/12",
+      "lite:sha256": "65b3d6b8ebdb89d47a54eb358c8d58149ae57cd0156ec628f5dd5d0373db6232"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/13",
+      "lite:sha256": "78722419e5d05e23b45ee3b137b11c9e9d587dff4ca3b7823cfa316fcb7001e7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/14",
+      "lite:sha256": "cfd4bd45d40b285e49a1e22a1d8a2da61b09d407b0bf8dae6c4bf5c2a9972a3e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/15",
+      "lite:sha256": "c80e3c70a047b65fc50828e9c6f806f4cf4aedb53a00b7e5c85fdca2419bf5d6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/16",
+      "lite:sha256": "2cc9d0d418f5facd935622f4f0ec85ab1c249a530bb7d65ffdabb4e45bfc3fef"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/17",
+      "lite:sha256": "f7f9d5fa85ea4310bf6bd50a5e0424629fb67320002694489f32127570f9360f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/18",
+      "lite:sha256": "8c759762dc11beb5dabc2d440f46cb8bf095bc79361e0f246761b4c9141321ca"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/19",
+      "lite:sha256": "610229be653deca47de78c29930dda763db64f3b9cbdee943606fa0d7fd587d0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/20",
+      "lite:sha256": "f69ee87b060e464617bc738af20e6e93ff9715b1c8fb5b4bfb2e8299f8afce75"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/21",
+      "lite:sha256": "812ca7f6e07e8f5b5ce799780d9209206b1e95bf632f61b6793ca03363fafae0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/22",
+      "lite:sha256": "00f50e6935ded149d864a72eab1db55befcafc47095e1aab020bb4fb41d7f849"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/23",
+      "lite:sha256": "b40fdc81095147314ee7ce0281e8d16c452d743a6b6239d7988a199fe343a34d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/24",
+      "lite:sha256": "2653a5cb41fb85c314be596b90227ed24e1bc60ec7ea2817633969d5cc787606"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/25",
+      "lite:sha256": "af9f739466e72dea56eca5c8f5a9f93a96a3f3aed0c4872ecaefce540a08c0a5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/26",
+      "lite:sha256": "4a18f7de8a91cbb76651b2be3ce6a97e5ce95087edcb28db09d814d8ff72f31a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/27",
+      "lite:sha256": "ec09bbf8f98c11a8f15e5ba2c94ac0a8e549b55824e9072a32491fe4cac53652"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/28",
+      "lite:sha256": "4666e2a0770f2ad0d1aaa3d655ab5442066a452d53b5cf7e0f5c1bba9520aad5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/29",
+      "lite:sha256": "e5b22a3f290a8064ed8b1f45dcf6039b5836907955b854b0770661129bd906a6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/30",
+      "lite:sha256": "6a9bf51578797cf30abeeb85612fde5edea59dc37f8e874ffb75ab667632b3ad"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/31",
+      "lite:sha256": "966d948abf0be59df05644a42b14b2f4b97c8e45e0acf15bc966142ccae52f1e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/32",
+      "lite:sha256": "5b38b7e5333506cd450efbc2f5faac94ad745e3b9dbd2181ddfabd83364b4515"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/33",
+      "lite:sha256": "530e72c7ecd0333e440eb751c0f620b49777effe659e21ad801aea62a9bd76ce"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/34",
+      "lite:sha256": "e3960007492c1d060e21f1187052be03ca29aac1ddf9310435a62d877cfa4f1e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/35",
+      "lite:sha256": "00bf6bac3b1a02d148959b33c62e7e3f16cb70f85928cbef590424c4667f21b6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/36",
+      "lite:sha256": "67e5dc963a99c92866d801809ab819fd1779d2d88c15dd3edf443de028e13f2d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/37",
+      "lite:sha256": "46c3481ed16b146767171ed858c38550dcc38a743d6757b35e2789111cf4a6c4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/38",
+      "lite:sha256": "82cd5d4e7326c3c06dad47a187affd1db8c4b95aa27ccf6cbd4786f59af4fa0c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/39",
+      "lite:sha256": "a98d88cdf809294623a6938809e90b9340528c65f32b4167e840fc36916c247a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/40",
+      "lite:sha256": "4d771c7138775e73d1aace9f3bea85ce5a6901b3065d7441d4fbcc4600cdc5c5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/41",
+      "lite:sha256": "e3cc33ca975ec33906612fb8087edde9e992d697a2650f03c1e31d90d9de226c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/42",
+      "lite:sha256": "e91a4dfc7b485ee8a2bef76d4df95dd2a154502783def03555efb4463013b415"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/43",
+      "lite:sha256": "2244088da16abac88d6e38ea8903be181ac4e5ab453ed16dce65c5d3ba85e432"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/44",
+      "lite:sha256": "2818b679a9a7d1ab208d3d8ddd1aeb7c17663b5242f81c2e495b8bdf779efef4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/45",
+      "lite:sha256": "22e4e556d8946b51051b862e1c04bb8339828cec3e6492acd0668220e170f093"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/46",
+      "lite:sha256": "730111fb282d11eafe7f80d1a3e74e9f28bc21d9060a6ad7988a8c255892f3b7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/47",
+      "lite:sha256": "0b0ebe34f5542a60174f46ca92a3efa2e2d419f15371ae9d462f90a6ac4e2047"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/48",
+      "lite:sha256": "04d959e57d8b2b209026894cdacdd288d533191e23c9ddd50c78680be835f956"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/49",
+      "lite:sha256": "4ef51527878cf68b69a75d84f0e68f5185d1b02789c92d821376012f1ded41c1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/50",
+      "lite:sha256": "cf718b0a52a06ba79ee289626ff86ee5f95951cbe04370864771de801d9f3d7b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/51",
+      "lite:sha256": "ecd9e57c090ecb3b909aab47cdf16facc7d99de84bb9390ca63701f5ac1b7126"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/52",
+      "lite:sha256": "f2c40848b493866f157b9d3fc56cef3a65ff98d33ade8564aabc736a35d3be95"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/53",
+      "lite:sha256": "1e04323edb41371268a7464fad5960d8ed6bf97e3276b3413ddeec0ef6fb333d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/54",
+      "lite:sha256": "0765cf28df2d5572ca10d9c3d0923e8f580f6b87080e5a6afde070852c8fca1b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/55",
+      "lite:sha256": "e7345ca75cd85eaa4d2d1ff75fe0f0d6bf2e606cf2bb4fa2e573f4356d4df024"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/56",
+      "lite:sha256": "1109fac8c543969ce4ea8297ecdc89c14e3db9804424f20c5f4d45bb0ee17c86"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/57",
+      "lite:sha256": "c1329e1a4cce2dde83f13869358ffef1e006ac0d1210400f611610efb6536de9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/58",
+      "lite:sha256": "9c0bb89c177a514063839ea297e678a293f6e68ee0bc8d6ed4fd12a6b54becab"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/59",
+      "lite:sha256": "f62e7504cc72ed18850acda6ff43a30557bd24c2cefd369159da89641839d454"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/60",
+      "lite:sha256": "10b6e3764f061794ae2c8dd5792311ca903ff3e69d2af1faa4908542a5bb50cb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/61",
+      "lite:sha256": "e943078755fc167b64e009aaccee51241bbe17e370c33d6fac652c552af7f7ab"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/62",
+      "lite:sha256": "7497081d16993ebfc967152eb55ebf85ce44c02eda4186510766ea5965303e50"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/63",
+      "lite:sha256": "b3c9b7a09d478348164a7ee2c34782028f83a084e1985df14c9603a2534fe5ca"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/64",
+      "lite:sha256": "c59b2bb533eeb61983cee5fd303c2ad4fe299b748ed2f1c036353ec5560d124a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/65",
+      "lite:sha256": "d960c67c024e494b85c86efc9ebc7ba6484ce9d3631f7f41afb8a066db0058ea"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/66",
+      "lite:sha256": "c38b94fe05509dd22f36f2a1f563f71a2fe62ca6aa48bcfaa50a3cd12c9000b5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/67",
+      "lite:sha256": "ab1d7adb0cf9c1a06368f3a9fe0930eb503da28438a40bc224f315e8c36f4c39"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/68",
+      "lite:sha256": "7fb17b66bc8cd85adf39f42cac33fc9c85905169d7ee0c6b311e5fe43205b0f5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/69",
+      "lite:sha256": "5b9a8c715053ac04400eb90384b8a4396e8e77932078f2b6e0b1a39dc2066fa9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/70",
+      "lite:sha256": "60f033b78dcbd7c8ec46fbcedadfc1366cba665d1ebaa8298a9695db4e8b6f1d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/71",
+      "lite:sha256": "e2ebcdb2c1efbf6cf06975ec1d3e89cfc5dea88ec21a1dadd77b9beb8fbbf0a6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/72",
+      "lite:sha256": "1291b0e0da95d12600dc25af41f51cf72120138147c0df3585b4436d39f4eae8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/73",
+      "lite:sha256": "0e6d4b1985ea6bf28a2405ee30613f2cad143e8bf81546f91209addec63414d3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/74",
+      "lite:sha256": "093deb9b51d4e92e7693a05e240796d0e88a195e26d5134ecd87340267826c4f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/75",
+      "lite:sha256": "5a93fc376d9bad2ee9d2019468802990447bc9cc8a0821e4d1719e04451e80c8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/76",
+      "lite:sha256": "39161c385be92163e31753f9def40bdb3d8d6bab413edd2e8a8ef1e0efaaa9ce"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/77",
+      "lite:sha256": "93425defe3dc3a138ecee866f7f10ad23842b04132520dce3d9c4538922bfe0a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/78",
+      "lite:sha256": "b9da763b638d85bfc54dbd85d541f7c4441527ce25b95a5a5344a2652058e132"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/79",
+      "lite:sha256": "d3fef8583ba5d89dff0948664ca2234fbbebb00d2c75ea253f6c5fc89bda4c9f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/80",
+      "lite:sha256": "2e4bc31ad14a23227562d8fc4b63815a285dfaa1f9ac3cb258b7c52bcb6278d5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/81",
+      "lite:sha256": "959856c22ce2ecfcc134cd244c67ca7d89ae56ecf7a38bf4a2fe9af7e6516335"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/82",
+      "lite:sha256": "b6b6e36ca43e1329963f7678e506cc8fac5a194b4ec57077687a8a91230a9d5d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/83",
+      "lite:sha256": "d3221406cf8e09d9e412b7655c05ac85abd9966c3f715105e333c760f67190fd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/84",
+      "lite:sha256": "e97acb69d7dde6437716fb391b295f94d03b2f50aef42aa9743fdbbeab00be7c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/85",
+      "lite:sha256": "57e538f374c2c96146f038ed59430a906b3d229c2d1788cf2131d86f267dc12c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/86",
+      "lite:sha256": "831917c01133807bf933a8150a2e7eddf34e9290a00cdc1e1d7d665db1382fcd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/87",
+      "lite:sha256": "3c1a3947fb02fdd8e23447d6bcbe3353bb558317c8c997d5c7c733fc982d0f2d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/88",
+      "lite:sha256": "1b01cac28f28eb7932ce2cfc397b1cf0dd71b03058a7aa18e50764eb1dc854ee"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/89",
+      "lite:sha256": "8b237cb0aec9277e76a869ccee7e3ce29cce17710776f02866905ced2e7123f4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/90",
+      "lite:sha256": "efb73806e8c7a29b08e834524dfde38f485d0f1cb28f8e6568ad820fd97fea4b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/91",
+      "lite:sha256": "b1bb27b7ff27debeaef3387f6ba67550b60548f0657b8930dc2f6a84da0696f2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/92",
+      "lite:sha256": "0afcdcdf1df272ba8abd3adb804d751d3ed3fe164bb95436e062335132bcf293"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/93",
+      "lite:sha256": "98669be498a32472ec10629f4e111d606a4bacc85c6d3b1d36019dacaf33bf0a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/94",
+      "lite:sha256": "2ed47726f0e416ea3878537825215328246d390ebbbc46b341580c166bea92c1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/95",
+      "lite:sha256": "ac0fa72fe3e41a0a59fde4e10c7b1970ed269d37337112371cf9e00813c17443"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/96",
+      "lite:sha256": "d3fbf64398a25b2d51bb9be2e6e4f33de75dc7ea69f0edfa93ed59420b7b13bb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/97",
+      "lite:sha256": "aacc084267119358d425396cef8f02fbe1bb802d4d83c65d37585a448736e41c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/98",
+      "lite:sha256": "31b68669867c0f2028c592398e51d69402347b9fa197543c1643bb75aa5b58b4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/99",
+      "lite:sha256": "70bb4161b66649993807c9a5522b753aef019c60e9b918853ea29484d22912bb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/100",
+      "lite:sha256": "4d9922bf5e9fa38052d4fb71cdb8b947cdde46c7a33fa68cf97e0600f7144ae2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/101",
+      "lite:sha256": "3374ec4abc671d44db4522f8b1fffe5ba86fc055aaabed3e963155e8b0541e92"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/102",
+      "lite:sha256": "0b02b0fee0b4006da245f4ebc945d62059ccd391d6cc0cd3f6eac7c813df24ef"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/103",
+      "lite:sha256": "ed25dca916a9ccae574b6e5f346942308c469880006ac4f7898bc36914ca4ae8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/104",
+      "lite:sha256": "250d191b4863fc22157d0ea108fb8da239cfac607614c556f3c68e7c2d95d5ca"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/105",
+      "lite:sha256": "8f8d6c5ec1e3794da2e8dec47ec0b52bf87be9b379ef7053c12bc4f39ff9939c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/106",
+      "lite:sha256": "f94f0b9e620f8c9f75ff2eae058b5349fafbbb551165b5c725b517064c8d2185"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/107",
+      "lite:sha256": "053c6cff0b2ea39df9d73e731e9b1adc66d1014723f496925e3f8dce86229f99"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/108",
+      "lite:sha256": "586430118b2943f6ce6177b566cc56f8cec184f472cd5ec0b7393002388ca8dd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/109",
+      "lite:sha256": "0a09360a9a9dc04d8ff1df0772d7e7675a57e1e3f07c4c030593588474b6f284"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/110",
+      "lite:sha256": "1daf75004d049b415ce9bdacce1e512cb31f12c00ed528d40c22dc4e1f0f5e05"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/111",
+      "lite:sha256": "eca0e6e011151e3961439dcf18c6052a186e4b902fd01608923030ec8108f6f7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/112",
+      "lite:sha256": "cd94a0d908ef633aef8faa70abdded806cb1c86de087cc33d4d5538641dbe0fa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/113",
+      "lite:sha256": "391f58a3f7f95733bb02a989a60b4dc56b17d59c288b29ae6ea82ab9a74c02c6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/114",
+      "lite:sha256": "6cf1b20d849fd1772942f675a0e9053b027dcdacefc5a84256897d943d6650ba"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/115",
+      "lite:sha256": "053b24bdb339c8bc66295a16ad0c59b272b530d2c73ff0d24e56ea9cc82cbf40"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/116",
+      "lite:sha256": "6c71d7ac450a52879496002564619552b1cafa77b1e263988d131280e226f2a9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/117",
+      "lite:sha256": "25707148617ce3bcbb2fe414d569059afe7568b97b45ef84c03a71bc3f9db93f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/118",
+      "lite:sha256": "b46df1e9b7a370567aa252e9a056f267a398a5d989cfb705f7dadc89eba97075"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/119",
+      "lite:sha256": "c2b0c146156e70fecf7a70afa6f80eb6582243ab7603012b3c8b4d72b3c3d2df"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/120",
+      "lite:sha256": "9d329b9480221326a0401b240abf2fd1b6bfdd9810e2a16e8c7d8d08b6e8bff0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/121",
+      "lite:sha256": "091e3e24098ab2dec2d87a4eabda8bf4395658de7b793b0e9fe919b371332f15"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/122",
+      "lite:sha256": "0d13cd965fe60077b115c7af881e6d2d2984bbade479570f72b2ec7c75f7569c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/123",
+      "lite:sha256": "656b5c25e9f3e28106cfa750ec2322fb834d4d260008075a3d6519315fe7824f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/124",
+      "lite:sha256": "9acd4f5a55afb32328f43710431d26479391856d1ccede94facfa9a5e45e5ec5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/125",
+      "lite:sha256": "211f067b80173336689fab001bf57adc95e7bbadad9192dd0306051dbd73de68"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/126",
+      "lite:sha256": "e99c3e59c52a875fb3ef3582e0e4ea56856dd0e6a50205edb457fd3b43ac48f4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/127",
+      "lite:sha256": "ea8f8acef78b469570e3c91d2c785063c6735326b6949dd51f54fd4829974dce"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/128",
+      "lite:sha256": "604511bcd877b2fd164fbc6f5abd85ab5e09f21eae60d4f736aa1d73c615de83"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/129",
+      "lite:sha256": "2ff771096e2fc4667687823bec04c8390c80442f6b59f167531a88e57a1566c5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/130",
+      "lite:sha256": "cb3ad807558b52ab41004c6ddd10b05387bddcdbe7dc011c844e2dc044d56736"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/131",
+      "lite:sha256": "7d2caf52e067c3fdd745974c1a2229f8a76c36c6b32bbb472ba3c7a67c8a6dd8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/132",
+      "lite:sha256": "83a90c34d39f9b5eda1836db330f673f33c1cd392e03df20ee9f7f8f51cc5d43"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/133",
+      "lite:sha256": "69003f54d5afeac1b4875746225d1a3c5f5f5d63d5e88f51dad0abb34466f066"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/134",
+      "lite:sha256": "3dbc30a5b8861b319dc1087aa5ef423b50e676d86accf70d1db741f06cdb9c84"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/135",
+      "lite:sha256": "fe99e04f1d80f4087f2d083b3ec2e685dded8934d2a07e4162820aa82d356e37"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/136",
+      "lite:sha256": "79fdd16661b803ac30069a9cf4f06882757c04c96a5932ebc0150de41b5a98e2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/137",
+      "lite:sha256": "59b72a9d50202bf7ceeba529fa0fec4c1f76ee3b7073f18fdffd855c8f74e164"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/138",
+      "lite:sha256": "decebcbe67c85346dcafb27a423d91ce73bad0ce5bcab53a6ab51d01bcdab162"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/139",
+      "lite:sha256": "f4e2ed101091671f4c01121cefef6bcf0cf7f0716325b412dee6511009f4720c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/140",
+      "lite:sha256": "c93849c9b8ce741c8bbd99549b95fd94f4d7433b1385dd0f978011b9a522080e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/141",
+      "lite:sha256": "e2ee5c2478d5e347d65e05e2a6cc0901a85fcbca8279cbd2f29e7fa31cc8555f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/142",
+      "lite:sha256": "386b07175859e77750eb1f35c428c2885a304a9d155dc3006fd68d8638347f1c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/143",
+      "lite:sha256": "b028bac2c273525ae2c167cf5edaf77823d7b44b3ad243014f9dd182aa6af290"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/144",
+      "lite:sha256": "a308e0b53242cb454f03bc00e4c559e234f2e863eebed0cd7a34e6464a4c607e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/145",
+      "lite:sha256": "92d8785e78b23e351f0f6a9f647deb250cca6cbff0955586d5f9040c5c715193"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/146",
+      "lite:sha256": "1e8eb89adb01c4ad118f20fa39e0cc64c9311501ad6213bea7303eecf69aed1b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/147",
+      "lite:sha256": "fefacf7975afaa99de62a783e15ed5c50a37ec836bdebfe9a8d72048d20ae9e9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/148",
+      "lite:sha256": "d454bffd23c1d9d70f7edad60065dd8a77d079aab254ffec4249d522159892f1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/149",
+      "lite:sha256": "7421e898be1c95468d7db07f8d67cf8f6074b083faa377653a8723f5cecde92e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/150",
+      "lite:sha256": "be44eec07f782984f30c90fe7e59c194ba03f3fefa171c3c88cdf44f56988481"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/151",
+      "lite:sha256": "497f572203686c1a3190a8075460bed79370cd792fba1dbb815a06451c27d699"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/152",
+      "lite:sha256": "e34e79dd5eff0aafb0c5d300532cbd3ff8377a735d03245ddd0d4fcadacde308"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/153",
+      "lite:sha256": "92abacaad670f0eb06df37361a7b90df310a8404af7ee03bb429a8fa3388ed24"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/154",
+      "lite:sha256": "94c059e6b652b8dcdec834d0b95cb55a51164c094cb01e1ed6a08a39b857ff56"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/155",
+      "lite:sha256": "e8400ba924ee0b2135976698e572109745dbc0c6e56ff3552c15639e7d8a5462"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/156",
+      "lite:sha256": "eb177cbd335102faadce3f23dc6e3b47f78993d12696c69b142db3491ea47bf7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/157",
+      "lite:sha256": "d183a1184f95948acd9380a39240bcd9f8ca0bd3af6997d9280eeefa9714856d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/158",
+      "lite:sha256": "e8b92b711f06c5a8c35ad3b51a84f4670da2709a64b936d85304aef286b603e8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/159",
+      "lite:sha256": "8fb6c0f3e9670e1bdd833c456e20b8ca0719c201946218d5d34efe0f8c3a274a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/160",
+      "lite:sha256": "c92111a83ed88bbc85f84034195e591b0b0c8733f38ed08e8bdebac0f6978199"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/161",
+      "lite:sha256": "95a32c067fc2d81d3c4dd132a807945ce59fa85cc3c43344ecba3648383c6724"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/162",
+      "lite:sha256": "2f97e0d1ea880d4a294f3a7937659550362d2150536b4740cede5b18c1bee56a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/163",
+      "lite:sha256": "1ce5c0e6879da864c540b2539e3ddd0611284495cbc636d8a67a8e805057e58a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/164",
+      "lite:sha256": "bbddbe62f9206a40ab1d54ca1f1375ac5bcb12a43c61a9ac947ef6f87c878761"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/165",
+      "lite:sha256": "6836ca9047f47dd8a5bb5eeaab79d1d76d48b7a44ffcb584d345ac5fdf0d5e4c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/166",
+      "lite:sha256": "24aacc856ec91b7981222c1a0043c8c292270ad66af1d59911fef9be46fbe530"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/167",
+      "lite:sha256": "9a51b732bff2af8c1e0b1e75efb3a2731b02f5cea62f2d790c47832820473342"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/168",
+      "lite:sha256": "15b6447aa9f9f48193e21232e2543deefe55d6edf618d0e161ac745bf79eadc8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/169",
+      "lite:sha256": "7148bb746e0925804808a360943b00f9f711fc23249afb675e519ad56308ee92"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/170",
+      "lite:sha256": "68ef8b5fd3b08a0e5eb06af05c3a5dca7f96da92c9f30edc03ae3045f4093ee5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/171",
+      "lite:sha256": "a71c6cb82b06b6863b6e7334dc7e8ebdf1819189d26919321a93cb3e5087c1a2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/172",
+      "lite:sha256": "d5a29037060eb564a26cf1557d3df92388a998bbd40bb5ed5afb504076232098"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/173",
+      "lite:sha256": "bcd4fd130242566e442ebb90b3274bf73b5a06f0d6abce1dbbcd15587aefff7e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/174",
+      "lite:sha256": "6ffbec9aeafbca80e43122de5b586e6db3267a7d4ae44ebe6347d70c7298ea79"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/175",
+      "lite:sha256": "4adf77e67393fee8783307ebb9a2f47617777d057a0d32480b7806c06218a0fa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/176",
+      "lite:sha256": "82838cfd161a69aeab2a6ae2abd5dd7fbd3e5549146b43c4398a0c57239532f9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/177",
+      "lite:sha256": "450f9d7c18871064fb53e590191ab6be91c08785b3d89eb39856a032f68e172a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/178",
+      "lite:sha256": "1633cbda767f4b993b091cd5cafaf0274f767e223b6685fe9fce172aacf8388f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/179",
+      "lite:sha256": "33b97541bc0b8334407a7aba78e7ad39a0f9374ad9a87979454ed20498149030"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/180",
+      "lite:sha256": "6cfce41b31c1197f65990830829f8c2f65b3555661d97ff0d9ca6fd61cd890fd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/181",
+      "lite:sha256": "99f287b5f23470ce2e4381e1a6293facb8e07b79cd7039e4e29cd8ce9f0a8e6d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/182",
+      "lite:sha256": "279fbb44983017c0580c1d965983a21a23b611fb3268c837402b8b1cc7b591c9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/183",
+      "lite:sha256": "360732d3fad4e10bfdcb77d681cbc6f92c546502cf342912e12c5740679c3662"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/184",
+      "lite:sha256": "1ea74f2e38c606da98ab51beadf2e578993596ca5de83ffea9baad3105b1b63d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/185",
+      "lite:sha256": "357535458b540c4f567dda3163f5738f4cb4f3017b0727655a8cfb0f232c5df2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/186",
+      "lite:sha256": "b3c153d195bb925914a782cc40dfb44dc87507307cbd6714a17c0768b6f4e18c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/187",
+      "lite:sha256": "d07b33d89937e84efc69f445d2d550eced62ac166ad1c8a63859f56f31c92d76"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/188",
+      "lite:sha256": "6a29b776a1da96f0e6fd8f3dd0f72311ca0d910dc6299dbd9dd1628d0b87d5c0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/189",
+      "lite:sha256": "8ffad5801058c83abb1200e7bb5188d467d869e4e12f961b717e8d833d3fda1a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/190",
+      "lite:sha256": "acb7ce3ca6422b23a5388aeab591e10fc7cb3828481b766d7a2afbb9dc80e949"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/191",
+      "lite:sha256": "2dd150844b7e2295b590b3aaa7a313cc923bd90aa4683d462ca0a70ead0bea91"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/192",
+      "lite:sha256": "16588dfe364aea2b9d6af9b500ac9d1625d8df046fee4b6bcbe31d527401d60f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/193",
+      "lite:sha256": "fb67c94467b824f7a619fc2e998343c20c509a35cc0239adaa2cedf50e9507fd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/194",
+      "lite:sha256": "f5c27f6e9278f74b27983b99fcd661dbd566bc87208e0c230343c35f7a6172d5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/195",
+      "lite:sha256": "a4d4b5f0185ddf156208e54c10df98cbf671d966b9f40bb25e59016ba7e3dbb0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/196",
+      "lite:sha256": "10897a4763751dc0abc3b5d233897b15465bd0bd86cdd573903a0d757f7f90a7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/197",
+      "lite:sha256": "03d505d9428e3b7607b90eb9755ce926ff12a60430a69f5a31faca14b8ebdaf4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/198",
+      "lite:sha256": "d46ef26b2fb7551fc243ac84bebc3c0bee7b260a8da1d5874b9c5c87e40cc170"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/199",
+      "lite:sha256": "eeec6dbd081ee4096632e2f015fd0c4d197e9c21d8be8f3f815abcd33a6b2262"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/200",
+      "lite:sha256": "b871758740f7222f160beff8489e4c36ee9c643d4b9effa08373467915fabff5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/201",
+      "lite:sha256": "61eb993c82255ff6c62da8e11c6a08af11ed1372966cfeb4963601e675ba3e43"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/202",
+      "lite:sha256": "8ec075f37efe789425423d47ec811128f8a0309274c644e1b73bb9d2b687d0ee"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/203",
+      "lite:sha256": "b00c67fd4aa60e83091a8d3b3b4ace0c04f19d0ccbfcb1a1c0e391d77fc16ffc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/204",
+      "lite:sha256": "30e155ba4867c99074789cbbe403c5baaf09a405c9273618a86d2c3abc60ddc2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/205",
+      "lite:sha256": "a7bf83a7ed48e5f5fe2931b6cc58300ef55a9ba5b5c2391448bd16a2562c12e9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/206",
+      "lite:sha256": "895b48fadc4507d8187c2a69ee7cee1c44cbeae6c77258b749949a337202308d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/207",
+      "lite:sha256": "8a3ca401d8773565e0be7d198cb30609d01b3514c6b5a5f3bf8ba748dacf5714"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/208",
+      "lite:sha256": "9c1ae86210ea696ed812ea57c544ff80cf4282b080f5e1fda7895a7b0b9812d1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/209",
+      "lite:sha256": "8323412ca44a8014664db40bafa1ee9c380aeda890185d343f758ac348fa32e4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/210",
+      "lite:sha256": "3e0f779ebfdf789bf3ee4794c99b2b9fca92fa236b956db6feddcd9cfdf83c97"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/211",
+      "lite:sha256": "882dee360565361da4ae7e4aa4651e8f6a6504ab2a103adfde7cb02596d2f997"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/212",
+      "lite:sha256": "61bbe9d31e389ef0e1d2515e57b5d2c129ab864eb45d65bdff6a22c42297d599"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/213",
+      "lite:sha256": "9678d9f6b07f2f6a2764b5fe56944bcf6ad92d7a4da81d8616ab335e7dbdc6ba"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/214",
+      "lite:sha256": "5b4f8d0b5cf31590d280c5c73f6c8240c06f9e2a7e7dac5752b8ff64508c4815"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/215",
+      "lite:sha256": "1be8be0a278b1c17cfc32d7476bfa06e77c01974f75e0d5c0ed96ed2f95c3e32"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/216",
+      "lite:sha256": "799248e03f077b718257c2bfab0ed28598917e0544b4ee11393fd525384af781"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/217",
+      "lite:sha256": "ee9898793d4310d5483f76699f6fe210230e3c28084e6c61340fa1142264cace"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/218",
+      "lite:sha256": "83fd1039f9c479840fa22fc4ce4c5bd30846e27e8b51b392e39fe84a5f05e961"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/219",
+      "lite:sha256": "09890253e77f75b9787b3f6ac9b139ca158443b3d7fc588ad1a8df87249cb42a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/220",
+      "lite:sha256": "4138d82dae7a3e932bc8544ab2def561f414858cf658daa77bfc56a44b02a48c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/221",
+      "lite:sha256": "606defb59a58e61e1cd392dc5b001873863c83daf4358d1daa71d2446af2d51b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/222",
+      "lite:sha256": "a65a6c614319f74762d4a12cb499a0ba0335c9bdc3bc038f17ee71ace73db3f4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/223",
+      "lite:sha256": "1947a162ff2be464a5c5f5d53c2c9fce910546b7f4740932e5d6d3edf996e916"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/224",
+      "lite:sha256": "354088e5f282b6cfb90428fb44ccfe3193d888907b82eeeb7a385103882a22d9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mahabharat/adi-parva/225",
+      "lite:sha256": "3a0ae73dd150df9e88957c1f1b419575f6df78a28f12d9181af5334eb927832a"
+    }
+  ]
+}

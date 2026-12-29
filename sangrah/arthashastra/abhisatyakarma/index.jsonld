@@ -1,0 +1,39 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/arthashastra/abhisatyakarma",
+  "url": "https://www.siva.sh/arthashastra/abhisatyakarma",
+  "lite:kind": "book",
+  "position": 9,
+  "name": "The Work of an Invader",
+  "alternativeHeadline": "अभियास्यत्कर्म",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/arthashastra"
+  },
+  "lite:totalChapters": 7,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/abhisatyakarma/1",
+      "lite:sha256": "aced8a5a10ad69a5b7b7befe50729acc5d418e598bdd6e446a622565a01f95aa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/abhisatyakarma/2",
+      "lite:sha256": "95562069536e9260aa2f6b9cfe883c24f5a79362ea00076728a3a56b738b85c7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/abhisatyakarma/3",
+      "lite:sha256": "e79d723b97138e1d982a536a2243fb3718978c9d42142f22950e4dbeb9c986b6"
+    }
+  ]
+}

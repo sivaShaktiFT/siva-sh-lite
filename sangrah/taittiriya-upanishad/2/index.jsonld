@@ -1,0 +1,69 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/taittiriya-upanishad/2",
+  "url": "https://www.siva.sh/taittiriya-upanishad/2",
+  "lite:kind": "chapter",
+  "position": 2,
+  "name": "Ānandavallī",
+  "alternativeHeadline": "आनन्दवल्ली",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/taittiriya-upanishad"
+  },
+  "lite:totalSections": 9,
+  "lite:totalVerses": 62,
+  "lite:chapterType": "sectioned",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/2/1",
+      "lite:sha256": "036851863671413d4dd83e36057c871e6af78f96b5970833ec4a110d7fc79452"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/2/2",
+      "lite:sha256": "7991212e2d3d239988a3ad2a55ce5de4326d5007f2c046108b3f52a53192178e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/2/3",
+      "lite:sha256": "27d1a5e0655b12bba646008df9b9500b015a80b567d2153ae4b6aaedb1beb13c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/2/4",
+      "lite:sha256": "7b416df63809879fce5d732ad7e155c6663579dc5cde7e94e8481f5a5837c1e3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/2/5",
+      "lite:sha256": "68961ab57f68824d99b0a84a8d951fc95d4b048d2887dc744dce5e8f0a47d835"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/2/6",
+      "lite:sha256": "2d3b8c149512064dcdd5872d1864d21775ca61706a7df369a981503cc9a5bf18"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/2/7",
+      "lite:sha256": "984e81bf731e4e3c531d7b6ce7af44656672c69bbdd35eff3a391b9c7b63319e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/2/8",
+      "lite:sha256": "963cf82484e800081ab3ba1d2bd38ca3c294e451314fa3acdd0a48c6e565fa44"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/2/9",
+      "lite:sha256": "c5c7077a3eee3d1f83c46e3132931c43af017bd203e92fe10e2991032eab3e17"
+    }
+  ]
+}

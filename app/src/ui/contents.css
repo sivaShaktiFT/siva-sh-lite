@@ -1,0 +1,169 @@
+.outline {
+  display: grid;
+  gap: 32px;
+}
+.outline.ranges {
+  gap: 16px;
+}
+.ranges a > span:last-child {
+  font-size: 16px;
+}
+.outline a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+.route-marker {
+  flex: 0 0 32px;
+  display: grid;
+  place-items: center;
+  height: 32px;
+}
+.outline .titles {
+  flex: 1;
+  gap: 8px;
+}
+.outline .titles > span:not(.original),
+.tiles .titles > span:not(.original) {
+  text-transform: capitalize;
+}
+.outline .original {
+  padding-block: 4px;
+  font-size: 16px;
+  line-height: 24px;
+}
+.numbers {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
+  gap: 8px;
+}
+.numbers a {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+:is(.outline, .numbers) a[aria-current] {
+  background-color: color-mix(in srgb, var(--soft) 60%, transparent);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+:is(.outline, .numbers) a:hover {
+  background-color: var(--hover);
+}
+.heading {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 24px 16px;
+  margin: 0 auto 16px;
+  max-width: 384px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  text-align: center;
+}
+.heading > span:not(.original),
+.tiles .titles > span:not(.original) {
+  text-shadow: var(--brand-shadow);
+}
+.heading .original {
+  padding-block: 16px;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 48px;
+}
+.contents figure,
+.tiles a {
+  border: 1px solid var(--line);
+  background: var(--card);
+  box-shadow:
+    0 4px 6px -1px #0000001a,
+    0 2px 4px -2px #0000001a;
+  border-radius: 12px;
+}
+.contents figure {
+  padding: 16px;
+  margin-bottom: 32px;
+}
+.contents figcaption,
+.tiles small {
+  color: var(--sub);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+.chart {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 1px;
+  height: 144px;
+  background: linear-gradient(var(--line) 1px, transparent 1px) 0 0 / 100% 25%;
+  border-bottom: 1px solid var(--line);
+}
+.chart a {
+  flex: 1;
+  max-width: 64px;
+}
+.chart svg {
+  fill: var(--line);
+  width: 100%;
+  height: 100%;
+}
+.chart a:is(:hover, :focus-visible) svg {
+  fill: var(--red);
+}
+.contents h2 {
+  text-align: center;
+  text-transform: capitalize;
+  margin: 48px 0 24px;
+  background-image: linear-gradient(var(--ink), #99a1af);
+  background-clip: text;
+  color: transparent;
+  font-size: 30px;
+  line-height: 36px;
+}
+.dark .contents h2 {
+  background-image: linear-gradient(var(--ink), #1e2939);
+}
+.contents .search {
+  max-width: 384px;
+  margin-inline: auto;
+}
+.tiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+.tiles a {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 256px;
+  justify-content: center;
+  min-height: 258px;
+  padding: 8px 24px;
+  gap: 16px;
+  text-align: center;
+}
+.tiles .titles {
+  gap: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+}
+.tiles .original {
+  padding-block: 8px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 40px;
+}
+.tiles small {
+  padding-top: 8px;
+}

@@ -1,0 +1,156 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/ashtavakra-gita/9",
+  "url": "https://www.siva.sh/ashtavakra-gita/9",
+  "lite:kind": "chapter",
+  "position": 9,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/ashtavakra-gita"
+  },
+  "lite:totalVerses": 8,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/9/1",
+      "url": "https://www.siva.sh/ashtavakra-gita/9/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अष्टावक्र उवाच - कृताकृते च द्वन्द्वानि कदा शान्तानि कस्य वा।  एवं ज्ञात्वेह निर्वेदाद् भव त्यागपरोऽव्रती॥९- १॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sri Ashtavakra says: This is to be done and this should not be done, such confusions have never ended for anybody. Knowing this, be indifferent (neutral), be ascetic and don't follow such (ritualistic) rules."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/9/2",
+      "url": "https://www.siva.sh/ashtavakra-gita/9/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "कस्यापि तात धन्यस्य लोकचेष्टावलोकनात्।  जीवितेच्छा बुभुक्षा च बुभुत्सोपशमं गताः॥९- २॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Rare indeed, my son, is the lucky man whose observation of the world's behaviour has led to the extinction of his thirst for living, thirst for pleasure and thirst for knowledge."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/9/3",
+      "url": "https://www.siva.sh/ashtavakra-gita/9/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अनित्यं सर्वमेवेदं तापत्रयदूषितं।  असारं निन्दितं हेयमि- ति निश्चित्य शाम्यति॥९- ३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All this is impermanent and is surrounded by the three types of pain (body, luck and money). It is without any essence, contemptible and is to be abandoned. Only after deciding it firmly, peace is attained."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/9/4",
+      "url": "https://www.siva.sh/ashtavakra-gita/9/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "कोऽसौ कालो वयः किं वा यत्र द्वन्द्वानि नो नृणां।  तान्युपेक्ष्य यथाप्राप्तवर्ती सिद्धिमवाप्नुयात्॥९- ४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When was that age or time when there are no confusions for a person. So become indifferent to your doubts and attain happiness without much effort."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/9/5",
+      "url": "https://www.siva.sh/ashtavakra-gita/9/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "नाना मतं महर्षीणां साधूनां योगिनां तथा।  दृष्ट्वा निर्वेदमापन्नः को न शाम्यति मानवः॥९- ५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having seen the difference of opinions among the great sages, saints and yogis, who will not get detached and attain peace?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/9/6",
+      "url": "https://www.siva.sh/ashtavakra-gita/9/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "कृत्वा मूर्तिपरिज्ञानं चैतन्यस्य न किं गुरुः।  निर्वेदसमतायुक्त्या यस्तारयति संसृतेः॥९- ६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Knowing consciousness directly, a guru, who is unattached and neutral, will definitely lead others out of the cycle of birth and death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/9/7",
+      "url": "https://www.siva.sh/ashtavakra-gita/9/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "पश्य भूतविकारांस्त्वं भूतमात्रान् यथार्थतः।  तत्क्षणाद् बन्धनिर्मुक्तः स्वरूपस्थो भविष्यसि॥९- ७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If you would just see the transformations of the elements as nothing more than the elements, then you would immediately be freed from all bonds and established in your own nature."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/9"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/9/8",
+      "url": "https://www.siva.sh/ashtavakra-gita/9/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "वासना एव संसार इति सर्वा विमुंच ताः।  तत्त्यागो वासनात्यागा- त्स्थितिरद्य यथा तथा॥९- ८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Desires (attachment) create the world. Knowing it, shun all attachments. This detachment will lead to rejection of desires and you as consciousness will remain as you are."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/9"
+      }
+    }
+  ]
+}

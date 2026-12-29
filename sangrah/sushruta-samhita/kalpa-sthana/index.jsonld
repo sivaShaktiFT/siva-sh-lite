@@ -1,0 +1,62 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana",
+  "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana",
+  "lite:kind": "book",
+  "position": 5,
+  "name": "Kalpa Sthana",
+  "alternativeHeadline": "कल्पस्थानम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/sushruta-samhita"
+  },
+  "lite:totalChapters": 8,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/1",
+      "lite:sha256": "fdb5362373f9c2ab5033a41a6b09099c5280f978e9acba67e35821e4bb4129d8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/2",
+      "lite:sha256": "cff7e0673033953de311447b17412311f7743e5e1df8bf35b135533fb5b3a5ef"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/3",
+      "lite:sha256": "8cd5bac104d8b1ca57c98cd672d70711d5ffdc5671c8dfb8d6692bf25b9630e9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4",
+      "lite:sha256": "c5bdc7dee20110b1cda11fefc0ae7329a8c1f4d4139cf60926503b9e40bb8e16"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/5",
+      "lite:sha256": "e641fc5cd2f4ead088fb7c4b0a353d75af47a4f03f851e273c05abb8a305740f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/6",
+      "lite:sha256": "d21d9630ca779d6bcb184c71d693ef99ff3664b28b1eb175b2f1123db987719a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7",
+      "lite:sha256": "17ddc69c1db0e8d76077ee340f7d5a5bcf274ade79409a0d953f6718b65bfddb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8",
+      "lite:sha256": "9c3aae4a58778dd7368356ad13ed51326f7b237e9f9e78d4d9cc98dafad68f73"
+    }
+  ]
+}

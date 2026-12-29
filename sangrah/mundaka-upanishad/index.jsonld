@@ -1,0 +1,34 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/mundaka-upanishad",
+  "url": "https://www.siva.sh/mundaka-upanishad",
+  "lite:kind": "book",
+  "name": "Muṇḍakopaniṣad",
+  "alternativeHeadline": "मुण्डकोपनिषद्",
+  "lite:totalChapters": 3,
+  "lite:totalVerses": 65,
+  "lite:chapterLabel": "मुण्डक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mundaka-upanishad/1",
+      "lite:sha256": "58704992551489ce3089871a85370ad535191737354aa171fb2c06f1f3b7d8e4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mundaka-upanishad/2",
+      "lite:sha256": "8fad0d52ae5f1a527b3429aea925b202351a1de0afff84a1d81e89e5063f6f25"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/mundaka-upanishad/3",
+      "lite:sha256": "17307c710eaaf6e8f4df68083fd6dba8671d267208f9b2ed0013d90392a828bd"
+    }
+  ]
+}

@@ -1,0 +1,549 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/brahma-sutras/1/1",
+  "url": "https://www.siva.sh/brahma-sutras/1/1",
+  "lite:kind": "section",
+  "position": 1,
+  "name": "Section 1",
+  "alternativeHeadline": "खंड १",
+  "isPartOf": {
+    "@type": "Chapter",
+    "@id": "https://www.siva.sh/brahma-sutras/1"
+  },
+  "lite:totalVerses": 31,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/1",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ॐ अथातो ब्रह्मजिज्ञासा ॐ ॥ १.१.१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hence (is to be undertaken) thereafter a deliberation on Brahman."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/2",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "ॐ जन्माद्यस्य यतः ॐ ॥ १.१.२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That (is Brahman) from which (are derived) the birth etc., of this (universe)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/3",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "ॐ शास्त्रयोनित्वात् ॐ ॥ १.१.३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Brahman is omniscient) because of (Its) being the source of the scriptures. (Or) (Brahman is not known from any other source), since the scriptures are the valid means of Its knowledge."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/4",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "ॐ तत्तुसमन्वयात् ॐ ॥ १.१.४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But that Brahman (is known from the Upanishads), (It) being the object of their fullest import."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/5",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "ॐ ईक्षतेर्नाशब्दम् ॐ ॥ १.१.५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Pradhana of the Samkhyas is not the cause of the universe, because it is not mentioned in the Upanishads, which fact is clear from the foof seeing (or thinking)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/6",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "ॐ गौणश्चेन्नात्मशब्दात् ॐ ॥ १.१.६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If it be argued that the seeing is in a secondary sense, we say, not so, owing to the use of the word Self."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/7",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "ॐ तन्निष्ठस्य मोक्षोपदेशात् ॐ ॥ १.१.७॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Pradhana is not the meaning of the word “Self”), because liberation is promised for one who holds on to That."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/8",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "ॐ हेयत्वावचनाच्च ॐ ॥ १.१.८॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Pradhana has not been spoken of even indirectly), because there is no subsequent mention of its rejection, and (because that militates against the assertion at the beginning)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/9",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "ॐ स्वाप्ययात् ॐ ॥ १.१.९॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Because of the merger of the individual into his own Self."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/10",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "ॐ गतिसामान्यात् ॐ ॥ १.१.१०॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Because the knowledge (gathered from the various Upanishads) is the same (as regards Consciousness being the cause)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/11",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "ॐ श्रुतत्वाच्च ॐ ॥ १.१.११॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And because (Brahman is) revealed (as such) in the Upanishads."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/12",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "ॐ आनन्दमयोऽभ्यासात् ॐ ॥ १.१.१२॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Blissful One is the supreme Self on account of repetition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/13",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "ॐ विकारशब्दान्नेतिचेन्न प्राचुर्यात् ॐ ॥ १.१.१३॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " If it be argued that (the Blissful One) is not Brahman, owing to the use of a word (suffix) denoting modification, we say no, for the word is used in the sense of abundance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/14",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "ॐ तद्धेतुव्यपदेशाच्च ॐ ॥ १.१.१४॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For the further reason that Brahman is indicated as the source of Bliss."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/15",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "ॐ मान्त्रवर्णिकमेव च गीयते ॐ ॥ १.१.१५॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And the very Brahman spoken of in the mantra is declared in the Brahmana (portion explaining the mantra)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/16",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "ॐ नेतरोऽनुपपत्तेः ॐ ॥ १.१.१६॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The other is not the supreme Self, because that is illogical."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/17",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "ॐ भेदव्यपदेशाच्च ॐ ॥ १.१.१७॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And because of the assertion of the difference (between the individual soul and the supreme Self)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/18",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "ॐ कामाच्च नानुमानापेक्षा ॐ ॥ १.१.१८॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There can be no reliance on inference (for arriving at Pradhana) owing to (the mention of) desire."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/19",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "ॐ अस्मिन्नस्य च तद्योगं शास्ति ॐ ॥ १.१.१९॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Moreover, the scripture teaches the absolute identity of this one with this (One)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/20",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "ॐ अन्तस्तद्धर्मोपदेशात् ॐ ॥ १.१.२०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Being inside is God, His qualities having been taught."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/21",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "ॐ भेदव्यपदेशाच्चान्यः ॐ ॥ १.१.२१॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And God is different (from the individual being) owing to the mention of difference."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/22",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "ॐ आकाशस्तल्लिङ्गात् ॐ ॥ १.१.२२॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Space (Akasa) is Brahman, for Brahman’s indicatory mark is in evidence."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/23",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "ॐ अत एव प्राणः ॐ ॥ १.१.२३॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On that very ground, Prana (is Brahman)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/24",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "ॐ ज्योतिश्चरणाभिधानात् ॐ ॥ १.१.२४॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Light is Brahman because of the mention of feet."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/25",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "ॐ छन्दोऽभिधानान्नेतिचेन्न तथाचेतोऽर्पणनिगदात्तथा हि दर्शनम् ॐ ॥ १.१.२५॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " If it be objected that Brahman is not spoken of, because the mention is about a metre, we say, no, for the dedication of the mind is taught in that way; for similar instances are found elsewhere."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/26",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "ॐ भूतादिपादव्यपदेशोपपत्तेश्चैवम् ॐ ॥ १.१.२६॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " And this must be so, because this makes possible the representation of all the things etc., as a foot."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/27",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "ॐ उपदेशभेदान्नेति चेन्नोभयस्मिन्नप्यविरोधात् ॐ ॥ १.१.२७॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If it be argued that Brahman (of the earlier text) is not referred to here on account of the difference in the instruction, we say: No, because there is no contradiction in either case."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/28",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "ॐ प्राणस्तथानुगमात् ॐ ॥ १.१.२८॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Prana is Brahman, because it is comprehended thus."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/29",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "ॐ नवक्तुरात्मोपदेशादिति चेदध्यात्मसंबन्धभूमा ह्यस्मिन् ॐ ॥ १.१.२९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If it be argued that Prana is not Brahman, since the instruction is about the speaker’s own self, (then we say, no), for here is an abundance of reference to the inmost Self."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/30",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "ॐ शास्त्रदृष्ट्या तूपदेशो वामदेववत् ॐ ॥ १.१.३०॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But the instruction proceeds from a seer’s vision agreeing with scriptures, as in the case of Vamadeva."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/brahma-sutras/1/1/31",
+      "url": "https://www.siva.sh/brahma-sutras/1/1/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "ॐ जीवमुख्यप्राणलिङ्गान्नेति चेन्नोपासत्रैविद्यादाश्रितत्वादिह तद्योगात् ॐ ॥ १.१.३१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " If it be argued that Brahman is not spoken of here on account of the indications of the individual soul and the chief vital force, then that cannot be so, since this will lead to a threefold meditation. (Besides, Prana) is accepted (elsewhere) as meaning Brahman (because of the presence of Brahman’s characteristics), (and these are) in evidence here."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/brahma-sutras/1/1"
+      }
+    }
+  ]
+}

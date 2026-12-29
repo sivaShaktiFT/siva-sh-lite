@@ -1,0 +1,49 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/arthashastra/abaliyasa",
+  "url": "https://www.siva.sh/arthashastra/abaliyasa",
+  "lite:kind": "book",
+  "position": 12,
+  "name": "Concerning a Powerful Enemy",
+  "alternativeHeadline": "आबलीयस",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/arthashastra"
+  },
+  "lite:totalChapters": 5,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/1",
+      "lite:sha256": "0a7c9c09f28189d0713189aee1688a736d9e1bd3fd2fe5ce710135d17e7528e1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2",
+      "lite:sha256": "3ff96fbeb5111cca90fe9212b793f4cae1c3469afe59245da3b35020b0d49de9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/3",
+      "lite:sha256": "849d60116d859d2406e9200c96f3e8aab94dfe5dabf2d184fe529c596c5a7a36"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/4",
+      "lite:sha256": "c55ba56b7df64070cfc30a05a0c3c9cc92acb4e23c605cd18211d61e2a0e28aa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/5",
+      "lite:sha256": "e266de65a93c2425629fb66da126bb082fc9ca67d42e480436cf81fce9250d91"
+    }
+  ]
+}

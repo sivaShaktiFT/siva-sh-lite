@@ -1,0 +1,1671 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2",
+  "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2",
+  "lite:kind": "chapter",
+  "position": 2,
+  "name": "The medical treatment of wounds or sores",
+  "alternativeHeadline": "सद्योव्रणचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 97,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/1",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः सद्योव्रणचिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the medical treatment of recent or traumatic wounds or sores"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/2",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/3",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": " धन्वन्तरिर्धर्मभृतां वरिष्ठो वाग्विशारदः | विश्वामित्रसुतं  शिष्यमृषिं सुश्रुतमन्वशात् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dhanvantari, the best among those who uphold righteousness, and the eloquent one,  the disciple of Vishwamitra, and the sage Suśruta, is explained."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/4",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "नानाधारामुखैः शस्त्रैर्नानास्थाननिपातितैः | नानारूपा व्रणा ये स्युस्तेषां वक्ष्यामि लक्षणम् ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With various weapons from different sources, and those inflicted from various positions,  I will explain the characteristics of the wounds that have different forms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/5",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": " आयताश्चतुरस्राश्च त्र्यस्रा मण्डलिनस्तथा | अर्धचन्द्रप्रतीकाशा विशालाः कुटिलास्तथा ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are wounds that are rectangular, square, triangular, and circular in shape;  as well as those that are semi-circular, large, and crooked."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/6",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "शरावनिम्नमध्याश्च  यवमध्यास्तथाऽपरे | एवम्प्रकाराकृतयो भवन्त्यागन्तवो व्रणाः ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are also wounds that are of sharp, low, and middle types, and those in the middle of barley;  thus, there are many forms and shapes of wounds that occur."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/7",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "दोषजा वा स्वयं भिन्ना, न तु वैद्यनिमित्तजाः | भिषग्व्रणाकृतिज्ञो हि न मोहमधिगच्छति ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Wounds that arise from the doshas are inherently distinct; they are not caused by the physician. One who is knowledgeable about the forms of wounds does not fall into delusion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/8",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "भृशं दुर्दर्शरूपेषु व्रणेषु विकृतेष्वपि | अनन्ताकृतिरागन्तुः  स भिषग्भिः पुरातनैः ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even in wounds that are exceedingly difficult to observe, and those that are distorted,  the ancient physician is one who is an expert in the myriad forms of such wounds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/9",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "समासतो लक्षणतः षड्विधः परिकीर्तितः |  छिन्नं भिन्नं तथा विद्धं क्षतं पिच्चितमेव च ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In summary, six types of wounds are defined:  cut, torn, pierced, crushed, and also the one that is punctured."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/10",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "घृष्टमाहुस्तथा षष्ठं तेषां वक्ष्यामि लक्षणम् | तिरश्चीन ऋजुर्वाऽपि यो व्रणश्चायतो भवेत् ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The sixth type is known as ghṛṣṭa; I will describe its characteristics.  A wound that is either oblique or straight is classified as such."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/11",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "गात्रस्य पातनं चापि छिन्नमित्युपदिश्यते | कुन्तशक्त्यृष्टिखङ्गाग्रविषाणादिभिराशयः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The term \"cut off\" also refers to the falling of a body. The vital parts are affected by weapons such as kuntha, spear, sword, sword tip, horns, and similar implements."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/12",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "हतः  किञ्चित् स्रवेत्तद्धि भिन्नलक्षणमुच्यते | स्थानान्यामाग्निपक्वानां मूत्रस्य रुधिरस्य च ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If a small amount of blood flows out upon being struck, it is said to exhibit a distinct characteristic. The locations of urine and blood are influenced by the downward-moving fire."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/13",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "हृदुण्डुकः फुप्फुसश्च कोष्ठ इत्यभिधीयते | तस्मिन् भिन्ने रक्तपूर्णे ज्वरो दाहश्च जायते ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The heart, the lungs, and the abdomen are referred to as such. When they are injured and filled with blood, fever and burning sensations arise."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/14",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "मूत्रमार्गगुदास्येभ्यो रक्तं घ्राणाच्च गच्छति | मूर्च्छाश्वासतृडाध्मानमभक्तच्छन्द एव च ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Blood flows from the urinary tract, the anus, and through the nostrils; it causes fainting, breathlessness, and hiccups."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/15",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "विण्मूत्रवातसङ्गश्च स्वेदास्रावोऽक्षिरक्तता | लोहगन्धित्वमास्यस्य गात्रदौर्गन्ध्यमेव च ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The presence of urine, gas, and sweat, along with a flow of blood and blackening of the eyes, indicates a foul odor from the body and mouth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/16",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "हृच्छूलं पार्श्वयोश्चापि... | ... विशेषं चात्र मे शृणु | आमाशयस्थे रुधिरे रुधिरं छर्दयेत्  पुनः ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Heart pain occurs on the sides as well...  Listen carefully to the specifics here: Blood in the stomach will cause vomiting blood again."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/17",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "आध्मानमतिमात्रं च शूलं च भृशदारुणम् | पक्वाशयगते चापि रुजो गौरवमेव च ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bloating and extreme pain, as well as heaviness, occur when there is a disturbance in the abdomen."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/18",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "शीतता चाप्यधो नाभेः खेभ्यो रक्तस्य चागमः | अभिन्नेऽप्याशयेऽन्त्राणां खैः सूक्ष्मैरन्त्रपूरणम् ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Coolness and downward movement of blood from the navel occur; even when there is a rupture, the subtle filling of the organs takes place."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/19",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "पिहितास्ये घटे यद्वल्लक्ष्यते तस्य गौरवम् | सूक्ष्मास्यशल्याभिहतं यदङ्गं त्वाशयाद्विना ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the mouth is closed, the heaviness of the body is observed; if an organ is struck by a subtle instrument, it is without the involvement of the stomach."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/20",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "उत्तुण्डितं  निर्गतं वा तद्विद्धमिति निर्दिशेत् | नातिच्छिन्नं नातिभिन्नमुभयोर्लक्षणान्वितम् ||२०|| ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It should be indicated that when it is either raised or protruded, it is considered struck. It is not excessively cut or excessively broken, as both have their own characteristics."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/21",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "विषमं व्रणमङ्गे यत्तत् क्षतं त्वभिनिर्दिशेत् | प्रहारपीडनाभ्यां तु यदङ्गं पृथुतां गतम् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A wound that is uneven in the limb is indicated as a cut. However, when the limb has become swollen due to striking or pressure, it is termed as such."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/22",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "सास्थि तत् पिच्चितं विद्यान्मज्जरक्तपरिप्लुतम् | विगतत्वग्यदङ्गं हि सङ्घर्षादन्यथाऽपि वा ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A wound with a semblance of health that is filled with blood and marrow, and the affected part of the body devoid of skin, occurs due to a struggle or some other cause."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/23",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "उषास्रावान्वितं तत्तु घृष्टमित्युपदिश्यते | छिन्ने भिन्ने तथा विद्धे क्षते वाऽसृगतिस्रवेत् ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When it is accompanied by the flow of dawn, it is said to be struck; when cut, broken, or penetrated, blood flows out from the wound."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/24",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "रक्तक्षयाद्रुजस्तत्र करोति पवनो भृशम् | स्नेहपानं हितं तत्र तत्सेको विहितस्तथा ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The wind causes great pain there due to the depletion of blood. Therefore, the administration of oily drinks is beneficial there, and so is the application of oil."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/25",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "वेशवारैः सकृशरैः सुस्निग्धैश्चोपनाहनम् | धान्यस्वेदांश्च कुर्वीत स्निग्धान्यालेपनानि च ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should apply well-prepared ointments made from slimy substances and grains, and one should also perform the procedure of applying warm pastes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/26",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "वातघ्नौषधसिद्धैश्च स्नेहैर्बस्तिर्विधीयते | पिच्चिते च विघृष्टे च नातिस्रवति शोणितम् ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With medicinal oils that alleviate the vata dosha, the enema is administered; when applied and prepared correctly, it does not cause excessive bleeding."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/27",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "अगच्छति भृशं तस्मिन् दाहः पाकश्च जायते | तत्रोष्मणो निग्रहार्थं तथा दाहप्रपाकयोः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In that case, there is severe heat and cooking; this is to suppress the heat and the resultant burning sensation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/28",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "शीतमालेपनं कार्यं परिषेकश्च शीतलः | षट्स्वेतेषु यथोक्तेषु छिन्नादिषु समासतः ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Cooling applications are to be performed, and a cooling pour is to be done; this is to be done in the cases of the six mentioned, such as cuts and so on."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/29",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "ज्ञेयं समर्पितं सर्वं सद्योव्रणचिकित्सितम् | अत ऊर्ध्वं प्रवक्ष्यामि छिन्नानां तु चिकित्सितम् ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All that is to be known is dedicated to immediate wound treatment. Therefore, I will explain the treatment for cuts in detail."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/30",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "ये व्रणा विवृताः केचिच्छिरःपार्श्वावलम्बिनः | तान् सीव्येद्विधिनोक्तेन बध्नीयाद्गाढमेव च ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those wounds that are open and have hanging edges should be sutured tightly using the prescribed method."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/31",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "कर्णं स्थानादपहृतं स्थापयित्वा यथास्थितम् | सीव्येद्यथोक्तं तैलेन स्रोतश्चाभिप्रतर्पयेत् ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The ear, having been removed from its position, should be re-established in its place and sutured as instructed, while the oil should be applied to nourish the tissues."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/32",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "कृकाटिकान्ते छिन्ने तु गच्छत्यपि समीरणे | सम्यङ्निवेश्य बध्नीयात् सीव्येच्चापि निरन्तरम् ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the cut is on the neck, the air should still enter. It should be properly positioned and secured; suturing should also be done continuously."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/33",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "आजेन सर्पिषा चैवं परिषेकं तु कारयेत् | उत्तानोऽन्नं समश्नीयाच्छयीत च सुयन्त्रितः ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With ghee, one should perform the anointment. The upright person should eat food that is properly arranged and also drink chilled water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/34",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "शाखासु पतितांस्तिर्यक् प्रहारान् विवृतान् भृशम् | सीव्येत् सम्यङ्निवेश्याशु सन्ध्यस्थीन्यनुपूर्वशः ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who have fallen sideways from the branches, with wounds opened up severely, should be stitched carefully, placing them back in position, one after another, without delay."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/35",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "बद्ध्वा वेल्लितकेनाशु ततस्तैलेन सेचयेत् | चर्मणा गोफणाबन्धः कार्यो यो वा हितो भवेत् ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having tied it with a quick knot, it should be bathed with that oil. A bandage of skin should be applied, which will be beneficial."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/36",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "पृष्ठे व्रणो यस्य भवेदुत्तानं शाययेत्तु तम् | अतोऽन्यथा चोरसिजे शाययेत् पुरुषं व्रणे ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If a person has a wound on their back, they should be laid face up. Otherwise, if the wound is on the chest, the person should be laid in a way suitable for the chest wound."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/37",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": " छिन्नां निःशेषतः शाखां दग्ध्वा तैलेन बुद्धिमान् | बध्नीयात् कोशबन्धेन प्राप्तं कार्यं च रोपणम् ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The completely severed limb should be cauterized with oil by a wise physician. It should be bound securely using a bandage, and the treatment should aim at promoting healing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/38",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "चन्दनं पद्मकं रोध्रमुत्पलानि प्रियङ्गवः | हरिद्रा मधुकं चैव पयः स्यादत्र चाष्टमम् ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sandalwood, red sandalwood, lodhra, blue lotuses, priyangu, turmeric, liquorice, and milk should be used here as the eighth remedy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/39",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "तैलमेभिर्विपक्वं तु प्रधानं व्रणरोपणम् | चन्दनं कर्कटाख्या च सहे मांस्याह्वयाऽमृता ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Oil prepared with these ingredients is the main remedy for healing wounds. Sandalwood, karkatākhya, along with sahā and māṁsyāhvayā (amritā), should be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/40",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "हरेणवो मृणालं च त्रिफला पद्मकोत्पले | त्रयोदशाङ्गं त्रिवृतमेतद्वा पयसाऽन्वितम् ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Harenu, lotus stalk, triphala, red and blue lotuses, and this thirteen-part mixture along with trivrit should be prepared with milk."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/41",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "तैलं विपक्वं सेकार्थे हितं तु व्रणरोपणे | अत ऊर्ध्वं प्रवक्ष्यामि भिन्नानां तु चिकित्सितम् ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Oil prepared with these ingredients is beneficial for healing wounds and can be used for fomentation. Now, I shall further explain the treatment for punctured wounds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/42",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "भिन्नं नेत्रमकर्मण्यमभिन्नं लम्बते तु यत् | तन्निवेश्य यथास्थानमव्याविद्धसिरं शनैः ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A damaged eye that has become non-functional or an intact eye that hangs loose should be carefully placed back in its original position, ensuring that no veins are disrupted in the process."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/43",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "पीडयेत् पाणिना सम्यक् पद्मपत्त्रान्तरेण तु | ततोऽस्य तर्पणं कार्यं नस्यं चानेन सर्पिषा ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It should be gently pressed with the hand using the edge of a lotus petal. Afterward, the eye should be nourished, and nasal drops of ghee should be administered."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/44",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "आजं घृतं क्षीरपात्रं मधुकं चोत्पलानि च | जीवकर्षभकौ चैव पिष्ट्वा सर्पिर्विपाचयेत् ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ajā (goat's) ghee, milk, Madhuka, blue lotuses, Jivaka, and Rishabhaka should be ground and then cooked with ghee."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/45",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "सर्वनेत्राभिघाते तु सर्पिरेतत् प्रशस्यते | उदरान्मेदसो वर्तिर्निर्गता यस्य देहिनः ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of injuries to all the eyes, this (ghee) is highly recommended, especially when the fat is extracted from the abdomen of the person."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/46",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "कषायभस्ममृत्कीर्णां बद्ध्वा सूत्रेण सूत्रवित् | अग्नितप्तेन शस्त्रेण छिन्द्यान्मधुसमायुतम् ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having bound the powder of the astringent and ashes in a thread by an expert, it should be cut with a weapon heated by fire and mixed with honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/47",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "बद्ध्वा व्रणं सुजीर्णेऽन्ने सर्पिषः पानमिष्यते | स्नेहपानादृते चापि पयःपानं विधीयते ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After binding the wound, a drink of clarified butter should be offered with well-digested food. Besides the oil drink, the drinking of milk is also prescribed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/48",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "शर्करामधुयष्टिभ्यां लाक्षया वा श्वदंष्ट्रया | चित्रासमन्वितं चैव रुजादाहविनाशनम् ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A mixture of sugar, honey, and lac or with the teeth of a dog, when combined with colorful substances, alleviates pain and destroys heat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/49",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "आटोपो मरणं वा स्याच्छूलो वाऽच्छिद्यमानया | मेदोग्रन्थौ तु यत्तैलं वक्ष्यते तच्च योजयेत् ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If there is an obstruction or a condition that may lead to death, or if there is severe pain caused by a wound, the oil that is discussed regarding the thickening of fat should be applied."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/50",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "त्वचोऽतीत्य सिरादीनि भित्त्वा वा परिहृत्य वा | कोष्ठे प्रतिष्ठितं शल्यं कुर्यादुक्तानुपद्रवान् ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should perform the procedures mentioned for the ailments by either cutting through or avoiding the skin, and addressing the foreign object lodged in the cavity."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/51",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "तत्रान्तर्लोहितं पाण्डुं शीतपादकराननम् | शीतोच्छ्वासं रक्तनेत्रमानद्धं च विवर्जयेत् ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There, one should avoid the internal presence of the red and pale, those with cold feet and faces, those with cold breaths, and those with bloodshot eyes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/52",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "आमाशयस्थे रुधिरे वमनं पथ्यमुच्यते | पक्वाशयस्थे देयं च विरेचनमसंशयम् ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vomiting is recommended for blood located in the stomach, while purgation is undoubtedly prescribed for blood located in the intestines."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/53",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "आस्थापनं च निःस्नेहं कार्यमुष्णैर्विशोधनैः | यवकोलकुलत्थानां निःस्नेहेन रसेन च ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, the patient should be given an ununctuous enema using hot purificatory substances, along with an ununctuous soup made from barley, jujube, and horsegram."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/54",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "भुञ्जीतान्नं यवागूं वा पिबेत् सैन्धवसंयुताम् | अतिनिःस्रुतरक्तो वा भिन्नकोष्ठः पिबेदसृक् ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should consume food like barley gruel or drink water mixed with rock salt. If there is excessive bleeding or a ruptured abdomen, he should drink water with blood."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/55",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "स्वमार्गप्रतिपन्नास्तु यस्य विण्मूत्रमारुताः | व्युपद्रवः स भिन्नेऽपि कोष्ठे जीवति मानवः ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person whose natural passages are obstructed by urine and wind, yet remains alive despite a ruptured abdomen, is considered to be afflicted by disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/56",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "अभिन्नमन्त्रं निष्क्रान्तं प्रवेश्यं नान्यथा भवेत् | पिपीलिकाशिरोग्रस्तं तदप्येके वदन्ति तु ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "An unobstructed, uninjured person who enters should not experience anything else. Some say that it resembles a person afflicted by the bite of an ant."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/57",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "प्रक्षाल्य पयसा दिग्धं तृणशोणितपांशुभिः | प्रवेशयेत् कृत्तनखो घृतेनाक्तं शनैः शनैः ||५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The area should be washed with milk, smeared with grass, blood, and earth. The one with cut nails should enter slowly with ghee at night."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/58",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "प्रवेशयेत् क्षीरसिक्तं शुष्कमन्त्रं घृताप्लुतम् | अङ्गुल्याऽभिमृशेत् कण्ठं जलेनोद्वेजयेदपि ||५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The dry mantra should be entered with milk and ghee smeared on it. One should touch the throat with a finger and even cause agitation with water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/59",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "हस्तपादेषु  सङ्गृह्य समुत्थाप्य  महाबलाः | भवत्यन्तःप्रवेशस्तु यथा निर्धुनुयुस्तथा ||५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Grasping the hands and feet, the very strong (person) should lift (the patient) up; the internal entry should be done as if shaking (the patient)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/60",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "तथाऽन्त्राणि विशन्त्यन्तः स्वां कलां पीडयन्ति च | व्रणाल्पत्वाद्बहुत्वाद्वा दुष्प्रवेशं भवेत्तु यत् ||६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, (the instruments) enter the interior, causing pain to their own part; (this) can be due to the smallness or largeness of the wound, leading to difficult entry."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/61",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "तदापाट्य प्रमाणेन भिषगन्त्रं प्रवेशयेत् | यथास्थानं निविष्टे च व्रणं सीव्येदतन्द्रितः ||६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, according to the prescribed measurement, the physician should introduce (the instrument) into the wound; once positioned correctly, he should suture the wound without delay."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/62",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "स्थानादपेतमादत्ते प्राणान् गुपितमेव वा | वेष्टयित्वा तु पट्टेन घृतसेकं प्रदापयेत् ||६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should wrap the patient securely and apply the ghee by pouring it over, ensuring that the life is preserved, whether it is being concealed or not."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/63",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "घृतं पिबेत् सुखोष्णं च चित्रातैलसमन्वितम् | मृदुक्रियार्थं शकृतो वायोश्चाधःप्रवृत्तये ||६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should drink lukewarm and pleasant ghee mixed with medicinal oils for softening the body, and to encourage the downward movement of the wind."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/64",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "ततस्तैलमिदं कुर्याद्रोपणार्थं चिकित्सकः | त्वचोऽश्वकर्णधवयोर्मोचकीमेषशृङ्गयोः ||६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, for the healing process (Ropana), a medicated oil should be applied to the wound. This oil is prepared from the bark of the Asvakarna, Dhava, Shalmali, Mesha-shringi, Shallaki, Arjuna, Vidari, and Kshiri trees, along with Vala roots."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/65",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "शल्लक्यर्जुनयोश्चापि विदार्याः क्षीरिणां तथा | बलामूलानि चाहृत्य तैलमेतैर्विपाचयेत् ||६५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should also include the roots of Shallaki and Arjuna, along with milky plants and Bala roots. After gathering these ingredients, the oil should be prepared by cooking them together."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/66",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "व्रणं संरोपयेत्तेन वर्षमात्रं यतेत च | पादौ निरस्तमुष्कस्य जलेन प्रोक्ष्य चाक्षिणी ||६६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should heal the wound and strive for a year. After sprinkling the feet and eyes of a person whose testicles have been removed with water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/67",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "प्रवेश्य तुन्नसेवन्या मुष्कौ सीव्येत्ततः परम् | कार्यो गोफणिकाबन्धः कट्यामावेश्य  यन्त्रकम् ||६७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The scrotum should be bandaged in the shape of a Gophana-Vandha, and a restraining apparatus (Ghatta-Yantra) should be placed around the waist of the patient to guard against oscillation or hanging down."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/68",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "न कुर्यात् स्नेहसेकं च तेन क्लिद्यति हि व्रणः | कालानुसार्यागुर्वेलाजातीचन्दनपद्मकैः ||६८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should not apply unguent oil, for the wound indeed becomes moist. According to the time, it should be treated with the oils of the varieties of agurvelā, jātī, sandalwood, and lotus."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/69",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "शिलादार्व्यमृतातुत्थैस्तैलं कुर्वीत रोपणम् | शिरसोऽपहृते शल्ये बालवर्तिं निवेशयेत् ||६९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should prepare the oil from stone, wood, and the essence of immortality for healing. In case of a head injury, a young shoot should be placed in the area where the foreign object was removed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/70",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "बालवर्त्यामदत्तायां मस्तुलुङ्गं व्रणात् स्रवेत् | हन्यादेनं ततो वायुस्तस्मादेवमुपाचरेत् ||७०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A plug of hair should be inserted into a wound on the head, after having extracted the foreign matter therefrom, with a view to arrest the exuding of the brain matter (Mastulunga) which invariably proves fatal to the patient through the aggravation of the deranged Vayu in consequence thereof."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/71",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/71",
+      "position": 71,
+      "inLanguage": "sa",
+      "text": "व्रणे रोहति चैकैकं शनैर्बालमपक्षिपेत् |  गात्रादपहृतेऽन्यस्मात् स्नेहवर्तिं प्रवेशयेत् ||७१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the wound, a plug of hair should be inserted gradually, and a greasy plug should be applied to any other part of the body from where flesh has been removed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/72",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/72",
+      "position": 72,
+      "inLanguage": "sa",
+      "text": "कृते निःशोणिते चापि विधिः सद्यःक्षते हितः | दूरावगाढाः सूक्ष्माः स्युर्ये व्रणास्तान् विशोणितान् ||७२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the bleeding has stopped, the prescribed treatment for fresh wounds is beneficial. For those wounds that are deep, far-reaching, or minute, and do not bleed, a different approach should be followed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/73",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/73",
+      "position": 73,
+      "inLanguage": "sa",
+      "text": "कृत्वा सूक्ष्मेण नेत्रेण चक्रतैलेन तर्पयेत् | समङ्गां रजनीं पद्मां त्रिवर्गं तुत्थमेव च ||७३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After inspecting with a fine instrument, the wound should be nourished with Chakra oil, along with medicinal herbs such as Samanga, Rajani (turmeric), Padma (lotus), Trivarga, and Tuttha (copper sulfate)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/74",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/74",
+      "position": 74,
+      "inLanguage": "sa",
+      "text": "विडङ्गं कटुकां पथ्यां गुडूचीं सकरञ्जिकाम् | संहृत्य विपचेत् काले तैलं रोपणमुत्तमम् ||७४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should collect Vidanga, Katuka, Pathya (Haritaki), Guduchi, and Karanja, and cook these together in oil at the appropriate time to prepare an excellent healing oil for wounds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/75",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/75",
+      "position": 75,
+      "inLanguage": "sa",
+      "text": "तालीशं पद्मकं मांसी हरेण्वगुरुचन्दनम् | हरिद्रे पद्मबीजानि सोशीरं मधुकं च तैः ||७५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Talisha, Padmaka, Mansi, Harenva, Aguru, Sandalwood, Turmeric, Lotus seeds, Ushira, and Licorice should be collected together."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/76",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/76",
+      "position": 76,
+      "inLanguage": "sa",
+      "text": "पक्वं सद्योव्रणेषूक्तं तैलं रोपणमुत्तमम् | क्षते क्षतविधिः कार्यः पिच्चिते भग्नवद्विधिः ||७६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The oil that is prepared from the immediately healing wound is the best for healing. For a wound, the treatment should be applied, and for a cut, the procedure is to be followed as described for a broken wound."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/77",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/77",
+      "position": 77,
+      "inLanguage": "sa",
+      "text": "घृष्टे रुजो निगृह्याशु चूर्णैरुपचरेद्व्रणम् |  विश्लिष्टदेहं पतितं मथितं हतमेव च ||७७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The wound should be treated immediately with powders if it is lacerated, painful, and has fallen from a weakened body, or if it is crushed or severely damaged."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/78",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/78",
+      "position": 78,
+      "inLanguage": "sa",
+      "text": "वासयेत्तैलपूर्णायां द्रोण्यां मांसरसाशनम् | अयमेव विधिः कार्यः क्षीणे मर्महते तथा ||७८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In a vessel filled with oil, one should prepare a meat soup. This method should be followed for treating wounds with diminished vital energy, especially those that affect vital points."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/79",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/79",
+      "position": 79,
+      "inLanguage": "sa",
+      "text": "रोपणे सपरीषेके पाने च व्रणिनां सदा | तैलं घृतं वा संयोज्यं शरीरर्तूनवेक्ष्य हि ||७९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For healing, one should always mix oil or ghee with a suitable medicated liquid while considering the body’s seasonal condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/80",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/80",
+      "position": 80,
+      "inLanguage": "sa",
+      "text": "घृतानि यानि वक्ष्यामि यत्नतः पित्तविद्रधौ | सद्योव्रणेषु देयानि तानि वैद्येन जानता ||८०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The ghee that I will mention should be given carefully to pacify Pitta in acute wounds; these should be known by the physician."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/81",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/81",
+      "position": 81,
+      "inLanguage": "sa",
+      "text": "सद्यःक्षतव्रणं वैद्यः सशूलं परिषेचयेत् | सर्पिषा नातिशीतेन बलातैलेन वा पुनः ||८१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should pour lukewarm ghee over an acute wound with pain, using either medicated ghee that is not excessively hot or strong oil."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/82",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/82",
+      "position": 82,
+      "inLanguage": "sa",
+      "text": "समङ्गां रजनीं पद्मां पथ्यां तुत्थं सुवर्चलाम् | पद्मकं रोध्रमधुकं विडङ्गानि हरेणुकाम् ||८२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The collection includes Samangā, Rājanī, Padmā, Pathyā, Tuttha, Suvarchalā, Padmaka, Lodhra, Licorice, and Vidanga."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/83",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/83",
+      "position": 83,
+      "inLanguage": "sa",
+      "text": "तालीशपत्रं नलदं चन्दनं पद्मकेशरम् | मञ्जिष्ठोशीरलाक्षाश्च क्षीरिणां चापि पल्लवान् ||८३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The leaves of the palm tree, Nalada, sandal, filaments of lotus, Manjishtha, Ushira, lac, and sprouts of milky plants."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/84",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/84",
+      "position": 84,
+      "inLanguage": "sa",
+      "text": "प्रियालबीजं तिन्दुक्यास्तरुणानि फलानि च | यथालाभं समाहृत्य तैलमेभिर्विपाचयेत् ||८४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The seeds of Priyala, the tender fruits of Tinduka, and whatever else is available should be collected and oil should be prepared from them by cooking."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/85",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/85",
+      "position": 85,
+      "inLanguage": "sa",
+      "text": "सद्योव्रणानां सर्वेषामदुष्टानां तु रोपणम् | कषायमधुराःशीताः क्रियाः स्निग्धाश्च योजयेत् ||८५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For all acute wounds that are troublesome, healing should be done using sweet, cold, and unctuous preparations mixed with decoctions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/86",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/86",
+      "position": 86,
+      "inLanguage": "sa",
+      "text": "सद्योव्रणानां सप्ताहं पश्चात् पूर्वोक्तमाचरेत् | दुष्टव्रणेषु कर्तव्यमूर्ध्वं चाधश्च शोधनम् ||८६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After a week, one should follow the previously mentioned treatment for acute wounds. In the case of chronic wounds, cleansing should be done both from above and below."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/87",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/87",
+      "position": 87,
+      "inLanguage": "sa",
+      "text": "विशोषणं तथाऽऽहारः शोणितस्य च मोक्षणम् | कषायं राजवृक्षादौ सुरसादौ च धावनम् ||८७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Cleansing, as well as diet, should be focused on the removal of blood. Decoctions should be made from Rajavriksha and Surasa for this purpose."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/88",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/88",
+      "position": 88,
+      "inLanguage": "sa",
+      "text": "तयोरेव कषायेण तैलं शोधनमिष्यते | क्षारकल्पेन  वा तैलं क्षारद्रव्येषु साधितम् ||८८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The oil purified with the decoction of those two is considered purifying, or the oil prepared with alkali substances according to the alkali preparation method."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/89",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/89",
+      "position": 89,
+      "inLanguage": "sa",
+      "text": "द्रवन्ती चिरबिल्वश्च दन्ती चित्रकमेव च | पृथ्वीका निम्बपत्राणि कासीसं तुत्थमेव च ||८९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dravanti, Chirabilva, Danti, Chitraka, Prithvika, Nimbapatra, Kasisa, and Tuttha should be collected together."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/90",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/90",
+      "position": 90,
+      "inLanguage": "sa",
+      "text": "त्रिवृत्तेजोवती नीली हरिद्रे सैन्धवं तिलाः | भूमिकदम्बः सुवहा शुकाख्या लाङ्गलाह्वया ||९०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Trivrit, Jevanti, Neeli, Turmeric, Saindhava (rock salt), Til (sesame), Bhumikadamba, Suvaha, and Shukakha (a kind of shrub) also known as Langala should be collected together."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/91",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/91",
+      "position": 91,
+      "inLanguage": "sa",
+      "text": "नैपाली जालिनी चैव मदयन्ती मृगादनी | सुधामूर्वार्ककीटारिहरितालकरञ्जिकाः ||९१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Nepali, Jalini, Madayanti, Mrigadani, Sudha, Moorva, Arka, Keetari, Haritaki, and Karanjika should also be collected together."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/92",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/92",
+      "position": 92,
+      "inLanguage": "sa",
+      "text": "यथोपपत्ति कर्तव्यं तैलमेतैस्तु शोधनम् | घृतं वा यदि वा प्राप्तं कल्काः संशोधनास्तथा ||९२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The oil should be purified with these, or if clarified butter or any other (medicinal substance) is available, it should also be used as a remedy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/93",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/93",
+      "position": 93,
+      "inLanguage": "sa",
+      "text": "सैन्धवत्रिवृदेरण्डपत्रकल्कस्तु वातिके | त्रिवृद्धरिद्रामधुककल्कः पैत्ते तिलैर्युतः ||९३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The paste of salt, Triphala, and the leaves of the Triphala tree should be used for Vata-type wounds; while for Pitta-type wounds, the paste of Triphala, honey, and sesame should be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/94",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/94",
+      "position": 94,
+      "inLanguage": "sa",
+      "text": "कफजे तिलतेजोह्वादन्तीस्वर्जिकचित्रकाः | दुष्टव्रणविधिः कार्यो मेहकुष्ठव्रणेष्वपि  ||९४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For Kapha-type wounds, the paste of sesame, Tejovati, Danti, and Swarja is to be used; the same treatment should be applied for difficult wounds, including those caused by Meha and Kushta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/95",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/95",
+      "position": 95,
+      "inLanguage": "sa",
+      "text": " षड्विधः प्राक् प्रदिष्टो यः सद्योव्रणविनिश्चयः | नातः शक्यं परं वक्तुमपि निश्चितवादिभिः ||९५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The six types of wounds have been previously described; they cannot be further elaborated upon even by those who are certain about them."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/96",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/96",
+      "position": 96,
+      "inLanguage": "sa",
+      "text": "उपसर्गैर्निपातैश्च तत्तु पण्डितमानिनः | केचित् संयोज्य भाषन्ते बहुधा मानगर्विताः ||९६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some learned individuals, proud of their knowledge, speak in various ways about this, combining different complications and afflictions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/97",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2/97",
+      "position": 97,
+      "inLanguage": "sa",
+      "text": "बहु तद्भाषितं तेषां षट्स्वेष्वेवावतिष्ठते | विशेषा इव सामान्ये षट्त्वं तु परमं मतम् ||९७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among those various statements, the six remain consistent, suggesting that while there may be distinctions, the essence of the six is ultimately the most profound understanding."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/2"
+      }
+    }
+  ]
+}

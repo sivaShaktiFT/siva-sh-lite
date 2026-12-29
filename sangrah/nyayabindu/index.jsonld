@@ -1,0 +1,30 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/nyayabindu",
+  "url": "https://www.siva.sh/nyayabindu",
+  "lite:kind": "book",
+  "name": "Nyāyabindu",
+  "alternativeHeadline": "न्यायबिन्दुः",
+  "lite:totalChapters": 3,
+  "lite:totalVerses": 209,
+  "lite:chapterLabel": "परिच्छेद",
+  "lite:verseLabel": "सूत्र",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/nyayabindu/1",
+      "lite:sha256": "3e04623d56bf55b442c28e5fe343325b975c3c06593d105f8487ef5f71ac7dfe"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/nyayabindu/2",
+      "lite:sha256": "b5bad83273eb283611f6d9af6fbf4d4dabc5cc3be8a3abd60acdfd2568752cef"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+import{y,a,W,se,p,d,C}from"../../index-ab174qsk.js";import{t}from"../../index-skdrw5pc.js";var i=t("sandhi_join"),n=t("sandhi_split"),s=t("segment");export{W as BoundaryPairs,p as CellTransitions,C as MarkedVowels,d as WordTransitions,a as citationWords,se as padaccheda,y as privativeDivisions,i as sandhiJoin,n as sandhiSplit,s as segment};

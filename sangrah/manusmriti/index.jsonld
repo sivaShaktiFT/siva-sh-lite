@@ -1,0 +1,80 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/manusmriti",
+  "url": "https://www.siva.sh/manusmriti",
+  "lite:kind": "book",
+  "name": "Manusmriti",
+  "alternativeHeadline": "मनुस्मृति",
+  "lite:totalChapters": 12,
+  "lite:totalVerses": 2684,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/manusmriti/1",
+      "lite:sha256": "67ae6a09ebadb5927f5d35ca50d4433652afc2812aae72330a885f8e3a41bba5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/manusmriti/2",
+      "lite:sha256": "413e6c528a81923521190efe2fd02763ceef952a767fe730b032c9bb15de5baf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/manusmriti/3",
+      "lite:sha256": "db23897279f748b7f319d76b826f2f005e77cc8ac7a0716b658facf90fcb86d2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/manusmriti/4",
+      "lite:sha256": "36d10cd2c8c977dd4e797c61aa017d8325fca84977dba3ad42a3569a0dd3853b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/manusmriti/5",
+      "lite:sha256": "d933c58a6a57eb8254c81fb3af6d34e10586ae3909f498710b4ad297190a7b4c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/manusmriti/6",
+      "lite:sha256": "d0319996104945996690e4df0e50b8a4df2a1ededd410fbce19d425553df3fff"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/manusmriti/7",
+      "lite:sha256": "3fd8de997592fea42696691b2b663b20df83e141ba477c2e100d592ae6f2cc6a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/manusmriti/8",
+      "lite:sha256": "f060e2cacceab63669761f70ce981471c8e761d7cb18e5dfed7e2fc34af52223"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/manusmriti/9",
+      "lite:sha256": "9cfa5f2b254fcd36ea0f25cf9c1f47787c6944406604d8f8221d0fcad642bd10"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/manusmriti/10",
+      "lite:sha256": "27e07fb965693464d29c98959216f8ca0c899cd6f0a90e6059b280efdb0a30f2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/manusmriti/11",
+      "lite:sha256": "02655be84ea97e43bb0bd6f82187ff3fe9488391de004f2f1de7314728e4da2a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/manusmriti/12",
+      "lite:sha256": "f164b7d6c43031cc917d448f17b15092f397d29817db16b9342a4f6abd903307"
+    }
+  ]
+}

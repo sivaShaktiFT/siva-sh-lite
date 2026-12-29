@@ -1,0 +1,362 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4",
+  "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4",
+  "lite:kind": "chapter",
+  "position": 4,
+  "name": "Dhamargava Kalpa Adhyaya [Pharmaceutical preparations of Dhamargava] ",
+  "alternativeHeadline": "धामार्गवकल्पः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana"
+  },
+  "lite:totalVerses": 20,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/1",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो धामार्गवकल्पं व्याख्यास्यामः||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter \"Dhamargava kalpa\" (Pharmaceutical preparations of Dhamargava)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/2",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इति ह स्माह भगवानात्रेयः||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Atreya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/3",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "कर्कोटकी कोठफला महाजालिनिरेव च| धामार्गवस्य पर्याया राजकोशातकी तथा||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Synonyms] Karkotaki, kothaphala, mahajalini and rajakosataki are the synonyms of dhamargava."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/4",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "गरे गुल्मोदरे कासे वाते श्लेष्माशयस्थिते| कफे च कण्ठवक्रस्थे कफसञ्चयजेषु च||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Indications] It should be used in conditions of gara (artificial poison), gulma, udara (GIT problems), kasa (cough), vata situated in the seat of kapha, kapha located in throat and mouth, diseases caused by accumulation of kapha and other stable and severe diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/5",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "रोगेष्वेषु प्रयोज्यं स्यात् स्थिराश्च गुरवश्च ये फलं पुष्पं प्रवालं च विधिना तस्य संहरेत्||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Fruits, flowers and tender leaves of the plant should be collected by the method said earlier."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/6",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "प्रवालस्वरसं शुष्कं कृत्वा च गुलिकाः पृथक्| कोविदारादिभिः पेयाः कषायैर्मधुकस्य च||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Different preparations] The juice of tender leaves is dried and made into pills which should be administered along with the decoction prepared out of any one of the drug from kovidaradi gana or madhuka (Glycyrrhiza glabra Linn.)   [Note: Kovidaradi gana: Kovidaradi drugs include rakta kanchanara (Bauhinia variegata Linn.), shweta kanchanara (Bauhinia purpurea Linn.), kadamba (Anthocephalus indicus Miq.), jalaveta (Salix tetrasperma), kundaru (Boswellia serrata Roxb.), shanapushpi (Crotolaria verrucosa Linn.), madara (Calotropis procera Ait. R. Br.), apamarga (Achyranthes aspera Linn.). Total nine preparations are enlisted depending on nine decoction prepared. Out of which eight decoctions are prepared from each eight drugs of kovidaradi gana and one decoction prepared from madhuka (Glycyrrhiza glabra Linn).]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/7",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "पुष्पादिषु पयोयोगाश्चत्वारः पञ्चमी सुरा| पूर्ववत्जीर्णशुष्काणामतः कल्पः प्रवक्ष्यते||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Four preparations are of milk using flower etc. and the fifth one employs wine as said earlier. Now, I would say the preparations of over ripened and dry fruits. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/8",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "मधुकस्य कषायेण बीजकण्ठोद्धृतं फलम्| सगुडं व्युषितं रात्रिं कोविदारादिभिस्तथा||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " The meshy /fibrous fruit core containing seeds should be taken out and the fruit should be stuffed with jiggery for the whole night. Next morning it should be given with the decoction of madhuka or any one of the kovidaradi drugs in the ailments like gulma, udara and the disorders of kapha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/9",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "दद्याद्गुल्मोदरार्तेभ्यो ये चाप्यन्ये कफामयाः| दद्यादन्नेन संयुक्तं छर्दिहृद्रोगशान्तये||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The fruit should be given mixed with food to alleviate vomiting and heart disease. [Note: Collection of fruits: Fruits of dhamargava are plucked in spring or autumn season when there are abundant flowers that are growing on flat, even lands that are well nurtured by the kusha and rohisa. These plants should not be grown directly in sun, and neither along the river bank nor has chasms and crevices or anthills. The fruits themselves ought to be fully developed, ripen and with their juice well formed. A wise physician picking up such fruits should place them covered in a granary of yava or that of the husks for seven nights. (Bhela Samhita)]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/10",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "चूर्णैर्वाऽप्युत्पलादीनि भावितानि प्रभूतशः| रसक्षीरयवाग्वादितृप्तो घ्रात्वा वमेत् सुखम्||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One after being saturated with meat soup, milk, gruel etc. vomits easily by inhaling the flowers of water lily etc. impregnated profusely with the fine powder of dhamargava fruits."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/11",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "चूर्णीकृतस्य वर्तिं वा कृत्वा बदरसम्मिताम्| विनीयाञ्जलिमात्रे तु पिबेद्गोऽश्वशकृद्रसे ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Caplets of the size of kola (jujuba) fruit made of the powder of fruits should be taken after dissolving in 160 ml of the juice of cow dung or horse dung."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/12",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "पृषतर्ष्यकुरङ्गाह्वगजोष्ट्राश्वतराविके| श्वदंष्ट्रखरखङ्गानां चैवं पेया शकृद्रसे ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly it should be taken in the juice of feces of (prasata, rsya, kuranga, gaja, ustra, ashvatara, avi, shvadanstra, khara and khadaganama)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/13",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "जीवकर्षभकौ वीरामात्मगुप्तां शतावरीम्| काकोलीं श्रावणीं मेदां महामेदां मधूलिकाम्||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Jivaka (Microstylis musifera Ridley), rishabhaka (Microstylis wallichii Linn.), vira (Vetiveria zizanioides Linn.), atmagupta (Mucuna prurita Hook.), shatavari (Asparagus racemosus Wild.), kakoli (Roscoca procera Wall.), shravani (Sphaeranthus indicus Linn.), meda (Polygonatum airrhifolium Royle), mahameda (Polygonatum airrhifolium Royle and other species)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/14",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "एकैकशोऽभिसञ्चूर्ण्य सह धामार्गवेण ते| शर्करामधुसंयुक्ता लेहा हृद्दाहकासिनाम्||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "madhulika (jala mulethi, murva) each powdered separately and mixed with dhamargava is taken with sugar and honey as linctus in case of heart burning and cough. Kapha associated with aggravated pitta it should be taken with lukewarm water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/15",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "सुखोदकानुपानाः स्युः पित्तोष्मसहिते कफे धान्यतुम्बुरुयूषेण कल्कः सर्वविषापहः||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Paste of dhamargava taken with the soup of the seeds of dhanyaka (Coriandrum sativum Linn. Tumburu (Zanthoxylum alatum Roxb.) alleviates all poisons. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/16",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "जात्याः सौमनसायिन्या रजन्याश्चोरकस्य च| वृश्चीरस्य महाक्षुद्रसहाहैमवतस्य च||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Powder of one or two fruits of dhamargava is added in decoction prepared out of any one of these drugs – jati (Jasminum grandiflorum Linn.), saumanasayini, Haridra (Curcuma longa Linn.), choraka (Angelica glauca Edgw.), vrischira, masaparni (Teramnus labialis Spreng), mudgaparni (Phaseolus trilobus Ait.), haimavata (Iris ensata Thumb.), "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/17",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "बिम्ब्याः पुनर्नवाया वा कासमर्दस्य वा पृथक् | एकं धामार्गवं द्वे वा कषाये परिमृद्य तु||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "bimbi (Coccinia indica W. & A.), punarnava (Boerhaavia diffusa Linn.) and kasmarda (Cassia occidentalis Linn.) , should be filtered and taken as an excellent emetic in mental disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/18",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "पूतं मनोविकारेषु पिबेद्वमनमुत्तमम्| तच्छृतक्षीरजं सर्पिः साधितं वा फलादिभिः||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ghee extracted from the milk boiled with the fruit of dhamargava should be prepared with phaladi (madanaphala, jimutaka, ikshavaku, indrayava and kritavedhana) drugs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/19",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "तत्र श्लोकौ-  पल्लवे नव चत्वारः क्षीर एकः सुरासवे| कषाये विंशतिः कल्के दश द्वौ च शकृद्रसे||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Summary] Now summing up verses –  Nine preparations in tender leaves, four in milk, one in alcohol, twenty in decoction, one in paste, twelve with the juice of cow dung etc., one with food, one for inhalation, ten linctus preparations and one with ghrita –"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/20",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "अन्न एकस्तथा घ्रेये दश लेहास्तथा घृतम्| कल्पे धामार्गवस्योक्ताः षष्टिर्योगा महर्षिणा||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "thus total sixty formulations have been described by the great sage in the chapter on preparations of dhamargava."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/4"
+      }
+    }
+  ]
+}

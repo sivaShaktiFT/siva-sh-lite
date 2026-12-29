@@ -1,0 +1,22 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "BookSeries",
+  "@id": "https://www.siva.sh/sri-skanda-mahapuranam",
+  "url": "https://www.siva.sh/sri-skanda-mahapuranam",
+  "lite:kind": "epic",
+  "name": "Sri Skanda Mahapuranam",
+  "alternativeHeadline": "श्रीस्कन्दमहापुराणम्",
+  "lite:totalBooks": 7,
+  "hasPart": [
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/sri-skanda-mahapuranam/mahesvarakhanda",
+      "lite:sha256": "f46f705b891ee086c2df90dd6d68bb887bd0d16b2d2e690bfc628e046053c5e9"
+    }
+  ]
+}

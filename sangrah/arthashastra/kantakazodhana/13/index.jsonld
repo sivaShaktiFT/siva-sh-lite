@@ -1,0 +1,753 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13",
+  "url": "https://www.siva.sh/arthashastra/kantakazodhana/13",
+  "lite:kind": "chapter",
+  "position": 13,
+  "name": "Punishment For Violating Justice ",
+  "alternativeHeadline": "अभक्ष्य भक्षण के संबंध  में राज नियम",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/arthashastra/kantakazodhana"
+  },
+  "lite:totalVerses": 43,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/1",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ब्राह्मणम् अपेयम् अभक्ष्यं वा ग्रासयत उत्तमो दण्डः, क्षत्रियं मध्यमः, वैश्यं पूर्वः साहस दण्डः, शूद्रं चतुष् पञ्चाशत् पणो दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "HE who causes a Bráhman to partake of whatever food or drink is prohibited shall be punished with the highest amercement. He who causes a Kshatriya to do the same shall be punished with the middlemost amercement; a Vaisya, with the first amercement; and a Súdra, with a fine of 54 panas. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/2",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "स्वयं ग्रसितारो निर्विषयाः कार्याः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who voluntarily partake of whatever is condemned either as food or drink shall be outcast. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/3",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "पर गृह अभिगमने दिवा पूर्वः साहस दण्डः, रात्रौ मध्यमः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who forces his entrance into another's house during the day shall be punished with the first amercement; and during the night with the middlemost."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/4",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "दिवा रात्रौ वा सशस्त्रस्य प्रविशत उत्तमो दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Any person who with weapon in hand enters into another's house either during the day or night shall be punished with the highest amercement. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/5",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "भिक्षुक वैदेहकौ मत्त उन्मत्तौ बलाद् आपदि च अतिसंनिकृष्टाः प्रवृत्त प्रवेशाश् च अदण्ड्याः, अन्यत्र प्रतिषेधात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When beggars or peddlers and lunatics or mad persons attempt to enter into a house by force, or when neighbours force their entrance into a house in danger, they shall not be punished provided no such entrance is specially prohibited. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/6",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "स्व वेश्मनो विरात्राद् ऊर्ध्वं परिवारम् आरोहतः पूर्वः साहस दण्डः, पर वेश्मनो मध्यमः, ग्राम आराम वाट भेदिनश् च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who mounts the roof of his own house after midnight shall be punished with the first amercement; and of another's house, with the middlemost amercement. Those who break the fences of villages, gardens, or fields shall also be punished with the middlemost amercement. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/7",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "ग्रामेष्व् अन्तः सार्थिका ज्ञात सारा वसेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having made the value, etc., of their merchandise known (to the headman of the village), traders shall halt in some part of a village."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/8",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "मुषितं प्रवासितं च एषाम् अनिर्गतं रात्रौ ग्राम स्वामी दद्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When any part of their merchandise which has not been truly sent out of the village during the night has been stolen or lost, the headman of the village shall make good the loss. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/9",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "ग्राम अन्तरेषु वा मुषितं प्रवासितं विवीत अध्यक्षो दद्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whatever of their merchandise is stolen or lost in the intervening places between any two villages shall the superintendent of pasture lands make good."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/10",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "अविवीतानां चोर रज्जुकः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If there are no pasture lands (in such places), the officer called Chorarajjuka shall make good the loss."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/11",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "तथा अप्य् अगुप्तानां सीम अवरोधेन विचयं दद्युः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the loss of merchandise occurs in such parts of the country as are not provided even with such security (a Chorarajjuka), the people in the boundaries of the place shall contribute to make up the loss. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/12",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "असीम अवरोधे पञ्च ग्रामी दश ग्रामी वा ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If there are no people in the boundaries, the people of five or ten villages of the neighbourhood shall make up the loss. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/13",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "दुर्बलं वेश्म शकटम् अनुत्तब्धम् ऊर्ध स्तंभं शस्त्रम् अनपाश्रयम् अप्रतिच्छन्नं श्वभ्रं कूपं कूट अवपातं वा कृत्वा हिंसायां दण्ड पारुष्यं विद्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Harm due to the construction of unstable houses, carts with no support or with a beam or weapon hung above or with damaged support or with no covering, and harm due to causing a cart to fall in pits, or a tank, or from a dam, shall be treated as assault. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/14",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "वृक्षच् छेदने दंय रश्मि हरणे चतुष्पदानाम् अदान्त सेवने वाहने वा काष्ठ लोष्ट पाषाण दण्ड बाण बाहु विक्षेपणेषु याने हस्तिना च स्मघट्टने \"अपेहि\" इति प्रकोशन्न् अदण्ड्यः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Cutting of trees, stealing the rope with which a tameable animal is tied, employing untamed quadrupeds, throwing sticks, mud, stones, rods, or arrows on chariots or elephants, raising or waiving the arm against chariots or elephants, shall also be treated as assault. (The charioteer) who cries out (to a passer-by) „get out‟ shall not be punished for collision (samghattane). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/15",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "हस्तिना रोषितेन हतो द्रोण अन्नं मद्य कुंभं माल्य अनुलेपनं दन्त प्रमार्जनं च पटं दद्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A man who is hurt to death by an elephant under provocation (caused by himself) shall supply not only a kumbha of liquor (less by a drona), garlands, and scents but also as much cloth as is necessary to wash the tusks."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/16",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "अश्व मेध अवभृथ स्नानेन तुल्यो हस्तिना वध इति पाद प्रक्षालनम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " for death caused by an elephant is as meritorious as the sacred bath taken at the end of a horse-sacrifice. Hence this offer (of liquor, etc.), is known as „washing the legs.‟ "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/17",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "उदासीन वधे यातुर् उत्तमो दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When an indifferent passer-by is killed by an elephant the driver shall be punished with the highest amercement. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/18",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "शृङ्गिणा दंष्ट्रिणा वा हिंस्यमानम् अमोक्षयतः स्वामिनः पूर्वः साहस दण्डः, प्रतिक्रुष्टस्य द्वि गुणः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the owner of a horned or tusked animal does not rescue a man from being destroyed by his animal, he shall be punished with the first amercement. If he heedlessly keeps quite from rescuing though entreated, he shall be punished with twice the first amercement. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/19",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "शृङ्गि दंष्ट्रिभ्याम् अन्योन्यं घातयतस् तच् च तावच् च दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When a person causes or allows horned or tusked animals to destroy each other, he shall not only pay a fine equal to the value of the destroyed animal or animals, but also make good the loss (to the sufferer). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/20",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "देव पशुम् ऋषभम् उक्षाणं गो कुमारीं वा वाहयतः पञ्च शतो दण्डः, प्रवासयत उत्तमः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When a man rides over an animal which is left off in the name of gods, or over a bull, an ox, or over a female calf, he shall be fined 500 panas. He who drives away the above animals shall be punished with the highest amercement. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/21",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "लोम दोह वाहन प्रजनन उपकारिणां क्षुद्र पशूनाम् अदाने तच् च तावच् च दण्डः, प्रवासने च, अन्यत्र देव पितृ कार्येभ्यः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When a person carries off such inferior quadrupeds as are productive of wool or milk, or are useful for loading or riding, he shall not only pay a fine equal to their value, but also restore them. The same punishment shall be imposed in the case of driving away inferior quadrupeds for purposes other than ceremonials performed in honour of gods or ancestors."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/22",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "छिन्न नस्यं भग्न युगं तिर्यक् प्रतिमुख आगतं प्रत्यासरद् वा चक्र युक्तं याता पशु मनुष्य संबाधे वा हिंसायाम् अदण्ड्यः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When an animal which has its nose-string cut off or which is not well tamed to yoke causes hurt; or when an animal, either coming furiously against a man or receding backwards with the cart to which it is tied, causes hurt or when an animal causes hurt in confusion brought about by the thronging of people and other animals; the owner of the animal shall not be punished;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/23",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "अन्यथा यथा उक्तं मानुष प्राणि हिंसायां दण्डम् अभ्यावहेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "but for hurt caused to men under circumstances other than the above, fines shall be imposed as laid down before, while the loss of any animal life due to such causes shall be made good. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/24",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "अमानुष प्राणि वधे प्राणि दानं च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the driver of a cart or carriage causing hurt is a minor, the master inside the cart or carriage shall be punished."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/25",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "बाले यातरि यानस्थः स्वामी दण्ड्यः, अस्वामिनि यानस्थः, प्राप्त व्यवहारो वा याता ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the absence of the master, any person who is seated inside, or the driver himself if he has attained his majority shall be punished."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/26",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "बाल अधिष्ठितम् अपुरुषं वा यानं राजा हरेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Carts or carriages occupied by a minor or with no person shall be taken possession of by the king."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/27",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "कृत्य अभिचाराभ्यां यत् परम् आपादयेत् तद् आपादयितव्यः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whatever a man attempts to do to others by witch-craft shall be (practically) applied to the doer himself. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/28",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "कामं भार्यायाम् अनिच्छन्त्यां कन्यायां वा दार अर्थिनो भर्तरि भार्याया वा संवदन करणम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Witch-craft merely to arouse love in an indifferent wife, in a maiden by her lover, or in a wife by her husband is no offence. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/29",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "अन्यथा हिंसायां मध्यमः साहस दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But when it is injurious to others, the doer shall be punished with the middle most amercement. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/30",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "माता पित्रोर् भगिनीं मातुलानीम् आचार्याणीं स्नुषां दुहितरं भगिनीं वा अधिचरतस् त्रि लिङ्गच् छेदनं वधश् च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When a man performs witch-craft to win the sister of his own father or mother, the wife of a maternal uncle or of a preceptor, his own daughter-in-law, daughter, or sister, he shall have his limb cut off and also put to death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/31",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "सकामा तद् एव लभेत, दास परिचारक आहितक भुक्ता च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": ",while any woman who yields herself to such an offender shall also, receive similar punishment. Any woman who yields herself to a slave, a servant, or a hired labourer shall be similarly punished. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/32",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "ब्राह्मण्याम् अगुप्तायां क्षत्रियस्य उत्तमः, सर्व स्वं वैश्यस्य, शूद्रः कट अग्निना दह्येत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A Kshatriya who commits adultery with an unguarded Bráhman woman shall be punished with the highest amercement; a Vaisya doing the same shall be deprived of the whole of his property; and a Súdra shall be burnt alive wound round in mats. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/33",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "सर्वत्र राज भार्या गमने कुंभी पाकः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whoever commits adultery with the queen of the land shall be burnt alive in a vessel (kumbhílpákah.) "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/34",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "श्व पाकी गमने कृत कबन्ध अङ्कः पर विषयं गच्छेत्, श्व पाकत्वं वा शूद्रः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A man who commits adultery with a woman of low caste shall be banished with prescribed mark branded on his fore-head, or shall be degraded to the same caste. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/35",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "श्व पाकस्य आर्या गमने वधः, स्त्रियाः कर्ण नास आच्छेदनम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A Súdra or a svapáka who commits adultery with a woman of low caste shall be put to death, while the woman shall have her ears and nose cut off. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/36",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "प्रव्रजिता गमने चतुर् विंशति पणो दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Adultery with a nun (pravrajitá) shall be punishable with a fine of 24 panas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/37",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "सकामा तद् एव लभेत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "while the nun who submits herself shall also pay a similar fine. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/38",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "रूप आजीवायाः प्रसह्य उपभोगे द्वादश पणो दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A man who forces his connection with a harlot shall be fined 12 panas. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/39",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "बहूनाम् एकाम् अधिचरतां पृथक् चतुर् विंशति पणो दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When many persons perform witch-craft towards a single woman, each of them shall be punished with a fine of 24 panas. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/40",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "स्त्रियम् अयोनौ गच्छतः पूर्वः साहस दण्डः, पुरुषम् अधिमेहतश् च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When a man has connection with a woman against the order of nature (a-yonau), he shall be punished with the first amercement. A man having sexual intercourse with another man shall also pay the first amercement. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/41",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "मैथुने द्वादश पणस् तिर्यग् योनिष्व् अनात्मनः । दैवत प्रतिमानां च गमने द्वि गुणः स्मृतः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When a senseless man has sexual intercourse with beasts, he shall be fined 12 panas; when he comits the same act with idols (representatives) of goddesses (daivatapratimá), he shall be fined twice as much."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/42",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "अदण्ड्य दण्डने राज्ञो दण्डस् त्रिंशद् गुणो अंभसि । वरुणाय प्रदातव्यो ब्राह्मणेभ्यस् ततः परम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the king punishes an innocent man, he shall throw into water dedicating to god Varuna a fine equal to thirty times the unjust imposition; and this amount shall afterwards be distributed among the Bráhmans. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13/43",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/13/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "तेन तत् पूयते पापं राज्ञो दण्ड अपचारजम् । शास्ता हि वरुणो राज्ञां मिथ्या व्याचरतां नृषु ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By this act, the king will be free from the sin of unjust imposition; for king Varuna is the ruler of sinners among men. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1127 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7",
+  "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7",
+  "lite:kind": "chapter",
+  "position": 7,
+  "name": "Description of rat-poisoning",
+  "alternativeHeadline": "मूषिककल्पः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana"
+  },
+  "lite:totalVerses": 65,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/1",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो मूषिककल्पं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on cases of rat-poisoning."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/2",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/3",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "पूर्वं शुक्रविषा उक्ता मूषिका ये समासतः | नामलक्षणभैषज्यैरष्टादश निबोध मे  ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Previously, the poison of semen (Shukra) was described. Now, hear the names and characteristics of the rats, classified by their poison and the remedies for them, which are eighteen in number."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/4",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "लालनः पुत्रकः कृष्णो हंसिरश्चिक्वि(क्कि)रस्तथा | छुच्छुन्दरोऽलसश्चैव कषायदशनोऽपि च ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Lalana, Putraka, Krishna, Hamsira, Chikkira, Chuchundara, Alasa, Kashaya-dashana, and others."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/5",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "श्वेतेन महता सार्धं कपिलेनाखुना तथा | मूषिकश्च कपोताभस्तथैवाष्टादश स्मृताः ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shveta, Maha-Krishna, Kapila, and Kapotabha, along with the others, are the eighteen species of rats."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/6",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "शुक्रं पतति यत्रैषां शुक्रस्पृष्टैः  स्पृशन्ति वा | नखदन्तादिभिस्तस्मिन् गात्रे रक्तं प्रदुष्यति ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Wherever the semen of these rats falls, or wherever it is touched by their nails, teeth, etc., the blood in that part of the body becomes vitiated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/7",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "जायन्ते ग्रन्थयः शोफाः कर्णिका मण्डलानि च | पीडकोपचयश्चोग्रो विसर्पाः किटिभानि च ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There appear nodules, swellings, eruptions resembling the calycle of a lotus (Karnika), circular erythematous patches (Mandala), intense pain, exacerbation of anger, and spreading keloid-like growths (Kitima)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/8",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "पर्वभेदो रुजस्तीव्रा मूर्च्छाऽङ्गसदनं  ज्वरः | दौर्बल्यमरुचिः श्वासो वमथुर्लोमहर्षणम् ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There is severe pain in the joints, intense fever, fainting, body pain, weakness, loss of appetite, difficulty in breathing, vomiting, and shivering."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/9",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "दष्टरूपं समासोक्तमेतद्व्यासमतः  शृणु |  लालास्रावो लालनेन हिक्का छर्दिश्च जायते  ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The form of symptoms caused by rat poisoning has been briefly described; now hear it in detail:  A bite from a Lalana rat causes a copious flow of saliva, hiccough, and vomiting."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/10",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "तण्डुलीयककल्कं तु लिह्यात्तत्र समाक्षिकम् |  पुत्रकेणाङ्गसादश्च पाण्डुवर्णश्च जायते ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should lick a paste of Tanduliyaka. In this case, the symptoms include physical languor and a pale complexion, which are characteristic of poisoning by a Putraka rat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/11",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "तण्डुलीयककल्कं तु लिह्यात्तत्र समाक्षिकम् |  पुत्रकेणाङ्गसादश्च पाण्डुवर्णश्च जायते ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The paste of Tandukīyaka should be applied, and in this case, the symptoms include the appearance of yellowish skin (Pāṇḍuvarṇa) and a feeling of weakness (Aṅgasāda) caused by the child."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/12",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "चीयते ग्रन्थिभिश्चाङ्गमाखुशावकसन्निभैः | शिरीषेङ्गुदकल्कं तु लिह्यात्तत्र समाक्षिकम् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should lick a paste of Shirisha and Ingudi. In this case, the symptoms include the appearance of nodular glands (Granthi) resembling young rats."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/13",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "कृष्णेन  दंशे शोफोऽसृक्छर्दिः प्रायश्च दुर्दिने | शिरीषफलकुष्ठं तु पिबेत् किंशुकभस्मना ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of a bite by Kṛṣṇa (black rat), symptoms such as swelling, blood discharge, and vomiting are generally observed, especially during cloudy weather. The remedy is to consume the paste of Śirīṣa bark along with the ash of Kiṃśuka (Butea monosperma)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/14",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "हंसिरेणान्नविद्वेषो जृम्भा रोम्णां च हर्षणम् | पिबेदारग्वधादिं तु सुवान्तस्तत्र मानवः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of a bite by Haṃsira (a type of rat), symptoms include aversion to food, yawning, and horripilation. The person should consume a preparation of Aragvadha (Cassia fistula) and other appropriate herbs after inducing vomiting."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/15",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "चिक्वि(क्कि)रेण शिरोदुःखं शोफो हिक्का वमिस्तथा | जालिनीमदनाङ्कोठकषायैर्वामयेत्तु तम् ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of a bite by Chikvi (a type of rat), symptoms include headache, swelling, hiccups, and vomiting. The patient should be treated by inducing emesis with preparations made from Jālini (Operculina turpethum), Madana (Randia spinosa), and Ankoṭha (Alangium salvifolium)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/16",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "यवनालर्षभीक्षारं बृहत्योश्चात्र दापयेत् |  छुच्छुन्दरेण  तृट् छर्दिर्ज्वरो दौर्बल्यमेव च ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of a bite by Chuchundara (shrew), symptoms such as thirst, vomiting, fever, and debility manifest. The treatment involves administering preparations made from Yavani (Trachyspermum ammi), Arshabhi (Viburnum nervosum), Kshara (alkali), and Brihati (Solanum indicum)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/17",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "ग्रीवास्तम्भः पृष्ठशोफो गन्धाज्ञानं विसूचिका | चव्यं हरीतकी शुण्ठी विडङ्गं पिप्पली मधु ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A bite by this rodent leads to symptoms like stiffness in the neck, swelling of the back, loss of smell, and colic-type pain. The treatment consists of administering a paste made from Chavya (Piper chaba), Haritaki (Terminalia chebula), Shunthi (dried ginger), Vidanga (Embelia ribes), Pippali (Piper longum), and honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/18",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "अङ्कोठबीजं च तथा पिबेदत्र विषापहम् |  ग्रीवास्तम्भोऽलसेनोर्ध्ववायुर्दंशे रुजा ज्वरः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For neck stiffness, swelling on the back, and loss of the sense of smell due to the poison of the Chuchundara (shrew), administer Chavya, Haritaki, Shunthi, Vidanga, Pippali, honey, and Ankotha seeds as an antidote.  In the case of neck stiffness, upward movement of Vayu (wind), pain, and fever due to the bite of Alasa, provide relief by administering the same preparation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/19",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "महागदं ससर्पिष्कं लिह्यात्तत्र समाक्षिकम् | निद्रा कषायदन्तेन हृच्छोषः कार्श्यमेव च ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of insomnia, dryness of the heart region, and emaciation due to the bite of a Kashayadanta (a mouse with astringent teeth), administer Mahagada mixed with ghee and honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/20",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "क्षौद्रोपेताः शिरीषस्य लिह्यात् सारफलत्वचः | कुलिङ्गेन रुजः  शोफो राज्यश्च दंशमण्डले ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For pain, swelling, and discoloration at the bite site caused by the bite of Kulinga, administer a paste made of Shirisha bark mixed with honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/21",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "सहे ससिन्धुवारे च लिह्यात्तत्र समाक्षिके |  अजितेनाङ्गकृष्णत्वं  छर्दिर्मूर्च्छा च हृद्ग्रहः ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For darkening of the limbs, vomiting, fainting, and chest tightness due to the bite of Ajita, the patient should take a paste of Sahe and Sindhuvara mixed with honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/22",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "स्नुक्क्षीरपिष्टां पालिन्दीं मञ्जिष्ठां मधुना लिहेत् |  चपलेन भवेच्छर्दिर्मूर्च्छा च सह तृष्णया ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A paste of Snukkṣīra, Pālindī, and Manjisthā mixed with honey should be applied. It will alleviate vomiting, fainting, and excessive thirst caused by irritability."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/23",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "क्षौद्रेण  त्रिफलां लिह्याद्भद्रकाष्ठजटान्विताम् |  कपिलेन व्रणे कोथो ज्वरो ग्रन्थ्युद्गमः सतृट् ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should lick the Triphala mixed with honey and adorned with sacred wood and matted hair. In case of a wound, the application of yellow (Kapila) relieves the swelling, fever, and swelling of the glands.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/24",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "लिह्यान्मधुयुतां  श्वेतां श्वेतां चापि पुनर्नवाम् | ग्रन्थयः कोकिलेनोग्रा ज्वरो दाहश्च दारुणः  ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should lick the white Triphala mixed with honey, and also the fresh white Triphala. It alleviates swelling, severe fever, and burning sensations caused by the inflammation of the glands.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/25",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "वर्षाभूनीलिनीक्वाथकल्कसिद्धं घृतं पिबेत् |  अरुणेनानिलः क्रुद्धो वातजान् कुरुते गदान् ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should drink clarified butter prepared with the decoction of Yearabhū (a medicinal herb), Nīlinī (another medicinal plant), and its paste. When the wind (Vāta) is aggravated by heat (Pitta), it causes pain in the body.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/26",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "महाकृष्णेन पित्तं च श्वेतेन कफ एव च | महता कपिलेनासृक् कपोतेन  चतुष्टयम् ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"By using Mahākṛṣṇa (a black substance), Pitta is pacified; by using the white one, Kāpha is pacified; and by using the great Kapila (another substance), it helps to balance blood, and the pigeon (Kapotena) helps in the balance of the four humors.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/27",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "भवन्ति चैषां दंशेषु ग्रन्थिमण्डलकर्णिकाः | पिडकोपचयश्चोग्रः शोफश्च भृशदारुणः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"There are nodes, rings, and ear-lobes in their fangs; there is intense pain, accumulation of fluid, and swelling, which are extremely severe.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/28",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "दधिक्षीरघृतप्रस्थास्त्रयः प्रत्येकशो मताः | करञ्जारग्वधव्योषबृहत्यंशुमतीस्थिराः ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Three types of preparations, each made with curd, milk, and clarified butter, are considered beneficial. They are derived from Karanja, Arjuna, Gavadha, Vyosha, Brihat, Anshumati, and Sthira.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/29",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "निष्क्वाथ्य चैषां क्वाथस्य चतुर्थोंऽशः पुनर्भवेत् | त्रिवृद्गोज्यमृतावक्रसर्पगन्धाः  समृत्तिकाः ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"After boiling, the fourth part of the decoction should be retained. It should then be mixed with the essence of three types of ghee, nectar, snake-like fragrance, and medicinal earth.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/30",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "कपित्थदाडिमत्वक् च श्लक्ष्णपिष्टाः प्रदापयेत् | तत् सर्वमेकतः कृत्वा शनैर्मृद्वग्निना पचेत् ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Finely ground bark of kapittha (bael), pomegranate, and soft paste should be mixed and heated together. Then, the entire mixture should be prepared gradually, cooking it with mild heat.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/31",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "पञ्चानामरुणादीनां विषमेतद्व्यपोहति | काकादनीकाकमाच्योः स्वरसेष्वथवा कृतम् ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"This mixture of five substances, including the red ones, helps to counteract the poison. It is made with the juice of crow's foot, Kakamachi, or other similar herbs.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/32",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "सिराश्च स्रावयेत्  प्राप्ताः कुर्यात् संशोधनानि च |  सर्वेषां च विधिः कार्यो मूषिकाणां विषेष्वयम् ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The veins should be drained when affected, and purifying treatments should be administered. This method should be applied in cases of poisoning from rats.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/33",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "दग्ध्वा विस्रावयेद्दंशं प्रच्छितं च प्रलेपयेत् | शिरीषरजनीकुष्ठकुङ्कुमैरमृतायुतैः ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"After cauterizing the bite, it should be drained and treated with a paste prepared from Shirisha, Rajani (turmeric), Kushta, and Kumkuma (saffron) mixed with Amrita (giloy).\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/34",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "छर्दनं जालिनीक्वाथैः शुकाख्याङ्कोठयोरपि ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"For inducing vomiting, a decoction of Jalini (a medicinal plant) is beneficial for treating the poisons of Shuka (a type of bird) and Ankotha (a poisonous tree).\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/35",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "शुकाख्याकोषवत्योश्च मूलं मदन एव च | देवदालीफलं चैव दध्ना पीत्वा विषं वमेत् | सर्वमूषिकदष्टानामेष योगः सुखावहः ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The roots of Shuka (a specific plant known for its anti-poison properties) and Kosha-vati, along with Madana (Emetic nut) and the fruit of Devadali, when taken with curd, help to induce vomiting and expel poison. This combination provides effective relief for all cases of rat bites.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/36",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "फलं वचा देवदाली कुष्ठं गोभूत्रपेषितम् | पूर्वकल्पेन योज्याः  स्युः सर्वोन्दुरुविषच्छिदः ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The fruit of Devadali, Vacha, Kushtha, and Gobhu (a medicinal herb) should be ground together and used in the same manner as previously described. This formulation effectively neutralizes all types of severe poison.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/37",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": " विरेचने त्रिवृद्दन्तीत्रिफलाकल्क इष्यते |  शिरोविरेचने सारः शिरीषस्य फलानि च ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"A paste made from Trivrit, Danti, and Triphala is recommended for purgation. For nasal cleansing (Shirovirechana), the essence of Shirisha and its fruits is used.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/38",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "हितस्त्रिकटुकाढ्यश्च गोमयस्वरसोऽञ्जने |  कपित्थगोमयरसौ  लिह्यान्माक्षिकसंयुतौ ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Beneficial for treating poisons is a formulation enriched with Trikatu and cow dung juice for collyrium. Lick a mixture of Kapittha and cow dung juice along with honey.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/39",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "रसाञ्जनहरिद्रेन्द्रयवकट्वीषु वा कृतम् | प्रातः सातिविषं कल्कं लिह्यान्माक्षिकसंयुतम् ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"A paste made with black collyrium, turmeric, rock salt, barley, and long pepper should be taken with honey in the morning as a remedy for severe poison.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/40",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "तण्डुलीयकमूलेषु सर्पिः सिद्धं पिबेन्नरः | आस्फोतमूलसिद्धं वा पञ्चकापित्थमेव वा ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"A person should drink ghee medicated with the roots of Tanduliyaka, or prepared with the root of Asphota, or the root of Panchakapiththa as an antidote.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/41",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "मूषिकाणां विषं प्रायः कुप्यत्यभ्रेष्वनिर्हृतम्  | तत्राप्येष विधिः कार्यो यश्च दूषीविषापहः ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The poison of mice generally becomes aggravated when it remains in the clouds. For this, the same method should be applied as is used for eliminating residual poisons.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/42",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "स्थिराणां रुजतां वाऽपि व्रणानां कर्णिकां भिषक् | पाटयित्वा यथादोषं व्रणवच्चापि शोधयेत् ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The physician should treat steady pains or wounds by pressing them according to the nature of the disorder, and just like a wound, cleanse them as necessary.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/43",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "श्वशृगालतरक्ष्वृक्षव्याघ्रादीनां यदाऽनिलः | श्लेष्मप्रदुष्टो मुष्णाति सञ्ज्ञां सञ्ज्ञावहाश्रितः ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"When the wind, aggravated by the disturbed phlegm, affects animals such as rabbits, jackals, trees, tigers, and others, it causes the loss of consciousness, especially in those dependent on the mind.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/44",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "तदा प्रस्रस्तलाङ्गूलहनुस्कन्धोऽतिलालवान् | अत्यर्थबधिरोऽन्धश्च  सोऽन्योन्यमभिधावति ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"At that time, the affected animal becomes excessively weak, with its tail and limbs hanging low. It becomes profoundly deaf, blind, and starts running aimlessly, colliding with others.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/45",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "तेनोन्मत्तेन दष्टस्य दंष्ट्रिणा सविषेण तु | सुप्तता जायते दंशे कृष्णं चातिस्रवत्यसृक् ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"By the bite of an enraged animal, with its fangs and poison, the affected individual falls into unconsciousness, and the wound becomes black, with excessive bleeding.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/46",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "दिग्धविद्धस्य लिङ्गेन प्रायशश्चोपलक्षितः |  येन चापि भवेद्दष्टस्तस्य चेष्टां रुतं नरः ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"By the signs of the wound caused by the bite, the affected person is usually observed to show certain symptoms. The person who is bitten exhibits specific actions and utterances.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/47",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "बहुशः प्रतिकुर्वाणः क्रियाहीनो विनश्यति |  दंष्ट्रिणा येन दष्टश्च तद्रूपं यस्तु पश्यति ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"A person who repeatedly engages in harmful actions, devoid of proper measures, perishes. The one who is bitten by the tooth and sees its form suffers as described.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/48",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "अप्सु  वा यदि वाऽऽदर्शेऽरिष्टं तस्य विनिर्दिशेत् |  त्रस्यत्यकस्माद्योऽभीक्ष्णं दृष्ट्वा  स्पृष्ट्वाऽपि वा जलम् ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"If someone, after frequently seeing or touching water, experiences fear and is overwhelmed by an ominous feeling, then the danger should be identified.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/49",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "जलत्रासं तु विद्यात्तं रिष्टं तदपि  कीर्तितम् |  अदष्टो वा जलत्रासी न कथञ्चन सिध्यति ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should understand that fear of water is a type of danger, and this has been explained. A person who has not been bitten but is fearful of water will never recover.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/50",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "प्रसुप्तोऽथोत्थितो वाऽपि स्वस्थस्त्रस्तो न सिध्यति |  दंशं विस्राव्य तैर्दष्टे सर्पिषा परिदाहितम् ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"A person, whether asleep or awake, who is in good health but is frightened, will not recover. In the case of a bite, the venom should be drained out, and the wound should be cauterized with clarified butter.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/51",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "प्रदिह्यादगदैः, सर्पिः पुराणं पाययेत च | अर्कक्षीरयुतं ह्यस्य  दद्याच्चापि विशोधनम् ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"He should be treated with appropriate antidotes, and clarified butter (ghee) should be used, which is aged. The patient should be given milk mixed with the juice of the arka plant. Additionally, cleansing (or detoxification) should be performed.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/52",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "श्वेतां पुनर्नवां चास्य दद्याद्धत्तूरकायुताम् | पललं तिलतैलं च रूपिकायाः पयो गुडः ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"He should be given fresh white (milk), mixed with the juice of the bitter melon (datura). Additionally, sesame oil and the milk of the cow, mixed with jaggery, should be administered.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/53",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "निहन्ति विषमालर्कं मेघवृन्दमिवानिलः |  मूलस्य शरपुङ्खायाः कर्षं धत्तूरकार्धिकम् ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The poisonous (datura) herb, like a storm of wind, destroys the root of the arrow-shaped plant, holding half of the datura's power.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/54",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "तण्डुलोदकमादाय पेषयेत्तण्डुलैः सह | उन्मत्तकस्य पत्रैस्तु संवेष्ट्यापूपकं पचेत् ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Taking rice water, it should be mixed with rice and cooked into a pudding, wrapping the unmad person’s leaves and preparing it as an offering.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/55",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "खादेदौषधकाले तमलर्कविषदूषितः | करोति श्वविकारांस्तु तस्मिञ्जीर्यति चौषधे ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"He who eats during the time of medication, tainted with the poison of tamarind and alcohol, causes disorders like those of a dog. In such a case, the patient deteriorates due to the medicine.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/56",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "विकाराः शिशिरे याप्या गृहे वारिविवर्जिते | ततः शान्तविकारस्तु स्नात्वा चैवापरेऽहनि ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Disorders that occur during the winter should be avoided in a house that is devoid of water. Then, after taking a bath, the patient experiences relief from the disorders on the following day.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/57",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "शालिषष्टिकयोर्भक्तं क्षीरेणोष्णेन भोजयेत् | दिनत्रये पञ्चमे वा विधिरेषोऽर्धमात्रया ||५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The food consisting of six parts of rice and one part of wheat should be taken with warm milk for three days, or on the fifth day, it can be taken in half the quantity.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/58",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "कर्तव्यो भिषजाऽवश्यमलर्कविषनाशनः | कुप्येत् स्वयं विषं यस्य न स जीवति मानवः ||५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The physician must certainly administer the antidote for the poisonous effects of the alarka (poison), for if someone becomes angry and consumes the poison, that person cannot survive.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/59",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "तस्मात् प्रकोपयेदाशु स्वयं यावत्  प्रकुप्यति |  बीजरत्नौषधीगर्भैः  कुम्भैः शीताम्बुपूरितैः ||५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Therefore, one must quickly calm the person before they become agitated, using seed, gem, medicinal herbs, and pots filled with cold water.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/60",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "स्नापयेत्तं नदीतीरे समन्त्रैर्वा चतुष्पथे | बलिं निवेद्य तत्रापि पिण्याकं पललं दधि ||६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should bathe the person at the riverbank or at a crossroad with offerings, and there, after making the offering, they should drink a mixture of curd and sweetmeat.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/61",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "माल्यानि च विचित्राणि मांसं पक्वामकं तथा | अलकाधिपते यक्ष सारमेयगणाधिप ! ||६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should offer various garlands, cooked meat, and special food to the king of the alakas, the leader of the yakshas, and the chief of the pack of dogs.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/62",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "अलर्कजुष्टमेतन्मे निर्विषं कुरु माचिरात् |  दद्यात् संशोधनं तीक्ष्णमेवं स्नातस्य  देहिनः ||६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"This should be made free from poison and given quickly to the person who has been purified by bathing. It should be given as a cleansing remedy, sharp in nature, to the body of the person who has undergone the purification process.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/63",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "अशुद्धस्य सुरूढेऽपि व्रणे कुप्यति तद्विषम् |  श्वादयोऽभिहिता व्याला येऽत्र  दंष्ट्राविषा मया ||६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Even in a wound that is not yet healed, if the poison is aggravated, it causes an increase in its harmful effects. The poisons that I have described here, such as those from various animals, like snakes, with their venomous fangs, can result in such dangerous conditions.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/64",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "अतः करोति दष्टस्तु तेषां चेष्टां रुतं नरः | बहुशः प्रतिकुर्वाणो न चिरान्म्रियते च सः ||६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Therefore, the person who is bitten by them (the venomous creatures) exhibits symptoms such as abnormal behavior, and makes sounds like groaning. If such an individual repeatedly performs actions to counter the venom, he will not survive for long and will eventually die.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/65",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "नखदन्तक्षतं व्यालैर्यत्कृतं तद्विमर्दयेत् | सिञ्चेत्तैलेन कोष्णेन ते हि वातप्रकोपकाः ||६५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"If a person is bitten by venomous creatures causing injuries to the nails or teeth, these should be massaged and treated. One should apply warm oil, as they are aggravators of the vata dosha.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/7"
+      }
+    }
+  ]
+}

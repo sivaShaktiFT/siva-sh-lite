@@ -1,0 +1,447 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46",
+  "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46",
+  "lite:kind": "chapter",
+  "position": 46,
+  "name": "Symptoms and Treatment of Fainting fits (Murccha)",
+  "alternativeHeadline": " मूर्च्छाप्रतिषेधाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra"
+  },
+  "lite:totalVerses": 25,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/1",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो मूर्च्छाप्रतिषेधं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the chapter which deals with (the symptoms and) the medical treatment of fainting fits."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/2",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/3",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "क्षीणस्य बहुदोषस्य विरुद्धाहारसेविनः | वेगाघातादभीघाताद्धीनसत्त्वस्य वा पुनः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For a person who is weak, afflicted by multiple doshas, who consumes incompatible food, or who is weakened by the suppression of natural urges or by external shocks or injuries, fainting (Murccha) may occur."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/4",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "करणायतनेषूग्रा बाह्येष्वाभ्यन्तरेषु च | निविशन्ते यदा दोषास्तदा मूर्च्छन्ति मानवाः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the doshas enter the external and internal channels of the body and become aggravated, then the human beings fall into a state of fainting (Murccha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/5",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "हृत्पीडा जृम्भणं ग्लानिः सञ्ज्ञानाशो बलस्य च | सर्वासां पूर्वरूपाणि, यथास्वं  ता विभावयेत् ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pain in the heart, yawning, fatigue, loss of consciousness, and weakness are the premonitory signs of fainting (Murccha), which should be recognized and understood according to their specific nature."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/6",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "सञ्ज्ञावहासु नाडीषु पिहितास्वनिलादिभिः | तमोऽभ्युपैति सहसा सुखदुःखव्यपोहकृत् ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the sense-carrying nerves are obstructed by deranged Vayu (wind) and other doshas, a sudden onset of Tamas (insensibility) occurs, causing the suspension of the perception of pleasure and pain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/7",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "सुखदुःखव्यपोहाच्च नरः पतति काष्ठवत् | मोहो मूर्च्छेति तां प्राहुः... |  ... षड्विधा सा प्रकीर्तिता ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to the suspension of the perception of pleasure and pain, the person falls down like a piece of wood. This condition is called Moha (unconsciousness) or Murccha (fainting), and it is said to be of six kinds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/8",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "वातादिभिः शोणितेन मद्येन च विषेण च | षट्स्वप्येतासु  पित्तं हि प्रभुत्वेनावतिष्ठते ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The six types of Murccha (fainting) are caused by the deranged Vayu (wind), blood, wine, and poison, with Pitta (bile) predominating in all of them."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/9",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "अपस्मारोक्तलिङ्गानि तासामुक्तानि तत्त्वतः |  पृथिव्यम्भस्तमोरूपं रक्तगन्धश्च  तन्मयः ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The signs of unconsciousness (Apasmara) are described as those related to the earth element, water, and Tamas (insensibility). These symptoms include a reddish color and the smell of blood, and the person becomes engrossed in these characteristics."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/10",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "तस्माद्रक्तस्य गन्धेन मूर्च्छन्ति भुवि मानवाः |  द्रव्यस्वभाव इत्येके दृष्ट्वा यदभिमुह्यति ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore, humans on Earth faint at the smell of blood. Some authorities believe that this occurs due to the inherent nature of the substance, as it causes confusion and loss of consciousness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/11",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "गुणास्तीव्रतरत्वेन  स्थितास्तु विषमद्ययोः | त एव तस्माज्जायेत मोहस्ताभ्यां यथेरितः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The qualities of poison and wine are more intense, and it is because of these potent properties that fainting (Moha) arises from their influence, as described earlier."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/12",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "स्तब्धाङ्गदृष्टिस्त्वसृजा गूढोच्छ्वासश्च मूर्च्छितः |  मद्येन विलपंश्छेते नष्टविभ्रान्तमानसः | गात्राणि विक्षिपन् भूमौ जरां यावन्न याति तत् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With stiffened limbs, fixed gaze, and a hidden deep breath, the person in a state of fainting (Murccha) lies on the ground. While under the influence of wine, they speak deliriously, their mind confused and lost. Their body convulses, tossing and turning on the ground until the effects subside."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/13",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": " वेपथुस्वप्नतृष्णाः स्युः स्तम्भश्च विषमूर्च्छिते | वेदितव्यं तीव्रतरं यथास्वं विषलक्षणैः ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of fainting caused by poison, there will be symptoms such as trembling, sleepiness, thirst, and paralysis. These should be recognized as the more intense manifestations of poisoning, according to its specific signs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/14",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "सेकावगाहौ मणयः सहाराः शीताः प्रदेहा व्यजनानिलाश्च | शीतानि पानानि च गन्धवन्ति सर्वासु मूर्च्छास्वनिवारितानि ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of fainting, remedies such as sprinkling of water, cold baths, cool gems, cold plasters, fan, cooling breeze, and cold, fragrant drinks are effective in alleviating the condition and preventing its recurrence."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/15",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": " सिताप्रियालेक्षुरसप्लुतानि द्राक्षामधूकस्वरसान्वितानि | खर्जूरकाश्मर्यरसैः शृतानि पानानि सर्पींषि च जीवनानि ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Drinks that are life-sustaining in cases of fainting include those made with white sugar, clarified butter, and juices of grapes, Madhuka (licorice), dates, and the juice of Kasmarya (a medicinal plant), all of which should be prepared and consumed to restore strength."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/16",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "सिद्धानि वर्गे मधुरे पयांसि सदाडिमा जाङ्गलजा रसाश्च | तथा यवा लोहितशालयश्च मूर्च्छासु पथ्याश्च सदा सतीनाः ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The appropriate remedies for fainting include sweetened milk preparations, medicinal juices from Jangala (wild) plants, as well as barley, red rice, and Satina pulses, which should always be given in cases of Murccha (fainting)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/17",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "भुजङ्गपुष्पं मरिचान्युशीरं कोलस्य मध्यं च पिबेत् समानि | शीतेन तोयेन  बिसं मृणालं क्षौद्रेण कृष्णां सितया च पथ्याम् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should drink a mixture of Bhujanga Pushpa (a medicinal plant), Maricha (black pepper), Ushira (vetiver), the center of the Kola (banana) plant, along with cold water, the decoction of Mrinala (lotus stem), and honey, combined with both black and white sugar, as a remedy for fainting (Murccha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/18",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "कुर्याच्च नासावदनावरोधं क्षीरं पिबेद्वाऽप्यथ मानुषीणाम् | मूर्च्छां प्रसक्तां तु शिरोविरेकैर्जयेदभीक्ष्णं वमनैश्च तीक्ष्णैः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should close the nostrils and mouth during a fainting episode and give the person milk to drink. In cases of persistent fainting, the condition can be overcome by applying strong head treatments (like oils) and frequent use of sharp emetics to expel toxins from the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/19",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "हरीतकीक्वाथशृतं  घृतं वा धात्रीफलानां स्वरसैः कृतं वा | द्राक्षासितादाडिमलाजवन्ति शीतानि नीलोत्पलपद्मवन्ति ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A decoction of Haritaki (Terminalia chebula) or clarified butter prepared with the juice of Dhātṛī (Indian gooseberry) fruit, or juices of grapes, pomegranate, and Madhuka (licorice) are beneficial. These should be cold and include ingredients like Nilotpala (blue lotus) and Padma (lotus), which help in treating fainting (Murccha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/20",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "पिबेत् कषायाणि च गन्धवन्ति पित्तज्वरं यानि शमं नयन्ति |  प्रभूतदोषस्तमसोऽतिरेकात् सम्मूर्च्छितो नैव विबुध्यते यः ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person should drink decoctions that are fragrant and help to alleviate Pitta fever, as these will bring relief. If a person is overwhelmed by excessive doshas and Tamas (insensibility), they may fall into a state of unconsciousness and will not regain consciousness unless treated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/21",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "सन्न्यस्तसञ्ज्ञो भृशदुश्चिकित्स्यो ज्ञेयस्तदा बुद्धिमता मनुष्यः |  यथाऽऽमलोष्टं सलिले निषिक्तं समुद्धरेदाश्वविलीनमेव ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person who has lost consciousness due to severe delusion should be regarded as extremely difficult to treat. An intelligent physician should treat such a case swiftly, just as one would immediately lift a lump of clay from water before it dissolves completely."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/22",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "तद्वच्चिकित्सेत्त्वरया भिषक्तमस्वेदनं मृत्युवशं प्रयातम् |  तीक्ष्णाञ्जनाभ्यञ्जनधूमयोगैस्तथा नखाभ्यन्तरतोत्रपातैः ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly, in such cases, the physician should act quickly and treat the patient who is perspiring, nearing death, or in the grip of mortality. This can be done using sharp medicinal eye salves, unguents, inhalation of smoke, and by pricking the nails to stimulate consciousness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/23",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "वादित्रगीतानुनयैरपूर्वैर्विघट्टनैर्गुप्तफलावघर्षैः |  आभिः क्रियाभिश्च न लब्धसञ्ज्ञः सानाहलालाश्वसनश्च वर्ज्यः ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person should not be roused from unconsciousness through loud music, sweet words, or by shaking, rubbing, or applying pressure to secret points, as these methods will not restore consciousness if the patient does not respond. The use of soothing sounds, shaking, or deep breathing is also not recommended in such a case."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/24",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "प्रबुद्धसञ्ज्ञं वमनानुलोम्यैस्तीक्ष्णैर्विशुद्धं लघुपथ्यभुक्तम् | फलत्रिकैश्चित्रकनागराढ्यैस्तथाऽश्मजाताज्जतुनः प्रयोगैः | सशर्करैर्मासमुपक्रमेत विशेषतो जीर्णघृतं स पाय्यः ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Once the person regains consciousness, they should be given emetics to clear the system, followed by a purified, light diet. They can then be treated with a combination of fruits, such as Triphala, Citraka, and Nagara (ginger), along with medicinal preparations made from ash or barley. For further treatment, a special mixture of clarified butter, especially old ghee, with sugar, should be given over the course of a month."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/25",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "यथास्वं च ज्वरघ्नानि कषायाण्युपयोजयेत् | सर्वमूर्च्छापरीतानां विषजायां विषापहम् ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As appropriate, the physician should administer antipyretic decoctions to treat fever, and for all cases of fainting (Murccha) caused by poisoning, antidotal remedies should be used to counteract the effects of the poison."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/46"
+      }
+    }
+  ]
+}

@@ -1,0 +1,583 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37",
+  "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37",
+  "lite:kind": "chapter",
+  "position": 37,
+  "name": "Drugs of specific actions",
+  "alternativeHeadline": "मिश्रकाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 33,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/1",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": " अथातो  मिश्रकमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the Chapter, which treats of miscellaneous remedies (Mishraka-adhyaya)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/2",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/3",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "मातुलुङ्ग्यग्निमन्थौ च भद्रदारु महौषधम् | अहिंस्रा चैव रास्ना च प्रलेपो वातशोफजित् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A medicinal plaster composed of Matulunga, Agnimantha, Bhadra-daru, Mahoushadham, Ahinsra, and Rasna, when applied, cures a swelling caused by the deranged Vayu (wind)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/4",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "दूर्वा च नलमूलं च मधुकं चन्दनं तथा | शीतलाश्च गणाः सर्वे प्रलेपः पित्तशोफहृत् ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A plaster composed of Durva, Nala-mula, Madhuka, and Chandana, along with all cooling substances, alleviates a swelling caused by the deranged Pitta (bile)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/5",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "आगन्तुजे रक्तजे च ह्येष एव विधिः स्मृतः | विधिर्विषघ्नो विषजे पित्तघ्नोऽपि हितस्तथा ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The same method is prescribed for swellings caused by external trauma (Agantuja) and by vitiated blood (Raktaja). Measures that neutralize poison (Vishaghna) are also beneficial in treating poison-induced (Vishaja) and Pitta-related swellings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/6",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "अजगन्धाऽश्वगन्धा च काला सरलया सह | एकैषिकाजशृङ्गी च प्रलेपः श्लेष्मशोफहृत् ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A plaster made of Ajagandha, Ashvagandha, Kala, Sarala, Ekaishika, and Ajashringi helps in reducing swellings caused by Kapha (Shleshma)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/7",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "एते वर्गास्त्रयो लोध्रं पथ्या पिण्डीतकानि च | अनन्ता चेति लेपोऽयं सान्निपातिकशोफहृत् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These three groups along with Lodhra, Pathya, Pinditaka, and Ananta form a plaster that alleviates swellings caused by the simultaneous imbalance of all three doshas (Sannipatika)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/8",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": " स्निग्धाम्ललवणो वाते कोष्णः, शीतः पयोयुतः | पित्ते, चोष्णः कफे क्षारमूत्राढ्यस्तत्प्रशान्तये ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For swellings due to Vata, a plaster that is oily, sour, and saline should be applied, preferably warm. For Pitta, it should be applied cold with milk. For Kapha, it should be warm, with the addition of alkali and urine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/9",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "शणमूलकशिग्रूणां फलानि तिलसर्षपाः | सक्तवः किण्वमतसी द्रव्याण्युष्णानि पाचनम् ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Fruits of Shana, Mula, Shigru, seeds of Tila and Sarshapa, and Kinva (enzyme) along with linseed are effective for inducing suppuration in swellings. These substances are used in a warm state for this purpose."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/10",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": " चिरबिल्वोऽग्निको दन्ती चित्रको हयमारकः | कपोतकङ्कगृध्राणां पुरीषाणि च दारणम् | क्षारद्रव्याणि वा यानि क्षारो वा दारणं परम् ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A plaster composed of Chirabilva, Agnika, Danti, Citraka, Hayamaraka, and the dung of pigeons, vultures, and storks (Kanka) leads to the spontaneous bursting of a swelling. Alkaline substances or alkali are also considered effective in inducing the spontaneous bursting of a swelling."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/11",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "द्रव्याणां  पिच्छिलानां तु त्वङ्मूलानि प्रपीडनम् | यवगोधूममाषाणां चूर्णानि च समासतः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For increasing the secretion of pus from an ulcer or a swelling that has burst, powders made from the roots and bark of slimy trees (such as Shalmali, Shelu), or from barley, wheat, and Masha pulse, should be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/12",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": " शाङ्खिन्यङ्कोठसुमनःकरवीरसुवर्चलाः | शोधनानि कषायाणि वर्गश्चारग्वधादिकः ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For washing and purifying (asepticizing) the contents of an ulcer or a secreting swelling, decoctions made from Shankhini, Ankota, Sumanah, Karavira, and Suvarccala, or from the group of drugs known as the Aragvadadi-Varga, should be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/13",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "अजगन्धाऽजशृङ्गी च गवाक्षी लाङ्गलाह्वया | पूतीकश्चित्रकः पाठा विडङ्गैलाहरेणवः ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A lint saturated with a plaster made from Ajagandha, Ajashringi, Gavakshi, Langalahvaya, Putika, Citraka, Patha, Vidanga, and Renuka, inserted into an ulcer or an open swelling, brings about the purification of its interior."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/14",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "कटुत्रिकं यवक्षारो लवणानि मनःशिला | कासीसं त्रिवृता दन्ती हरितालं सुराष्ट्रजा ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A paste made from Kuttrika, Yavakshara, salts, Manahshila, Kasisa, Trivrita, Danti, Haritala, and Saurashtra-mrittika, is used for the purification of an ulcer or an open swelling."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/15",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "संशोधनीनां वर्तीनां द्रव्याण्येतानि निर्दिशेत् |  एतैरेवौषधैः कुर्यात्कल्कानपि च शोधनान् ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These are the substances prescribed for Shodhana Vartis (aseptic plugs). With these very medicines, one should also prepare pastes for purification."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/16",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "अर्कोत्तमां स्नुहीक्षीरं  पिष्ट्वा क्षारोत्तमानि च | जातीमूलं हरिद्रे द्वे कासीसं कटुरोहिणीम् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A medicated oil or clarified butter prepared with the expressed juice of Arka roots, Uttama, the milky juice of Snuhi plants, and alkali, along with Jati-roots, the two kinds of Haridra, Kasisa, and Katurohini, should be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/17",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "पूर्वोद्दिष्टानि चान्यानि कुर्यात् संशोधनं घृतम् | मयूरको राजवृक्षो निम्बः कोशातकी तिलाः ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The previously mentioned substances should also be used for the preparation of a medicated ghrita (clarified butter). Additionally, the following should be used: Mayuraka, Rajavriksha, Nimva, Koshataki, and Tila."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/18",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "बृहती कण्टकारी च हरितालं मनःशिला | शोधनानि च योज्यानि तैले द्रव्याणि शोधने ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Brihati, Kantakari, Haritala, and Manahshila are to be used in the preparation of medicated oil for the purpose of purification."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/19",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "कासीसे सैन्धवे किण्वे वचायां रजनीद्वये | शोधनाङ्गेषु चान्येषु चूर्णं कुर्वीत शोधनम् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A powder made of Kasisa, Saindhava, Kinva, Vaca, and the two kinds of Rajani should be used for purification in the various Shodhana processes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/20",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": " सालसारादिसारेषु पटोलत्रिफलासु च | रसक्रिया विधातव्या शोधनी शोधनेषु च ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A condensed extract (Rasa-Kriya) should be prepared from the essence of drugs belonging to the Salsaradi, Patoladi, and Triphaladi groups for use in the purification processes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/21",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "श्रीवेष्टके सर्जरसे सरले देवदारुणि | सारेष्वपि च कुर्वीत मतिमान् व्रणधूपनम् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A wise physician should fumigate an ulcer with the fumes of a compound consisting of Sriveshtaka, Sarjarasa, Sarala, and Devadaru."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/22",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "कषायाणामनुष्णानां वृक्षाणां त्वक्षु साधितः | शृतः शीतकषायो वा रोपणार्थं प्रशस्यते ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For setting up a process of granulation, a decoction of trees that are cooling and astringent in their virtue should be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/23",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "सोमामृताश्वगन्धासु काकोल्यादौ गणे तथा | क्षीरिप्ररोहेष्वपि च वर्तयो रोपणाः स्मृताः ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For aiding granulation, plugs made from drugs such as Soma, Amrita, Ashvagandha, or those belonging to the Kakolyadi group, as well as sprouts from milk-exuding trees, are recommended."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/24",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": " समङ्गा सोमसरला सोमवल्कः सचन्दनः | काकोल्यादिश्च कल्कः स्यात् प्रशस्तो व्रणरोपणे ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A paste made from Samanga, Soma, Sarala, Soma-Valka (red), and Chandan, along with drugs belonging to the Kakolyadi group, is highly recommended for the healing of ulcers."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/25",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "पृथक्पर्ण्यात्मगुप्ता च हरिद्रे मालती सिता | काकोल्यादिश्च योज्यः स्याद्भिषजा रोपणे घृते ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A medicated ghee prepared with Prithakparni, Atmagupta, Haridra, Malati, Sita, and drugs belonging to the Kakolyadi group is recommended by physicians for the healing of ulcers."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/26",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": " कालानुसार्यागुरुणी हरिद्रे देवदारु च | प्रियङ्गवश्च रोध्रं च तैले योज्यानि रोपणे ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Medicated oil prepared with Kalānusāryāgurūṇī, Haridra, Devadaru, Priyangu, and Lodhrā should be used for healing purposes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/27",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "कङ्गुका त्रिफला रोध्रं कासीसं श्रवणाह्वया | धवाश्वकर्णयोस्त्वक् च रोपणं चूर्णमिष्यते ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A pulverized compound of Kanguka, Triphala, Lodhrā, Kāśīsa, Shravana, and the barks of Dhava and Ashvakarṇa should be used for healing purposes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/28",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "प्रियङ्गुका सर्जरसः पुष्पकासीसमेव च | त्वक्चूर्णं धवजं चैव रोपणार्थं प्रशस्यते ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A paste made from Priyangu, Sarjarasa, Pushpaka, Kāśīsa, and the bark of Dhava is recommended for the purpose of healing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/29",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "त्वक्षु न्यग्रोधवर्गस्य त्रिफलायास्तथैव च | रसक्रियां रोपणार्थे विदधीत यथाक्रमम् ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For healing, one should prepare a Rasakriya (medicinal paste) using the bark of the Nyagrodha tree, the Triphala, and other ingredients from the Nyagrodha group, following the prescribed order."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/30",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": " अपामार्गोऽश्वगन्धा च तालपत्री सुवर्चला | उत्सादने प्रशस्यन्ते काकोल्यादिश्च यो गणः ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For promoting the growth of flesh, one should use Apamarga, Ashvagandha, Talapatri, Suvarchala, and the Kakolya group of drugs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/31",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "कासीसं सैन्धवं किण्वं कुरुविन्दो मनःशिला | कुक्कुटाण्डकपालानि सुमनोमुकुलानि च ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For destroying fleshy growths, one should use Kasisa, Saindhava, Kinva, Kuruvinda, Manahshila, and also eggshells, and flower buds of the Sumanah plant."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/32",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "फले शैरीषकारञ्जे धातुचूर्णानि यानि च | व्रणेषूत्सन्नमांसेषु प्रशस्तान्यवसादने ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For the destruction of excess flesh in wounds, the powders of fruits, Shairisha, Karanja, and other metals are recommended."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/33",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": " समस्तं  वर्गमर्धं वा यथालाभमथापि वा | प्रयुञ्जीत भिषक् प्राज्ञो यथोद्दिष्टेषु कर्मसु ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A wise physician should use the entire category or half of it as available in practice, in the methods prescribed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37"
+      }
+    }
+  ]
+}

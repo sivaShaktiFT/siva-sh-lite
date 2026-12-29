@@ -1,0 +1,430 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34",
+  "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34",
+  "lite:kind": "chapter",
+  "position": 34,
+  "name": " Duties of army surgeon",
+  "alternativeHeadline": "युक्तसेनीयाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 24,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/1",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो युक्तसेनीयमध्यायं  व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, we shall discourse on the Chapter which treats of the mode of preserving the life of a king whose soldiers are on march (Yukta-Seniya-adhyaya)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/2",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/3",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": " नृपतेर्युक्तसेनस्य परानभिजिगीषतः | भिषजा रक्षणं कार्यं यथा तदुपदेक्ष्यते ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For a king who is marching with his army to conquer others, the physician should adopt measures to protect him from any harm. These measures will be described in this section."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/4",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "विजिगीषुः सहामात्यैर्यात्रायुक्तः प्रयत्नतः | रक्षितव्यो विशेषेण विषादेव नराधिपः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The king, who is determined to conquer and is traveling with his ministers, should be particularly protected from poison, as he is vulnerable to such dangers."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/5",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": " पन्थानमुदकं छायां  भक्तं यवसमिन्धनम् | दूषयन्त्यरयस्तच्च जानीयाच्छोधयेत्तथा ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The enemy may poison the water sources, the shade, the food, and the fuel along the route; these should be examined and purified accordingly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/6",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": " तस्य लिङ्गं चिकित्सा च कल्पस्थाने प्रवक्ष्यते |  एकोत्तरं मृत्युशतमथर्वाणः प्रचक्षते ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The signs and treatment of such poisoning will be described in the Kalpa Sthana. The Atharva Veda describes a hundred and one causes of death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/7",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "तत्रैकः कालसंयुक्तः शेषा आगन्तवः स्मृताः |  दोषागन्तुजमृत्युभ्यो रसमन्त्रविशारदौ ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among these, one type of death is due to natural causes, while the rest are considered to be due to external or traumatic causes. Those skilled in the knowledge of drugs and mantras should protect the king from both types of death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/8",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "रक्षेतां नृपतिं नित्यं यत्तौ वैद्यपुरोहितौ | ब्रह्मा वेदाङ्गमष्टाङ्गमायुर्वेदमभाषत ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The king should be continuously protected by both the physician and the priest. Brahma, who spoke the Vedic texts, including the eight branches of Vedic literature and the science of medicine, revealed this knowledge."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/9",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "पुरोहितमते तस्माद्वर्तेत भिषगात्मवान् |  सङ्करः सर्ववर्णानां प्रणाशो धर्मकर्मणाम् ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore, the physician should act subserviently to the priest. The confusion and destruction of all classes and their respective duties arise from this (when the physician does not follow this principle)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/10",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "प्रजानामपि चोच्छित्तिर्नृपव्यसनहेतुतः | पुरुषाणां नृपाणां च केवलं तुल्यमूर्तिता ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The purification of the people is also dependent on the well-being of the king, as the condition of the people and the king is closely linked; thus, the two are similar in terms of their significance and impact."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/11",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "आज्ञा त्यागः क्षमा धैर्यं विक्रमश्चाप्यमानुषः | तस्माद्देवमिवाभीक्ष्णं वाङ्मनःकर्मभिः शुभैः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Abandonment of orders, forgiveness, patience, and valor are attributes of a human being. Therefore, one should constantly, like a deity, perform virtuous actions with speech, mind, and deeds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/12",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "चिन्तयेन्नृपतिं वैद्यः श्रेयांसीच्छन् विचक्षणः | स्कन्धावारे च महति राजगेहादनन्तरम् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A wise physician, desiring the king’s well-being, should reflect on it and ensure his safety, especially after the king’s arrival at a grand palace or residence."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/13",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "भवेत्सन्निहितो वैद्यः  सर्वोपकरणान्वितः | तत्रस्थमेनं ध्वजवद्यशःख्यातिसमुच्छ्रितम् ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should remain stationed there, equipped with all necessary instruments and supplies, and be honored with a reputation akin to a triumphant banner."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/14",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "उपसर्पन्त्यमोहेन विषशल्यामयार्दिताः | स्वतन्त्रकुशलोऽन्येषु शास्त्रार्थेष्वबहिष्कृतः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who are afflicted by poison or other ailments and are approaching in confusion should be treated by a skilled physician who is independent and knowledgeable in the texts, and not excluded from their duties."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/15",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "वैद्यो ध्वज इवाभाति नृपतद्विद्यपूजितः  | वैद्यो व्याध्युपसृष्टश्च भेषजं परिचारकः ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A physician who is honored by the king and esteemed like a flag (symbol of victory) shines brightly. He should be approached by patients afflicted by disease, and must be well-versed in medicinal treatments and support."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/16",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "एते पादाश्चिकित्सायाः कर्मसाधनहेतवः | गुणवद्भिस्त्रिभिः पादैश्चतुर्थो गुणवान् भिषक् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These are the four essential factors for the practice of medicine: the physician, the patient, the medicine, and the nurse. Among them, the physician is considered most virtuous if he possesses all the three qualities of the aforementioned factors."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/17",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "व्याधिमल्पेन कालेन महान्तमपि साधयेत् | वैद्यहीनास्त्रयः पादा गुणवन्तोऽप्यपार्थकाः ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even a small ailment can be managed effectively by a physician with skill and knowledge. The other three factors (patient, medicine, and nurse) become ineffective if the physician is lacking in competence."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/18",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "उद्गातृहोतृब्रह्माणो यथाऽध्वर्युं विनाऽध्वरे |  वैद्यस्तु गुणवानेकस्तारयेदातुरां सदा ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Just as a religious sacrifice is incomplete without the presence of an Adhvaryu (a priest who performs sacrificial rites), so is the treatment of a patient incomplete without a competent physician."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/19",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "प्लवं प्रतितरैर्हीनं  कर्णधार इवाम्भसि |  तत्त्वाधिगतशास्त्रार्थो  दृष्टकर्मा स्वयङ्कृती ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A physician who lacks the qualities of a true healer, like a boat without a helmsman on turbulent waters, cannot achieve success. He should be well-versed in the principles of the science, capable of self-reliant practice, and skilled in the practical application of his knowledge."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/20",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "लघुहस्तः शुचिः शूरः सज्जोपस्करभेषजः | प्रत्युत्पन्नमतिर्धीमान् व्यवसायी विशारदः ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A physician should be light-handed, clean, courageous, well-equipped with appropriate tools and medicines, skilled in practical applications, intelligent, knowledgeable, and experienced."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/21",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "सत्यधर्मपरो यश्च स भिषक् पाद उच्यते | आयुष्मान् सत्त्ववान् साध्यो द्रव्यवानात्मवानपि ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A physician who is devoted to truth and righteousness is called a 'four-footed' physician. Such a physician is blessed with longevity, strength, and is adept in medicinal substances and self-discipline."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/22",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "आस्तिको वैद्यवाक्यस्थो व्याधितः पाद उच्यते |  प्रशस्तदेशसम्भूतं प्रशस्तेऽहनि चोद्धृतम् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A physician who adheres to the principles of the scriptures and acts in accordance with the medical teachings is considered a 'four-footed' physician. He is well-versed in the practice of medicine and performs his duties on an auspicious day, in a favorable region, and with proper regard for the time."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/23",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "युक्तमात्रं  मनस्कान्तं गन्धवर्णरसान्वितम् | दोषघ्नमग्लानिकरमविकारि विपर्यये | समीक्ष्य दत्तं काले च भेषजं पाद उच्यते ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A medicine that is suitable, with the right mental focus, and possesses the appropriate qualities of smell, color, and taste; that is effective against doshas (imbalances), does not lose its potency, and is administered correctly according to the condition and time, is considered a proper medicine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/24",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": " स्निग्धोऽजुगुप्सुर्बलवान् युक्तो व्याधितरक्षणे | वैद्यवाक्यकृदश्रान्तः पादः परिचरः स्मृतः ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A physician who is gentle, does not show disgust, is strong, skilled in the care of the sick, and who, after performing his duties according to medical instructions, is not fatigued, is considered a good attendant."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34"
+      }
+    }
+  ]
+}

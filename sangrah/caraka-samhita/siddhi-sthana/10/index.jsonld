@@ -1,0 +1,838 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10",
+  "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10",
+  "lite:kind": "chapter",
+  "position": 10,
+  "name": "Basti Siddhi (Successful administration of therapeutic enema)",
+  "alternativeHeadline": "बस्तिसिद्धिः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana"
+  },
+  "lite:totalVerses": 48,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/1",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो बस्तिसिद्धिं व्याख्यास्यामः||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter \"Basti Siddhi\" (Successful administration of therapeutic enema). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/2",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इति ह स्माह भगवानात्रेय||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Atreya. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/3",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "सिद्धानां बस्तीनां शस्तानां तेषु तेषु रोगेषु| शृण्वग्निवेश ! गदतः सिद्धिं सिद्धिप्रदां भिषजाम्||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Listen, O Agnivesha, to the discourse on various highly fruitful and efficacious basti for specific diseases which successfully treats the disease and provides success to the physician."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/4",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "बलदोषकालरोगप्रकृतीः प्रविभज्य योजिताः सम्यक् स्वैः स्वैरौषधवर्गैः स्वान् स्वान् रोगान्नियच्छन्ति||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Disease specific actions and advantages of basti] Basti if properly administered in accordance to the strength of the patient, dosha, time, nature of the disease and constitution of the person by using the specific group of drugs prescribed for the treatment of the respective diseases will cure those diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/5",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "कर्मान्यद्बस्तिसमं न विद्यते शीघ्रसुखविशोधित्वात्| आश्वपतर्पणतर्पणयोगाच्च निरत्ययत्वाच्च||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " No other therapeutic procedure is equivalent to basti as far as its actions like rapid and comfortable cleansing, immediate depletion and replenishment and is devoid of complications. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/6",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "सत्यपि दोषहरत्वे कटुतीक्ष्णोष्णादि भेषजादानात्| दुःखोद्गारोत्क्लेशाहृद्यत्वकोष्ठरुजा विरेके स्युः||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Advantages of asthapana basti (purification enema) over virechana (therapeutic purgation)] Although virechana (therapeutic purgation) does eliminate the dosha but the drugs used for virechana are katu (pungent), teekshna (sharp) and ushna (hot) in nature, unpleasant in taste and causes duhkha (discomfort), udgara (eructations), utklesha (nausea) and koshtharuja (pain in gastro-intestinal tract)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/7",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "अविरेच्यौ शिशुवृद्धौ तावप्राप्तप्रहीनधातुबलौ| आस्थापनमेव तयोः सर्वार्थकृदुत्तमं कर्म||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Children and aged person are unfit for virechana, on account of former having not attained completely developed dhatu (tissues) and bala (strength) and the latter due to excessive diminution of dhatu and bala. Asthapana type of basti (decoction based therapeutic enema) in both the cases is most suitable procedure and the one that can produce all the desired actions. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/8",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "बलवर्णहर्षमार्दवगात्रस्नेहान्नृणां ददात्याशु| अनुवासनं निरूहश्चोत्तरबस्तिश्च स त्रिविधः||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This basti therapy instantaneously provides bala, varna (complexion), harsha (exhilaration), mardava (softness) and sneha (unctuousness) to the body of the persons.[ Three types of basti and its indications] The basti is of three types viz: anuvasana basti (enema with fatty substance like oil etc.), niruha basti (enema with herbal decoction, honey, rock salt, herbal paste and fatty substance) and uttara basti (trans- urethral/vaginal administration of medicine)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/9",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "शाखावातार्तानां सकुञ्चितस्तब्धभग्नरुग्णानाम् | विट्सङ्गाध्मानारुचिपरिकर्तिरुगादिषु च शस्तः||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The basti is beneficial for the patients who are suffering with the affliction of shakha (extremities) by vata, sankuchita (contractures), stabdha (stiffness), bhagna (fractures), vitsanga (constipation), adhmana (gaseous distention of abdomen), aruchi (anorexia), parikartika, (cutting pain in anal region), rug (pain) etc. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/10",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "उष्णार्तानां शीताञ्छीतार्तानां तथा सुखोष्णांश्च| तद्योग्यौषधयुक्तान् बस्तीन् सन्तर्क्य विनियुज्यात्||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "ushnartanam (patients afflicted with heat) should be given cold basti and for sheetartanam (those who are afflicted with cold) should be given warm basti by using suitable drugs based on proper reasoning. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/11",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "बस्तीन्न बृंहणीयान् दद्याद् व्याधिषु विशोधनीयेषु| मेदस्विनो विशोध्या येऽपि नराः कुष्ठमेहार्ताः||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Contraindications of asthapana and anuvasana basti]  Nourishing type of basti (brimhana anuvasana basti) should not be given to the persons who are indicated for cleansing treatments and to the patients suffering with the diseases indicated for cleansing treatments like obesity, skin diseases and excessive urination including diabetes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/12",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "न क्षीणक्षतदुर्बलमूर्च्छितकृशशुष्कदेहानाम्| युञ्जाद्विशोधनीयान् दोषनिबद्धायुषो ये च||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Cleansing basti (shodhana asthapana basti) should not be given to the persons who are suffering from consumption, phthisis, debility, fainting, emaciation, dehydration of the body, as well as in those whose life is sustained due to retention of dosha itself."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/13",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "वाजीकरणेऽसृक्पित्तयोश्च मधुघृतपयोयुक्ताः| शस्ताः सतैलमूत्रारनाललवणाश्च कफवाते||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Specific liquid media for enema solution]  For aphrodisiac effect and for the diseases caused by rakta (blood) and pitta, the basti prepared with madhu (honey), ghrita (cow’s ghee), paya (cow’s milk) are recommended. For diseases caused by kapha and vata, the basti prepared with tila taila (sesame oil), mootra (cow’s urine), aranala (sour rice gruel), lavana (rock salt) are recommended."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/14",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "युञ्जाद्द्रव्याणि बस्तिष्वम्लं मूत्रं पयः सुरां क्वाथान्| अविरोधाद्धातूनां रसयोनित्वाच्च जलमुष्णम्||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the preparation of enema solution the ingredients like amla (sour substances), mootra (cow’s urine), paya (cow’s milk), sura (alcoholic beverages), and kvatha (herbal decoctions) are to be added, particularly hot water should be added as it is not antagonistic to dhatu and is source of rasa dhatu (nutrient fluid)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/15",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "सुरदारुशताह्वैलाकुष्ठमधुकपिप्पलीमधुस्नेहाः| ऊर्ध्वानुलोमभागाः ससर्षपाः शर्करा लवणम्||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Prakshepa (additives) to enema solutions] Suradaru (Cedrus deodara), shatahva (Anethum sowa), ela (Elletaria cardamom), kushtha (Sassurea lappa), madhuka ( Glycerrhiza glabra), pippali (Piper Longum), madhu, sneha (unctuous substances like ghee/oil/muscle fat/bone marrow), urdhvanulomabhagah (drugs inducing vomiting, purgation), sarshapa (Brassica camprestris), sharkara (sugar), lavanam are to be added to the enema solution."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/16",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "आवापा बस्तीनामतः प्रयोज्यानि येषु यानि स्युः| युक्तानि सह कषायैस्तान्युत्तरतः प्रवक्ष्यामि||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among these ingredients which are to be added in which kind of enema and with what kind of decoction will be described hereafter. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/17",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "चिरजातकठिनबलेषु व्याधिषु तीक्ष्णा विपर्यये मृदवः| सप्रतिवापकषाया योज्यास्त्वनुवासननिरूहाः||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " In disease conditions which are chronic, obstinate and severe, anuvasana and niruha basti prepared with strong decoction and later added with strong ingredients should be used. While in opposite disease conditions (which are mild and of recent origin) ingredients having mild effects should be used."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/18",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "अर्धश्लोकैरतः सिद्धान् नानाव्याधिषु सर्वशः | बस्तीन् वीर्यसमैर्भागैर्यथार्हालोडनाञ्छृणु||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Vata dosha pacifying basti formulations]  Listen to the comprehensive description of fruitful formulations of basti in different diseases, each one of which is described in half verse as follows: These formulations contain the drugs which are harmonious to each other in potency and proportion and added with suitable drugs as alodana/avapa (drugs which are added later on to the main formulation)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/19",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "बिल्वोऽग्निमन्थः श्योनाकः काश्मर्यः पाटलिस्तथा| शालपर्णी पृश्निपर्णी बृहत्यौ वर्धमानकः||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Three formulations of basti for vata disorders: 1.\tBilva (Aegle marmelos), agnimanthah (Premna mucronata roxb.) shyonakah (Oroxylum indicum vent.,) kashmaryah (Gmelina arboria linn.), paatali(Stereospermum serveolens). 2.\tShalaparni (Desmodium Gangeticum), prashniparni (Uraria Picta), brihati (Solanum indicum), kantakari (Solanum surattense), vardhamanaka (Ricinus communis)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/20",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "यवाः कुलत्थाः कोलानि स्थिरा चेति त्रयोऽनिले| शस्यन्ते सचतुःस्नेहाः पिशितस्य रसान्विताः||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3.\tYava (Hordeum vugare), kulattha (Dolichos biflones Linn.), kola (Ziziphus mauritiana Linn.), sthira (Desmodium gangeticum) These above three groups of drugs are to be used along with four types of unctuous substances (ghee, oil, muscle fat, bone marrow) and meat soup as basti in diseases caused by vata. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/21",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "नलवञ्जुलवानीरशतपत्राणि शैवलम्| मञ्जिष्ठा सारिवाऽनन्ता पयस्या मधुयष्टिका||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Pitta dosha pacifying basti formulations]  Three formulations of basti for pitta disorders: 1.\tNala (Arundo donax), vanjula (Salix tetrasperma Roxb.), vaanira (Salix caprea Linn), shatapatrani (Rosa centifolia Linn), shaivalam (Ceratophyllum demursum Linn.) 2.\tManjishtha (Rubia cordifolia Linn.), sariva (Hemidesmus indicus), ananta (Fagonia cretica Linn.), payasya (Ipomea batata), madhuyashthika (Glycerrhiza glabra)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/22",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "चन्दनं पद्मकोशीरं तुङ्गं ते पैत्तिके त्रयः| सशर्कराक्षौद्रघृताः सक्षीरा बस्तयो हिताः||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3.\tChandana (Santaluma album), padmak (Pranus cerasoides), usheeram(Vetiveria zizanoidis), tungam(Cocus nucifera). These above three groups of drugs are to be used along with sugar, honey, ghee and milk as basti in diseases caused by pitta. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/23",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "अर्कस्तथैव चालर्क एकाष्ठीला पुनर्नवा| हरिद्रा त्रिफला मुस्तं पीतदारु कुटन्नटम्||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Kapha dosha pacifying basti formulations] Three formulations of basti for kapha disorders are: 1.\tArka (Calatropis procera R. br.), alarka (Calatropis gigantia Linn.) ekashthīla (Cissampelos pariera), punarnava (Boerhavia diffusa). 2.\tHaridra (Curcuma longa), triphala (fruits of three myrobelons viz: Embellica officinalis, Terminalia belerica, terminalia chebula), musta (Cypurus rotundus Linn.), peetadaru (Adina cardifolia), kuannatham (Oroxylum indicum)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/24",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "पिप्पल्यश्चित्रकश्चेति त्रयस्ते श्लेष्मरोगिषु | सक्षारक्षौद्रगोमूत्रा नातिस्नेहान्विता हिताः||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3.\tPippali (Piper longum) and chitraka (Plumbago zeylanica Linn.) These above three groups of drugs are to be used along with kshara (alkali), honey, cow’s urine as basti in diseases caused by kapha.["
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/25",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "फलजीमूतकेक्ष्वाकुधामार्गवकवत्सकाः | श्यामा च त्रिफला चैव स्थिरा दन्ती द्रवन्त्यपि||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Pakvashaya shodhaka basti (colon cleansing enema)]  Four formulations of basti for pakvashayavishodhanah (colon cleansing): 1.\tPhala (Randia spinosa Poir.), jimutaka (Luffa echinata Roxb.), ikshvaku (Lageraria siceraria Mol.), dhamargava (Luffa cylindrical Linn.), vatsaka (Holarrhena antidysentrica linn.) 2.\tShyama (Operculina turpethum Linn.), triphala(fruits of three myrobelons viz: Embellica officinalis, Terminalia belerica, terminalia chebula), sthira (Desmodium gangeticum), danti (Baliospermum montanum), dravanti (Croton tiglium Linn.)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/26",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "प्रकीर्या चोदकीर्या च नीलिनी क्षीरिणी तथा| सप्तला शङ्खिनी लोध्रं फलं कम्पिल्लकस्य च||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3.\tPrakeerya (Pongamia pinnata), udakeerya (Pongamia glabra), neelini (Indigofera tinctoria Linn.), ksheerini (Euphorbia hirta Linn.). 4.\tSaptala (Euphorbia dracunculoides Lamk.), shankhini (Ctenolepis Cerasiformis), lodhram (Symplocos racemosa roxb.), phalam, kampillakasya (fruit of Mallotus philippinensis Muell arg.)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/27",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "चत्वारो मूत्रसिद्धास्ते पक्वाशयविशोधनाः| (व्यस्तैरपि समस्तैश्च चतुर्योगा उदाहृताः)||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These above four groups of drugs prepared with cow’s urine are to be used as basti for colon cleansing. These four groups of drugs can be used separately or jointly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/28",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "काकोली क्षीरकाकोली मुद्गपर्णी शतावरी| विदारी मधुयष्ट्याह्वा शृङ्गाटककशेरुके||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Basti formulations for enhancing shukra and mamsa (semen and muscle tissue)]  Four formulations of shukramamsalaah basti (for promotion of semen and muscle tissue): 1.\tKakoli (Roscoea procera wall.), ksheerakakoli (Roscoea procera/Lilium polyphyllum), mudgaparni (Phaseolus trilobus Ait.), shatavari (Asparagus racemosus wild.). 2.\tVidari (Pueraria tuberosa), madhuyashthi (Glycerrhiza glabra), shringathaka (Trapa natans Linn.), kasheruke (Scirpus grossus Linn.)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/29",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "आत्मगुप्ताफलं माषाः सगोधूमा यवास्तथा| जलजानूपजं मांसमित्येते शुक्रमांसलाः ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3.\tAtmaguptaphalam (fruit seed of Mucuna prurita Hook.), mashaah (Phaseolus mungo Linn.), godhuma (Triticum aestivum Linn.), yava (hordeum vulgare Linn.). 4.\tJalajanupajam mamsam (meat of aquatic and marshy land inhibiting animals). These above four groups of drugs are to be used as basti for promotion of semen and muscle tissue."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/30",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "जीवन्ती चाग्निमन्थश्च धातकीपुष्पवत्सकौ| प्रग्रहः खदिरः कुष्ठं शमी पिण्डीतको यवाः||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Sangrahi basti formulations (astringent action)]  Four formulations of basti for saangraahika (astringent action): 1.\tJeevanti (Leptadenia raticulata), agnimantha (Premna mucronata Roxb.), dhatakeepushpa (flower of Woodfordia fruticosa), vatsaka (Holarrhina antidysentrica). 2.\tPragrahah (Cassia fistula), khadirah (Acasia catechu wild.), kushtham(Sauserea Lappa), shami (Prosopis cineraria Druce.), pindeetak (Randia prunus), yava (barley)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/31",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "प्रियङ्गू रक्तमूली च तरुणी स्वर्णयूथिका| वटाद्याः किंशुकं लोध्रमिति साङ्ग्राहिका मताः||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "3.\tPriyangu (Callicarpa macrophylla), raktamooli (Rubia cardifolia Linn.), taruni (rosa centifolia Linn.), svarnayoothika (Jasminum auriculatum) 4.\tVatadyaaha (Ficus bengalensis Linn. and similar trees having latex), kimshukam (Butea monospermia), lodhra (Symplocos racemosa Roxb.) These above four groups of drugs are to be used as sangrahika basti."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/32",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "परिस्रावे शृतं क्षीरं सवृश्चीरपुनर्नवम्| आखुपर्णिकया वाऽपि तण्डुलीयकयुक्तया||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Basti formulations in parisraava (excessive secretions from the body)]  Two formulations of basti for arresting parisraava (excessive secretions from the body): 1.\tMilk boiled with vrishcheera (Trianthema portulacastrum) and punarnavam (Boerhavia diffusa Linn.). 2.\tMilk boiled with akhuparnika (kidney leaved ipomea) and tanduliyaka (prickly amaranth).[32]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/33",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "कालङ्कतककाण्डेक्षुदर्भपोटगलेक्षुभिः | दाहघ्नः सघृतक्षीरो द्वितीयश्चोत्पलादिभिः||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Basti formulations in daha (burning sensation in the body)]  Two formulations of basti for reducing daha (burning sensation): 1.\tKalankataka (Cassia saphora), kandekshu (Sacharum spontaneum), darbha (Desmostachya bipinnata), potagal (Arundo donax Linn.), ikshu (sugar cane). 2.\tUtpaladibhih (blue water lily and other aquatic plants of its group) These above two groups of drugs along with milk and ghee used as basti relieve daha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/34",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "कर्बुदाराढकीनीपविदुलैः क्षीरसाधितैः| बस्तिः प्रदेयो भिषजा शीतः समधुशर्करः||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Basti formulations in parikartika (fissure in ano)]  Two formulations of basti for treating parikartika (cutting pain in anal region): 1.\tMilk cooked with karbudara (Bauhania variegate Linn.), adhaki (Pigeon pea), neepa (Anthrocephalus indicus), vidula (Barringtonia acutangula) and added with honey and sugar should be given as cold basti in parikartika by the physician."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/35",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "परिकर्ते तथा वृन्तैः श्रीपर्णीकोविदारजैः| (देयो बस्तिः सुवैद्यैस्तु यथावद्विदितक्रियैः)||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "2.\tMilk cooked with stalks of shriparni (Gmelina arboria) and kovidara (Bauhania purpuria) and added with honey and sugar should be given as cold basti in parikartika by the good physician who have a correct knowledge of therapeutics"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/36",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "बस्तिः शाल्मलिवृन्तानां क्षीरसिद्धो घृतान्वितः| हितः प्रवाहणे तद्वद्वेष्टैः शाल्मलिकस्य च||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Basti formulations in pravahika (tenesmus)]  Two formulations of basti beneficial in pravahan (Tenesmus): Milk prepared with the stalk of shalmali (Shalmali malabarica) mixed with ghee and milk prepared with the resin of shalmali (Shalmali malabarica) mixed with ghee used as basti are beneficial in pravahan."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/37",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "अश्वावरोहिकाकाकनासाराजकशेरुकैः| सिद्धाः क्षीरेऽतियोगे स्युः क्षौद्राञ्जनघृतैर्युताः||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Two formulations of basti for treating the complications due to over action of basti: 1.\tMilk prepared with ashvavarohika (Withania somnifera or Dipterocarpus turbinatus), kakanasa (Martynia annua Linn.), rajakasheruka (Scirpus tuberosus Desf.) mixed with honey, rasanjana (water extract of Berberis aristata) and ghee. 2.\tMilk prepared with nyagrodh (Ficus bengalensis), udumbara (Ficus glomerata Roxb.), "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/38",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "न्यग्रोधाद्यैश्चतुर्भिश्च तेनैव विधिना परः| बृहती क्षीरकाकोली पृश्निपर्णी शतावरी||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " and plaksha (Ficus lacor) mixed with honey, rasanjana (water extract of Berberis aristata) and ghee [Jeevadana nashaka basti (life threatening bleeding)]  Three formulations of basti for treating the jeevadana (life threatening bleeding): 1.\tMilk prepared with brihati (Solanum indicum Linn.), ksheerakakoli (Roscoea procera/Lilium polyphyllum), prishniparni (Uraria picta), shatavari (Asperagus racemosus) "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/39",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "काश्मर्यबदरीदूर्वास्तथोशीरप्रियङ्गवः| जीवादाने शृतौ क्षीरे द्वौ घृताञ्जनसंयुतौ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and mixed with ghee and rasanjana (water extract of Berberis aristata) 2.\tMilk prepared with kashmarya (Gmelina arborea Linn.), badari (Ziziphus jujuba), doorva (Cynodon dactylon Pers.), "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/40",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "बस्ती प्रदेयौ भिषजा शीतौ समधुशर्करौ| गोऽव्यजामहिषीक्षीरैर्जीवनीययुतैस्तथा||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "usheera (Vetiveria zizanoidis Linn.), priyangavah (Callicarpa macrophylla) and mixed with ghee and rasanjana (water extract of Berberis aristata)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/41",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "शशैणदक्षमार्जारमहिषाव्यजशोणितैः| सद्यस्कैर्मृदितैर्बस्तिर्जीवादाने प्रशस्यते||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These above three groups of drugs mixed with honey, sugar, milk of cow, sheep, goat or buffalo mixed with the paste of jeevaniya (life promoter) group of drugs and the fresh blood of rabbit, deer, chicken, cat, buffalo, sheep or goat and administered as cold basti is highly beneficial in jeevadana."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/42",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "मधूकमधुकद्राक्षादूर्वाकाश्मर्यचन्दनैः| तेनैव विधिना बस्तिर्देयः सक्षौद्रशर्करः||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Madhuka (Madhuka indica), madhuka (Glycerrhiza glabra), draksha (Vitis vinifera Linn.), doorva (Cynodon dactylon Pers.),kashmarya (Gmelina arborea Linn.) and chandana (Santalum album Linn.)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/43",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "मञ्जिष्ठासारिवानन्तापयस्यामधुकैस्तथा| शर्कराचन्दनद्राक्षामधुधात्रीफलोत्पलैः| रक्तपित्ते, प्रमेहे तु कषायः सोमवल्कजः||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Basti formulations in rakta-pitta (bleeding disorders) and prameha (excessive urination including diabetes mellitus)]  Two formulations of basti for treating the raktapitta (bleeding disorders): 1.\tDecoction of manjishtha (Rubia cardifolia), sariva (Hemidesmus indicus), ananta (Fagonia cretica Linn.), payasya (Ipomea batata), and madhuka (Glycerrhiza glabra) 2.\tDecoction of chandana (Santalum album Linn), draksha (Vitis vinifera Linn.), dhatriphala (fruit of embellica officinalis), utpala (blue lotus) mixed with sugar and honey. One formulation of basti for treating the prameha (excessive urination including diabetes mellitus): 1.\tDecoction of somavalka (Acacia farnisiana wild.)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/44",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "गुल्मातिसारोदावर्तस्तम्भसङ्कुचितादिषु| सर्वाङ्गैकाङ्गरोगेषु रोगेष्वेवंविधेषु च||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Basti formulations in various diseases]  In conditions of gulma (abdominal lumps), atisara (diarrhea), udavarta (upward movement of vata in abdomen), stambha (stiffness), sankuchita (contractures), sarvanga roga (paralysis of the whole body), "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/45",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "यथास्वैरौषधैः सिद्धान् बस्तीन् दद्याद्विचक्षणः| पूर्वोक्तेन विधानेन कुर्वन् योगान् पृथग्विधान्||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " ekanga roga (paralysis of one limb) and for such other diseases the discerning physician should administer fruitful basti prepared with the drugs appropriate for each disease condition by adopting the method described earlier."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/46",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "तत्र श्लोकाः  त्रिकास्त्रयोऽनिलादीनां चतुष्काश्चापरे त्रयः| पक्वाशयविशुद्ध्यर्थं वृष्याः साङ्ग्राहिकास्तथा||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Summary] To sum up: In this chapter, thirty seven excellent formulations of basti containing less number of ingredients, which are easily available and devoid of discomfort are described as follows: •\tThree formulations of basti each for vata, pitta and kapha diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/47",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "परिस्रावे तथा दाहे परिकर्ते प्रवाहणे| सातियोगे मतौ द्वौ द्वौ जीवादाने तथा त्रयः||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "•\tFour formulations of basti each for cleansing the colon, for promotion of virility and for astringent action. •\tTwo formulations of basti each for excessive secretion, burning sensation, cutting pain in anal region, tenesmus, over action of basti."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/48",
+      "url": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "द्वौ रक्तपित्ते मेहे च एकत्रिंशच्च सप्त ते| सुलभाल्पौषधक्लेशा बस्तयो गुणवत्तमाः||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "•\tThree formulations of basti for life threatening bleeding. •\tTwo formulations of basti for bleeding disorder and one formulation of basti for excessive urination including diabetes mellitus. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/siddhi-sthana/10"
+      }
+    }
+  ]
+}

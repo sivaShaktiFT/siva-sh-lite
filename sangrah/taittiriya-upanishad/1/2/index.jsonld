@@ -1,0 +1,39 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/taittiriya-upanishad/1/2",
+  "url": "https://www.siva.sh/taittiriya-upanishad/1/2",
+  "lite:kind": "section",
+  "position": 2,
+  "name": "Anuvāka 2 · Study of Phonetics",
+  "alternativeHeadline": "अनुवाक २",
+  "isPartOf": {
+    "@type": "Chapter",
+    "@id": "https://www.siva.sh/taittiriya-upanishad/1"
+  },
+  "lite:totalVerses": 1,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/2/1",
+      "url": "https://www.siva.sh/taittiriya-upanishad/1/2/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ओम् । शीक्षां व्याख्यास्यामः । वर्णः स्वरः । मात्रा बलम् । साम संतानः । इत्युक्तः शीक्षाऽध्यायः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Om! We shall treat of the phonetics: sound, rhythm, quantity, strength, modulation, union. Thus has been declared the lesson on phonetics."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/1/2"
+      }
+    }
+  ]
+}

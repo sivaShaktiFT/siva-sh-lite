@@ -1,0 +1,583 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35",
+  "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35",
+  "lite:kind": "chapter",
+  "position": 35,
+  "name": "Description of a Netra and a Vasti (pipes, nozzles and apparatus)",
+  "alternativeHeadline": "नेत्रबस्तिप्रमाणप्रविभागचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 33,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/1",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो नेत्रबस्तिप्रमाणप्रविभागचिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the dimensions and classifications of a Netra and a Vasti (pipes, nozzles and apparatus) with their therapeutic applications."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/2",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/3",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "तत्र स्नेहादीनां कर्मणां बस्तिकर्म प्रधानतममाहुराचार्याः | कस्मात्? अनेककर्मकरत्वाद्बस्तेः; इह खलु बस्तिर्नानाविधद्रव्यसंयोगाद्दोषाणां संशोधनसंशमनसङ्ग्रहणानि करोति, क्षीणशुक्रं वाजीकरोति, कृशं बृंहयति, स्थूलं कर्शयति, चक्षुः प्रीणयति, वलीपलितमपहन्ति, वयः स्थापयति ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There, the sages proclaim that among the actions involving Sneha (oleaginous substances) and others, the action of Vasti (enema) is the most important. Why is that? Because the Vasti performs various functions: it purifies (cleanses), pacifies, and restrains the Doshas (morbific principles) through the combination of different substances. It enhances diminished semen (reproductive fluid), increases the body mass of the emaciated, reduces the corpulent, invigorates the eyesight, eliminates premature greyness, and helps maintain youthfulness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/4",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "शरीरोपचयं वर्णं बलमारोग्यमायुषः | कुरुते परिवृद्धिं च बस्तिः सम्यगुपासितः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A properly administered Vasti promotes the growth of the body, enhances complexion, strength, health, and longevity."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/5",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "तथा ज्वरातीसारतिमिरप्रतिश्यायशिरोरोगाधिमन्थार्दिताक्षेपकपक्षाघातैकाङ्गसर्वाङ्गरोगाध्मानोदर- योनिशूलशर्कराशूलवृद्ध्युपदंशानाहमूत्रकृच्छ्रगुल्मवातशोणितवातमूत्रपुरीषोदावर्त- शुक्रार्तवस्तन्यनाशहृद्धनुमन्याग्रहशर्कराश्मरीमूढगर्भप्रभृतिषु  चात्यर्थमुपयुज्यते ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is especially employed in the treatment of conditions such as fever, dysentery, cataract, catarrh, headaches, Adhimantha, vomiting, facial paralysis, epileptic fits, hemiplegia, conditions affecting one limb, general weakness, tympanites, abdominal pain, urinary retention, strangury, Gulma, Vata-rakta, upward coursing of urine and stool, loss of semen, breast milk, and menstrual fluid, catching pain in the chest, wry neck, numbness of the jaws, hemorrhoids, kidney stones, false presentation, and difficult labor, among others."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/6",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "भवति चात्र- बस्तिर्वाते च पित्ते च कफे रक्ते च शस्यते | संसर्गे सन्निपाते च बस्तिरेव हितः सदा ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this context, the application of Vasti is beneficial for conditions arising from derangements of Vata, Pitta, and Kapha, as well as for disorders related to blood. It is always advantageous to use Vasti in cases of combinations of these doshas or when multiple doshas are involved."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/7",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": " तत्र सांवत्सरिकाष्टद्विरष्टवर्षाणां षडष्टदशाङ्गुलप्रमाणानि कनिष्ठिकानामिकामध्यमाङ्गुलिपरिणाहान्यग्रेऽध्यर्धाङ्गुलद्व्यङ्गुलार्धतृतीयाङ्गुलसन्निविष्टकर्णिकानि कङ्कश्येनबर्हिणपक्षनाडीतुल्यप्रवेशानि मुद्गमाषकलायमात्रस्रोतांसि विदध्यान्नेत्राणि | तेषु चास्थापनद्रव्यप्रमाणमातुरहस्तसम्मितेन प्रसृतेन सम्मितौ प्रसृतौ द्वौ चत्वारोऽष्टौ च विधेयाः ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this context, for individuals who are aged between twelve and sixteen years, the dimensions of the Vasti pipes should be as follows: the length should be measured as six, eight, or ten fingers, depending on whether the individual is a child, adolescent, or adult. The girth of the pipe should correspond to the sizes of the small, ring, and middle fingers, respectively. The Karnikas should be proportionate and placed at distances corresponding to one and a half, two, and two and a half fingers, respectively. The openings of the pipes should allow the passage of pulses comparable to that of a Mudga, Masha, and Kalaya. Additionally, the quantity of the medicinal fluid for the Asthapana Vasti should be determined based on the patient's age and condition, with specific measures being prescribed as two, four, or eight Prasritas, based on the patient's circumstances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/8",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "वर्षान्तरेषु  नेत्राणां बस्तिमानस्य चैव हि | वयोबलशरीराणि समीक्ष्योत्कर्षयेद्विधिम्  ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "During the change of seasons, the applications of Vasti should be considered based on the individual’s age, strength, and body constitution. The methods should be adapted to enhance the patient's condition, taking into account their physical capabilities and the variations brought about by seasonal changes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/9",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "पञ्चविंशतेरूर्ध्वं द्वादशाङ्गुलं, मूलेऽङ्गुष्ठोदरपरीणाहम्, अग्रे कनिष्ठिकोदरपरीणाहम्, अग्रे त्र्यङ्गुलसन्निविष्टकर्णिकं, गृध्रपक्षनाडीतुल्यप्रवेशं, कोलास्थिमात्रछिद्रं, क्लिन्नकलायमात्रछिद्रमित्येके; सर्वाणि मूले बस्तिनिबन्धनार्थं द्विकर्णिकानि | आस्थापनद्रव्यप्रमाणं तु विहितं द्वादशप्रसृताः | सप्ततेस्तूर्ध्वं नेत्रप्रमाणमेतदेव, द्रव्यप्रमाणं तु द्विरष्टवर्षवत् ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The specifications for the dimensions of a Vasti (enema apparatus) are as follows:   The length above is twelve fingers, with the base having the girth of the thumb and the mouth tapering to the size of the little finger. The girth of the mouth is similar to that of the feathers of a vulture. The pipe should have a hole the size of a Kola fruit seed at its end, and a perforation of the same size at the middle. The end of the pipe should also have two Karnikas (bulb-like protrusions) to secure it in place.   For the Asthapana Vasti, the quantity of the substance used should be twelve Prasritas, while the measurement for the medicinal substances corresponds to that for individuals aged eight years. The measurements should be adjusted for those aged twenty to seventy, as appropriate."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/10",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": " मृदुर्बस्तिः प्रयोक्तव्यो विशेषाद्बालवृद्धयोः | तयोस्तीक्ष्णः प्रयुक्तस्तु बस्तिर्हिंस्याद् बलायुषी ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A mild Basti should be used specifically for children and the elderly. However, if a sharp or strong Basti is employed for them, it may harm their health and strength."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/11",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": " (व्रणनेत्रमष्टाङ्गुलं  मुद्गवाहिस्रोतः; व्रणमवेक्ष्य यथास्वं स्नेहकषाये विदधीत) ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The wound Basti should measure eight fingers and be designed for the Mudga channel. The Basti should be prepared with Sneha and Kashaya, according to the specific nature of the wound being treated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/12",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": " तत्र नेत्राणि सुवर्णरजतताम्रायोरीतिदन्तशृङ्गमणितरुसारमयानि श्लक्ष्णानि दृढानि गोपुच्छाकृतीन्यृजूनि गुटिकामुखानि च ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this context, the pipes (Netra) should be made of gold, silver, copper, or similar materials, and must be smooth, sturdy, and of a straight shape, resembling the tail of a cow. They can also have a bulbous or rounded mouth and should be suitable for the administration of the therapeutic substances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/13",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "बस्तयश्च बन्ध्या  मृदवो नातिबहला दृढाः प्रमाणवन्तो गोमहिषवराहाजोरभ्राणाम् ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The pipes used for the Vasti should be made from strong yet not overly thick materials, suitable for the purpose. They can be made from the bladders of a cow, buffalo, or other similar animals, ensuring that they are of appropriate dimensions and firmness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/14",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "नेत्रालाभे हिता नाडी नलवंशास्थिसम्भवा | बस्त्यलाभे हितं चर्म सूक्ष्मं वा तान्तवं घनम् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The beneficial vein that results from the enema is derived from the nadi (nerve) and the bone tissue; whereas the beneficial substance obtained from the enema is either fine skin or a dense tissue."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/15",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "बस्तिं निरुपदिग्धं तु शुद्धं सुपरिमार्जितम् | मृद्वनुद्धतहीनं च मुहुः स्नेहविमर्दितम् ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The enema should be pure, perfectly cleansed, soft, free from any defects, and frequently rubbed with oil."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/16",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "नेत्रमूले प्रतिष्ठाप्य न्युब्जं तु विवृताननम् | बद्ध्वा लोहेन तप्तेन चर्मस्रोतसि निर्दहेत् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Placing the nozzle at the root of the eye, with its open mouth, and binding it with heated iron, it should be used to cauterize the skin's channel."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/17",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "परिवर्त्य ततो बस्तिं बद्ध्वा गुप्तं निधापयेत् | आस्थापनं च तैलं च यथावत्तेन दापयेत् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After turning it, the enema should be secured and kept hidden. The establishment and oil should be administered appropriately."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/18",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "तत्र द्विविधो बस्तिः- नैरूहिकः, स्नैहिकश्च | आस्थापनं, निरूह इत्यनर्थान्तरं; तस्य विकल्पो माधुतैलिकः; तस्य पर्यायशब्दो यापनो, युक्तरथः, सिद्धबस्तिरिति | स दोषनिर्हरणाच्छरीरनीरोहणाद्वा निरूहः, वयःस्थापनादायुःस्थापनाद्वा आस्थापनम् | माधुतैलिकविधानं च निरूहोपक्रमचिकित्सिते वक्ष्यामः | यथाप्रमाणगुणविहितः  स्नेहबस्तिविकल्पोऽनुवासनः पादाव(प)कृष्टः | अनुवसन्नपि न दुष्यत्यनुदिवसं वा दीयत इत्यनुवासनः | तस्यापि विकल्पोऽर्धार्धमात्रावकृष्टोऽपरिहार्यो मात्राबस्तिरिति  ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are two types of enemas: non-oily (nairoohika) and oily (sneha). The establishment refers to the non-oily type; its alternative is the honey-oil enema. The synonyms for this include yapanah, yuktaratha, and siddhabasti. The non-oily enema is used for the removal of doshas or for body purification. The establishment relates to longevity and age. The method for administering the honey-oil enema will be discussed in terms of treatment procedures.  The alternative of the oily enema is defined by the quality and quantity of the administered oil. It can be administered below the ankles. Even when administered, it does not harm; rather, it should be given according to the rules. The alternative for this is half the amount, which is called the matra basti (measured enema)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/19",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "निरूहः शोधनो लेखी स्नैहिको बृंहणो मतः |  निरूहशोधितान्मार्गान् सम्यक् स्नेहोऽनुगच्छति | अपेतसर्वदोषासु नाडीष्विव वहज्जलम् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The non-oily enema is purifying, while the oily enema is for nourishment. The non-oily enema appropriately follows the pathways that are purified by it, much like water flows through channels devoid of all doshas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/20",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "सर्वदोषहरश्चासौ शरीरस्य च जीवनः | तस्माद्विशुद्धदेहस्य स्नेहबस्तिर्विधीयते ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The enema is the remover of all doshas and is essential for the life of the body. Therefore, an oily enema is prescribed for a body that is completely purified."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/21",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "तत्रोन्मादभयशोकपिपासारोचकाजीर्णार्शःपाण्डुरोगभ्रममदमूर्च्छाच्छर्दिकुष्ठमेहोदरस्थौल्य- श्वासकासकण्ठशोषशोफोपसृष्टक्षतक्षीणचतुस्त्रिमासगर्भिणीदुर्बलाग्न्यसहा बालवृद्धौ च वातरोगादृते क्षीणा नानुवास्या नास्थापयितव्याः ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There, those suffering from madness, fear, grief, thirst, loss of appetite, indigestion, piles, jaundice, vertigo, intoxication, fainting, vomiting, leprosy, urinary disorders, obesity, asthma, cough, throat dryness, swelling, wounds, weakness, and those who have been pregnant for three months and weak digestion in children and the elderly should not be treated with the oily enema, except in cases of vata disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/22",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": " उदरी च प्रमेही च कुष्ठी स्थूलश्च मानवः | अवश्यं स्थापनीयास्ते नानुवास्याः कथञ्चन ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those suffering from abdominal distension, edema, leprosy, and obesity should definitely be treated with an enema; they should not be treated with an oily enema under any circumstances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/23",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "असाध्यता विकाराणां स्यादेषामनुवासनात् | असाध्यत्वेऽपि भूयिष्ठं गात्राणां सदनं भवेत् ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The inability to treat these ailments may arise from the use of an oily enema. Even in cases of severe illness, the condition of the body may deteriorate further."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/24",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "पक्वाशये तथा श्रोण्यां नाभ्यधस्ताच्च सर्वतः | सम्यक्प्रणिहितो बस्तिः स्थानेष्वेतेषु तिष्ठति ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "An enema that is properly administered remains effective in these areas: the lower abdomen and the groin."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/25",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "पक्वाशयाद्बस्तिवीर्यं खैर्देहमनुसर्पति | वृक्षमूले निषिक्तानामपां वीर्यमिव द्रुमम् ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The potency of the enema flows through the body from the large intestine, like the strength of water absorbed by the roots of a tree."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/26",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": " स चापि सहसा बस्तिः केवलः समलोऽपि वा | प्रत्येति वीर्यं त्वनिलैरपानाद्यैर्विनीयते ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The enema, whether administered evenly or unevenly, is ultimately counteracted by the strength of the vital elements expelled by the wind."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/27",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "वीर्येण बस्तिरादत्ते दोषानापादमस्तकात्(न्) | पक्वाशयस्थोऽम्बरगो भूमेरर्को रसानिव ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The enema eliminates the doshas through its potency, just as the sun in the sky brings forth the essence of the earth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/28",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "स कटीपृष्ठकोष्ठस्थान् वीर्येणालोड्य सञ्चयान् | उत्खातमूलान् हरति दोषाणां साधुयोजितः ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The enema, when applied properly, draws out the accumulated doshas from the region of the lower back and the pelvic cavity."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/29",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "दोषत्रयस्य यस्माच्च प्रकोपे वायुरीश्वरः | तस्मात्तस्यातिवृद्धस्य शरीरमभिनिघ्नतः ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From the provocation of the tri-dosha, the air, which is the lord of the body, attacks the body, leading to various ailments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/30",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "वायोर्विषहते वेगं नान्या बस्तेरृते क्रिया | पवनाविद्धतोयस्य वेला वेगमिवोदधेः ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The air cannot withstand its force; there is no other action like enema. It acts like the tide of water when it is struck by the wind."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/31",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "शरीरोपचयं वर्णं बलमारोग्यमायुषः | कुरुते परिवृद्धिं च बस्तिः सम्यगुपासितः ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "An enema, when properly administered, increases the body's strength, complexion, vitality, health, and longevity."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/32",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "अत ऊर्ध्वं व्यापदो वक्ष्यामः | तत्र नेत्रं विचलितं, विवर्तितं, पार्श्वावपीडितम्, अत्युत्क्षिप्तम्, अवसन्नं, तिर्यक्प्रक्षिप्तमिति षट् प्रणिधानदोषाः; अतिस्थूलं, कर्कशम्, अवनतं, अणुभिन्नं  , सन्निकृष्टविप्रकृष्टकर्णिकं, सूक्ष्मातिच्छिद्रम्, अतिदीर्घम्, अतिह्रस्वम्  , अस्रिमदित्येकादश नेत्रदोषाः; बहलता, अल्पता, सच्छिद्रता  , प्रस्तीर्णता, दुर्बद्धतेति पञ्च बस्तिदोषाः; अतिपीडितता, शिथिलपीडितता, भूयो भूयोऽवपीडनं, कालातिक्रम इति चत्वारः पीडनदोषाः; आमता, हीनता, अतिमात्रता, अतिशीतता, अत्युष्णता, अतितीक्ष्णता, अतिमृदुता, अतिस्निग्धता, अतिरूक्षता, अतिसान्द्रता, अतिद्रवता, इत्येकादश द्रव्यदोषाः; अवाक्शीर्षोच्छीर्षन्युब्जोत्तानसङ्कुचितदेहस्थितदक्षिणपार्श्वशायिनः प्रदानमिति सप्त शय्यादोषाः; एवमेताश्चतुश्चत्वारिंशद्व्यापदो वैद्यनिमित्ताः | आतुरनिमित्ताः पञ्चदश आतुरोपद्रवचिकित्सिते वक्ष्यन्ते | स्नेहस्त्वष्टभिः कारणैः प्रतिहतो न प्रत्यागच्छति त्रिभिर्दोषैः, अशनाभिभूतो, मलव्यामिश्रो, दूरानुप्रविष्टो, अस्विन्नस्य, अनुष्णो, अल्पम्भुक्तवतो, अल्पश्चेति वैद्यातुरनिमित्ता भवन्ति | अयोगस्तूभयोः, आध्मानं, परिकर्तिका, परिस्रावः, प्रवाहिका, हृदयोपसरणम्, अङ्गप्रग्रहो, अतियोगो, जीवादानमिति नव व्यापदो वैद्यनिमित्ता भवन्ति ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, I will discuss the ailments related to the eyes. There are six conditions affecting the eyes: they may be displaced, twisted, compressed from the sides, excessively elevated, sagging, or obliquely positioned. There are eleven eye disorders: excessive bulkiness, thinness, proper perforation, extension, difficulty in closure, and the like. There are five disorders related to the enema: excessive pressure, looseness, repeated compression, and the passage of time. There are eleven material disorders: general debility, weakness, excessiveness, excessive coldness, excessive heat, excessive sharpness, excessive softness, excessive greasiness, excessive roughness, excessive density, and excessive liquidity. There are seven bed-related disorders: inappropriate postures like supine or sitting with the head lowered. Thus, there are a total of forty ailments that require a physician's attention.  For the patient's conditions, there are fifteen afflictions that will be discussed in the treatment. The presence of oil is obstructed by eight causes, thus it does not return due to three doshas: affected by hunger, mixed with waste, distant entry, not being absorbed, lacking warmth, and insufficient food intake, among others. Additionally, there are nine ailments that require a physician's intervention, such as discomfort, flatulence, swelling, excessive bleeding, cardiac issues, limb numbness, excessive straining, and life-threatening situations."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/33",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "भवति चात्र- षट्सप्ततिः समासेन व्यापदः परिकीर्तिताः | तासां वक्ष्यामि विज्ञानं सिद्धिं च तदनन्तरम् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Here, the seventy-six afflictions have been collectively mentioned. I will now discuss their detailed characteristics and the corresponding treatments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/35"
+      }
+    }
+  ]
+}

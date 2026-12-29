@@ -1,0 +1,969 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/nadabindu-upanishad",
+  "url": "https://www.siva.sh/nadabindu-upanishad",
+  "lite:kind": "hymn",
+  "name": "Nādabindu Upaniṣad",
+  "alternativeHeadline": "नादबिन्दूपनिषत्",
+  "lite:totalVerses": 56,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/1",
+      "url": "https://www.siva.sh/nadabindu-upanishad/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अकारो दक्षिणः पक्ष उकारस्तूत्तरः स्मृतः\nमकारं पुच्छमित्याहुरर्धमात्रा तु मस्तकम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The letter “A” is the right wing (of that king of birds, the Vairāja-praṇava). The letter “U” is considered to be the other wing. The letter “M” is its tail, they say. The Ardha-mātrā is its head."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/2",
+      "url": "https://www.siva.sh/nadabindu-upanishad/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "पादादिकं गुणास्तस्य शरीरं तत्त्वमुच्यते\nधर्मोऽस्य दक्षिणश्चक्षुरधर्मो योऽपरः स्मृतः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Its legs and the like are the Guṇas (Sattva, Rajas and Tamas). Its body is said to be the Truth. Dharma (right conduct) is its right eye, and A-dharma (unrighteous conduct) is said to be the other (eye)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/3",
+      "url": "https://www.siva.sh/nadabindu-upanishad/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "भूर्लोकः पादयोस्तस्य भुवर्लोकस्तु जानुनि\nसुवर्लोकः कटीदेशो नाभिदेशो महर्जगत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In its feet is the Bhūr-loka and in its knees the Bhuvar-loka. In its hip-region is the Suvar-loka and in its navel region the Mahar-loka."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/4",
+      "url": "https://www.siva.sh/nadabindu-upanishad/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "जनोलोकस्तु हृद्देशे कण्ठे लोकस्तपस्ततः\nभ्रुवोर्ललाटमध्ये तु सत्यलोको व्यवस्थितः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Jano-loka is in the region of its heart and the Tapo-loka in its throat. The Satya-loka is established in the middle of its brows and forehead."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/5",
+      "url": "https://www.siva.sh/nadabindu-upanishad/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "सहस्रार्णमती वाऽत्र मन्त्र एष प्रदर्शितः\nएवमेतां समारूढो हंसयोगविचक्षणः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this (Vairāja-praṇava) is indeed revealed the (Oṃkāra) Mantra (containing the “A”) with the thousand limbs, (according to the Vedic Text which says: “The letter “A” is composed of a thousand limbs”). The Adept in Haṃsa-yoga (concentration in the conception, “I am that Virāj”), who has mastered this Vairāja-vidyā, is not at all affected by the hundreds of myriads of sins due to his Karma."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/6",
+      "url": "https://www.siva.sh/nadabindu-upanishad/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "न भिद्यते कर्मचारैः पापकोटिशतैरपि\nआग्नेयी प्रथमा मात्रा वायव्येषा तथा परा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Adept in Haṃsa-yoga (concentration in the conception, “I am that Virāj”), who has mastered this Vairāja-vidyā, is not at all affected by the hundreds of myriads of sins due to his Karma.\n\nThe first Mātrā (known as Akāra) relates to Agni (the Virāj). The second (the symbol “U”) relates to the Air (the Sūtrātman)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/7",
+      "url": "https://www.siva.sh/nadabindu-upanishad/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "भानुमण्डलसङ्काशा भवेन्मात्रा तथोत्तरा\nपरमा चार्धमात्रा या वारुणीं तां विदुर्बुधाः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The next Mātrā (“M”, the Bījātman) shines like the disc of the Sun. The last, viz., the Ardha-mātrā, wise men know it to be of the form of Varuṇa (the Turya)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/8",
+      "url": "https://www.siva.sh/nadabindu-upanishad/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "कालत्रयेऽपि यत्रेमा मात्रा नूनं प्रतिष्ठिताः\nएष ओंकार आख्यातो धारणाभिर्निबोधत",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is known as the Oṃkāra, wherein these (four) Mātrās have verily been established for all the three durations (the past, the present and the future). Know ye (all ignorant men! these Mātrās) by Dhāraṇā-s."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/9",
+      "url": "https://www.siva.sh/nadabindu-upanishad/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "घोषिणी प्रथमा मात्रा विद्युन्मात्रा तथा परा\nपतङ्गिनी तृतीया स्याच्चतुर्थी वायुवेगिनी",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The first Mātrā is (known as) the Ghoṣiṇī, the next as the Vidyut; the third is the Pataṅginī, the fourth the Vāyu-veginī; the fifth is the Nāma-dheyā and the sixth is called the Aindrī; the seventh is known as the Vaiṣṇavī and the eighth as the Śāṃkarī; the ninth is named the Mahatī and the tenth is said to be the Dhṛti; the eleventh will be the Nārī and the twelfth the Brāhmī."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/10",
+      "url": "https://www.siva.sh/nadabindu-upanishad/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "पञ्चमी नामधेया तु षष्ठी चैन्द्र्यभिधीयते\nसप्तमी वैष्णवी नाम अष्टमी शांकरीति च",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The first Mātrā is (known as) the Ghoṣiṇī, the next as the Vidyut; the third is the Pataṅginī, the fourth the Vāyu-veginī; the fifth is the Nāma-dheyā and the sixth is called the Aindrī; the seventh is known as the Vaiṣṇavī and the eighth as the Śāṃkarī; the ninth is named the Mahatī and the tenth is said to be the Dhṛti; the eleventh will be the Nārī and the twelfth the Brāhmī."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/11",
+      "url": "https://www.siva.sh/nadabindu-upanishad/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "नवमी महती नाम धृतिस्तु दशमी मता\nएकादशी भवेन्नारी ब्राह्मी तु द्वादशी परा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The first Mātrā is (known as) the Ghoṣiṇī, the next as the Vidyut; the third is the Pataṅginī, the fourth the Vāyu-veginī; the fifth is the Nāma-dheyā and the sixth is called the Aindrī; the seventh is known as the Vaiṣṇavī and the eighth as the Śāṃkarī; the ninth is named the Mahatī and the tenth is said to be the Dhṛti; the eleventh will be the Nārī and the twelfth the Brāhmī."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/12",
+      "url": "https://www.siva.sh/nadabindu-upanishad/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "प्रथमायां तु मात्रायां यदि प्राणैर्वियुज्यते\nभरते वर्षराजाऽसौ सार्वभौमः प्रजायते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Should the devotee part with his life in the first Mātrā, he will be born as the king of the Bhārata-varṣa, and Emperor."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/13",
+      "url": "https://www.siva.sh/nadabindu-upanishad/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "द्वितीयायां समुत्क्रान्तो भवेद्यक्षो महात्मवान्\nविद्याधरस्तृतीयायां गान्धर्वस्तु चतुर्थिका",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who dies during the second will become a high-souled Yakṣa; during the third (will be reborn) as a Vidyā-dhara, and during the fourth as a Gandharva."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/14",
+      "url": "https://www.siva.sh/nadabindu-upanishad/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "पञ्चम्यामथ मात्रायां यदि प्राणैर्वियुज्यते\nउषितः सह देवत्वं सोमलोके महीयते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Should one part with his life during the fifth Mātrā, born as a Deva he will be held in esteem in the Soma-loka (lunar world)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/15",
+      "url": "https://www.siva.sh/nadabindu-upanishad/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "षष्ठ्यामिन्द्रस्य सायुज्यं सप्तम्यां वैष्णवं पदम्\nअष्टम्यां व्रजते रुद्रं पशूनां च पतिं तथा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "During the sixth (is attained) oneness with Indra and during the seventh (there is) the attainment of the seat of Viṣṇu; during the eighth that of Rudra, the lord of the Paśu-s; during the ninth the Mahar-loka, and during the tenth the Jano-loka; during the eleventh the Tapo-loka and during the twelfth eternal Brahmanhood."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/16",
+      "url": "https://www.siva.sh/nadabindu-upanishad/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "नवम्यां तु महर्लोकं दशम्यां तु जनं व्रजेत्\nएकादश्यां तपोलोकं द्वादश्यां ब्रह्म शाश्वतम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "During the sixth (is attained) oneness with Indra and during the seventh (there is) the attainment of the seat of Viṣṇu; during the eighth that of Rudra, the lord of the Paśu-s; during the ninth the Mahar-loka, and during the tenth the Jano-loka; during the eleventh the Tapo-loka and during the twelfth eternal Brahmanhood."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/17",
+      "url": "https://www.siva.sh/nadabindu-upanishad/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "ततः परतरं शुद्धं व्यापकं निर्मलं शिवम्\nसदोदितं परं ब्रह्म ज्योतिषामुदयो यतः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, he who is accomplished in Yoga should always have recourse to what is superior (to the qualified Mahā-vairāja-praṇava), the pure, the all-pervading, the unalloyed, the auspicious, the ever-rising, the transcendent Brahman, whence all the heavenly bodies take their origin, who is beyond the senses, who is beyond the Guṇas, the fearless, the auspicious, the tranquillized, in such a manner that the mind may find repose therein."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/18",
+      "url": "https://www.siva.sh/nadabindu-upanishad/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "अतीन्द्रियं गुणातीतं मनो लीनं यदा भवेत्\nअनूपमं शिवं शान्तं योगयुक्तः सदा विशेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, he who is accomplished in Yoga should always have recourse to what is superior (to the qualified Mahā-vairāja-praṇava), the pure, the all-pervading, the unalloyed, the auspicious, the ever-rising, the transcendent Brahman, whence all the heavenly bodies take their origin, who is beyond the senses, who is beyond the Guṇas, the fearless, the auspicious, the tranquillized, in such a manner that the mind may find repose therein."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/19",
+      "url": "https://www.siva.sh/nadabindu-upanishad/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "तद्युक्तस्तन्मयो जन्तुः शनैर्मुञ्चेत् कुले चिरम्\nसंस्थितो योगचारेण सर्वसङ्गविवर्जितः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That person accomplished (in Yoga) entirely composed of it, should give up gradually ignorance and misconception, (the work of A-vidyā) inherent in the human order, and become consciousness alone. Firmly implanted in the Yoga and devoid of all attachment, then this Yogin, with his internal impurities cleansed and his bond sundered, becomes the lord of Kamalā (of Videha-mukti) and by means of being the Brahman alone attains the highest Bliss."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/20",
+      "url": "https://www.siva.sh/nadabindu-upanishad/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "ततो विलीनपाशोऽसौ विमलः कमलाप्रभुः\nतेनैव ब्रह्मभावेन परमानन्दमश्नुते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Firmly implanted in the Yoga and devoid of all attachment, then this Yogin, with his internal impurities cleansed and his bond sundered, becomes the lord of Kamalā (of Videha-mukti) and by means of being the Brahman alone attains the highest Bliss."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/21",
+      "url": "https://www.siva.sh/nadabindu-upanishad/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "आत्मानं सततं ज्ञात्वा कालं नय महामते\nप्रारब्धमखिलं भुञ्जन्नोद्वेगं कर्तुमर्हसि",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O man of great intellect! having (with the grace of thy Guru) understood the Ātman, always spend thy time. Having experienced the result of every action already begun, it is not proper for thee to get vexed over it."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/22",
+      "url": "https://www.siva.sh/nadabindu-upanishad/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "उत्पन्ने चात्मविज्ञाने प्रारब्धं नैव मुञ्चति\nतत्त्वज्ञानोदयादूर्ध्वं प्रारब्धं नैव विद्यते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the knowledge of the Ātman has just begun, the result of actions already begun does not quit thee. After the dawning of the knowledge of the Truth, there is no such thing at all as the result of actions begun, on account of the non-existence of the body and the like (which are unreal), even as there is no dream (for one) after being awakened."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/23",
+      "url": "https://www.siva.sh/nadabindu-upanishad/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "देहादीनामसत्त्वात्तु यथा स्वप्नो विबोधतः\nकर्म जन्मान्तरीयं यत्प्रारब्धमिति कीर्तितम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After the dawning of the knowledge of the Truth, there is no such thing at all as the result of actions begun, on account of the non-existence of the body and the like (which are unreal), even as there is no dream (for one) after being awakened. As for what is stated to be the result of action begun during previous incarnations, (be convinced) that becomes non-existent at any time, on account of the non-existence of incarnations for men, (for,) even as the body, in a dream (only) hypothetically exists, even so this body."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/24",
+      "url": "https://www.siva.sh/nadabindu-upanishad/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "यत्तु जन्मान्तराभावात्पुंसो नैवास्ति कर्हिचित्\nस्वप्नदेहो यथाध्यस्तस्तथैवायं हि देहकः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As for what is stated to be the result of action begun during previous incarnations, (be convinced) that becomes non-existent at any time, on account of the non-existence of incarnations for men, (for,) even as the body, in a dream (only) hypothetically exists, even so this body."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/25",
+      "url": "https://www.siva.sh/nadabindu-upanishad/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "अध्यस्तस्य कुतो जन्म जन्माभावे कुतः स्थितिः\nउपादानं प्रपञ्चस्य मृद्भाण्डस्येव पश्यति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Where is birth for something hypothetical? In the absence of birth, how can there be existence? When one sees Ignorance to be the prime cause of the phenomenal world, as earth (is the prime cause) in the case of the pot made of it, in accordance with all the systems of Vedānta, when that ignorance ceases to exist, where is the existence of the universe?"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/26",
+      "url": "https://www.siva.sh/nadabindu-upanishad/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "अज्ञानं चेति वेदान्तैस्तस्मिन्नष्टे क्व विश्वता\nयथा रज्जुं परित्यज्य सर्पं गृह्णाति वै भ्रमात्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When one sees Ignorance to be the prime cause of the phenomenal world, as earth (is the prime cause) in the case of the pot made of it, in accordance with all the systems of Vedānta, when that ignorance ceases to exist, where is the existence of the universe? The intelligence of a deluded fool sees the world, not knowing the (nature of) real existence, even as one, out of delusion, leaving off the rope, sees (in it) the serpent."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/27",
+      "url": "https://www.siva.sh/nadabindu-upanishad/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "तद्वत्सत्यमविज्ञाय जगत्पश्यति मूढधीः\nरज्जुखण्डे परिज्ञाते सर्परूपं न तिष्ठति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The intelligence of a deluded fool sees the world, not knowing the (nature of) real existence, even as one, out of delusion, leaving off the rope, sees (in it) the serpent. When the piece of rope is distinguished, the form of the serpent disappears; when the real cause is likewise known, the phenomenal world becomes void."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/28",
+      "url": "https://www.siva.sh/nadabindu-upanishad/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "अधिष्ठाने तथा ज्ञाते प्रपञ्चे शून्यतां गते\nदेहस्यापि प्रपञ्चत्वात्प्रारब्धावस्थितिः कुतः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the piece of rope is distinguished, the form of the serpent disappears; when the real cause is likewise known, the phenomenal world becomes void. As the body is also (part) of the phenomenal world, where then is the persistence of past actions?"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/29",
+      "url": "https://www.siva.sh/nadabindu-upanishad/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "अज्ञानजनबोधार्थं प्रारब्धमिति चोच्यते\nततः कालवशादेव प्रारब्धे तु क्षयं गते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is only for the sake of the enlightenment of the ignorant, that reference is made to the result of past actions. Hence, when, at the approach of the proper time, past actions recede into the oblivion, the Nāda (sound) of the union of the Brahman and the Praṇava, the full effulgence, the blissful, the Ātman will shine of his own accord, even as the Sun would, when clouds disperse."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/30",
+      "url": "https://www.siva.sh/nadabindu-upanishad/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "ब्रह्मप्रणवसन्धाननादो ज्योतिर्मयः शिवः\nस्वयमाविर्भवेदात्मा मेघापायेऽंशुमानिव",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hence, when, at the approach of the proper time, past actions recede into the oblivion, the Nāda (sound) of the union of the Brahman and the Praṇava, the full effulgence, the blissful, the Ātman will shine of his own accord, even as the Sun would, when clouds disperse."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/31",
+      "url": "https://www.siva.sh/nadabindu-upanishad/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "सिद्धासनस्थितो योगी मुद्रां संधाय वैष्णवीम्\nशृणुयाद्दक्षिणे कर्णे नादमन्तर्गतं सदा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Assuming the Siddhāsana posture, maintaining the Vaiṣṇavī Mudrā (keeping the eyes wide open without twinkling and all the while introspecting), the Yogin should always listen to the sound in the interior of his right ear."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/32",
+      "url": "https://www.siva.sh/nadabindu-upanishad/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "अभ्यस्यमानो नादोऽयं बाह्यमावृणुते ध्वनिम्\nपक्षाद्विपक्षमखिलं जित्वा तुर्यपदं व्रजेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This sound, when (constantly) practised, will drown every sound from outside. After overcoming from one side (by means of what is inside) all whatever of the opposite side (what exists outside), it reaches the seat of the Turya (fourth state)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/33",
+      "url": "https://www.siva.sh/nadabindu-upanishad/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "श्रूयते प्रथमाभ्यासे नादो नानाविधो महान्\nवर्धमानस्तथाऽभ्यासे श्रूयते सूक्ष्मसूक्ष्मतः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the practice for the first time, there will be heard many a great sound of various kinds. By persisting in the practice in the same manner (further and further), the sound will be heard subtler and subtler."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/34",
+      "url": "https://www.siva.sh/nadabindu-upanishad/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "आदौ जलधिजीमूतभेरीनिर्झरसंभवः\nमध्ये मर्दलशब्दाभो घण्टाकाहलजस्तथा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "At first, (it will be like) what is produced by the ocean, the cloud, the kettle-drum and the water-fall. In the middle (i.e., a little later) (it will be like) the sound produced by the tabor, the big bell and the military drum; and finally like the sound of the tinkling bell, the bamboo-flute, the harp and the wasp."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/35",
+      "url": "https://www.siva.sh/nadabindu-upanishad/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "अन्ते तु किंकिणीवंशवीणाभ्रमरनिस्वनः\nइति नानाविधा नादाः श्रूयन्ते सूक्ष्मसूक्ष्मतः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the middle (i.e., a little later) (it will be like) the sound produced by the tabor, the big bell and the military drum; and finally like the sound of the tinkling bell, the bamboo-flute, the harp and the wasp. In this manner will various kinds of sounds be heard, growing subtler and subtler."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/36",
+      "url": "https://www.siva.sh/nadabindu-upanishad/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "महति श्रूयमाणे तु महाभेर्यादिकध्वनौ\nतत्र सूक्ष्मं सूक्ष्मतरं नादमेव परामृशेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even when loud sounds, such as of the kettle-drum and the like, are heard therein, (the Yogin) should take into consideration only the subtle, and the subtler ones."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/37",
+      "url": "https://www.siva.sh/nadabindu-upanishad/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "घनमुत्सृज्य वा सूक्ष्मे सूक्ष्ममुत्सृज्य वा घने\nरममाणमपि क्षिप्तं मनो नान्यत्र चालयेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He should not shift elsewhere his mind, which is diverting itself in the subtle, leaving off the loud, or in the loud, leaving off the subtle, or fully engrossed in (any of them)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/38",
+      "url": "https://www.siva.sh/nadabindu-upanishad/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "यत्र कुत्रापि वा नादे लगति प्रथमं मनः\nतत्र तत्र स्थिरीभूत्वा तेन सार्धं विलीयते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In whichever sound the mind halts at first, there and there alone getting confirmed, it seeks repose therein."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/39",
+      "url": "https://www.siva.sh/nadabindu-upanishad/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "विस्मृत्य सकलं बाह्यं नादे दुग्धाम्बुवन्मनः\nएकीभूयाथ सहसा चिदाकाशे विलीयते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mind, lost in that sound forgetting everything outside, becomes one with it, like water and milk and forthwith merges with the Ether of consciousness."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/40",
+      "url": "https://www.siva.sh/nadabindu-upanishad/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "उदासीनस्ततो भूत्वा सदाऽभ्यासेन संयमी\nउन्मनीकारकं सद्यो नादमेवावधारयेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Yogin with mental control, by constant practice, becomes indifferent to everything else and is attracted by such sound alone as would transport him beyond his mind."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/41",
+      "url": "https://www.siva.sh/nadabindu-upanishad/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "सर्वचिन्तां समुत्सृज्य सर्वचेष्टाविवर्जितः\nनादमेवानुसंदध्यान्नादे चित्तं विलीयते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Leaving off all thoughts and devoid of all action, he should meditate upon sound alone. This mind will (then) merge completely in the sound"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/42",
+      "url": "https://www.siva.sh/nadabindu-upanishad/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "मकरन्दं पिबन्भृङ्गो गन्धान्नापेक्षते यथा\nनादासक्तं सदा चित्तं विषयं न हि काङ्क्षते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even as the bee drinks the honey and does not like the sweet scent of (the flower), the mind, captivated by sweet sound for ever, has no relish for any other functioning; bound by (the rope of) a little sweet sound, it gives up its fickle nature in a trice."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/43",
+      "url": "https://www.siva.sh/nadabindu-upanishad/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "बद्धः सुनादगन्धेन सद्यः संत्यक्तचापलम्\nनादग्रहणतश्चित्तमन्तरङ्गभुजङ्गमम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even as the bee drinks the honey and does not like the sweet scent of (the flower), the mind, captivated by sweet sound for ever, has no relish for any other functioning; bound by (the rope of) a little sweet sound, it gives up its fickle nature in a trice. The mind, the snake abiding in the hole of the interior of the body, caught by (the snake-charmer of) sweet sound, completely forgetting the world, does not run anywise, becoming one-pointed."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/44",
+      "url": "https://www.siva.sh/nadabindu-upanishad/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "विस्मृत्य विश्वमेकाग्रं कुत्रचिन्न हि धावति\nमनोन्मत्तगजेन्द्रस्य विषयोद्यानचारिणः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mind, the snake abiding in the hole of the interior of the body, caught by (the snake-charmer of) sweet sound, completely forgetting the world, does not run anywise, becoming one-pointed. For the infatuated lord of elephants of the mind, roaming about the pleasure garden of the objects of desire, this sharp goad of sweet sound commands the ability to bring under control."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/45",
+      "url": "https://www.siva.sh/nadabindu-upanishad/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "नियमनसमर्थोऽयं निनादो निशिताङ्कुशः\nनादोऽन्तरङ्गसारङ्गबन्धने वागुरायते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For the infatuated lord of elephants of the mind, roaming about the pleasure garden of the objects of desire, this sharp goad of sweet sound commands the ability to bring under control. Sound plays the part of the net, which ensnares the deer in the interior of the body (viz., the mind)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/46",
+      "url": "https://www.siva.sh/nadabindu-upanishad/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "अन्तरङ्गतरङ्गस्य रोधे वेलायतेऽपि च\nब्रह्मप्रणवसंलग्ननादो ज्योतिर्मयात्मकः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It likewise plays the part of the dyke in stemming the tide in the interior of the body (viz., the mind).\n\nThe Nāda (the Pratyag-ātman) of the Praṇava, wherein is manifest the Brahman, is self-luminous."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/47",
+      "url": "https://www.siva.sh/nadabindu-upanishad/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "मनस्तत्र लयं याति तद्विष्णोः परमं पदम्\nतावदाकाशसंकल्पो यावच्छब्दः प्रवर्तते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mind finds its repose therein. That is the supreme seat of Viṣṇu (Videha-mukti). As long as the sound persists, so long does the conception of Ether persist."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/48",
+      "url": "https://www.siva.sh/nadabindu-upanishad/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "निःशब्दं तत्परं ब्रह्म परमात्मा समीर्यते\nनादो यावन्मनस्तावन्नादान्ते तु मनोन्मनी",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The transcendent Ātman devoid of sound is termed the Paramātman. As long as there is the sound, so long does the mind persist. When the sound ceases, the mind is out of element."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/49",
+      "url": "https://www.siva.sh/nadabindu-upanishad/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "सशब्दश्चाक्षरे क्षीणे निःशब्दं परमं पदम्\nसदा नादानुसंधानात्संक्षीणा वासना भवेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(The Praṇava) is endowed with sound; when its principal letter vanishes, there comes on the quiescent state, the transcendent state (of the Brahman). From constant application to the Nāda (sound) of the Praṇava, the impression left by the past will be obliterated."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/50",
+      "url": "https://www.siva.sh/nadabindu-upanishad/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "निरञ्जने विलीयेत मनोवायू न संशयः\nनादकोटिसहस्राणि बिन्दुकोटिशतानि च",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then the mind and the vital air will merge in the detached (Ātman); there is no doubt. The myriads of thousands of means to the attainment of (the all-witness) the Nāda (the sound), the myriads of hundreds of devices adopted for the attainment of (the Īśvara) the Bindu, (the speck) of the Praṇava, all of them find their last resting place in the Nāda of the Praṇava, wherein is manifest the Brahman (which is no other than the innermost Ātman)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/51",
+      "url": "https://www.siva.sh/nadabindu-upanishad/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "सर्वे तत्र लयं यान्ति ब्रह्मप्रणवनादके\nसर्वावस्थाविनिर्मुक्तः सर्वचिन्ताविवर्जितः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The myriads of thousands of means to the attainment of (the all-witness) the Nāda (the sound), the myriads of hundreds of devices adopted for the attainment of (the Īśvara) the Bindu, (the speck) of the Praṇava, all of them find their last resting place in the Nāda of the Praṇava, wherein is manifest the Brahman (which is no other than the innermost Ātman).\n\nReleased from all states and devoid of all cares, the Yogin will stand like a dead man."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/52",
+      "url": "https://www.siva.sh/nadabindu-upanishad/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "मृतवत्तिष्ठते योगी स मुक्तो नात्र संशयः\nशङ्खदुन्दुभिनादं च न शृणोति कदाचन",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Released from all states and devoid of all cares, the Yogin will stand like a dead man. He is liberated; there is no doubt about it. He does not anymore hear the sound of the conch and the large kettle-drum."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/53",
+      "url": "https://www.siva.sh/nadabindu-upanishad/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "काष्ठवज्जायते देह उन्मन्यावस्थया ध्रुवम्\nन जानाति स शीतोष्णं न दुःखं न सुखं तथा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He will surely know his embodied state as a piece of wood, he having transcended the state of his mind. He has cognisance of neither cold nor heat, nor pain nor pleasure, nor honour nor dishonour and giving up by means of concentration, the mind of the Yogin would not have recourse to the three states (of waking, dreaming and sleeping)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/54",
+      "url": "https://www.siva.sh/nadabindu-upanishad/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "न मानं नावमानं च संत्यक्त्वा तु समाधिना\nअवस्थात्रयमन्वेति न चित्तं योगिनः सदा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He has cognisance of neither cold nor heat, nor pain nor pleasure, nor honour nor dishonour and giving up by means of concentration, the mind of the Yogin would not have recourse to the three states (of waking, dreaming and sleeping)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/55",
+      "url": "https://www.siva.sh/nadabindu-upanishad/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "जाग्रन्निद्राविनिर्मुक्तः स्वरूपावस्थतामियात्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Released from waking and sleeping he would reach his own real state."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/nadabindu-upanishad/56",
+      "url": "https://www.siva.sh/nadabindu-upanishad/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "दृष्टिः स्थिरा यस्य विना सदृश्यं\nवायुः स्थिरो यस्य विना प्रयत्नम्\nचित्तं स्थिरं यस्य विनाऽवलम्बं\nस ब्रह्मतारान्तरनादरूपः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who has profound vision without the things to be seen, whose vital air is motionless without effort, whose mind is constant, without anything to rest on, he is of the form of the Nāda known as Brahma-tārāntara (i.e., the Turya-turya) (and becomes a Videha-mukta)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/nadabindu-upanishad"
+      }
+    }
+  ]
+}

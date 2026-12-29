@@ -1,0 +1,89 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/arthashastra/kantakazodhana",
+  "url": "https://www.siva.sh/arthashastra/kantakazodhana",
+  "lite:kind": "book",
+  "position": 4,
+  "name": "Removal of Thorns",
+  "alternativeHeadline": "कण्टकशोधन",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/arthashastra"
+  },
+  "lite:totalChapters": 13,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/1",
+      "lite:sha256": "e4c53877365ba0c5c93bbe5686ebe7265f86b27793ba7bf056b816cff4eeaa35"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/2",
+      "lite:sha256": "7cf302344c0cae68bf2c0cd59a2d4f6443a2e73804e6a47c18ce5f8f4aca137c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/3",
+      "lite:sha256": "13974589b78246af7421fc09405a5f7a30352ec4e4b25fbc09f2391b58e913fb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/4",
+      "lite:sha256": "3783c4dcfcd8e8dd36ae3b89581a935031cc7f61a288ac68c5637634cce24be7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/5",
+      "lite:sha256": "c241aa56a69c10024dcc989ad41921824edc5fe452f90874dd08f3eb7b234818"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/6",
+      "lite:sha256": "46d3f2879f1b8118af9f5041e9b568f8ead027c60f97560b7e00ae7e15760152"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/7",
+      "lite:sha256": "e1289f9ea9e5ba647c9af5cfc004361965f6632c217884d0f21cbf8916b6debf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8",
+      "lite:sha256": "a4f49776aa278a59dff255424693d4f575aaa225186b3780b7845b813b885b13"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/9",
+      "lite:sha256": "19b7cf30cb2a48a4723c86ab2e7e92cd8ae20bba56258dc1b23885512526e8aa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/10",
+      "lite:sha256": "d4ea3384cf80d8559ad797ac5b72c0c67bb4585d7d95ed99e82c97d3dffcec35"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/11",
+      "lite:sha256": "e6e1a4bfba244b998b14bdfa282ee57111b951d57f52d68245189f9827271ed5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/12",
+      "lite:sha256": "a462850694d6415c94fa6d2b665f851d260eb9ad5e0915304cd1d9904b5974d8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/13",
+      "lite:sha256": "caac1ff950adcb8d8cafb7dd70a8fd0c430856da3158a8e8829706a6aa9981ef"
+    }
+  ]
+}

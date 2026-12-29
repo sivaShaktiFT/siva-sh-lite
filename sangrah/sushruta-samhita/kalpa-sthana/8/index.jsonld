@@ -1,0 +1,2436 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8",
+  "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8",
+  "lite:kind": "chapter",
+  "position": 8,
+  "name": "The medical treatment of insect bites",
+  "alternativeHeadline": " कीटकल्पः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana"
+  },
+  "lite:totalVerses": 143,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/1",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः कीटकल्पं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on insects, i.e. the measures, etc. to be adopted in cases of insect-bite, etc"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/2",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/3",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "सर्पाणां शुक्रविण्मूत्रशवपूत्यण्डसम्भवाः | वाय्वग्न्यम्बुप्रकृतयः कीटास्तु विविधाः  स्मृताः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Various types of insects are said to originate from the semen, feces, urine, decaying flesh, and eggs of snakes. They are also classified based on their association with air, fire, and water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/4",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "सर्वदोषप्रकृतिभिर्युक्तास्ते परिणामतः | कीटत्वेऽपि सुघोराः  स्युः, सर्व एव चतुर्विधाः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These insects are associated with all types of doshas and become exceedingly harmful as they develop. Although diverse, they are broadly classified into four types."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/5",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "कुम्भीनसस्तुण्डिकेरी शृङ्गी शतकुलीरकः | उच्चिटिङ्गोऽग्निनामा च चिच्चिटिङ्गो मयूरिका ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The types include Kumbhinas, Tundikeri, Shringi, Shatakuleeraka, Uchchitinga, Agninama, Chichchitinga, and Mayurika."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/6",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "आवर्तकस्तथोरभ्रः सारिकामुखवैदलौ | शरावकुर्दोऽभीराजिः परुषश्चित्रशीर्षकः  ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Additionally, there are Avartaka, Thorabhra, Sarikamukha, Vaidala, Sharavakurda, Abhiraji, Parusha, and Chitrashirshaka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/7",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "शतबाहुश्च यश्चापि रक्तराजिश्च कीर्तितः | अष्टादशेति वायव्याः  कीटाः पवनकोपनाः ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Also mentioned are Shatabahu and Raktaraji, totaling eighteen in number. These insects are of the windy type, stirred by Vata. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/8",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "तैर्भवन्तीह दष्टानां रोगा वातनिमित्तजाः |  कौण्डिन्यकः कणभको वरटी पत्रवृश्चिकः ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In those bitten by these, diseases arise due to Vata imbalance. Among these insects are the Kaundinyaka, Kanabhaka, Varati, and Patravrishchika."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/9",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "विनासिका ब्राह्मणिका बिन्दुलो भ्रमरस्तथा | बाह्यकी पिच्चिटः कुम्भी वर्चःकीटोऽरिमेदकः ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Vināsikā, Brāhmaṇikā, Bindulo, and Bhṛmara, as well as the Bāhyakī, Picchita, Kumbhī, Varcikīṭa, and Arimedaka are also included."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/10",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "पद्मकीटो दुन्दुभिको मकरः शतपादकः | पञ्चालकः पाकमत्स्यः कृष्णतुण्डोऽथ  गर्दभी ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Padmakīṭa, Dundubhika, Makar, Shatapādaka, Panchālaka, Pakamatsya, and Krishṇatunda, as well as the Gardabhī, are also included."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/11",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "क्लीतः कृमिसरारी च यश्चाप्युत्क्लेशकस्तथा | एते ह्यग्निप्रकृतयश्चतुर्विंशतिरेव च ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Klīta, Krimisarārī, and those afflicted with Utklēṣa, as well as those of the Agniprakṛti, are twenty-four in total."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/12",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "तैर्भवन्तीह दष्टानां रोगाः पित्तनिमित्तजाः |  विश्वम्भरः पञ्चशुक्लः पञ्चकृष्णोऽथ  कोकिलः ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The diseases caused by these (insects) in those who are bitten are primarily of the Pitta type. Among them are Vishvambhara, Panchashukla, Panchakrishna, and Kokila."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/13",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "सैरेयकः प्रचलको वलभः किटिभस्तथा | सूचीमुखः कृष्णगोधा यश्च काषायवासिकः ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The diseases caused by these insects in those who are bitten are primarily of the Pitta type. Among them are Saireyaka, Prachalaka, Valabha, Kitibha, Sucimukha, Krishna Godha, and Kashayavasika."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/14",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "कीटो गर्दभकश्चैव  तथा त्रोटक एव च | त्रयोदशैते सौम्याः स्युः कीटाः श्लेष्मप्रकोपणाः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The insects such as the donkey (Gardabhaka) and Trataka, along with thirteen others, are mild in nature and cause diseases primarily associated with the aggravation of mucus (Kapha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/15",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "तैर्भवन्तीह दष्टानां रोगाः कफनिमित्तजाः |  तुङ्गीनासो विचिलकस्तालको वाहकस्तथा ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The diseases caused by the bites of these insects are primarily due to the aggravation of Kapha.  The insects such as the tall-nosed (Tunginasa), the vibrating (Vichilaka), and the carrier (Taalaka) are also included in this category."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/16",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "कोष्ठागारी क्रिमिकरो यश्च मण्डलपुच्छकः | तुण्ड(ङ्ग)नाभः सर्षपिको वल्गुलिः शम्बुकस्तथा ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The insect species include the \"Koshthagari\" (one that lives in the intestines), the \"Kimikara\" (one with a worm-like form), the \"Mandalapucchaka\" (one with a circular tail), the \"Tundnabhah\" (one with a pointed head), the \"Sarshapika\" (mustard seed-like), the \"Valguli\" (with a rounded shape), and the \"Shambuka\" (a type of scorpion)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/17",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "अग्निकीटश्च विज्ञेया द्वादश प्राणनाशनाः | तैर्भवन्तीह दष्टानां वेगज्ञानानि सर्पवत् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The twelve types of \"Agni-Kita\" (fire insects), which are known to cause the destruction of life, are to be recognized. From these, the ailments caused by bites manifest with rapid symptoms, similar to those produced by snake bites."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/18",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "तास्ताश्च वेदनास्तीव्रा रोगा वै सान्निपातिकाः | क्षाराग्निदग्धवद्दंशो रक्तपीतसितारुणः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The pain caused by their bites is intense, and the resulting diseases are of a compounded nature. The symptoms resemble those of a wound burnt by alkaline fire, with a reddish, yellow, or dark appearance, along with blood, as in a wound caused by a venomous bite."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/19",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "ज्वराङ्गमर्दरोमाञ्चवेदनाभिः समन्वितः | छर्द्यतीसारतृष्णाश्च दाहो मूर्च्छा विजृम्भिका ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person afflicted by these bites experiences fever, body aches, and intense pain, along with symptoms such as vomiting, diarrhea, thirst, burning sensations, fainting, and delirium."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/20",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "वेपथुश्वासहिक्काश्च दाहः शीतं च दारुणम् | पिडकोपचयः शोफो ग्रन्थयो मण्डलानि च ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms include trembling, shortness of breath, hiccups, burning sensations, extreme cold, swelling, accumulation of pain, inflammation, and the formation of lumps and masses."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/21",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "दद्रवः कर्णिकाश्चैव विसर्पाः किटिभानि च | तैर्भवन्तीह दष्टानां यथास्वं चाप्युपद्रवाः ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms include discharge from the ears, spreading sores, and swelling of the lymph nodes, which occur in the affected individuals along with other complications as per their nature."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/22",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "येऽन्ये तेषां विशेषास्तु तूर्णं तेषां समादिशेत् | दूषीविषप्रकोपाच्च तथैव विषलेपनात् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Other specific symptoms in such cases should be immediately addressed, arising from the aggravation of the doshas or due to the application of poisonous substances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/23",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "लिङ्गं तीक्ष्णविषेष्वेत... |  ...च्छृणु मन्दविषेष्वतः | प्रसेकारोचकच्छर्दिशिरोगौरवशीतकाः ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The signs of sharp poisons are intense, while the signs of mild poisons are less severe. The symptoms in cases of mild poisons include nausea, vomiting, and sensations of heaviness, chill, and coldness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/24",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "पिडकाकोठकण्डूनां जन्म  दोषविभागतः |  योगैर्नानाविधैरेषां चूर्णानि गरमादिशेत् ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The origin of itching, swelling, and pain is determined by the imbalance of the doshas. For the treatment of these, various powders prepared with different combinations should be applied, starting with heating remedies."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/25",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "दूषीविषप्रकाराणां  तथा चाप्यनुलेपनात् |  एकजातीनतस्तूर्ध्वं कीटान् वक्ष्यामि भेदतः ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I will describe the different types of insects, beginning with those of a similar nature and moving upwards, based on the contamination of poisons and the method of application."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/26",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "सामान्यतो दष्टलिङ्गैः साध्यासाध्यक्रमेण च | त्रिकण्टः  करिणी चापि हस्तिकक्षोऽपराजितः | चत्वार एते कणभा व्याख्यातास्तीव्रवेदनाः ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Generally, the classification of insect bites can be made according to the signs of the bite and their treatability, in a progressive order. These include Trikanta (three-thorned), Karini (a type of insect), Hastikaksha (elephant's eye), and Aparajita (invincible). These four types of insects are described as having severe pain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/27",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "तैर्दष्टस्य श्वयथुरङ्गमर्दो गुरुता गात्राणां दंशः कृष्णश्च भवति ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person bitten by these insects experiences severe pain, stiffness in the body, a heavy feeling in the limbs, and black discoloration at the site of the bite."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/28",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "प्रतिसूर्यकः  , पिङ्गाभासो, बहुवर्णो, निरूपमो  गोधेरेक इति पञ्च गोधेरकाः  ; तैर्दष्टस्य शोफो दाहरुजौ च भवतः, गोधेरकेणैतदेव ग्रन्थिप्रादुर्भावो ज्वरश्च ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The five types of Go-Dherakas (insects), which are characterized by being opposite the sun, having a yellowish appearance, multiple colors, and being incomparable to a cow, cause swelling, intense pain, and the appearance of lumps in the bitten area. They also induce fever."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/29",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "गलगोलिका  - श्वेता, कृष्णा, रक्तराजी, रक्तमण्डला, सर्वश्वेता, सर्षपिकेत्येवं षट्; ताभिर्दष्टे सर्षपिकावर्जं दाहशोफक्लेदा भवन्ति, सर्षपिकया हृदयपिडाऽतिसारश्च, तासु मध्ये सर्षपिका प्राणहरी ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The six types of Galagolikas are: white, black, red, red-spotted, entirely white, and mustard-colored. When bitten by these, the symptoms include burning, swelling, and excessive thirst, except for the mustard-colored one. The mustard-colored insect causes heart pain and diarrhea. Among them, the mustard-colored insect is the most lethal."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/30",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "शतपद्यस्तु- परुषा, कृष्णा, चित्रा, कपिला, पीतिका, रक्ता, श्वेता, अग्निप्रभा, इत्यष्टौ; ताभिर्दष्टे शोफो वेदना दाहश्च हृदये, श्वेताग्निप्रभाभ्यामेतदेव दाहो मूर्च्छा चातिमात्रं श्वेतपिडकोत्पत्तिश्च ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The eight types of Shatapadya are: harsh, black, variegated, yellow, pale, red, white, and fire-like. When bitten by these, symptoms include swelling, pain, and burning in the heart. With the white and fire-like ones, the burning sensation and fainting are extreme, and the white variety causes the development of a white swelling."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/31",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "मण्डूकाः- कृष्णः, सारः, कुहको, हरितो, रक्तो, यववर्णाभो, भृकुटी, कोटिकश्चेत्यष्टौ; तैर्दष्टस्य दंशे कण्डूर्भवति पीतफेनागमश्च वक्त्रात्, भृकुटीकोटिकाभ्यामेतदेव दाहश्छर्दिर्मूर्च्छा चातिमात्रम् ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The eight types of frogs are: black, yellow, green, red, barley-colored, wrinkled, spotted, and with a crest. When bitten by these, the symptoms include itching, a yellow foam-like discharge from the mouth, and extreme burning, vomiting, and fainting with the wrinkled and spotted varieties."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/32",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": " विश्वम्भराभिर्दष्टे दंशः सर्षपाकाराभिः पिडकाभिः सरुजाभिश्चीयते, शीतज्वरार्तश्च पुरुषो भवति ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When bitten by the Vishvambhara (a type of insect), the symptoms include pain, swelling in the form of mustard-like marks, and severe burning. The person may suffer from fever with chills and experience intense discomfort."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/33",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "अहिण्डुकाभिर्दष्टे तोददाहकण्डुश्वयथवो भवन्ति मोहश्च; कण्डूमकाभिर्दष्टे पीताङ्गश्छर्द्यतीसारज्वरादिभिरभिहन्यते; शूकवृन्ताभिर्दष्टे कण्डूकोठाः प्रवर्धन्ते शूकं चात्र लक्ष्यते ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When bitten by the Ahinduka, there is pain, burning, itching, and swelling, accompanied by fainting. When bitten by the Kandu-maka, the person turns yellow, experiences vomiting, diarrhea, fever, and other symptoms. When bitten by the Shuka-vrinta, itching and swelling increase, and the presence of the parrot's beak is noted as a characteristic symptom."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/34",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": " पिपीलिकाः- स्थूलशीर्षा, संवाहिका, ब्राह्मणिका, अङ्गुलिका; कपिलिका, चित्रवर्णेति षट्; ताभिर्दष्टे  दंशे श्वयथुरग्निस्पर्शवद्दाहशोफौ भवतः ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The ants, which have large heads, are of the following types: the Sampaahika, Brahmanika, Angulika, Kapilika, and Chitravarni, making up six types. When bitten by these ants, the person experiences swelling and burning sensations similar to being bitten by fire."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/35",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "मक्षिकाः- कान्तारिका, कृष्णा, पिङ्गला, मधूलिका, काषायी, स्थालिकेत्येवं षट्; ताभिर्दष्टस्य कण्डुशोफदाहरुजो भवन्ति, स्थालिकाकाषायीभ्यामेतदेव श्यावपिडकोत्पत्तिरुपद्रवाश्च ज्वरादयो भवन्ति, काषायी स्थालिका च प्राणहरे  ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The flies, which include the Kantaarika, Krishna, Pingala, Madhulika, Kashayi, and Sthalika, are of six types. When bitten by these flies, the person experiences itching, swelling, and burning sensations. Among them, the Kashayi and Sthalika varieties cause the appearance of dark-colored pimples, along with other complications like fever and more. The Kashayi and Sthalika flies are especially dangerous as they can be fatal."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/36",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "मशकाः- सामुद्रः, परिमण्डलो, हस्तिमशकः, कृष्णः, पार्वतीय इति पञ्च; तैर्दष्टस्य तीव्रा कण्डूर्दंशशोफश्च, पार्वतीयस्तु कीटैः प्राणहरैस्तुल्यलक्षणः ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mosquitoes are of five types: Samudra, Parimandala, Hastimashaka, Krishna, and Parvatiya. When bitten by these, the person experiences intense itching and swelling at the bite site. The Parvatiya mosquito, however, exhibits symptoms similar to those caused by life-threatening insects."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/37",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "नखावकृष्टेऽत्यर्थं पिडकादाहपाका भवन्ति | जलौकसां दष्टलक्षणमुक्तं चिकित्सितं च ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When scratched extensively by nails, blisters, burning sensations, and inflammation develop. The symptoms and treatment for leech bites have been described as well. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/38",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "भवन्ति चात्र- गोधेरकः स्थालिका च ये च श्वेताग्निसप्रभे | भृकुटी कोटिकश्चैव न सिध्यन्त्येकजातिषु ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Here, the following cases are incurable among single-species bites: bites from the Godheraka, Sthalika, the white and fire-colored insects, as well as the Bhṛkutikā and Koṭika."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/39",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "शवमूत्रपुरीषैस्तु सविषैरवमर्शनात् | स्युः कण्डूदाहकोठारुःपिडकातोदवेदनाः ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to contact with poisonous dead bodies, urine, and feces, symptoms such as itching, burning sensation, welts, boils, pricking pain, and other painful sensations may arise."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/40",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "प्रक्लेदवांस्तथा स्रावो भृशं सम्पाचयेत्त्वचम् | दिग्धविद्धक्रियास्तत्र यथावदवचारयेत् ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of excessive moisture and discharge, where the skin becomes severely affected, appropriate treatments should be applied based on the condition, with proper care and attention to the specific symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/41",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "नावसन्नं न चोत्सन्नमतिसंरम्भवेदनम् | दंशादौ विपरीतार्ति कीटदष्टं सुबाधकम् ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When there is no swelling or excessive rise in the affected area, and when there is intense pain and opposite suffering from the bite, the condition caused by insect bites can be severely distressing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/42",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": " दष्टानुग्रविषैः कीटैः सर्पवत् समुपाचरेत् | त्रिविधानां तु पूर्वेषां  त्रैविध्येन क्रिया हिताः ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment for insect bites should be done with the help of venomous insects in a manner similar to that of serpents. The actions are beneficial when performed according to the three different types of procedures described earlier."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/44",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "विषघ्नं च विधिं सर्वं बहुशः  शोधनानि च |  शिरीषकटुकाकुष्ठवचारजनिसैन्धवैः  ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The complete method of poison treatment includes many purifications. It involves the use of Shirisha (Albizia) and other bitter, pungent, and medicinal substances such as Kushta (costus), and a variety of medicinal powders to aid in the process."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/45",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "क्षीरमज्जवसासर्पिःशुण्ठीपिप्पलिदारुषु | उत्कारिका स्थिरादौ वा सुकृता स्वेदने हिता ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment includes the use of milk, marrow, clarified butter, ginger, long pepper, and the Daruṣha (a type of medicinal wood). These substances, when prepared in a stable and proper manner, are effective in inducing perspiration, which is beneficial for the patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/46",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "न स्वेदयेत चादंशं धूमं वक्ष्यामि वृश्चिके |  अगदानेकजातीषु प्रवक्ष्यामि पृथक् पृथक् ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the scorpion bite does not cause sweating, I will describe various antidotes for the treatment of different kinds of bites, each separately."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/47",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "कुष्ठं वक्रं वचा पाठा बिल्वमूलं सुवर्चिका | गृहधूमं हरिद्रे द्वे त्रिकण्टकविषे हिताः ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The remedies for scorpion bites are as follows: Kushta, Vakra, Vacha, Patha, Bilva root, Suvarchika, Grihadhuma, Haridra, and two types of Trikantaka poison are beneficial."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/48",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": " रजन्यागारधूमश्च वक्रं कुष्ठं पलाशजम् | गलगोलिकद्ष्टानामगदो विषनाशनः ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The smoke from the night shelter, along with Vagra, Kushta, and Palasha, as well as Galagolika, are effective for treating bites from insects, and Agada is an antidote to poisons."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/49",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "कुङ्कुमं तगरं शिग्रु पद्मकं रजनीद्वयम् | अगदो जलपिष्टोऽयं शतपद्विषनाशनः ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kunkuma, Tagara, Shigrum, Padmaka, and the two types of Rajani, when prepared as an Agada (antidote) with water, are effective in neutralizing the poison of the hundred-legged insect."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/50",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "मेषशृङ्गी वचा पाठा निचुलो रोहिणी जलम् | सर्वमण्डूकदष्टानामगदोऽयं विषापहः ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mesha-shrungi, Vacha, Patha, Nichulo, Rohini, when mixed with water, form an Agada that neutralizes the poison of all frog bites."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/51",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": " धवाश्वगन्धातिबलाबलासातिगुहागुहाः  | विश्वम्भराभिदष्टानामगदोऽयं विषापहः ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dhava, Ashvagandha, Atibala, Abala, Satiguhaguhas, when used, form an Agada that neutralizes the poison of the bites of Vishvambhara."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/52",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": " शिरीषं तगरं कुष्ठं शालिपर्णी सहा निशे | अहिण्डुकाभिर्दष्टानामगदो विषनाशनः ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shirīṣa, Tagara, Kuṣṭha, Shālīparṇī, along with Ahinduḍukā, are used in an Agada that neutralizes the poison of bites."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/53",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "कण्डूमकाभिर्दष्टानां रात्रौ शीताः क्रिया हिताः | दिवा ते नैव सिध्यन्ति सूर्यरश्मिबलार्दिताः ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For those bitten by Kandūmaka (a type of insect), cool treatments are beneficial at night. However, during the day, they are not effective as they are disturbed by the strength of the sun's rays."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/54",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "वक्रं कुष्ठमपामार्गः शूकवृन्तविषेऽगदः | भृङ्गस्वरसपिष्टा वा कृष्णवल्मीकमृत्तिका ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For the treatment of vṛkṣa (scorpion) venom or diseases caused by the bite of an insect, one can use Apamārga (Achyranthes aspera), the juice of bumblebees, or a paste of black earth mixed with the juice of Brahmi."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/55",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "पिपीलिकाभिर्दष्टानां मक्षिकामशकैस्तथा | गोमूत्रेण युतो लेपः कृष्णवल्मीकमृत्तिका ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For bites from ants, flies, and mosquitoes, a paste mixed with cow urine and black earth is beneficial."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/56",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "नखावघृष्टसञ्जाते शोफे भृङ्गरसो हितः |   प्रतिसूर्यकदष्टानां सर्पदष्टवदाचरेत् |   त्रिविधा वृश्चिकाः प्रोक्ता मन्दमध्यमहाविषाः ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For swelling caused by nail scratches, the juice of the black bee is beneficial.  For those bitten by ants during the day, the treatment should be similar to that of snake bites.  Three types of scorpions are mentioned: mild, moderate, and severe in their venomous effects."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/57",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "गोशकृत्कोथजा मन्दा मध्याः काष्ठेष्टिकोद्भवाः | सर्पकोथोद्भवास्तीक्ष्णा ये चान्ये विषसम्भवाः ||५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The scorpions born from cow dung cause mild swelling, those born from wood cause moderate swelling, and those born from snake venom are severe. There are also others that arise from different poisonous sources."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/58",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "मन्दा द्वादश मध्यास्तु त्रयः पञ्चदशोत्तमाः | दश विंशतिरित्येते सङ्ख्यया परिकीर्तिताः ||५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mild scorpions are twelve in number, the moderate ones are three, and the severe ones are twenty-five. These are the numbers as described."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/59",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "कृष्णः श्यावः कर्बुरः पाण्डुवर्णो  गोमूत्राभः कर्कशो  मेचकश्च | पीतो  धूम्रो रोमशः शाड्वलाभो रक्तः श्वेतेनोदरेणेति मन्दाः ||५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mild scorpions are as follows: black, dark, smoky, pale, resembling cow urine, harsh, with a stony appearance, yellowish, reddish, white, and those with a belly resembling white. These are considered the mild ones."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/60",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "युक्ताश्चैते वृश्चिकाः पुच्छदेशे स्युर्भूयोभिः पर्वभिश्चेतरेभ्यः | एभिर्दष्टे वेदना वेपथुश्च गात्रस्तम्भः कृष्णरक्तागमश्च ||६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These scorpions, which are found in the tail region, are more intense than others, and they are distinguished by the presence of mountains. When bitten by them, the person experiences pain, shivering, stiffness of the limbs, and a condition where the body becomes swollen with dark red blood."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/61",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "शाखादष्टे वेदना चोर्ध्वमेति दाहस्वेदौ दंशशोफो ज्वरश्च |  रक्तः पीतः कापिलेनोदरेण सर्वे धूम्राः पर्वभिश्च त्रिभिः स्युः ||६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When bitten by one of these scorpions, the person experiences pain that radiates upwards, accompanied by burning sensations, sweating, swelling, and fever. The affected area turns red, and there is a yellowish discoloration in the abdomen. All these symptoms are characterized by a dark hue, and they are accompanied by the presence of three types of mountain-like features."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/62",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "एते मूत्रोच्चारपूत्यण्डजाता मध्या ज्ञेयास्त्रिप्रकारोरगाणाम् | यस्यैतेषामन्वयाद्यः प्रसूतो दोषोत्पत्तिं तत्स्वरूपां स कुर्यात् ||६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These (scorpions) that are born from urine, decay, and the ovum, are known to belong to three categories of serpents. A person who is born from the same origin as them, due to the predominance of faults, will experience the resulting ailments and their respective manifestations."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/63",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "जिह्वाशोफो भोजनस्यावरोधो  मूर्च्छा चोग्रा मध्यवीर्याभिदष्टे |  श्वेतश्चित्रः श्यामलो लोहिताभो  रक्तः श्वेतो रक्तनीलोदरौ च ||६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the tongue is swollen, there is an obstruction to food intake, and intense dizziness occurs, these symptoms are caused by being bitten by scorpions with different colors. These scorpions may be white, mottled, black, reddish, red, white, or red-blue in the belly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/64",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "पीतोऽरक्तो  नीलपीतोऽपरस्तु रक्तो नीलो नीलशुक्लस्तथा च | रक्तो बभ्रुः पूर्ववच्चैकपर्वा यश्चापर्वा पर्वणी द्वे च यस्य ||६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The scorpions may have various colors: yellow, red, dark red, blue, yellow-blue, white, or a combination of red and black. Some scorpions have a single stripe (like the first type), while others may have two stripes (as in the second type)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/65",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "नानारूपा वर्णतश्चापि घोरा ज्ञेयाश्चैते वृश्चिकाः प्राणचौराः  | जन्मैतेषां सर्पकोथात् प्रदिष्टं देहेभ्यो वा घातितानां विषेण ||६५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These scorpions, which come in various forms and terrifying colors, are known as life-stealers. They are born from the poison of serpents, and their venom affects those who are either struck by them or exposed to their poison in some way."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/66",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "एभिर्दष्टे सर्पवेगप्रवृत्तिः स्फोटोत्पत्तिर्भ्रान्तिदाहौ ज्वरश्च | खेभ्यः कृष्णं शोणितं याति तीव्रं तस्मात् प्राणैस्त्यज्यते शीघ्रमेव ||६६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When bitten by these creatures, there is a sudden onset of serpent-like movements, swelling, confusion, burning sensations, and fever. The blood turns black and intense from the impact, leading to rapid death, with the victim losing life quickly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/67",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "उग्रमध्यविषैर्दष्टं चिकित्सेत् सर्पदष्टवत् | आदंशं स्वेदितं चूर्णैः प्रच्छितं प्रतिसारयेत् ||६७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When bitten by fierce, middle-type poisons, it should be treated like a snake bite. The affected area should be treated with sweating, powders, and cleansing methods, and the poison should be flushed out through purgation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/68",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "रजनीसैन्धवव्योषशिरीषफलपुष्पजैः |  मातुलुङ्गाम्लगोमूत्रपिष्टं च सुरसाग्रजम् ||६८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment involves using a combination of night-salt, sandhana (a type of salt), shireesha fruit and flowers, matulunga (citron), sour cow urine, and a paste made from the juice of the sap of a sugarcane plant. These ingredients are used to treat the poison effectively."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/69",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "लेपे, स्वेदे सुखोष्णं च गोमयं हितमिष्यते | पाने क्षौद्रयुतं सर्पिः क्षीरं वा बहुशर्करम् ||६९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For the treatment, a paste is applied, and the body is subjected to soothing, warm sweat therapy. Cow’s milk is also considered beneficial in this context. Additionally, consuming ghee mixed with honey or milk along with plenty of sugar is recommended for detoxification and to alleviate the symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/70",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "दंशं मन्दविषाणां तु चक्रतैलेन सेचयेत् | विदारीगणसिद्धेन सुखोष्णेनाथवा पुनः ||७०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For mild venomous bites, the affected area should be bathed with medicated oil, particularly with a mixture of Vidari (Ipomoea) or similar ingredients, and heated to a comfortable warmth. This treatment helps in soothing the pain and reducing the symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/71",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/71",
+      "position": 71,
+      "inLanguage": "sa",
+      "text": "कुर्याच्चोत्कारिकास्वेदं विषघ्नैरुपनाहयेत्  | गुडोदकं वा सुहिमं चातुर्जातकसंयुतम् ||७१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For venomous bites, a treatment with a sudation using a special preparation called \"Utkarika\" should be performed. This includes applying a poultice made from venom-reducing substances, which may include ingredients like jaggery water (Gudodaka) or a mixture of four types of grains (Chaturjataka). This helps alleviate the symptoms caused by the venom and provides relief."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/72",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/72",
+      "position": 72,
+      "inLanguage": "sa",
+      "text": "पानमस्मै प्रदातव्यं क्षीरं वा सगुडं हिमम् | शिखिकुक्कुटबर्हाणि सैन्धवं तैलसर्पिषी ||७२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For the treatment of venomous bites, the patient should be given a drink that consists of milk (or milk with sugar) or a cooling substance such as clarified butter (ghee), mixed with substances like the feathers of a rooster or a hen (Shikha-Kukkuta-Barhāni), salt, and clarified oil (taila-sarpishi). These ingredients are considered beneficial for cooling the body and alleviating the effects of the venom."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/73",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/73",
+      "position": 73,
+      "inLanguage": "sa",
+      "text": "धूमो हन्ति प्रयुक्तस्तु शीघ्रं वृश्चिकजं विषम् | कुसुम्भपुष्पं रजनी निशा वा कोद्रवं तृणम् ||७३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The smoke, when used in treatment, quickly destroys the venom from a scorpion sting. It can be made from ingredients such as safflower flowers (Kusumbha-Phuspa), night jasmine (Rajani-Nisha), or the herb Kodrava grass (Tṛṇa), which are effective in neutralizing the poison. The inhalation of such smoke can help counteract the effects of the venom."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/74",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/74",
+      "position": 74,
+      "inLanguage": "sa",
+      "text": "एभिर्घृताक्तैर्धूपस्तु पायुदेशे प्रयोजितः | नाशयेदाशु कीटोत्थं वृश्चिकस्य च यद्विषम् ||७४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The smoke made with ghee and these substances, when applied to the affected area, quickly destroys the venom caused by insect stings or the poison from a scorpion's bite. This treatment is effective in neutralizing the venom and relieving the symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/75",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/75",
+      "position": 75,
+      "inLanguage": "sa",
+      "text": "लूताविषं घोरतमं दुर्विज्ञेयतमं च तत् | दुश्चिकित्स्यतमं चापि भिषग्भिर्मन्दबुद्धिभिः ||७५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Lice poison is the most terrible, exceedingly difficult to diagnose, and also extremely hard to treat, especially by physicians of limited intellect."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/76",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/76",
+      "position": 76,
+      "inLanguage": "sa",
+      "text": "सविषं निर्विषं चैतदित्येवं परिशङ्किते | विषघ्नमेव कर्तव्यमविरोधि यदौषधम् ||७६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The poison and the antidote must be treated accordingly, as they are suspected in this manner. The antidote should be used without opposition, as prescribed by the medicine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/77",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/77",
+      "position": 77,
+      "inLanguage": "sa",
+      "text": "अगदानां हि संयोगो विषजुष्टस्य युज्यते | निर्विषे मानवे युक्तोऽगदः सम्पद्यतेऽसुखम् ||७७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The combination of antidotes is used for poisons that are mixed with toxins. However, if used with a neutral substance, the antidote will not be effective and will lead to discomfort."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/78",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/78",
+      "position": 78,
+      "inLanguage": "sa",
+      "text": "तस्मात् सर्वप्रयत्नेन  ज्ञातव्यो विषनिश्चयः | अज्ञात्वा विषसद्भावं भिषग्व्यापादयेन्नरम् ||७८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore, by all means, the nature of the poison should be determined. If the nature of the poison is not understood, the physician will cause harm to the patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/79",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/79",
+      "position": 79,
+      "inLanguage": "sa",
+      "text": "प्रोद्भिद्यमानस्तु यथाऽङ्कुरेण न व्यक्तजातिः प्रविभाति वृक्षः | तद्वद्दुरालक्ष्यतमं हि तासां विषं शरीरे प्रविकीर्णमात्रम् ||७९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Just as a tree, when its sap is disturbed, does not show its type immediately, in the same way, the poison that spreads throughout the body is extremely difficult to identify."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/80",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/80",
+      "position": 80,
+      "inLanguage": "sa",
+      "text": "ईषत्सकण्डु प्रचलं सकोठमव्यक्तवर्णं प्रथमेऽहनि स्यात् | अन्तेषु शूनं परिनिम्नमध्यं प्रव्यक्तरूपं च दिने द्वितीये ||८०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On the first day, there is mild itching, a swelling with an indistinct color, and a restless movement. On the second day, the swelling becomes localized, the middle part sinks, and the appearance becomes more defined."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/81",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/81",
+      "position": 81,
+      "inLanguage": "sa",
+      "text": "त्र्यहेण तद्दर्शयतीह रूपं विषं चतुर्थेऽहनि कोपमेति | अतोऽधिकेऽह्नि प्रकरोति जन्तोर्विषप्रकोपप्रभवान् विकारान् ||८१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On the third day, the poison manifests its form, and on the fourth day, it causes agitation. After more days, the creature experiences the onset of disorders caused by the intensified effects of the poison."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/82",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/82",
+      "position": 82,
+      "inLanguage": "sa",
+      "text": "षष्ठे दिने विप्रसृतं तु सर्वान् मर्मप्रदेशान् भृशमावृणोति | तत् सप्तमेऽत्यर्थपरीतगात्रं व्यापादयेन्मर्त्यमतिप्रवृद्धम् ||८२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On the sixth day, it spreads extensively, severely affecting all the vital regions of the body. By the seventh day, it causes intense suffering, leading to the death of the person as the poison reaches its peak."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/83",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/83",
+      "position": 83,
+      "inLanguage": "sa",
+      "text": "यास्तीक्ष्णचण्डोग्रविषा हि लूतास्ताः सप्तरात्रेण नरं निहन्युः | अतोऽधिकेनापि निहन्युरन्या यासां विषं मध्यमवीर्यमुक्तम् ||८३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The severe and intense poisons of lice (luta) cause death to a person within seven nights. However, the poisons of other creatures, with a moderate potency, can also kill, though it may take longer."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/84",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/84",
+      "position": 84,
+      "inLanguage": "sa",
+      "text": "यासां कनीयो विषवीर्यमुक्तं ताः पक्षमात्रेण विनाशयन्ति | तस्मात् प्रयत्नं भिषगत्र कुर्यादादंशपाताद्विषघातियोगैः ||८४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The poisons with lesser potency, such as those from creatures of smaller size, cause destruction within the time it takes to blink an eye. Therefore, the physician must make every effort, employing both the application of antidotes and methods to counteract the venom immediately after a bite or sting."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/85",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/85",
+      "position": 85,
+      "inLanguage": "sa",
+      "text": "विषं तु लालानखमूत्रदंष्ट्रारजःपुरीषैरथ चेन्द्रियेण | सप्तप्रकारं विसृजन्ति लूतास्तदुग्रमध्यावरवीर्ययुक्तम् ||८५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The poison from silkworms, which is produced by their claws, urine, feces, and venom, is of seven types, each arising through the involvement of various senses. This poison, when intense, is combined with medium or severe potency, causing significant harm."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/86",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/86",
+      "position": 86,
+      "inLanguage": "sa",
+      "text": "सकण्डुकोठं स्थिरमल्पमूलं लालाकृतं मन्दरुजं वदन्ति | शोफश्च कण्डूश्च पुलालिका च धूमायनं चैव नखाग्रदंशे ||८६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The poison from the silkworm is described as having a steady, small, red form, resembling a knot, and causing swelling, itching, and the formation of a pustule. It also leads to a burning sensation, which is associated with the claw or bite of the insect."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/87",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/87",
+      "position": 87,
+      "inLanguage": "sa",
+      "text": "दंशं तु मूत्रेण सकृष्णमध्यं सरक्तपर्यन्तमवेहि दीर्णम् | दंष्ट्राभिरुग्रं कठिनं विवर्णं जानीहि दंशं स्थिरमण्डलं च ||८७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bite, when exposed to urine, turns black at the center and red at the edges, showing a deep, severe wound. The teeth marks are intense, firm, discolored, and the wound has a steady, circular shape."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/88",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/88",
+      "position": 88,
+      "inLanguage": "sa",
+      "text": "रजःपुरीषेन्द्रियजं हि विद्धि स्फोटं विपक्वामलपीलुपाण्डुम् |  एतावदेतत् समुदाहृतं तु वक्ष्यामि लूताप्रभवं पुराणम् ||८८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The swelling caused by the excretion of the body, known as the \"sphota,\" is a result of the bite. It appears yellow, pale, and mature. This is the description of the traditional effects originating from the silk-worm's bite, as per ancient texts."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/89",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/89",
+      "position": 89,
+      "inLanguage": "sa",
+      "text": "सामान्यतो दष्टमसाध्यसाध्यं चिकित्सितं चापि यथाविशेषम् ||८९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Generally, the bite is either curable or incurable, and the treatment is applied according to its specific nature."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/90",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/90",
+      "position": 90,
+      "inLanguage": "sa",
+      "text": "विश्वामित्रो नृपवरः कदाचिदृषिसत्तमम् | वशिष्ठं कोपयामास गत्वाऽऽश्रमपदं किल ||९०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Once, King Vishwamitra, the best of kings, became enraged and went to the hermitage of the great sage Vasishtha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/91",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/91",
+      "position": 91,
+      "inLanguage": "sa",
+      "text": "कुपितस्य मुनेस्तस्य ललाटात् स्वेदबिन्दवः | अपतन् दर्शनादेव रवेस्तत्समतेजसः ||९१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the angry sage (Vasishtha) was approached, beads of sweat began to fall from his forehead, and upon seeing them, the rays of the sun seemed to lose their brilliance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/92",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/92",
+      "position": 92,
+      "inLanguage": "sa",
+      "text": "तृणे महर्षिणा लूने धेन्वर्थं सम्भृतेऽपि च | ततो जातास्त्विमा घोरा नानारूपा महाविषाः | अपकाराय वर्तन्ते नृपसाधनवाहने ||९२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the great sage Vasishtha was cursed and even after the cow was carefully tended to, these terrible, poisonous creatures of various forms came into existence. They are now causing harm, especially to the king's resources and chariots."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/93",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/93",
+      "position": 93,
+      "inLanguage": "sa",
+      "text": "यस्माल्लूनं तृणं प्राप्ता मुनेः प्रस्वेदबिन्दवः | तस्माल्लूतेति भाष्यन्ते सङ्ख्यया ताश्च षोडश ||९३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Since the spider obtained the grass, the perspiration drops of the sage fell. Therefore, they are called 'lūta,' and their number is said to be sixteen."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/94",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/94",
+      "position": 94,
+      "inLanguage": "sa",
+      "text": "कृच्छ्रसाध्यास्तथाऽसाध्या लूतास्तु द्विविधाःस्मृताः | तासामष्टौ कृच्छ्रसाध्या वर्ज्यास्तावत्य एव तु ||९४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Lūtas are considered to be of two types: those that are difficult to cure and those that are incurable. Among them, eight are difficult to cure, while the others are entirely avoidable."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/95",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/95",
+      "position": 95,
+      "inLanguage": "sa",
+      "text": "त्रिमण्डला तथा श्वेता कपिला पीतिका तथा | आलमूत्रविषा रक्ता कसना चाष्टमी स्मृता ||९५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The three types are: the white, the yellow, and the red. The eighth type is said to be the one with a blood-red appearance, and the poison is related to the excrement of the lūta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/96",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/96",
+      "position": 96,
+      "inLanguage": "sa",
+      "text": "ताभिर्दष्टे शिरोदुःखं कण्डूर्दंशे च वेदना | भवन्ति च विशेषेण गदाः श्लैष्मिकवातिकाः ||९६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When bitten by these, there is pain in the head, itching, and pain at the bite site. Additionally, specific conditions like pain and diseases caused by excess kapha and vata (sluggishness or stiffness) develop."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/97",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/97",
+      "position": 97,
+      "inLanguage": "sa",
+      "text": "सौवर्णिका लाजवर्णा जालिन्येणीपदी तथा | कृष्णाऽग्निवर्णा काकाण्डा मालागुणाऽष्टमी तथा ||९७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The golden-colored, pale-colored, netted, and the one with a reddish-brown body, as well as the black one with a fiery hue, and the crow-colored one, all these are considered as the eighth types."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/98",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/98",
+      "position": 98,
+      "inLanguage": "sa",
+      "text": "ताभिर्दष्टे दंशकोथः प्रवृत्तिः क्षतजस्य च | ज्वरो दाहोऽतिसारश्च गदाः स्युश्च त्रिदोषजाः ||९८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When bitten by these, there is pain and swelling at the bite site, as well as ulcers. Fever, burning sensations, diarrhea, and disorders caused by the three doshas (vata, pitta, and kapha) will occur."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/99",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/99",
+      "position": 99,
+      "inLanguage": "sa",
+      "text": "पिडका विविधाकारा मण्डलानि महान्ति च | महान्तो मृदवः शोफा रक्ताः श्यावाश्चलास्तथा ||९९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The pustules are of various shapes and large in size. Some are large, soft, red, or black in color, while others are swollen and movable."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/100",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/100",
+      "position": 100,
+      "inLanguage": "sa",
+      "text": "सामान्यं सर्वलूतानामेतदादंशलक्षणम् |  विशेषलक्षणं तासां वक्ष्यामि सचिकित्सितम् ||१००||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is the general description of all types of lice. I will now describe their specific characteristics and treatments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/101",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/101",
+      "position": 101,
+      "inLanguage": "sa",
+      "text": "त्रिमण्डलाया दंशेऽसृक् कृष्णं स्रवति दीर्यते | बाधिर्यं कलुषा दृष्टिस्तथा दाहश्च नेत्रयोः ||१०१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the bite of the three-ringed (type of lice), blood oozes, and the condition worsens. It causes deafness, impaired vision, and burning sensations in the eyes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/102",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/102",
+      "position": 102,
+      "inLanguage": "sa",
+      "text": "तत्रार्कमूलं रजनी नाकुली पृश्निपर्णिका | पानकर्मणि शस्यन्ते नस्यालेपाञ्जनेषु च ||१०२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There, the roots of Arka (Calotropis), nightshade (Solanum), Prishniparni (Uraria picta), are used in the preparation of medicines for nasal treatments, snuffs, and collyriums."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/103",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/103",
+      "position": 103,
+      "inLanguage": "sa",
+      "text": "श्वेतायाः पिडका दंशे श्वेता कण्डूमती भवेत् | दाहमूर्च्छाज्वरवती विसर्पक्लेदरुक्करी ||१०३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When bitten by the white variety of Pidaka (insect), it causes white itching, burning, fainting, fever, spreading, sweating, and pain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/104",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/104",
+      "position": 104,
+      "inLanguage": "sa",
+      "text": "तत्र चन्दनरास्नैलाहरेणुनलवञ्जुलाः | कुष्ठं लामज्जकं वक्रं नलदं चागदो हितः ||१०४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There, sandalwood, saffron, sesame oil, and the flowers of the Nalavanjula plant, along with Kushta (costus root), Lamajjak (a type of medicinal herb), Vakhra, and Nalada, are beneficial for treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/105",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/105",
+      "position": 105,
+      "inLanguage": "sa",
+      "text": "आदंशे पिडका ताम्रा कपिलायाः स्थिरा भवेत् | शिरसो गौरवं दाहस्तिमिरं भ्रम एव च ||१०५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In case of a bite from a red Pidaka (insect), the bite becomes firm, and the head experiences heaviness, burning sensation, darkness, and dizziness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/106",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/106",
+      "position": 106,
+      "inLanguage": "sa",
+      "text": "तत्र पद्मककुष्ठैलाकरञ्जककुभत्वचः | स्थिरार्कपर्ण्यपामार्गदूर्वाब्राह्म्यो विषापहाः ||१०६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For such bites, remedies include the use of lotus, kushta, alkara, ratanjot, and other herbs like arkaparni, apamarga, durva, and brahmi, which act as antidotes to the poison."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/107",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/107",
+      "position": 107,
+      "inLanguage": "sa",
+      "text": "आदंशे पीतिकायास्तु पिडका पीतिका स्थिरा | भवेच्छर्दिर्ज्वरः शूलं मूर्ध्नि रक्ते तथाऽक्षिणी ||१०७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of a bite from the yellowish Pidaka, it causes vomiting, fever, pain, and redness in the head, as well as eye symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/108",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/108",
+      "position": 108,
+      "inLanguage": "sa",
+      "text": "तत्रेष्टाः कुटजोशीरतुङ्गपद्मकवञ्जुलाः | शिरीषकिणिहीशेलुकदम्बककुभत्वचः ||१०८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of the Pidaka bite, the following treatments are recommended: Kutaj, Oshira, Tungapadma, Vanjula, Shirish, Kinnihisha, Shaluka, and Dambaka, all of which are beneficial for relief."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/109",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/109",
+      "position": 109,
+      "inLanguage": "sa",
+      "text": "रक्तमण्डनिभे दंशे पिडकाः सर्षपा इव | जायन्ते तालुशोषश्च दाहश्चालविषार्दिते ||१०९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of a bite resembling a red-colored mark, the Pidaka bites cause symptoms similar to those of a snake bite, such as dryness of the palate and a burning sensation, along with the effects of venom."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/110",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/110",
+      "position": 110,
+      "inLanguage": "sa",
+      "text": "तत्र प्रियङ्गुह्रीबेरकुष्ठलामज्जवञ्जुलाः | अगदः शतपुष्पा च सपिप्पलवटाङ्कुराः ||११०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this case, the treatment includes the use of Priyangu, Hribera, Kushta, Lamajja, and Vanjula, along with Agada, Shatapuspa, and Pippla, as well as the sprout of the Valaka plant."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/111",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/111",
+      "position": 111,
+      "inLanguage": "sa",
+      "text": "पूतिर्मूत्रविषादंशो विसर्पी कृष्णशोणितः | कासश्वासवमीमूर्च्छाज्वरदाहसमन्वितः ||१११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bite causes foul-smelling urine, poison, pain, swelling, and blackish-red blood, accompanied by cough, wheezing, fainting, fever, and burning sensations."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/112",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/112",
+      "position": 112,
+      "inLanguage": "sa",
+      "text": "मनःशिलालमधुककुष्ठचन्दनपद्मकैः | मधुमिश्रैः सलामज्जैरगदस्तत्र कीर्तितः ||११२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bite is treated with a mixture of honey, stone, sugar, madhu, kushtha, sandalwood, and lotus, which is known as a remedy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/113",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/113",
+      "position": 113,
+      "inLanguage": "sa",
+      "text": "आपाण्डुपिडको दंशो दाहक्लेदसमन्वितः | रक्ताया रक्तपर्यन्तो विज्ञेयो रक्तसंयुतः ||११३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bite of the yellowish-brown insect, accompanied by burning and perspiration, is identified as having a red color, extending to a red hue, and associated with blood."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/114",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/114",
+      "position": 114,
+      "inLanguage": "sa",
+      "text": "कार्यस्तत्रागदस्तोयचन्दनोशीरपद्मकैः | तथैवार्जुनशेलुभ्यां त्वग्भिराम्रातकस्य च ||११४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment for the bite involves the use of water-based remedies with sandalwood, milk, and lotus roots. Additionally, a mixture of the bark of hog plum and Arjuna should be applied, along with medicinal herbs for the skin."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/115",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/115",
+      "position": 115,
+      "inLanguage": "sa",
+      "text": "पिच्छिलं कसनादंशाद्रुधिरं शीतलं स्रवेत् | कासश्वासौ च तत्रोक्तं रक्तलूताचिकित्सितम् ||११५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When bitten, a sticky, blood-like fluid may flow, which is cool. Cough and breathlessness are also mentioned in the treatment for the blood-spider bite. The treatment for this is as discussed for the blood-luta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/116",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/116",
+      "position": 116,
+      "inLanguage": "sa",
+      "text": "पुरीषगन्धिरल्पासृक् कृष्णाया दंश एव तु | ज्वरमूर्च्छावमीदाहकासश्वाससमन्वितः ||११६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When bitten, there is a foul odor, a small amount of blood, and the bite is black. Fever, fainting, and breathlessness are also associated with it."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/117",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/117",
+      "position": 117,
+      "inLanguage": "sa",
+      "text": "तत्रैलावक्रसर्पाक्षीगन्धनाकुलिचन्दनैः | महासुगन्धिसहितैः प्रत्याख्यायागदः स्मृतः ||११७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bite of this one is treated with oils, sandalwood, and other fragrant substances, and is known as the antidote for certain poisons."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/118",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/118",
+      "position": 118,
+      "inLanguage": "sa",
+      "text": "दंशो दाहोऽग्निवक्रायाः स्रावोऽत्यर्थं ज्वरस्तथा | चोषकण्डूरोमहर्षा  दाहविस्फोटसंयुतः ||११८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bite of this one causes intense burning, fiery discharge, extreme fever, swelling, and irritation, along with the combined effects of heat and inflammation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/119",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/119",
+      "position": 119,
+      "inLanguage": "sa",
+      "text": "कृष्णाप्रशमनं चात्र प्रत्याख्याय प्रयोजयेत् | सारिवोशीरयष्ट्याह्वचन्दनोत्पलपद्मकम् ||११९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "To alleviate the effects of the black bite, one should use the following remedies: Sariva, Sheer, Yashthimadhu, Chandan, and Lotus."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/120",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/120",
+      "position": 120,
+      "inLanguage": "sa",
+      "text": "सर्वासामेव युञ्जीत विषे श्लेष्मातकत्वचम् | भिषक् सर्वप्रकारेण तथा चाक्षीवपिप्पलम् ||१२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For all types of bites, one should use treatments that involve poison, slough, and the skin, along with the use of various remedies such as Aakshi and Pippali in all forms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/121",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/121",
+      "position": 121,
+      "inLanguage": "sa",
+      "text": "कृच्छ्रसाध्यविषा ह्यष्टौ प्रोक्ता द्वे च यदृच्छया | अवार्यविषवीर्याणां लक्षणानि निबोध मे ||१२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Eight types of poisons that are difficult to treat have been described, along with two others that occur by chance. Listen to me as I explain the characteristics of those poisons with harmful potency."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/122",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/122",
+      "position": 122,
+      "inLanguage": "sa",
+      "text": "ध्यामः सौवर्णिकादंशः सफेनो मत्स्यगन्धकः | श्वासः कासो ज्वरस्तृष्णा मूर्च्छा चात्र सुदारुणा ||१२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The dark-colored bite of the golden scorpion, the one with the scent of fish, causes severe symptoms such as breathlessness, cough, fever, thirst, and fainting, which are all extremely painful."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/123",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/123",
+      "position": 123,
+      "inLanguage": "sa",
+      "text": "आदंशे लाजवर्णाया ध्यामं पूति स्रवेदसृक् | दाहो मूर्च्छाऽतिसारश्च शिरोदुःखं  च जायते ||१२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the bite of the pale-colored (Lajavarna) scorpion, pus-like discharge with blood flows, and it causes burning, fainting, diarrhea, and severe head pain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/124",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/124",
+      "position": 124,
+      "inLanguage": "sa",
+      "text": "घोरो दंशस्तु जालिन्या राजिमानवदीर्यते | स्तम्भः श्वासस्तमोवृद्धिस्तालुशोषश्च जायते ||१२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The severe bite of the spider causes swelling, difficulty in breathing, increased darkness (or vision problems), dryness of the palate, and other symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/125",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/125",
+      "position": 125,
+      "inLanguage": "sa",
+      "text": "एणीपद्यास्तथा दंशो भवेत् कृष्णतिलाकृतिः | तृष्णामूर्च्छाज्वरच्छर्दिकासश्वाससमन्वितः  ||१२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bite of the silk worm causes symptoms similar to those of the black sesame, including thirst, fainting, fever, vomiting, and difficulty in breathing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/126",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/126",
+      "position": 126,
+      "inLanguage": "sa",
+      "text": "दंशः काकाण्डिकादष्टे पाण्डुरक्तोऽतिवेदनः | तृण्मूर्च्छाश्वासहृद्रोगहिक्काकासाः स्युरुच्छ्रिताः ||१२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bite of the crow beetle causes a pale red color, intense pain, and symptoms such as fainting, difficulty in breathing, heart disease, hiccups, and increased coughing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/127",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/127",
+      "position": 127,
+      "inLanguage": "sa",
+      "text": "रक्तो मालागुणादंशो धूमगन्धोऽतिवेदनः | बहुधा च विशीर्येत दाहमूर्च्छाज्वरान्वितः ||१२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bite of the red beetle, which has the qualities of Malaguṇa, causes a strong smell of smoke, intense pain, and leads to various symptoms such as burning sensations, fainting, and fever."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/128",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/128",
+      "position": 128,
+      "inLanguage": "sa",
+      "text": "असाध्यास्वप्यभिहितं प्रत्याख्यायाशु योजयेत् | दोषोच्छ्रायविशेषेण दाहच्छेदविवर्जितम् ||१२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even in cases considered incurable, the treatment mentioned should be applied promptly, avoiding excessive heat and cutting off any specific aggravating factors associated with the doshas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/129",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/129",
+      "position": 129,
+      "inLanguage": "sa",
+      "text": "साध्याभिराभिर्लूताभिर्दष्टमात्रस्य  देहिनः | वृद्धिपत्रेण मतिमान् सम्यगादंशमुद्धरेत् ||१२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For those who are bitten by the manageable types of insects, the treatment should be conducted with the proper care, using a mature leaf to lift the poison, restoring the balance of the body in a correct manner."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/130",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/130",
+      "position": 130,
+      "inLanguage": "sa",
+      "text": "अमर्मणि विधानज्ञो वर्जितस्य ज्वरादिभिः | दंशस्योत्कर्तनं कुर्यादल्पश्वयथुकस्य च ||१३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The healer, knowledgeable in the treatment methods, should avoid the use of remedies that could worsen fever or other symptoms. In the case of an insect bite, the poison should be extracted, especially in cases of mild discomfort."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/131",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/131",
+      "position": 131,
+      "inLanguage": "sa",
+      "text": "मधुसैन्धवसंयुक्तैरगदैर्लेपयेत्ततः | प्रियङ्गुरजनीकुष्ठसमङ्गामधुकैस्तथा ||१३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The healer should apply a paste made of honey and rock salt mixed with medicines such as Agada (antidote), along with other substances like Priyangu, Janika, Kushta, and Madhuka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/132",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/132",
+      "position": 132,
+      "inLanguage": "sa",
+      "text": "सारिवां मधुकं द्राक्षां पयस्यां क्षीरमोरटम् | विदारीगोक्षुरक्षौद्रमधुकं पाययेत वा ||१३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should drink a mixture of Sariva, Madhuka, grapes, milk, water, the root of orvat, goat's urine, honey, and Madhuka for therapeutic purposes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/133",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/133",
+      "position": 133,
+      "inLanguage": "sa",
+      "text": "क्षीरिणां त्वक्कषायेण सुशीतेन च सेचयेत् | उपद्रवान् यथादोषं विषघ्नैरेव साधयेत् ||१३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The affected area should be bathed with a decoction of milk and bark, or with cool water, to alleviate the symptoms. It should be treated with anti-venomous remedies according to the type of disorder."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/134",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/134",
+      "position": 134,
+      "inLanguage": "sa",
+      "text": "नस्याञ्जनाभ्यञ्जनपानधूमं तथाऽवपीडं कवलग्रहं च | संशोधनं चोभयतः प्रगाढं कुर्यात्सिरामोक्षणमेव चात्र ||१३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment should involve nasal applications, collyrium, drinking medicated fumes, and gargles. Both purgation and emesis should be performed in a thorough manner, and bloodletting through the veins should also be done here."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/135",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/135",
+      "position": 135,
+      "inLanguage": "sa",
+      "text": "कीटदष्टव्रणान् सर्वानहिदष्टव्रणानपि | आदाहपाकात्तान्  सर्वाञ्चिकित्सेद्दुष्टवद्भिषग् ||१३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should treat all wounds caused by insect bites, as well as those caused by the bite of a scorpion, with appropriate measures to address the burning, swelling, and infection."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/136",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/136",
+      "position": 136,
+      "inLanguage": "sa",
+      "text": "विनिवृत्ते ततः शोफे कर्णिकापातनं हितम् | निम्बपत्रं त्रिवृद्दन्ती कुसुम्भं कुसुमं मधु ||१३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the swelling has subsided, it is beneficial to use Nimba leaves, Triphala, Danti, Kusumbha, and flowers along with honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/137",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/137",
+      "position": 137,
+      "inLanguage": "sa",
+      "text": "गुग्गुलुः सैन्धवं किण्वं वर्चः पारावतस्य च | विषवृद्धिकरं चान्नं हित्वा सम्भोजनं हितम् ||१३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Guggulu, saindhava (rock salt), kinva, the excrement of the parrot, and food that increases poison should be avoided, and it is beneficial to take appropriate nourishment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/138",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/138",
+      "position": 138,
+      "inLanguage": "sa",
+      "text": "विषेभ्यः खलु सर्वेभ्यः कर्णिकामरुजां स्थिराम् | प्रच्छयित्वा मधून्मिश्रैः शोधनीयैरुपाचरेत् ||१३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All poisons, including those causing ear pain, should be treated by cleansing with sweetened mixtures and using purifying methods."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/139",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/139",
+      "position": 139,
+      "inLanguage": "sa",
+      "text": "सप्तषष्ठस्य कीटानां शतस्यैतद्विभागशः | दष्टलक्षणमाख्यातं चिकित्सा चाप्यनन्तरम् ||१३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is the description of the symptoms and treatment for insect bites from the 67th verse, detailing the classification and therapeutic measures."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/140",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/140",
+      "position": 140,
+      "inLanguage": "sa",
+      "text": "सविंशमध्यायशतमेतदुक्तं विभागशः |  इहोद्दिष्टाननिर्दिष्टानर्थान् वक्ष्याम्यथोत्तरे ||१४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The subjects mentioned but not included within these one hundred and twenty chapters (from the commencement of the book) would be dealt with in detail in the latter part of the present treatise (Uttara-Tantara). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/141",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/141",
+      "position": 141,
+      "inLanguage": "sa",
+      "text": "सनातनत्वाद्वेदानामक्षरत्वात्तथैव च | तथा दृष्टफलत्वाच्च हितत्वादपि देहिनाम् ||१४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Because of the eternal nature of the Vedas, their imperishability, as well as their beneficial effects for the body, they are considered to be of great importance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/142",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/142",
+      "position": 142,
+      "inLanguage": "sa",
+      "text": "वाक्समूहार्थविस्तारात् पूजितत्वाच्च देहिभिः | चिकित्सितात् पुण्यतमं न किञ्चिदपि शुश्रुमः ||१४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to the expansion of speech and meaning, their worship by people, and their treatment as the most virtuous, we have not heard anything superior to them."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/143",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8/143",
+      "position": 143,
+      "inLanguage": "sa",
+      "text": "ऋषेरिन्द्रप्रभावस्यामृतयोनेर्भिषग्गुरोः | धारयित्वा तु विमलं मतं परमसम्मतम् | उक्ताहारसमाचार इह प्रेत्य च मोदते ||१४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By holding the pure teachings of the sage, the divine influence of Indra, and the wisdom of the physician-guru, one attains the highest and most revered knowledge. Such a person, after passing away, enjoys great happiness in the afterlife due to their adherence to the prescribed diet and conduct."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/8"
+      }
+    }
+  ]
+}

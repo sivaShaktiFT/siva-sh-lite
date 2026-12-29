@@ -1,0 +1,53 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/astanga-hrudaya/sharira-sthana",
+  "url": "https://www.siva.sh/astanga-hrudaya/sharira-sthana",
+  "lite:kind": "book",
+  "position": 2,
+  "name": "Sharira Sthana",
+  "alternativeHeadline": "शारीरस्थानम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/astanga-hrudaya"
+  },
+  "lite:totalChapters": 6,
+  "lite:totalVerses": 484,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sharira-sthana/1",
+      "lite:sha256": "bbaca4e1bf7bacefb13f64c4643ec14ae59b0c34f8cd9090d962d5ac017b7972"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sharira-sthana/2",
+      "lite:sha256": "7db55045d31550bb56499db2706b2333f624108e6afd23fd8260d27f93f7b7ff"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sharira-sthana/3",
+      "lite:sha256": "5e8a841dac6272ab6b8a2ec74f826a784a480ce40c8a4e396847fa0ea66f8299"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sharira-sthana/4",
+      "lite:sha256": "4a1def45319e6fa4f6e7c886f0a74561b734d559738ccebddee53eedbdb1ab84"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sharira-sthana/5",
+      "lite:sha256": "067128d055af261d533fe6c2d0c6eb2d6470b3b71621ec935dcc715eef71ffbf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sharira-sthana/6",
+      "lite:sha256": "9ddfcb3c191a81e01badfe12e6893bf60000c09e0477c807181bb8fcff863e2c"
+    }
+  ]
+}

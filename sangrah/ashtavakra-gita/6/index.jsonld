@@ -1,0 +1,88 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/ashtavakra-gita/6",
+  "url": "https://www.siva.sh/ashtavakra-gita/6",
+  "lite:kind": "chapter",
+  "position": 6,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/ashtavakra-gita"
+  },
+  "lite:totalVerses": 4,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/6/1",
+      "url": "https://www.siva.sh/ashtavakra-gita/6/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अष्टावक्र उवाच - आकाशवदनन्तोऽहं घटवत् प्राकृतं जगत्। इति ज्ञानं तथैतस्य न त्यागो न ग्रहो लयः॥६- १॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ashtavakra says - I am infinite like space, and this world is unimportant like a jar. This is Knowledge. This is neither to be renounced nor to be accepted but to be one with it."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/6/2",
+      "url": "https://www.siva.sh/ashtavakra-gita/6/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "महोदधिरिवाहं स प्रपंचो वीचिसऽन्निभः। इति ज्ञानं तथैतस्य न त्यागो न ग्रहो लयः॥६- २॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I am like a vast ocean and the visible world is like its waves. This is Knowledge. This is neither to be renounced nor to be accepted but to be one with it."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/6/3",
+      "url": "https://www.siva.sh/ashtavakra-gita/6/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अहं स शुक्तिसङ्काशो रूप्यवद् विश्वकल्पना। इति ज्ञानं तथैतस्य न त्यागो न ग्रहो लयः॥६- ३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This world is imagined in me like silver in a sea-shell. This is Knowledge. This is neither to be renounced nor to be accepted but to be one with it."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ashtavakra-gita/6/4",
+      "url": "https://www.siva.sh/ashtavakra-gita/6/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अहं वा सर्वभूतेषु सर्वभूतान्यथो मयि। इति ज्ञानं तथैतस्य न त्यागो न ग्रहो लयः॥६- ४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I exist in everyone like everyone is in me. This is Knowledge. This is neither to be renounced nor to be accepted but to be one with it."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/ashtavakra-gita/6"
+      }
+    }
+  ]
+}

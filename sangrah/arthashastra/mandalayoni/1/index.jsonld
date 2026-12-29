@@ -1,0 +1,328 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/arthashastra/mandalayoni/1",
+  "url": "https://www.siva.sh/arthashastra/mandalayoni/1",
+  "lite:kind": "chapter",
+  "position": 1,
+  "name": "The Elements Of Sovereignty",
+  "alternativeHeadline": "राला के मन्त्री आदि के गुणों का वर्णन",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/arthashastra/mandalayoni"
+  },
+  "lite:totalVerses": 18,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/1",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "स्वाम्य् अमात्य जन पद दुर्ग कोश दण्ड मित्राणि प्रकृतयः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "THE king, the minister, the country, the fort, the treasury, the army and the friend are the elements of sovereignty."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/2",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "तत्र स्वामि सम्पत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of these, the best qualities of the king are:--"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/3",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "महा कुलीनो दैव बुद्धि सत्त्व सम्पन्नो वृद्ध दर्शी धार्मिकः सत्य वाग् अविसंवादकः कृतज्ञः स्थूल लक्षो महा उत्साहो अदीर्घ सूत्रः शक्य सामन्तो दृढ बुद्धिर् अक्षुद्र परिषत्को विनय काम इत्य् आभिगामिका गुणाः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Born of a high family, godly, possessed of valour, seeing through the medium of aged persons, virtuous, truthful, not of a contradictory nature, grateful, having large aims, highly enthusiastic, not addicted to procrastination, powerful to control his neighbouring kings, of resolute mind, having an assembly of ministers of no mean quality, and possessed of a taste for discipline;--these are the qualities of an inviting nature."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/4",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "शुश्रूषा श्रवण ग्रहण धारण विज्ञान ऊह अपोह तत्त्व अभिनिवेशाः प्रज्ञा गुणाः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Inquiry, hearing, perception, retention in memory, reflection, deliberation, inference and steadfast adherence to conclusions are the qualities of the intellect."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/5",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "शौर्यम् अमर्षः शीघ्रता दाक्ष्यं च उत्साह गुणाः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Valour, determination of purpose, quickness, and probity are the aspects of enthusiasm."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/6",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "वाग्मी प्रगल्भः स्मृति मति बलवान् उदग्रः स्व् अवग्रहः कृत शिल्पो अव्यसनो दण्ड नाय्य् उपकार अपकारयोर् दृष्ट प्रतीकारी ह्रीमान् आपत् प्रकृत्योर् विनियोक्ता दीर्घ दूर दर्शी देश काल पुरुष कार कार्य प्रधानः संधि विक्रम त्याग सम्यम पण परच् छिद्र विभागी संवृतो अदीन अभिहास्य जिह्म भ्रुकुटी क्षणः काम क्रोध लोभ स्तम्भ चापल उपताप पैशुन्य हीनः शक्लः स्मित उदग्र अभिभाषी वृद्ध उपदेश आचार इत्य् आत्म सम्पत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Possessed of a sharp intellect, strong memory, and keen mind, energetic, powerful, trained in all kinds of arts, free from vice, capable of paying in the same coin by way of awarding punishments or rewards, possessed of dignity, capable of taking remedial measures against dangers, possessed of foresight, ready to avail himself of opportunities when afforded in respect of place, time, and manly efforts, clever enough to discern the causes necessitating the cessation of treaty or war with an enemy, or to lie in wait keeping treaties, obligations and pledges, or to avail himself of his enemy's weak points, making jokes with no loss of dignity or secrecy, never brow-beating and casting haughty and stern looks, free from passion, anger, greed, obstinacy, fickleness, haste and back-biting habits, talking to others with a smiling face, and observing customs as taught by aged persons;--such is the nature of self-possession."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/7",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "अमात्य सम्पद् उक्ता पुरस्तात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The qualifications of a minister have been described in the beginning, middle, and at the close of the work."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/8",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "मध्ये च अन्ते च स्थानवान् आत्म धारणः पर धारणश् च आपदि स्व आरक्षः स्व आजीवः शत्रु द्वेषी शक्य सामन्तः पङ्क पाषाण उषर विषम कण्टक श्रेणी व्याल मृग अटवी हीनः कान्तः सीता खनि द्रव्य हस्ति वनवान् गव्यः पौरुषेयो गुप्त गोचरः पशुमान् अदेव मातृको वारि स्थल पथाभ्याम् उपेतः सार चित्र बहु पण्यो दण्ड कर सहः कर्म शील कर्षको अबालिश स्वाम्य् अवर वर्ण प्रायो भक्त शुचि मनुष्य इति जन पद सम्पत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Possessed of capital cities both in the centre and the extremities of the kingdom, productive of subsistence not only to its own people, but also to outsiders on occasions of calamities, repulsive to enemies, powerful enough to put down neighbouring kings, free from miry, rocky, uneven, and desert tracts as well as from conspirators, tigers, wild beasts, and large tracts of wilderness, beautiful to look at, containing fertile lands, mines, timber and elephant forests, and pasture grounds, artistic, containing hidden passages, full of cattle, not depending upon rain for water, possessed of land and waterways, rich in various kinds of commercial articles, capable of bearing the burden of a vast army and heavy taxation, inhabited by agriculturists of good and active character, full of intelligent masters and servants, and with a population noted for its loyalty and good character;--these are the qualities of a good country."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/9",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "दुर्ग सम्पद् उक्ता पुरस्तात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The excellent qualities of forts have already been described."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/10",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "धर्म अधिगतः पूर्वैः स्वयं वा हेम रूप्य प्रायश् चित्र स्थूल रत्न हिरण्यो दीर्घाम् अप्य् आपदम् अनायतिं सहेत इति कोश सम्पत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Justly obtained either by inheritance or by self-acquisition, rich in gold and silver, filled with an abundance of big gems of various colours and of gold coins, and capable to withstand calamities of long duration is the best treasury."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/11",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "पितृ पैतामहो नित्यो वश्यस् तुष्ट भृत पुत्र दारः प्रवासेष्व् अविसंवादितः सर्वत्र अप्रतिहतो दुःख सहो बहु युद्धः सर्व युद्ध प्रहरण विद्या विशारदः सह वृद्धि क्षयिकत्वाद् अद्वैध्यः क्षत्र प्राय इति दण्ड सम्पत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Coming down directly, from father and grandfather (of the king), ever strong, obedient, happy in keeping their sons and wives well contented, not averse to making a long sojourn, ever and everywhere invincible, endowed with the power of endurance, trained in fighting various kinds of battles, skillful in handling various forms of weapons, ready to share in the weal or woe of the king, and consequently not falling foul with him, and purely composed of soldiers of Kshatriya caste, is the best army."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/12",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "पितृ पैतामहं नित्यं वश्यम् अद्वैध्यं महल् लघु समुत्थम् इति मित्र सम्पत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Coming down directly from father and grandfather, long-standing, open to conviction, never falling foul, and capable of making preparations for war quickly and on a large scale, is the best friend."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/13",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "अराज बीजी लुब्धः क्षुद्र परिषत्को विरक्त प्रकृतिर् अन्याय वृत्तिर् अयुक्तो व्यसनी निरुत्साहो दैव प्रमाणो यत् किंचन कार्य गतिर् अननुबन्धः क्लीबो नित्य अपकारी च इत्य् अमित्र सम्पत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Not born of a royal family, greedy, possessed of a mean assembly of ministers, with disloyal subjects, ever doing unrighteous acts, of loose character, addicted to mean pleasures, devoid of enthusiasm, trusting to fate, indiscreet in action, powerless, helpless, impotent, and ever injurious, is the worst enemy. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/14",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "एवं भूतो हि शत्रुः सुखः समुच्छेत्तुं भवति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Such an enemy is easily uprooted."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/15",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "अरि वर्जाः प्रकृतयः सप्त एताः स्व गुण उदयाः । उक्ताः प्रत्यङ्ग भूतास् ताः प्रकृता राज सम्पदः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Excepting the enemy, these seven elements, possessed of their excellent characteristics are said to be the limb-like elements of sovereignty."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/16",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "सम्पादयत्य् असम्पन्नाः प्रकृतीर् आत्मवान् नृपः । विवृद्धाश् च अनुरक्ताश् च प्रकृतीर् हन्त्य् अनात्मवान् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A wise king can make even the poor and miserable elements of his sovereignty happy and prosperous; but a wicked king will surely destroy the most prosperous and loyal elements of his kingdom."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/17",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "ततः स दुष्ट प्रकृतिश् चातुरन्तो अप्य् अनात्मवान् । हन्यते वा प्रकृतिभिर् याति वा द्विषतां वशम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Hence a king of unrighteous character and of vicious habits will, though he is an emperor, fall a prey either to the fury of his own subjects or to that of his enemies."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni/1/18",
+      "url": "https://www.siva.sh/arthashastra/mandalayoni/1/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "आत्मवांस् त्व् अल्प देशो अपि युक्तः प्रकृति सम्पदा । यज्ञः पृथिवीं कृत्स्नां जयत्य् एव न हीयते ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But a wise king, trained in politics, will, though he possesses a small territory, conquer the whole earth with the help of the best-fitted elements of his sovereignty, and will never be defeated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/mandalayoni/1"
+      }
+    }
+  ]
+}

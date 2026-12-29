@@ -1,0 +1,30 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/meghaduta",
+  "url": "https://www.siva.sh/meghaduta",
+  "lite:kind": "book",
+  "name": "The Cloud-Messenger",
+  "alternativeHeadline": "मेघदूतम्",
+  "lite:totalChapters": 2,
+  "lite:totalVerses": 120,
+  "lite:chapterLabel": "भाग",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/meghaduta/1",
+      "lite:sha256": "dd02ecb89139c4bff14986e811011e56957e07bdfceebe8bafdeb0effbe69238"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/meghaduta/2",
+      "lite:sha256": "be0658c38748e0e98ca47d751ff4003f8453a219a17abef3b062e00b09092476"
+    }
+  ]
+}

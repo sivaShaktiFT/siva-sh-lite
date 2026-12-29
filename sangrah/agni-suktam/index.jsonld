@@ -1,0 +1,170 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/agni-suktam",
+  "url": "https://www.siva.sh/agni-suktam",
+  "lite:kind": "hymn",
+  "name": "Agnisūktam",
+  "alternativeHeadline": "अग्नि सूक्तम्",
+  "lite:totalVerses": 9,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/agni-suktam/1",
+      "url": "https://www.siva.sh/agni-suktam/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ॐ अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम् । होतारं रत्नधातमम् ॥ १ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I laud Agni, the chosen Priest, God, minister of sacrifice, The Hotar, lavishest of wealth."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/agni-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/agni-suktam/2",
+      "url": "https://www.siva.sh/agni-suktam/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "अग्निः पूर्वेभिरृषिभिरीड्यो नूतनैरुत । स देवाँ एह वक्षति ॥२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Worthy is Agni to be praised by living as by ancient seers:\nHe shall bring hitherward the Gods."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/agni-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/agni-suktam/3",
+      "url": "https://www.siva.sh/agni-suktam/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अग्निना रयिमश्नवत्पोषमेव दिवेदिवे । यशसं वीरवत्तमम् ॥३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Through Agni man obtaineth wealth, yea, plenty waxing day by day,\nMost rich in heroes; glorious."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/agni-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/agni-suktam/4",
+      "url": "https://www.siva.sh/agni-suktam/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अग्ने यं यज्ञमध्वरं विश्वतः परिभूरसि । स इद्देवेषु गच्छति ॥४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Agni, the perfect sacrifice which thou encompassest about\nVerily goeth to the Gods."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/agni-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/agni-suktam/5",
+      "url": "https://www.siva.sh/agni-suktam/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": " अग्निर्होता कविक्रतुः सत्यश्चित्रश्रवस्तमः । देवो देवेभिरा गमत् ॥५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May Agni, sapient-minded Priest, truthful, most gloriously great,\nThe God, come hither with the Gods."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/agni-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/agni-suktam/6",
+      "url": "https://www.siva.sh/agni-suktam/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "यदङ्ग दाशुषे त्वमग्ने भद्रं करिष्यसि । तवेत्तत्सत्यमङ्गिरः ॥६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whatever blessing, Agni, thou wilt grant unto thy worshipper, That, Angiras, is indeed thy truth."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/agni-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/agni-suktam/7",
+      "url": "https://www.siva.sh/agni-suktam/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": " उप त्वाग्ने दिवेदिवे दोषावस्तर्धिया वयम् । नमो भरन्त एमसि ॥७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "To thee, dispeller of the night, O Agni, day by day with prayer\nBringing thee reverence, we come;"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/agni-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/agni-suktam/8",
+      "url": "https://www.siva.sh/agni-suktam/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "राजन्तमध्वराणां गोपामृतस्य दीदिविम् । वर्धमानं स्वे दमे ॥८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ruler of sacrifices, guard of Law eternal, radiant One, Increasing in thine own abode."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/agni-suktam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/agni-suktam/9",
+      "url": "https://www.siva.sh/agni-suktam/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": " स नः पितेव सूनवेऽग्ने सूपायनो भव । सचस्वा नः स्वस्तये ॥९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Be to us easy of approach, even as a father to his son:\nAgni, be with us for our weal."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/agni-suktam"
+      }
+    }
+  ]
+}

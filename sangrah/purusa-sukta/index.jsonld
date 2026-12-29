@@ -1,0 +1,289 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/purusa-sukta",
+  "url": "https://www.siva.sh/purusa-sukta",
+  "lite:kind": "hymn",
+  "name": "Purusa Sukta",
+  "alternativeHeadline": "पुरुष सूक्त",
+  "lite:totalVerses": 16,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/purusa-sukta/1",
+      "url": "https://www.siva.sh/purusa-sukta/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात् । स भूमिं विश्वतो वृत्वात्यतिष्ठद्दशाङ्गुलम् ॥१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Purusha has a thousand heads, a thousand eyes, a thousand feet. On every side enveloping the earth, he overpassed (it) by a space of ten fingers."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/purusa-sukta"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/purusa-sukta/2",
+      "url": "https://www.siva.sh/purusa-sukta/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "पुरुष एवेदं सर्वं यद्भूतं यच्च भव्यम् । उतामृतत्वस्येशानो यदन्नेनातिरोहति ॥२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Purusha himself is this whole (universe), whatever has been and whatever shall be. He is also the lord of immortality, since (or, when) by food he expands."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/purusa-sukta"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/purusa-sukta/3",
+      "url": "https://www.siva.sh/purusa-sukta/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "एतावानस्य महिमातो ज्यायाँश्च पूरुषः । पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि ॥३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Such is his greatness, and Purusha is superior to this. All existences are a quarter of him; and three-fourths of him are that which is immortal in the sky."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/purusa-sukta"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/purusa-sukta/4",
+      "url": "https://www.siva.sh/purusa-sukta/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "त्रिपादूर्ध्व उदैत्पुरुषः पादोऽस्येहाभवत्पुनः । ततो विष्वङ् व्यक्रामत्साशनानशने अभि ॥४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With three quarters Purusha mounted upwards. A quarter of him was again produced here. He was then diffused everywhere over things which eat and things which do not eat."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/purusa-sukta"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/purusa-sukta/5",
+      "url": "https://www.siva.sh/purusa-sukta/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "तस्माद्विराळजायत विराजो अधि पूरुषः । स जातो अत्यरिच्यत पश्चाद्भूमिमथो पुरः ॥५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From him Virâj was born; again Purusha from Virâj was born. As soon as he was born he spread eastward and westward o’er the earth."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/purusa-sukta"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/purusa-sukta/6",
+      "url": "https://www.siva.sh/purusa-sukta/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "यत्पुरुषेण हविषा देवा यज्ञमतन्वत । वसन्तो अस्यासीदाज्यं ग्रीष्म इध्मः शरद्धविः ॥६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When Gods prepared the sacrifice with Purusha as their offering, Its oil was spring, the holy gift was autumn; summer was the wood."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/purusa-sukta"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/purusa-sukta/7",
+      "url": "https://www.siva.sh/purusa-sukta/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "तं यज्ञं बर्हिषि प्रौक्षन्पुरुषं जातमग्रतः । तेन देवा अयजन्त साध्या ऋषयश्च ये ॥७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "They balmed as victim on the grass Purusha born in earliest time. With him the Deities and all Sâdhyas and Rishis sacrificed."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/purusa-sukta"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/purusa-sukta/8",
+      "url": "https://www.siva.sh/purusa-sukta/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "तस्माद्यज्ञात्सर्वहुतः सम्भृतं पृषदाज्यम् । पशून्ताँश्चक्रे वायव्यानारण्यान् ग्राम्याश्च ये ॥८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From that great general sacrifice the dripping fat was gathered up. He formed the creatures of the air, and animals both wild and tame."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/purusa-sukta"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/purusa-sukta/9",
+      "url": "https://www.siva.sh/purusa-sukta/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "तस्माद्यज्ञात्सर्वहुत ऋचः सामानि जज्ञिरे । छन्दांसि जज्ञिरे तस्माद्यजुस्तस्मादजायत ॥९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From that universal sacrifice sprang the rich and sāman verses, the metres, and the yajush."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/purusa-sukta"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/purusa-sukta/10",
+      "url": "https://www.siva.sh/purusa-sukta/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "तस्मादश्वा अजायन्त ये के चोभयादतः । गावो ह जज्ञिरे तस्मात् तस्माज्जाता अजावयः ॥१०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From it were horses born, from it all cattle with two rows of teeth: From it were generated kine, from it the goats and sheep were born."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/purusa-sukta"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/purusa-sukta/11",
+      "url": "https://www.siva.sh/purusa-sukta/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "यत्पुरुषं व्यदधुः कतिधा व्यकल्पयन् । मुखं किमस्य कौ बाहू का ऊरू पादा उच्येते ॥११॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When they divided Purusha how many portions did they make? What do they call his mouth, his arms? What do they call his thighs and feet?"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/purusa-sukta"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/purusa-sukta/12",
+      "url": "https://www.siva.sh/purusa-sukta/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "ब्राह्मणोऽस्य मुखमासीद् बाहू राजन्यः कृतः । ऊरू तदस्य यद्वैश्यः पद्भ्यां शूद्रो अजायत ॥१२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Brāhman was his mouth; the Rājanya was made his arms; the being (called) the Vaiśya, he was his thighs; the Sūdra sprang from his feet."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/purusa-sukta"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/purusa-sukta/13",
+      "url": "https://www.siva.sh/purusa-sukta/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "चन्द्रमा मनसो जातश्चक्षोः सूर्यो अजायत । मुखादिन्द्रश्चाग्निश्च प्राणाद्वायुरजायत ॥१३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The moon sprang from his soul (manas), the sun from his eye, Indra and Agni from his mouth, and Vāyu from his breath."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/purusa-sukta"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/purusa-sukta/14",
+      "url": "https://www.siva.sh/purusa-sukta/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "नाभ्या आसीदन्तरिक्षं शीर्ष्णो द्यौः समवर्तत । पद्भ्यां भूमिर्दिशः श्रोत्रात्तथा लोकाँ अकल्पयन् ॥१४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Forth from his navel came mid-air; the sky was fashioned from his head; Earth from his feet, and from his ear the regions. Thus they formed the worlds."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/purusa-sukta"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/purusa-sukta/15",
+      "url": "https://www.siva.sh/purusa-sukta/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "सप्तास्यासन् परिधयस्त्रिः सप्त समिधः कृताः । देवा यद्यज्ञं तन्वाना अबध्नन्पुरुषं पशुम् ॥१५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Seven fencing-sticks had he, thrice seven layers of fuel were prepared, When the Gods, offering sacrifice, bound, as their victim, Purusha."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/purusa-sukta"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/purusa-sukta/16",
+      "url": "https://www.siva.sh/purusa-sukta/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "यज्ञेन यज्ञमयजन्त देवास्तानि धर्माणि प्रथमान्यासन् । ते ह नाकं महिमानः सचन्त यत्र पूर्वे साध्याः सन्ति देवाः ॥१६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Gods, sacrificing, sacrificed the victim: these were the earliest holy ordinances. The Mighty Ones attained the height of heaven, there where the Sâdhyas, Gods of old, are dwelling."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/purusa-sukta"
+      }
+    }
+  ]
+}

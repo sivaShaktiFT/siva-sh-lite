@@ -1,0 +1,1008 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41",
+  "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41",
+  "lite:kind": "chapter",
+  "position": 41,
+  "name": "Symptoms and Treatment of Phthisis (Shosha)",
+  "alternativeHeadline": "शोषप्रतिषेधाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra"
+  },
+  "lite:totalVerses": 58,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/1",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः शोषप्रतिषेधं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the (symptoms and) medical treatment of Phthisis."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/2",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/3",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": " अनेकरोगानुगतो बहुरोगपुरोगमः | दुर्विज्ञेयो दुर्निवारः शोषो व्याधिर्महाबलः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shosha (Phthisis) is a disease that follows many other ailments and precedes many others. It is difficult to diagnose and even harder to cure. It is a powerful disease, very difficult to treat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/4",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "संशोषणाद्रसादीनां शोष इत्यभिधीयते | क्रियाक्षयकरत्वाच्च क्षय इत्युच्यते पुनः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shosha is called so because it dries up the vital fluids such as Rasa (serum) and others. It is also called Kshaya, as it leads to the depletion or destruction of the body's tissues and functions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/5",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "राज्ञश्चन्द्रमसो यस्मादभूदेष किलामयः | तस्मात्तं राजयक्ष्मेति केचिदाहुः  पुनर्जनाः ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Because the Moon-god, who is the king of the Brahmanas, was the first to fall victim to this disease, it is also called Raja-Yakshma (the king's disease) by some people."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/6",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "स व्यस्तैर्जायते दोषैरिति केचिद्वदन्ति हि |  एकादशानामेकस्मिन् सान्निध्यात्तन्त्रयुक्तितः ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some say that the disease arises due to the simultaneous action of the doshas (bodily humors) in one place, and that this occurs when the eleven symptoms manifest together, brought about by the proper sequence of therapeutic techniques."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/7",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "क्रियाणामविभागेन प्रागेकोत्पादनेन च | एक एव मतः शोषः सन्निपातात्मको ह्यतः ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is believed by some that Phthisis (Shosha) is caused by the combined action of the doshas due to the lack of proper regulation in bodily functions, and that it arises when these doshas come together and cause a disturbance, which is termed as a sannipata (the conjunction of all doshas in the body)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/8",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "उद्रेकात्तत्र लिङ्गानि दोषाणां निपतन्ति हि |  क्षयाद्वेगप्रतीघातादाघाताद्विषमाशनात् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms of the doshas manifest there due to the aggravation caused by the upward movement, which occurs from the action of severe stress, a blow, irregular eating, or exertion. These factors cause the imbalance that leads to the development of Phthisis (Shosha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/9",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "जायते कुपितैर्दोषैर्व्याप्तदेहस्य देहिनः |  कफप्रधानैर्दोषैर्हि रुद्धेषु रसवर्त्मसु ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The disease arises when the aggravated doshas, particularly Kapha, pervade the body and obstruct the channels of vital fluids (rasa), leading to a condition where the body becomes overwhelmed by the harmful effects of these doshas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/10",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "अतिव्यवायिनो वाऽपि क्षीणे रेतस्यनन्तरम् | क्षीयन्ते धातवः सर्वे ततः शुष्यति मानवः ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When an individual experiences excessive sexual activity or when the semen is depleted, all the bodily tissues begin to waste away, leading to the drying up (shushkati) of the person’s body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/11",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "भक्तद्वेषो ज्वरः श्वासः कासः शोणितदर्शनम् | स्वरभेदश्च जायेत षड्रूपे राजयक्ष्मणि ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the disease of Raja-yakshma (Phthisis), six main symptoms arise: aversion to food, fever, asthma, cough, spitting of blood, and loss of voice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/12",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "स्वरभेदोऽनिलाञ्छूलं संलोचश्चांसपार्श्वयोः | ज्वरो दाहोऽतिसारश्च पित्ताद्रक्तस्य चागमः ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the disease of Raja-yakshma (Phthisis), the following symptoms manifest: hoarseness (loss of voice), pain caused by the deranged Vayu (air element), itching, inflammation in the sides, fever, burning sensation, diarrhea, and the appearance of blood due to the deranged Pitta (bile element)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/13",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "शिरसः परिपूर्णत्वमभक्तच्छन्द एव च | कासः कण्ठस्य चोद्ध्वंसो विज्ञेयः कफकोपतः ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of Raja-yakshma (Phthisis) caused by an aggravated Kapha (phlegm), the symptoms include a feeling of fullness in the head, lack of appetite, cough, and the obstruction or blockage of the throat (causing difficulty in swallowing or breathing). The throat may also show signs of obstruction or swelling."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/14",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "एकादशभिरेभिर्वा षड्भिर्वाऽपि समन्वितम् | (कासातीसारपार्श्वार्तिस्वरभेदारुचिज्वरैः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The disease may manifest with eleven or six symptoms, which include cough, diarrhea, pain in the sides, loss of voice, fever, and the various signs caused by the derangement of the body's vital forces, such as a change in the voice (hoarseness), appetite loss, and general discomfort. These symptoms are indicative of Raja-yakshma (Phthisis)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/15",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "त्रिभिर्वा पीडितं लिङ्गैर्ज्वरकासासृगामयैः) | जह्याच्छोषार्दितं जन्तुमिच्छन् सुविपुलं यशः ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person suffering from Phthisis, afflicted by fever, cough, and blood disorders, may be treated with a combination of three symptoms. If the patient wishes to attain great glory and recovery, they must be treated with the appropriate remedies for these symptoms to overcome the debilitating effects of the disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/16",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": " व्यवायशोकस्थाविर्यव्यायामाध्वोपवासतः | व्रणोरःक्षतपीडाभ्यां शोषनन्ये वदन्ति हि ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some experts assert that the causes of Phthisis (Shosha) include excessive sexual activity, grief, physical exertion, fasting, and injuries, such as wounds, chest injuries, or the effects of severe physical trauma. These factors contribute to the onset of the disease, leading to its debilitating symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/17",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": " व्यवायशोषी शुक्रस्य क्षयलिङ्गैरुपद्रुतः | पाण्डुदेहो यथापूर्वं क्षीयन्ते चास्य धातवः ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person affected by sexual excess, leading to depletion of semen (Shukra), experiences the symptoms of Phthisis (Shosha). The body becomes pale, similar to the state before the disease's onset, and all the bodily tissues begin to waste away. This condition is marked by the gradual deterioration of the body's essential elements."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/18",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "प्रध्यानशीलः स्रस्ताङ्गः शोकशोष्यपि तादृशः | विना शुक्रक्षयकृतैर्विकारैरभिलक्षितः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person who is characterized by an emaciated body, with a drooping posture and a mindset filled with sorrow, exhibits the symptoms of Phthisis (Shosha), even in the absence of disorders caused directly by the depletion of semen (Shukra). This suggests that the emotional impact and the resulting physical condition contribute to the wasting of the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/19",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "जराशोषी कृशो मन्दवीर्यबुद्धिबलेन्द्रियः | कम्पनोऽरुचिमान्  भिन्नकांस्यपात्रहतस्वरः(नः) ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "An elderly person who is emaciated, weak in strength, and with diminished intellect and sensory power, experiences trembling, lack of appetite, a broken voice, and a hoarse or altered voice due to the weakening of the body caused by aging, leading to Phthisis (Shosha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/20",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "ष्ठीवति श्लेष्मणा हीनं गौरवारुचिपीडितः | सम्प्रस्रुतास्यनासाक्षः सुप्तरूक्षमलच्छविः ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person, afflicted by a deficiency of mucus and suffering from heaviness, lack of taste, and pain, will have a flowing mouth and nose, a pale complexion, and sleep disturbed by excessive dryness and foulness. This is indicative of Phthisis (Shosha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/21",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "अध्वप्रशोषी स्रस्ताङ्गः सम्भृष्टपरुषच्छविः | प्रसुप्तगात्रावयवः शुष्कक्लोमगलाननः ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person suffering from Phthisis (Shosha), with wasted limbs, has rough skin, cold extremities, and a body that feels stiff and dried up, with a dry, hollowed face and numbness in the limbs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/22",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "व्यायामशोषी भूयिष्ठमेभिरेव समन्वितः | उरःक्षतकृतैर्लिङ्गैः संयुक्तश्च क्षताद्विना ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person suffering from excessive physical exertion, along with the conditions associated with it, is affected by the symptoms caused by chest wounds and injuries, manifesting in combined symptoms of both these conditions, but without any external injuries."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/23",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": " रक्तक्षयाद्वेदनाभिस्तथैवाहारयन्त्रणात् | व्रणितस्य  भवेच्छोषः स चासाध्यतमः स्मृतः ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The condition of wasting (Shosha) arising from blood depletion, pain, and disturbances caused by improper diet and digestion, particularly in the case of a person with wounds, is considered to be one of the most difficult to treat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/24",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "व्यायामभाराध्ययनैरभिघातातिमैथुनैः | कर्मणा चाप्युरस्येन  वक्षो यस्य विदारितम् | तस्योरसि क्षते रक्तं पूयः श्लेष्मा च गच्छति ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The individual who suffers from excessive physical exertion, study, blows, overindulgence in sexual activity, and whose chest is injured or torn, experiences the following consequences: the blood in the chest is affected, and pus and mucus also flow as a result of the injury."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/25",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "कासमानश्छर्दयेच्च पीतरक्तासितारुणम् | सन्तप्तवक्षाः सोऽत्यर्थं दूयनात्परिताम्यति ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When there is cough accompanied by vomiting, with yellow, red, or dark-colored blood, and the chest becomes excessively heated, the person suffers greatly and may faint due to extreme weakness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/26",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "दुर्गन्धवदनोच्छ्वासो भिन्नवर्णस्वरो नरः |  केषाञ्चिदेवं शोषो हि कारणैर्भेदमागतः ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person with a foul-smelling breath, discolored face, and altered voice, exhibiting symptoms such as these, is suffering from phthisis, which has resulted from various underlying causes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/27",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "न तत्र दोषलिङ्गानां समस्तानां निपातनम् |  क्षया एव हि ते ज्ञेयाः प्रत्येकं धातुसञ्ज्ञिताः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In such a condition, the symptoms of all the doshas are not to be considered in their entirety. It is only the decay (phthisis) that is to be recognized, with each symptom being associated with the specific tissues (dhatus)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/28",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "चिकित्सितं तु तेषां हि प्रागुक्तं धातुसङ्क्षये ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment for these conditions, as previously mentioned, is to be focused on the depletion (decay) of the tissues (dhatus)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/29",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "श्वासाङ्गसादकफसंस्रवतालुशोषच्छर्द्यग्निसादमदपीनसपाण्डुनिद्राः | शोषे भविष्यति भवन्ति स चापि जन्तुः शुक्लेक्षणो भवति मांसपरो रिरंसुः ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms of phthisis (shosha) are as follows: difficulty in breathing (shvasa), accumulation of mucus (kafa), dryness of the mouth and throat (talushosha), vomiting (chardya), loss of digestive fire (agnisada), excessive thirst, pale complexion (pandu), weakness, and disturbed sleep patterns (nidra). Such a person will experience weakness and suffering, appearing pale and emaciated. They may also show a desire for food but with reduced strength. Their eyes may lose their brightness, and the muscles of the body begin to waste away due to this condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/30",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "स्वप्नेषु काकशुकशल्लकिनीलकण्ठगृध्रास्तथैव कपयः कृकलासकाश्च | तं वाहयन्ति स नदीर्विजलाश्च पश्येच्छुष्कांस्तरून् पवनधूमदवार्दितांश्च ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In dreams, one may see crows, owls, vultures, jackals, and similarly monkeys, crows, and wolves. They move around like rivers, and one may see withered trees, dust, and smoke caused by the wind."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/31",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "महाशनं क्षीयमाणमतीसारनिपीडितम् | शूनमुष्कोदरं चैव यक्ष्मिणं परिवर्जयेत् ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should avoid a person suffering from tuberculosis (yakṣmiṇa) who has a large appetite, is emaciated, troubled by diarrhea, and has a hollow abdomen."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/32",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": " उपाचरेदात्मवन्तं दीप्ताग्निमकृशं नवम् |  स्थिरादिवर्गसिद्धेन घृतेनाजाविकेन च ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should treat a self-possessed person who has a strong appetite, is emaciated, and has a burning digestive fire, with clarified butter (ghee) that is prepared with a stable and well-developed (fixed) method, and is fresh and beneficial."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/33",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "स्निग्धस्य मृदु कर्तव्यमूर्ध्वं चाधश्च शोधनम् | आस्थापनं तथा कार्यं शिरसश्च विरेचनम् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Massage with oil should be performed gently, both upwards and downwards, followed by purification. The application of stabilizing treatments should also be done, along with a head purgation (or treatment for the head)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/34",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "यवगोधूमशालींश्च रसैर्भुञ्जीत शोधितः |  दृढेऽग्नौ बृंहयेच्चापि निवृत्तोपद्रवं नरम् ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After purification, one should consume barley, wheat, and rice along with appropriate juices. The person should be strengthened in a firm fire (a metaphor for vigorous treatment) and should also treat any arising disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/35",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "व्यवायशोषिणं प्रायो भजन्ते वातजा गदाः | बृंहणीयो विधिस्तस्मै हितः स्निग्धोऽनिलापहः ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment for a person suffering from sexual exhaustion, who is mostly affected by wind-based ailments, is to use methods that promote nourishment. These methods should be beneficial, oily, and capable of alleviating wind-related issues."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/36",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "काकानुलूकान्नकुलान् बिडालान् गण्डूपदान् व्यालबिलेशयाखून् | गृध्रांश्च दद्याद्विविधैः प्रवादैः  ससैन्धवान् सर्षपतैलभृष्टान् ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should give meat of crows, owls, mongooses, rats, tigers, and vultures, along with those mixed with sesame oil, oil, and oil used for frying, along with the appropriate medicines."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/37",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "देयानि मांसानि च जाङ्गलानि मुद्गाढकीसूपरसाश्च  हृद्याः | खरोष्ट्रनागाश्वतराश्वजानि देयानि मांसानि सुकल्पितानि ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Meats to be given include those of wild animals, lentil soups, and the flesh of animals like donkeys, camels, elephants, horses, and other suitable meats."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/38",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "मांसोपदंशांश्च पिबेदरिष्टान् मार्द्वीकयुक्तान् मदिराश्च सेव्याः | अर्कामृताक्षारजलोषितेभ्यः कृत्वा यवेभ्यो विविधांश्च भक्ष्यान् ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He should drink meat soups mixed with medicinal decoctions, and wines that are mild in nature. He should also consume foods prepared with barley, mixed with various other dishes, and water infused with the juice of herbs like Arka (Calotropis)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/39",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "खादेत्, पिबेत् सर्पिरजाविकं वा कृशो यवाग्वा सह भक्तकाले | सर्पिर्मधुभ्यां त्रिकटु प्रलिह्याच्चव्याविडङ्गोपहितं क्षयार्तः ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The emaciated person should eat and drink clarified butter mixed with barley gruel during meal times. He should also lick a mixture of clarified butter, honey, and trikatu (a combination of black pepper, long pepper, and ginger), and consume it along with spices like chavyavida (spices for digestion) to alleviate the condition of wasting."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/40",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "मांसादमांसेषु घृतं च सिद्धं शोषापहं क्षौद्रकणासमेतम् |  द्राक्षासितामागधिकावलेहः सक्षौद्रतैलः क्षयरोगघाती ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clarified butter prepared with meat and meat products, along with sugarcane juice and raisins, is beneficial for treating emaciation. A paste made from raisins, honey, and oil, combined with sugarcane, is also effective in curing wasting diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/41",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "घृतेन चाजेन समाक्षिकेण तुरङ्गगन्धातिलमाषचूर्णम् |  सिताश्वगन्धामगधोद्भवानां चूर्णं  घृतक्षौद्रयुतं प्रलिह्यात् ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The powder of til (sesame), black gram, and the powder of horses and camels, along with clarified butter and sugarcane juice, should be licked for treatment. The mixture is effective in treating conditions like emaciation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/42",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "क्षीरं पिबेद्वाऽप्यथ वाजिगन्धाविपक्वमेवं लभतेऽङ्गपुष्टिम् |  तदुत्थितं क्षीरघृतं सिताढ्यं प्रातः पिबेद्वाऽपि पयोनुपानम् ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should drink milk or a mixture of milk and clarified butter, which is infused with the fragrance of horses, for promoting bodily strength and nourishment. Alternatively, drinking milk with clarified butter and sugar in the morning is also beneficial for improving physical health."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/43",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "उत्सादने चापि तुरङ्गगन्धा योज्या यवाश्चैव पुनर्नवे च |  कृत्स्ने वृषे तत्कुसुमैश्च सिद्धं सर्पिः पिबेत्क्षौद्रयुतं हिताशी ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the treatment of debility, clarified butter infused with the fragrance of horses should be combined with barley and fresh ingredients. Additionally, clarified butter mixed with honey and made from the flowers of a well-fed bull is also beneficial. This mixture should be consumed for its restorative effects, along with sugar for added benefit."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/44",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "यक्ष्माणमेतत् प्रबलं च कासं श्वासं च हन्यादपि पाण्डुतां च |  शकृद्रसा गोश्वगजाव्यजानां क्वाथा मिताश्चापि तथैव भागैः ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This remedy is effective in treating conditions such as severe tuberculosis, cough, breathlessness, and pallor. It is also beneficial for reducing the effects of certain diseases when consumed in small, controlled doses. The decoction made from the essence of cow, horse, elephant, and camel, when taken in moderation, provides relief."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/45",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "मूर्वाहरिद्राखदिरद्रुमाणां क्षीरस्य भागस्त्वपरो घृतस्य | भागान् दशैतान् विपचेद्विधिज्ञो दत्त्वा त्रिवर्गं मधुरं च कृत्स्नम् ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The practitioner, knowing the correct method, should mix the milk from the trees like Mūrvā, Haridrā, and Kadirā with clarified butter in the appropriate proportions. After preparing this mixture, the practitioner should also add the three elements (Trivarga) and a complete sweet preparation, ensuring the mixture is well-cooked and properly prepared."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/46",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "कटुत्रिकं चैव सभद्रदारु घृतोत्तमं यक्ष्मनिवारणाय |  द्वे पञ्चमूल्यौ वरुणं करञ्जं भल्लातकं बिल्वपुनर्नवे च ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The best clarified butter, mixed with the bitter herb known as \"Katrika,\" and the wood of Sabhadra, is recommended for the prevention of tuberculosis. Additionally, two kinds of medicinal roots—Varuna, Karanja, Bhallataka, Bilva, and the fresh form of Punarnava—should be used in the treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/47",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "यवान् कुलत्थान् बदराणि भार्गीं पाठां हुताशं समहीकदम्बम् | कृत्वा कषायं विपचेद्धि तस्य षड्भिर्हि पात्रैर्घृतपात्रमेकम् ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The following ingredients—Yava, Kulattha (horse gram), Badara (Jujube), Bhargī (a medicinal herb), Pāṭha (Spreading Clubmoss), Hutaasha (a type of resin), and Mahīka Damba (a type of tree) should be used to prepare a decoction. After cooking and preparing the decoction, it should be served in a single clarified butter vessel using six suitable containers."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/48",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "व्योषं महावृक्षपयोऽभयां च चव्यं सुराख्यं लवणोत्तमं च | एतद्धि शोषं जठराणि चैव हन्यात् प्रमेहांश्च सहानिलेन ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vyosha (a medicinal herb), Mahāvriksha (the great tree), Payo (milk), Abhaya (another herb), Chavya (a spice), Surākhya (a type of drink), and excellent salt—these substances are known to eliminate Shosha (wasting disease) and disorders of the stomach. They are also effective in treating Prameha (diabetes) and ailments caused by an imbalance of Vata (wind humor)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/49",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "गोश्वाव्यजेभैणखरोष्ट्रजातैः शकृद्रसक्षीररसक्षतोत्थैः | द्राक्षाश्वगन्धामगधासिताभिः सिद्धं घृतं यक्ष्मविकारहारि ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Prepared with the feces, milk, and meat of cows, horses, donkeys, camels, and goats, and with grapes, asparagus, and blue lotus, this ghee is a remedy for consumption."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/50",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "एलाजमोदामलकाभयाक्षगायत्र्यरिष्टासनशालसारान् | विडङ्गभल्लातकचित्रकोग्राकटुत्रिकाम्भोदसुराष्ट्रजांश्च ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Prepared with cardamom, cumin, amalaki, peacock, Gayatri, the decoction of shala rice, ginger, bilva, bhallataka, and bitter herbs like Katutrika, and the water of the ocean, it is effective in treating consumption."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/51",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "पक्त्वा जले तेन पचेद्धि सर्पिस्तस्मिन् सुसिद्धे त्ववतारिते च | त्रिंशत्पलान्यत्र सितोपलाया दत्त्वा तुगाक्षीरिपलानि षट् च ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After boiling in water, the ghee should be prepared with serpents and should be cooked in that water until it is perfectly refined. Then, thirty palas of white sugar should be added, along with six palas of milk, and the mixture should be consumed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/52",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "प्रस्थे घृतस्य द्विगुणं च दद्यात् क्षौद्रं ततो मन्थहतं विदध्यात् | पलं पलं प्रातरतः प्रलिह्य पश्चात् पिबेत् क्षीरमतन्द्रितश्च ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the vessel, double the amount of ghee should be added, then honey should be mixed into it. After that, the mixture should be churned to produce buttermilk. The person should lick one pala at a time, starting in the morning, and later drink milk, remaining vigilant."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/53",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "एतद्धि मेध्यं परमं पवित्रं चक्षुष्यमायुष्यमथो यशस्यम् | यक्ष्माणमाशु व्यपहन्ति चैतत् पाण्ड्वामयं चैव भगन्दरं च ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is indeed a highly effective, supreme, and purifying remedy that enhances vision, longevity, and fame. It quickly eliminates consumption, jaundice, and even the painful condition of piles."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/54",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "श्वासं च हन्ति स्वरभेदकासहृत्प्लीहगुल्मग्रहणीगदांश्च | न चात्र किञ्चित् परिवर्जनीयं रसायनं चैतदुपास्यमानम् ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This remedy also destroys ailments like breathlessness, voice disorders, cough, spleen enlargement, abdominal distention, and colic. There is nothing here that should be avoided. This medicine, when taken, acts as a powerful tonic."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/55",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "प्लीहोदरोक्तं विहितं च सर्पिस्त्रीण्येव चान्यानि हितानि चात्र |  उपद्रवांश्च स्वरवैकृतादीन् जयेद्यथास्वं प्रसमीक्ष्य शास्त्रम् ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The ghee prepared as described, along with the three other beneficial ingredients mentioned here, is capable of curing disturbances such as spleen disorders, abdominal issues, and other ailments. It eradicates voice irregularities and other disturbances when used according to the principles outlined in the scriptures."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/56",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "अजाशकृन्मूत्रपयोघृतासृङ्मांसालयानि प्रतिसेवमानः | स्नानादिनानाविधिना जहाति मासादशेषं नियमेन शोषम् ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who regularly consumes the milk, ghee, urine, and meat of goats, as well as other specified substances, and follows proper hygiene and regimen, can overcome and eradicate consumption (phthisis) in the course of a month, adhering to the prescribed discipline."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/57",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "रसोनयोगं विधिवत् क्षयार्तः क्षीरेण वा नागबलाप्रयोगम् | सेवेत वा मागधिकाविधानं तथोपयोगं जतुनोऽश्मजस्य ||५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person suffering from consumption should properly use the juice or follow the prescribed method with milk or apply the strength of a serpent, or alternatively, should use the appropriate method involving the juice of sesame or the milk of a goat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/58",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "शोकं स्त्रियं क्रोधमसूयनं च त्यजे... |  ...दुदारान् विषयान् भजेत | वैद्यान् द्विजातींस्त्रिदशान् गुरूंश्च वाचश्च पुण्याः शृणुयाद्द्विजेभ्यः ||५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person suffering from consumption should abandon sorrow, anger, and envy. They should engage in virtuous activities, avoid indulgence in worldly pleasures, and listen to the words of learned physicians, Brahmins, celestial beings, and spiritual teachers, whose speech is sacred and purifying."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/41"
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-5/71",
+  "url": "https://www.siva.sh/rig-veda/mandal-5/71",
+  "lite:kind": "chapter",
+  "position": 71,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-5"
+  },
+  "lite:totalVerses": 3,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-5/71/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-5/71/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "आ नो॑ गन्तं रिशादसा॒ वरु॑ण॒ मित्र॑ ब॒र्हणा॑ । उपे॒मं चारु॑मध्व॒रम् ॥ आ नो गन्तं रिशादसा वरुण मित्र बर्हणा । उपेमं चारुमध्वरम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mitra and Varuṇa, scatterers of foes, destroyers of enemies, come to this our accessible sacrifice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-5/71"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-5/71/2",
+      "url": "https://www.siva.sh/rig-veda/mandal-5/71/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "विश्व॑स्य॒ हि प्र॑चेतसा॒ वरु॑ण॒ मित्र॒ राज॑थः । ई॒शा॒ना पि॑प्यतं॒ धिय॑: ॥ विश्वस्य हि प्रचेतसा वरुण मित्र राजथः । ईशाना पिप्यतं धियः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sagacious Mitra and Varuṇa, you reign over all bestow fullness, lords, upon our ancient rites."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-5/71"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-5/71/3",
+      "url": "https://www.siva.sh/rig-veda/mandal-5/71/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "उप॑ नः सु॒तमा ग॑तं॒ वरु॑ण॒ मित्र॑ दा॒शुष॑: । अ॒स्य सोम॑स्य पी॒तये॑ ॥ उप नः सुतमा गतं वरुण मित्र दाशुषः । अस्य सोमस्य पीतये ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Come, Mitra and Varuṇa, to our effused libation to drink of the Soma of the offerer."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-5/71"
+      }
+    }
+  ]
+}

@@ -1,0 +1,702 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54",
+  "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54",
+  "lite:kind": "chapter",
+  "position": 54,
+  "name": "Symptoms and Treatment of Worms (Krimi-roga)",
+  "alternativeHeadline": "कृमिरोगप्रतिषेधाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra"
+  },
+  "lite:totalVerses": 40,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/1",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः कृमिरोगप्रतिषेधमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the chapter which deals with the (symptoms and) medical treatment of worms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/2",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/3",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अजीर्णाध्यशनासात्म्यविरुद्धमलिनाशनैः | अव्यायामदिवास्वप्नगुर्वतिस्निग्धशीतलैः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Indigestion, overeating, consumption of incompatible or unclean food, lack of physical exercise, daytime sleep, heavy, fatty, and cold foods—these are the causes that aggravate the conditions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/4",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "माषपिष्टान्नविदलबिसशालूकसेरुकैः | पर्णशाकसुराशुक्तदधिक्षीरगुडेक्षुभिः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Excessive consumption of Masha (pulse), cakes, Vidala (cereals), Shaluka (lotus bulb), Kasheruka (pot-herbs), Sura (wine), Shukta (fermented rice gruel), curd, milk, treacle, and sugar are some of the factors that aggravate the condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/5",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "पललानूपपिशितपिण्याकपृथुकादिभिः | स्वाद्वम्लद्रवपानैश्च श्लेष्मा पित्तं च कुप्यति ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The consumption of Palala (dried corn plants), Anupa (aquatic animals) flesh, Pishita (flesh of birds), Pinyaka (oil cakes), Prithuka (chipitaka), and other similar articles, along with sweet, sour, and liquid drinks, aggravates the Kapha and Pitta doshas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/6",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "कृमीन् बहुविधाकारान् करोति विविधाश्रयान् | आमपक्वाशये तेषां कफविड्जन्मनां पुनः | धमन्यां रक्तजानां च प्रसवः प्रायशः स्मृतः ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The worms assume various forms and take shelter in different parts of the body. They are produced in the stomach and intestines (in the undigested or partially digested state), and are often known to originate from Kapha or blood, particularly in the veins. These worms, when they proliferate, lead to diseases associated with these doshas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/7",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "विंशतेः कृमिजातीनां त्रिविधः सम्भवः स्मृतः | पुरीषकफरक्तानि, तासां वक्ष्यामि विस्तरम् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The twenty types of worms are classified into three categories based on their origin: from feces, from Kapha, and from blood. I will now describe them in detail."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/8",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "अजवा विजवाः  किप्याश्चिप्या गण्डूपदास्तथा | चूरवो द्विमुखाश्चैव ज्ञेयाः सप्त पुरीषजाः ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The seven types of worms that originate from feces are: Ajava, Vijava, Kipya, Chipya, Gandupada, Chura, and Dvimukha. These are the Purishaja (fecal) worms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/9",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "श्वेताः सूक्ष्मास्तुदन्त्येते गुदं प्रतिसरन्ति च | तेषामेवापरे पुच्छैः पृथवश्च भवन्ति हि ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These worms are white and extremely small. They enter the rectum and cause discomfort. Some of them grow tails and become thicker as they develop."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/10",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "शूलाग्निमान्द्यपाण्डुत्वविष्टम्भबलसङ्क्षयाः | प्रसेकारुचिहृद्रोगविड्भेदास्तु पुरीषजैः ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms caused by the fecal worms include pain (Shula), burning sensations, loss of appetite, pallor, constipation, weakness, and a decrease in strength. Additionally, there may be indigestion, heart disease, and bloating."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/11",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "रक्ता गण्डूपदा दीर्घा गुदकण्डूनिपातिनः | शूलाटोपशकृद्भेदपक्तिनाशकराश्च ते ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The red Gandu-pada worms are long in shape and cause symptoms such as cutting pain (Shula), abdominal distention, nausea, and the destruction of the digestive fire (Agni). These worms primarily affect the rectal region and lead to digestive disturbances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/12",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": " दर्भपुष्पा महापुष्पाः प्रलूनाश्चिपिटास्तथा | पिपीलिका दारुणाश्च कफकोपसमुद्भवाः ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Darbha-pushpa, Maha-pushpa, Praluna, Chipita, Pipilika, and Daruna worms, which originate from the aggravation of Kapha, are characterized by various forms such as being hairy, having spots on their sides, or possessing tails."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/13",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": " रोमशा रोममूर्धानः सपुच्छाः श्यावमण्डलाः | रूढधान्याङ्कुराकाराः शुक्लास्ते तनवस्तथा ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The worms known as Romasha, Romamurdhanya, and others, which arise from the vitiated blood, are characterized by their appearance as having hair, being shaped like grains of sprouting rice, with dark or blackish skin and often possessing tails. These worms are white and thin in texture."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/14",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": " मज्जादा नेत्रलेढारस्तालुश्रोत्रभुजस्तथा |  शिरोहृद्रोगवमथुप्रतिश्यायकराश्च ते ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These worms, which originate from the vitiated blood, invade the marrow, the eyes, the palate, the ears, and the muscles. They cause headaches, heart ailments, dizziness, and obstruction in the body, leading to swelling and other related symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/15",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "केशरोमनखादाश्च दन्तादाः किक्किशास्तथा | कुष्ठजाः सपरीसर्पा ज्ञेयाः शोणितसम्भवाः ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The worms that originate from the vitiated blood and are known as Keshada, Romada, Nakhada, Dantada, Kikkisha, Kushthaja, and Parisarpa, are recognized for their connection with the hair, nails, teeth, and skin. These worms are red or blood-colored and cause various symptoms related to the blood and skin, such as infections or skin diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/16",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "ते सरक्ताश्च कृष्णाश्च स्निग्धाश्च पृथवस्तथा |  रक्ताधिष्ठानजान् प्रायो विकारान् जनयन्ति ते ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These worms are red or black in color, smooth in texture, and generally cause diseases that are associated with the vitiated blood. They are known to give rise to disorders that affect the blood and related tissues in the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/17",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "माषपिष्टान्नविदलपर्णशाकैः पुरीषजाः | मांसमाषगुडक्षीरदधितैलैः कफोद्भवाः ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The worms originating from feces are caused by the consumption of foods like Masha (pulse), cakes, and leafy vegetables. Those arising from an imbalance of Kapha are caused by eating meat, Masha (pulse), jaggery, milk, curd, and oils."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/18",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "विरुद्धाजीर्णशाकाद्यैः शोणितोत्था भवन्ति हि | ज्वरो विवर्णता शूलं हृद्रोगः सदनं भ्रमः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Worms arising from vitiated blood are caused by consuming incompatible, indigestible, or improperly prepared foods. They result in symptoms like fever, pallor, pain, heart disease, indigestion, and dizziness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/19",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "भक्तद्वेषोऽतिसारश्च सञ्जातकृमिलक्षणम् |  दृश्यास्त्रयोदशाद्यास्तु कृमीणां परिकीर्तिताः ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The three main types of worms are caused by the following symptoms: dislike of food, excessive diarrhea, and other characteristics that are indicative of the presence of worms. These 13 kinds of worms have been described in the texts."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/20",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "केशादाद्यास्त्वदृश्यास्ते द्वावाद्यौ परिवर्जयेत् |  एषामन्यतमं ज्ञात्वा जिघांसुः स्निग्धमातुरम् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The worms that are not visible to the naked eye, such as Keshada and Romada, should be avoided. Among them, one should identify and treat the most severe type of infestation, particularly in a patient with a weak and oily body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/21",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "सुरसादिविपक्वेन सर्पिषा वान्तमादितः | विरेचयेत्तीक्ष्णतरैर्योगै ... |  ... रास्थापयेच्च तम् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With the matured clarified butter (ghee) prepared with the Surasadi group of herbs, induce vomiting (emesis) first. Then, using stronger medicinal preparations, purge the patient. After that, administer an enema with the appropriate medicinal decoctions to restore balance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/22",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "यवकोलकुलत्थानां सुरसादेर्गणस्य च | विडङ्गस्नेहयुक्तेन क्वाथेन लवणेन च ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The decoction of Yava (barley), Kola (a type of pulse), and Kulattha (horse gram), along with the Sneha (clarified butter or oil) cooked with Vidanga, should be used for an enema, with the addition of salt. This treatment helps in purging the body and alleviating the symptoms associated with worms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/23",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "प्रत्यागते निरूहे तु नरं स्नातं सुखाम्बुना | युञ्ज्यात् कृमिघ्नैरशनैस्ततः शीघ्रं भिषग्वरः ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After the patient has bathed with warm water and his body has been cleansed, the physician should administer a meal prepared with vermifugal (worm-killing) foods. This will help in quickly alleviating the symptoms caused by worms, providing relief to the patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/24",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "स्नेहेनोक्तेन चैनं तु योजयेत् स्नेहबस्तिना |  ततः शिरीषकिणिहीरसं क्षौद्रयुतं पिबेत् ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should then administer an oil enema (Sneha Basti) and after that, the patient should drink a mixture of the juice of Shirisha and Kinihi (Apamarga), sweetened with honey. This treatment helps in eliminating worms from the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/25",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": " केवूकस्वरसं वाऽपि पूर्ववत्तीक्ष्णभोजनः |  पलाशबीजस्वरसं कल्कं वा तण्डुलाम्बुना ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient may also take the juice of Kevuka or a paste made from Palasha seeds, mixed with rice water, as part of the treatment. Additionally, the patient should follow a strict diet of sharp or pungent food. This helps in expelling the worms from the system."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/26",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "पारिभद्रकपत्राणां क्षौद्रेण स्वरसं पिबेत् | पत्तूरस्वरसं वाऽपि पिबेद्वा सुरसादिजम् ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient may drink the juice of Paribhadra leaves mixed with honey, or alternatively, drink the juice of Puttura leaves, or consume any preparation made with the Surasadi group of herbs. These remedies help in eliminating the worms from the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/27",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "लिह्यादश्वशकृच्चूर्णं वैडङ्गं वा समाक्षिकम् |  पत्रैर्मूषिकपर्ण्या वा सुपिष्टैः पिष्टमिश्रितैः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should lick the powder of horse-dung mixed with Vidanga, or the powder of Mushika-parni leaves mixed with suitable pastes. These should be taken as a remedy to eliminate the worms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/28",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "खादेत् पूपलिकाः पक्वा धान्याम्लं च पिबेदनु |  सुरसादिगणे पक्वं तैलं वा पानमिष्यते ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should consume baked Pupulika cakes made from grain, followed by drinking sour rice gruel. Additionally, he should drink clarified butter or oil that has been prepared with the drugs from the Surasadi group."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/29",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "विडङ्गचूर्णयुक्तैर्वा पिष्टैर्भक्ष्यांस्तु कारयेत्  |  तत्कषायप्रपीतानां तिलानां स्नेहमेव वा ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should consume food prepared with powdered Vidanga or similar pastes. Additionally, he should drink a decoction made from sesame seeds or take clarified butter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/30",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "श्वाविधः शकृतश्चूर्णं सप्तकृत्वः सुभावितम् | विडङ्गानां कषायेण त्रैफलेन तथैव च ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The powder of porcupine excrement, processed seven times and mixed with the decoction of Vidanga and Triphala, should be administered to the patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/31",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "क्षौद्रेण लीढ्वाऽनुपिबेद्रसमामलकोद्भवम् | अक्षाभयारसं वाऽपि... |  ... विधिरेषोऽयसामपि ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should lick the mixture with honey and drink the juice of Amalaki or Aksha (Vibhitaka) if available. Alternatively, the preparation made from metals should also be used as per the prescribed procedure."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/32",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "पूतीकस्वरसं वाऽपि पिबेद्वा मधुना सह | पिबेद्वा पिप्पलीमूलमजामूत्रेण संयुतम् ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should drink the expressed juice of Putika (a type of herb) mixed with honey, or alternatively, the juice of Pippali (long pepper) root mixed with goat’s urine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/33",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "सप्तरात्रं पिबेद्धृष्टं त्रपु वा दधिमस्तुना |  पुरीषजान् कफोत्थांश्च हन्यादेवं कृमीन् भिषक् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should administer the decoction of Trapu (lead) mixed with curd for seven days. This treatment helps to destroy the worms originating from feces and aggravated Kapha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/34",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": " शिरोहृद्घ्राणकर्णाक्षिसंश्रितांश्च पृथग्विधान् | विशेषेणाञ्जनैर्नस्यैरवपीडैश्च साधयेत् ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should treat worms that are located in the head, heart, nostrils, ears, and eyes using specific medicinal anjanas (collyria) and nasal therapies (nasyas). These should be administered with particular care and effectiveness, along with the use of avapida (special medicinal oils or applications)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/35",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "शकृद्रसं तुरङ्गस्य सुशुष्कं भावयेदति | निष्क्वाथेन विडङ्गानां चूर्णं प्रधमनं तु तत् ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should prepare and use the fresh urine of a horse (or similar animal) that is well-dried. This should be mixed with powdered Vidanga for nasal administration (pradhamana) to treat the worms effectively."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/36",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "अयश्चूर्णान्यनेनैव विधिना योजयेद्भिषक् | सकांस्यनीलं तैलं च नस्यं स्यात्सुरसादिके ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should prepare powders of iron (or metal) and, using the same method, mix them as prescribed. This mixture should be applied with blue oil (perhaps from a particular plant or metal) for nasal administration, along with other medicinal preparations from the Surasadi group."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/37",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "इन्द्रलुप्तविधिश्चापि विधेयो रोमभोजिषु |  दन्तादानां समुद्दिष्टं विधानं मुखरोगिकम् ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment for Indralupta (alopecia) should also be followed in cases where worms infest the hair. The treatment for worms in the teeth (Dantada) should be carried out using the methods prescribed for oral diseases (Mukharogika)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/38",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "रक्तजानां प्रतीकारं कुर्यात् कुष्ठचिकित्सिते |  सुरसादिं तु सर्वेषु सर्वथैवोपयोजयेत् ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For worms originating from the blood (Raktaja), the treatment should be carried out as for Kushta (skin diseases). The remedies from the Surasadi group should be used in all cases and in all possible ways."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/39",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": " प्रव्यक्ततिक्तकटुकं भोजनं च हितं भवेत् |  कुलत्थक्षारसंसृष्टं क्षारपानं च पूजितम्  ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A diet that is clearly bitter and pungent is beneficial. Additionally, consuming a mixture of Kulattha (horse gram) with alkaline substances, and drinking alkaline water, is considered salutary."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/40",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "क्षीराणि मांसानि घृतानि चैव दधीनि शाकानि च पर्णवन्ति | समासतोऽम्लान्मधुरान् हिमांश्च कृमीन् जिघांसुः परिवर्जयेत्तु ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Milk, meats, clarified butter, curds, vegetables, and leafy greens—when consumed together—are harmful. They should be avoided by those wishing to eliminate worms, as they are sour, sweet, and cold in nature."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/54"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+import{f,_,l,Y,N,Z,I,q,ee}from"../../index-ab174qsk.js";import{t}from"../../index-skdrw5pc.js";var r=t("dictionary"),e=t("dictionary_lookup");export{l as AttestedReader,f as Dictionary,_ as SynsetIndex,N as attestedGaps,Z as compoundGaps,r as dictionary,e as lookup,Y as lostAttestedPair,I as prefixWords,q as prefixedGaps,ee as projectPrefixes};

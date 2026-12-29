@@ -1,0 +1,566 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3",
+  "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3",
+  "lite:kind": "chapter",
+  "position": 3,
+  "name": "The Duty Of A Wife; Maintenance Of A Woman; Cruelty To Women; Enmity Between Husband And Wife; A Wife's Transgression; Her Kindness To Another; And Forbidden Transactions. ",
+  "alternativeHeadline": "स्त्रीधर्म",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/arthashastra/dharmasthiyam"
+  },
+  "lite:totalVerses": 32,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/1",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "द्वादश वर्षा स्त्री प्राप्त व्यवहारा भवति, षोडश वर्षः पुमान् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "WOMEN, when twelve years old, attain their majority (práptavyavahára) and men when sixteen years old."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/2",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "अत ऊर्ध्वम् अशुश्रूषायां द्वादश पणः स्त्रिया दण्डः, पुंसो द्वि गुणः ॥ इति शुश्रूषा ।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If after attaining their majority, they prove disobedient to lawful authority (asusrúsháyám), women shall be fined 15 panas and men, twice the amount. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/3",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "भर्मण्यायाम् अनिर्दिष्ट कालायां ग्रास आच्छादनं वा अधिकं यथा पुरुष परिवापं सविशेषं दद्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Maintenance of a woman.) A woman who has a right to claim maintenance for an unlimited period of time shall be given as much food and clothing (grásacchádana) as is necessary for her or more than is necessary in proportion to the income of the maintainer (yatha-purushaparivápam vá). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/4",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "निर्दिष्ट कालायां तद् एव संख्याय बन्धं च दद्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the period (for which such things are to be given to her) is limited, then a certain amount of money fixed in proportion to the income of the maintainer shall be given to her. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/5",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "शुल्क स्त्री धन आधिवेदनिकानाम् अनादाने च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "so also if she has not been given her sulka, property, and compensation (due to her for allowing her husband to remarry). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/6",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "श्वशुर कुल प्रविष्टायां विभक्तायां वा न अभियोज्यः पतिः ॥ इति भर्म ।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If after parting with her husband, she places herself under the protection of any one belonging to her father-in-law‟s family (svasrakula), or if she begins to live independently, then her husband shall not be sued for (for her maintenance). Thus the determination of maintenance is dealt with."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/7",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "\"नष्टे\" \"विनष्टे\" \"न्यङ्गे\" \"अपितृके\" \"अमातृके\" इत्य् अनिर्देशेन विनय ग्राहणम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Cruelty to women.) Women of refractive nature shall be taught manners by using such general expressions as „Thou, half naked; thou, fully naked; thou, cripple; thou, fatherless; thou, motherless, (nagne vinagne nyange pitrke matrke vinagne ityanirdesena vinayagrahanam)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/8",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "वेणु दल रज्जु हस्तानाम् अन्यतमेन वा पृष्ठे त्रिर् आघातः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Or three beats either with a bamboo-bark or with a rope or with the palm of the hand may be given on her hips. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/9",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "तस्य अतिक्रमे वाग् दण्ड पारुष्य दण्डाभ्याम् अर्ध दण्डाः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Violation of the above rules shall be liable to half the punishment levied for defamation and criminal hurt."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/10",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "तद् एव स्त्रिया भर्तरि प्रसिद्ध दोषायाः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The same kind of punishment shall be meted out to a woman who, moved with jealousy or hatred, shows cruelty to her husband. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/11",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "ईर्ष्यया बाह्य विहारेषु द्वारेष्व् अत्ययो यथा निर्दिष्टः ॥ इति पारुष्यम् ।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Punishments for engaging in sports at the door of, or outside her husband's house shall be as dealt with elsewhere. Thus cruelty to women is dealt with."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/12",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "भर्तारं द्विषती स्त्री सप्त आर्तवान्य् अमण्डयमाना तदानीम् एव स्थाप्य आभरणं निधाय भर्तारम् अन्यया सह शयानम् अनुशयीत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Enmity between husband and wife.) A woman, who hates her husband, who has passed the period of seven turns of her menses, and who loves another shall immediately return to her husband both the endowment and jewellery she has received from him, and allow him to lie down with another woman."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/13",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "भिक्षुक्य् अन्वाधि ज्ञाति कुलानाम् अन्यतमे वा भर्ता द्विषन् स्त्रियम् एकाम् अनुशयीत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A man, hating his wife, shall allow her to take shelter in the house of a mendicant woman, or of her lawful guardians or of her kinsmen."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/14",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "दृष्ट लिङ्गे मैथुन अपहारे सवर्ण अपसर्प उपगमे वा मिथ्या वादी द्वादश पणं दद्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If a man falsely accuses his wife of adultery with one of her or his kinsmen or with a spy--an accusation which can only be proved by eyewitnesses (drishtilinge)--or falsely accuses her of her intention to deprive him of her company, he shall pay a fine of 12 panas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/15",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "अमोक्ष्या भर्तुर् अकामस्य द्विषती भार्या, भार्यायाश् च भर्ता ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " A woman, hating her husband, can not dissolve her marriage with him against his will. Nor can a man dissolve his marriage with his wife against her will. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/16",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "परस्परं द्वेषान् मोक्षः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But from mutual enmity, divorce may be obtained (parasparam dveshánmokshah). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/17",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "स्त्री विप्रकाराद् वा पुरुषश् चेन् मोक्षम् इच्छेद् यथा गृहीतम् अस्यै दद्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If a man, apprehending danger from his wife desires divorce (mokshamichhet), he shall return to her whatever she was given (on the occasion of her marriage)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/18",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "पुरुष विप्रकाराद् वा स्त्री चेन् मोक्षम् इच्छेन् न अस्यै यथा गृहीतं दद्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If a woman, under the apprehension of danger from her husband, desires divorce, she shall forfeit her claim to her property; "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/19",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "अमोक्षो धर्म विवाहानाम् ॥ इति द्वेषः ।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "marriages contracted in accordance with the customs of the first four kinds of marriages cannot be dissolved. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/20",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "प्रतिषिद्धा स्त्री दर्प मद्य क्रीडायां त्रि पणं दण्डं दद्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Transgression.) If a woman engages herself in amorous sports, or drinking in the face of an order to the contrary, she shall be fined 3 panas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/21",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "दिवा स्त्री प्रेक्षा विहार गमने षट् पणो दण्डः, पुरुष प्रेक्षा विहार गमने द्वादश पणः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "She shall pay a fine of 6 panas for going out at day time to sports or to see a woman or spectacles. She shall pay a fine of 12 panas if she goes out to see another man or for sports. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/22",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "रात्रौ द्वि गुणः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For the same offences committed at night, the fines shall be doubled."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/23",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "सुप्त मत्त प्रव्रजने भर्तुर् अदाने च द्वारस्य द्वादश पणः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If a woman abducts another woman while the latter is asleep or under intoxication (suptamatta-pravrajane), or if she drags her husband as far as the door of the house, she shall be fined 12 panas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/24",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "रात्रौ निष्कसने द्वि गुणः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If a woman leaves her house at night, she shall pay double the above fine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/25",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "स्त्री पुंसयोर् मैथुन अर्थेन अङ्ग विचेष्टायां रहो अश्लील सम्भाषायां वा चतुर् विंशति पणः स्त्रिया दण्डः, पुंसो द्वि गुणः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If a man and a woman make signs to each other with a view to sensual enjoyment, or carry on secret conversation (for the same purpose), the woman shall pay a fine of 24 panas, and the man, double the amount. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/26",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "केश नीवि दन्त नख आलम्बनेषु पूर्वः साहस दण्डः, पुंसो द्वि गुणः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A woman, holding out her hair, the tie of her dress round her loins, her teeth or her nails, shall pay the first amercement, and a man, doing the same, twice the first amercement. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/27",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "शङ्कित स्थाने सम्भाषायां च पण स्थाने शिफा दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For holding conversation in suspicious places, whips may be substituted for fines."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/28",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "स्त्रीणां ग्राम मध्ये चण्डालः पक्ष अन्तरे पञ्च शिफा दद्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the centre of the village, an outcaste person (chandála) may whip such women five times on each of the sides of their body. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/29",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "पणिकं वा प्रहारं मोक्षयेत् ॥ इत्य् अतीचारः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "She may get rid of being whipped by paying a pana for each whip (panikam vá praharam mokshayet). Thus transgression is dealt with. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/30",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "प्रतिषिद्धयोः स्त्री पुंसयोर् अन्योन्य उपकारे क्षुद्रक द्रव्याणां द्वादश पणो दण्डः, स्थूलक द्रव्याणां चतुर् विंशति पणः, हिरण्य सुवर्णयोश् चतुष् पञ्चाशत् पणः स्त्रिया दण्डः, पुंसोर् द्वि गुणः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Forbidden transactions.) With regard to a man and a woman who, though forbidden to carry on any mutual transaction, help each other, the woman shall be fined 12, 24 and 54 panas respectively according as the help consists of (i) small things, of (ii) heavy things and (iii) of gold or gold-coin (hiranyasuvarnayoh). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/31",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "त एव अगम्ययोर् अर्ध दण्डाः, तथा प्रतिषिद्ध पुरुष व्यवहारेषु च ॥ इति प्रतिषेधः ।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " and the man, at double the above rates. With regard to similar transaction between a man and a woman who cannot mix with each other (agamvayoh), half of the above punishment shall be levied. Similar punishment shall be meted out for any forbidden transaction with any men. . Thus forbidden transactions are dealt with. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3/32",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/3/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "राज द्विष्ट अतिचाराभ्याम् आत्म अपक्रमणेन च । स्त्री धन आनीत शुल्कानाम् अस्वाम्यं जायते स्त्रियाः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Treason, transgression and wandering at will shall deprive a woman of her claim not only to (i) strídhana, some form of subsistence of above 2,000 panas and jewellery, (ii) and áhita, compensation she may have obtained for allowing her husband to marry another woman, but also (iii) to sulka, money which her parents may have received from her husband. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/3"
+      }
+    }
+  ]
+}

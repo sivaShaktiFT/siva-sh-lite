@@ -1,0 +1,1212 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3",
+  "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3",
+  "lite:kind": "chapter",
+  "position": 3,
+  "name": "The medical treatments of fractures and dislocations",
+  "alternativeHeadline": "भग्नचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 70,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/1",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो भग्नानां चिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the medical treatments of fractures and dislocations (Bhagnas)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/2",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/3",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": " अल्पाशिनोऽनात्मवतो जन्तोर्वातात्मकस्य च | उपद्रवैर्वा जुष्टस्य भग्नं कृच्छ्रेण सिध्यति ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A fracture occurring in a person of a Vata constitution, who is of intemperate habits or has a poor diet, or is afflicted by such supervening disorders (as fever, tympanites, suppression of the stool and urine, etc.) is hard to cure."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/4",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "लवणं कटुकं क्षारमम्लं मैथुनमातपम् | व्यायामं च न सेवेत भग्नो रूक्षान्नमेव च ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A fracture-patient must forego the use of salt, acid, pungent and alkaline substances and must live a life of strictest continence, avoid exposure to the sun and forego physical exercises and parchifying (devoid of oleaginous) articles of food."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/5",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": " शालिर्मांसरसः क्षीरं सर्पिर्यूषः सतीनजः | बृंहणं चान्नपानं स्याद्देयं भग्नाय जानता ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A diet consisting of boiled rice, meat-soup, milk, clarified butter, soup of Satina pulse and all other nutritive and constructive food and drink, should be discriminately given to a fracture-patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/6",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": " मधूकोदुम्बराश्वत्थपलाशककुभत्वचः | वंशसर्जवटानां च कुशार्थमुपसंहरेत् ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The barks of Udumbara, Madhuka, Ashvattka, Palasha, Kakubha, Bamboo, Vata or Sala trees should be used as splints (Kusha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/7",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "आलेपनार्थं मञ्जिष्ठां मधुकं रक्तचन्दनम् | शतधौतघृतोन्मिश्रं शालिपिष्टं च संहरेत् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Manjishtha, Madhuka, red sandalwood, and Sali-rice mixed with Shata-Dhauta clarified butter (i.e., clarified butter washed one hundred times in succession) should be used for plastering the fracture."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/8",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "सप्ताहादथ सप्ताहात् सौम्येष्वृतुषु बन्धनम् | साधारणेषु कर्तव्यं पञ्चमे पञ्चमेऽहनि ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Fractures should be dressed and bandaged once a week in cold weather, on every fifth day in temperate weather (i.e., in spring and autumn), and on every fourth day in hot weather (i.e., in summer), or the interval of the period for bandaging should be determined by the intensity of the Doshas involved in each individual case."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/9",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "आग्नेयेषु त्र्यहात् कुर्याद्भग्नदोषवशेन वा |  तत्रातिशिथिलं बद्धे सन्धिस्थैर्यं न जायते ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of fire injuries, bandaging should be done after three days or according to the severity of the injury. If the joint is excessively loose in such cases, stability does not occur."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/10",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "गाढेनापि त्वगादीनां शोफो रुक् पाक एव च | तस्मात् साधारणं बन्धं भग्ने शंसन्ति तद्विदः ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Even if there is a severe swelling or pain in the skin, the condition is still regarded as inflammation. Therefore, experts recommend a standard bandage for fractures."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/11",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "न्यग्रोधादिकषायं तु सुशीतं परिषेचने | पञ्चमूलीविपक्वं तु क्षीरं कुर्यात् सवेदने ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A cold decoction of the Nyagrodha and other herbs should be used for washing, while for excessive pain, a preparation of the mature Panca-mula milk should be made."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/12",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "सुखोष्णमवचार्यं वा चक्रतैलं विजानता | विभज्य कालं दोषं च दोषघ्नौषधसंयुतम् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Knowing the appropriate time and the type of Dosha, one should use lukewarm Chakra oil mixed with the medicinal herbs that subdue the Doshas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/13",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "परिषेकं प्रदेहं च विदध्याच्छीतमेव च | गृष्टिक्षीरं ससर्पिष्कं मधुरौषधसाधितम् ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should apply cold washes and medicinal plasters made from sweet herbs mixed with milk and clarified butter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/14",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "शीतलं लाक्षया युक्तं प्रातर्भग्नः पिबेन्नरः |  सव्रणस्य तु भग्नस्य व्रणं सर्पिर्मधूत्तरैः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the morning, the fracture patient should drink a cold preparation mixed with lac. For a fracture accompanied by a wound, clarified butter mixed with honey should be applied."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/15",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "प्रतिसार्य कषायैस्तु शेषं भग्नवदाचरेत् |  प्रथमे वयसि त्वेवं भग्नं सुकरमादिशेत् ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Using decoctions, the remaining treatments should be done as for a fracture. In the case of a young person, the treatment for a fracture should be easily administered."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/16",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "अल्पदोषस्य जन्तोस्तु काले च शिशिरात्मके | प्रथमे वयसि त्वेवं मासात् सन्धिः स्थिरो भवेत् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For a creature with a minor injury, in the cold season, when treated early, the joint will become stable within a month."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/17",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "मध्यमे द्विगुणात् कालादुत्तरे त्रिगुणात् स्मृतः |  अवनामितमुन्नह्येदुन्नतं चावपीडयेत् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For a moderate injury, it is remembered that the time should be double, and for a severe injury, it should be triple. The affected area should not be pressed too hard or elevated excessively."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/18",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "आञ्छेदतिक्षिप्तमधो गतं चोपरि वर्तयेत् | आञ्छ्नैः पीडनैश्चैव सङ्क्षेपैर्बन्धनैस्तथा ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The injured area should be handled gently, and any pressure should be applied with care, ensuring that the bandaging is done with precision and not too tightly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/19",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "सन्धीञ्छरीरे सर्वांस्तु चलानप्यचलानपि | एतैस्तु स्थापनोपायैः स्थापयेन्मतिमान् भिषक् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Joint injuries in the body, whether mobile or immobile, should be stabilized using these methods by a knowledgeable physician."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/20",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "उत्पिष्टमथ विश्लिष्टं सन्धिं वैद्यो न घट्टयेत् | तस्य शीतान् परीषेकान् प्रदेहांश्चावचारयेत् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should not manipulate elevated or displaced joints. For these, he should consider cold applications and inflammation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/21",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "अभिघाते हृते सन्धिः स्वां याति प्रकृतिं पुनः | घृतदिग्धेन पट्टेन वेष्टयित्वा यथाविधि ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In case of an injury, the joint returns to its original condition. After applying ghee, it should be wrapped properly with a cloth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/22",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "पट्टोपरि कुशान् दत्त्वा यथावद्बन्धमाचरेत् | प्रत्यङ्गभग्नस्य विधिरत ऊर्ध्वं प्रवक्ष्यते ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After placing kusa grass on the cloth, one should perform the binding as appropriate. The treatment for the fractured extremity will be explained next."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/23",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": " नखसन्धिं समुत्पिष्टं रक्तानुगतमारया | अवमथ्य स्रुते रक्ते शालिपिष्टेन लेपयेत् ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For a nail fracture accompanied by bleeding, one should thoroughly mix the blood and apply a paste of rice flour."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/24",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": " भग्नां वा सन्धिमुक्तां वा स्थापयित्वाऽङ्गुलीं समाम् | अणुनाऽऽवेष्ट्य पट्टेन घृतसेकं प्रदापयेत् ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After aligning a fractured or dislocated joint, the finger should be wrapped with a thin bandage and treated with ghee."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/25",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "अभ्यज्य सर्पिषा पादं तलभग्नं कुशोत्तरम् | वस्त्रपट्टेन बध्नीयान्न च व्यायाममाचरेत् ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The injured foot should be wrapped with a cloth bandage after being anointed with ghee; one should not engage in physical exercise."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/26",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "अभ्यज्यायामयेज्जङ्घामूरुं च सुसमाहितः | दत्त्वा वृक्षत्वचः शीता वस्त्रपट्टेन वेष्टयेत् ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After anointing the thigh and knee with ghee, one should wrap them in a cool cloth bandage made of tree bark."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/27",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "मतिमांश्चक्रयोगेन ह्याञ्छेदूर्वस्थि निर्गतम् | स्फुटितं पिच्चितं चापि बध्नीयात् पूर्ववद्भिषक् ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should bind the detached parts that have been dislodged and fixed using the wheel of knowledge (Chakra Yoga), ensuring they are secured firmly as before."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/28",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "आञ्छेदूर्ध्वमधो वाऽपि कटिभग्नं तु मानवम् | ततः स्थानस्थिते सन्धौ बस्तिभिः समुपाचरेत् ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of fractures in the waist region, whether above or below, the physician should treat the joint by placing supportive materials in the appropriate position."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/29",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "पर्शुकास्वथ भग्नासु घृताभ्यक्तस्य तिष्ठतः | दक्षिणास्वथवा वामास्वनुमृज्य निबन्धनीः ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of fractures or injuries, if the area is covered with ghee and is stable, the physician should apply binding materials after gently rubbing the affected side, whether it is the right or left."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/30",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "ततः कवलिकां दत्त्वा वेष्टयेत् सुसमाहितः | तैलपूर्णे कटाहे वा द्रोण्यां वा शाययेन्नरम् ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, the physician should carefully apply a compress and place the patient in a container filled with oil or a vessel for rest."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/31",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "मुसलेनोत्क्षिपेत् कक्षामंससन्धौ विसंहते | स्थानस्थितं च बध्नीयात् स्वस्तिकेन विचक्षणः ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Using a pestle, the physician should elevate the area of the joint and securely bind it with a swastika mark, ensuring it remains stable."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/32",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "कौर्परं तु तथा सन्धिमङ्गुष्ठेनानुमार्जयेत् | अनुमृज्य ततः सन्धिं पीडयेत् कूर्पराच्च्युतम् ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should use a bandage to gently rub the joint with the thumb, and after rubbing, apply pressure to the joint to stabilize it."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/33",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "प्रसार्याकुञ्चयेच्चैनं स्नेहसेकं च दापयेत् |  एवं जानुनि गुल्फे च मणिबन्धे च कारयेत् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should apply oil and gentle pressure to the affected areas, including the knee, ankle, and wrist joints."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/34",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "उभे तले समे कृत्वा तलभग्नस्य देहिनः | बध्नीयादामतैलेन परिषेकं च कारयेत् ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should bind the affected area of the person with equal pressure on both sides and perform an oil application."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/35",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "मृत्पिण्डं  धारयेत् पूर्वं लवणं च ततः परम् | हस्ते जातबले चापि कुर्यात् पाषाणधारणम् ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should first apply clay to the affected area and then salt, followed by a stone binding in case of a strong hand or foot."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/36",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": " सन्नमुन्नमयेत् स्विन्नमक्षकं मुसलेन तु | तथोन्नतं पीडयेच्च बध्नीयाद्गाढमेव च ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should grind the swollen area with a pestle and then firmly bind it while applying pressure to the elevated part."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/37",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "ऊरुवच्चापि कर्तव्यं बाहुभग्नचिकित्सितम् |  ग्रीवायां तु विवृत्तायां प्रविष्टायामधोऽपि वा ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly, the treatment for a fractured arm should also be done for the thigh; if the neck is exposed, treatment should also be done for the entry from below."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/38",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "अवटावथ हन्वोश्च प्रगृह्योन्नमयेन्नरम् | ततः कुशां समं दत्त्वा वस्त्रपट्टेन वेष्टयेत् ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For an injury to the ribs, the person should be held tightly, and then the same should be given to the injured area, wrapping it with a cloth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/39",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "उत्तानं शाययेच्चैनं सप्तरात्रमतन्द्रितः |  हन्वस्थिनी समानीय हनुसन्धौ विसंहते ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the patient is lying straight and remains alert for seven nights, the injury to the jaw should be treated accordingly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/40",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "स्वेदयित्वा स्थिते सम्यक् पञ्चाङ्गीं वितरेद्भिषक् | वातघ्नमधुरैः सर्पिः सिद्धं नस्ये च पूजितम् ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After properly sweating the patient, the physician should administer a suitable remedy for the five elements, and sweet ghee that alleviates the Vata dosha, which has been offered in a nasal treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/41",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "अभग्नांश्चलितान् दन्तान् सरक्तानवपीडयेत् | तरुणस्य मनुष्यस्य शीतैरालेपयेद्बहिः ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of a young person, the physician should not apply pressure to the teeth that are loose and have a reddish hue, but should instead treat them externally with cold applications."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/42",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "सिक्त्वाऽम्बुभिस्ततः शीतैः सन्धानीयैरुपाचरेत् | उत्पलस्य च नालेन क्षीरपानं विधीयते ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After moistening with cool water, the physician should treat the affected joints. For the intake of milk, it is prescribed to use the stalk of the lotus."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/43",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "जीर्णस्य तु मनुष्यस्य वर्जयेच्चलितान् द्विजान् |  नासां सन्नां विवृत्तां वा ऋज्वीं कृत्वा शलाकया ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of an aged person, one should avoid movable objects. The physician should straighten the nose, whether it is sunken or protruding, using a probe."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/44",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "पृथङ्गासिकयोर्नाड्यौ द्विमुख्यौ सम्प्रवेशयेत् | ततः पट्टेन संवेष्ट्य घृतसेकं प्रदापयेत् ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should introduce two main channels into the nose and then wrap it with a cloth, administering clarified butter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/45",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "भग्नं कर्णं तु बध्नीयात् समं कृत्वा घृतप्लुतम् | सद्यःक्षतविधानं च ततः पश्चात् समाचरेत् ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The injured ear should be stabilized in alignment and then treated with clarified butter; after that, the physician should perform the necessary procedures for immediate wound care."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/46",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "मस्तुलुङ्गाद्विना  भिन्ने कपाले मधुसर्पिषी | दत्त्वा ततो निबध्नीयात् सप्ताहं च पिबेद्धृतम् ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of a fractured skull without an accompanying wound, clarified butter mixed with honey should be applied, and then the injury should be stabilized. The patient should consume clarified butter for a week."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/47",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": " पतनादभिघाताद्वा शूनमङ्गं यदक्षतम् | शीतान् प्रदेहान् सेकांश्च भिषक् तस्यावचारयेत् ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In case of a fractured limb due to a fall or injury, the physician should apply cold compresses and perform treatments as needed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/48",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "अथ जङ्घोरुभग्नानां कपाटशयनं हितम् | कीलका बन्धनार्थं च पञ्च कार्या विजानता ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For fractured thighs and legs, a cot is beneficial. The expert knows that five measures are required for binding."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/49",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "यथा न चलनं तस्य भग्नस्य क्रियते तथा | सन्धेरुभयतो द्वौ द्वौ तले चैकश्च कीलकः ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "To ensure that the fractured part does not move, two pins should be placed on both sides of the joint and one at each end."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/50",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "श्रोण्यां वा पृष्ठवंशे वा वक्षस्यक्षकयोस्तथा | भग्नसन्धिविमोक्षेषु विधिमेनं समाचरेत् ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of fractures in the hip or back area, as well as in the chest, the same procedure should be followed for the release of the fractured joints."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/51",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "सन्धींश्चिरविमुक्तांस्तु स्निग्धान् स्विन्नान् मृदूकृतान् उक्तैर्विधानैर्बुद्ध्या च सम्यक् प्रकृतिमानयेत् ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The joints that have been long freed should be treated with methods that are oily, moist, and soft, and one should bring them back to their natural state with careful knowledge of the mentioned procedures."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/52",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": " काण्डभग्ने प्ररूढे तु विषमोल्बणसंहिते | आपोथ्य समयेद्भग्नं ततो भग्नवदाचरेत् ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of a fracture in the branch (of a limb) that is severe, if there are associated complications, one should treat it like a fracture after administering the appropriate remedies."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/53",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "कल्पयेन्निर्गतं शुष्क्रं व्रणान्तेऽस्थि समाहितः | सन्ध्यन्ते वा क्रियां कुर्यात् सव्रणे व्रणभग्नवत् ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should prepare a suitable treatment for a wound or fracture that has dried out and is associated with bone after the wound has healed, treating it as if it were a joint injury."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/54",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "ऊर्ध्वकाये तु भग्नानां मस्तिष्क्यं कर्णपूरणम् | घृतपानं हितं नस्यं प्रशाखास्वनुवासनम् ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of fractures in the upper body, treatment includes oiling the head, ear filling with ghee, beneficial nasal drops, and anointing the branches of the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/55",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "अत ऊर्ध्वं प्रवक्ष्यामि तैलं भग्नप्रसाधकम् | रात्रौ रात्रौ तिलान् कृष्णान् वासयेदस्थिरे जले ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore, I will now explain the oil that heals fractures. One should soak black sesame seeds in a steady water vessel during the night."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/56",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "दिवा दिवा शोषयित्वा गवां क्षीरेण भावयेत् | तृतीयं सप्तरात्रं तु भावयेन्मधुकाम्बुना ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "During the day, one should dry the cow's milk. For the third day, one should soak it with honey and water for seven nights."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/57",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "ततः क्षीरं पुनः पीतान् सुशुष्कांश्चूर्णयेद्भिषक् | काकोल्यादिं सयष्ट्याह्वं मञ्जिष्ठां सारिवां तथा ||५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then the physician should grind the milk again with the dry powders of Kākolyā, Sajaṣṭī, Mañjiṣṭhā, and Sārivā."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/58",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "कुष्ठं सर्जरसं मांसीं सुरदारु सचन्दनम् | शतपुष्पां च सञ्चूर्ण्य तिलचूर्णेन योजयेत् ||५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kushtha, Sarja rasa, Mansi, Devadaru, Sandalwood, and Shatapushpa - grinding these into a powder, mix with sesame powder."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/59",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "पीडनार्थं च कर्तव्यं सर्वगन्धशृतं पयः | चतुर्गुणेन पयसा तत्तैलं विपचेद्भिषक् ||५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For relieving pain, one should prepare milk infused with all fragrant substances; the physician should boil that oil with four times the quantity of milk."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/60",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "एलामंशुमतीं पत्रं जीवकं तगरं तथा | रोध्रं प्रपौण्डरीकं च तथा कालानुसारि(वा)णम् ||६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The leaves of Elaa, Manjushree, Jivaka, Tagara, Rohita, and Prapaundarika should also be prepared according to the season."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/61",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "सैरेयकं क्षीरशुक्लामनन्तां समधूलिकाम् | पिष्ट्वा शृङ्गाटकं चैव पूर्वोक्तान्यौषधानि च ||६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Prepare Saireyaka, Kshirashukla, Ananta, and Samadhulikā by grinding them along with Shringataka and the previously mentioned herbs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/62",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "एभिस्तद्विपचेत्तैलं शास्त्रविन्मृदुनाऽग्निना | एतत्तैलं सदा पथ्यं भग्नानां सर्वकर्मसु ||६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This oil, prepared by mixing those ingredients and gently heating with fire, is always beneficial for all treatments of fractures."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/63",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "आक्षेपके पक्षघाते तालुशोषे तथाऽर्दिते | मन्यास्तम्भे शिरोरोगे कर्णशूले हनुग्रहे ||६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For conditions like obstruction, facial swelling, dry palate, pain in the jaw, neck stiffness, headaches, and earaches, this oil should be used as a treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/64",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "बाधिर्ये तिमिरे चैव ये च स्त्रीषु क्षयं गताः | पथ्यं पाने तथाऽभ्यङ्गे नस्ये बस्तिषु भोजने  ||६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For those suffering from deafness or darkness, and for women who have lost vitality, the treatment includes dietary recommendations, as well as oil application, nasal administration, and dietary suggestions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/65",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "ग्रीवास्कन्धोरसां वृद्धिरमुनैवोपजायते | मुखं च पद्मप्रतिमं ससुगन्धिसमीरणम् ||६५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The growth of the neck and shoulder is stimulated by the elixir of immortality, and the face resembles a lotus, exuding a fragrant breeze."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/66",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "गन्धतैलमिदं नाम्ना सर्ववातविकारनुत् | राजार्हमेतत् कर्तव्यं राज्ञामेव विचक्षणैः ||६६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This oil, known as \"Gandha Taila,\" is said to alleviate all wind disorders. It should be prepared by those who are wise, especially for kings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/67",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "त्रपुसाक्षप्रियालानां तैलानि मधुरैः सह | वसां दत्त्वा यथालाभं क्षीरे दशगुणे पचेत् ||६७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mixing oils from Trapu, Saksa, Priyala with sweet substances, one should add Vasa and boil it in ten times the quantity of milk."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/68",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "स्नेहोत्तममिदं चाशु कुर्याद्भग्नप्रसाधनम् | पानाभ्यञ्जननस्येषु बस्तिकर्मणि सेचने ||६८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This excellent oil should be applied promptly for the treatment of fractures, in drinking, anointing, nasal procedures, enemas, and for external applications."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/69",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "भग्नं नैति यथापाकं प्रयतेत तथा भिषक् | पक्वमांससिरास्नायु तद्धि कृच्छ्रेण सिध्यति ||६९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should strive to ensure that the fracture does not occur during the cooking process, as the cooked flesh, veins, and tendons may be difficult to treat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/70",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "भग्नं सन्धिमनाविद्धमहीनाङ्गमनुल्बणम् | सुखचेष्टाप्रचारं च संहितं सम्यगादिशेत् ||७०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should properly instruct the treatment of a fracture that has not been complicated by injury to the joint or to the surrounding muscles, ensuring comfort and ease of movement."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/3"
+      }
+    }
+  ]
+}

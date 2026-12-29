@@ -1,0 +1,1195 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19",
+  "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19",
+  "lite:kind": "chapter",
+  "position": 19,
+  "name": "The medical treatment of hernia",
+  "alternativeHeadline": "वृद्ध्युपदंशश्लीपदचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 69,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/1",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो वृद्ध्युपदंशश्लीपदचिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the medical treatment of hernia, hydrocele, scrotal tumour, etc. (Vriddhi), diseases of the genital organ (Upadamsha) and elephantias is (Shlipada). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/2",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/3",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अन्त्रवृद्ध्या विना षड्या वृद्धयस्तासु वर्जयेत् | अश्वादियानं व्यायामं मैथुनं वेगनिग्रहम् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Intestinal enlargement apart, six types of enlargements are to be treated by avoiding horse riding, strenuous activities, sexual intercourse, and suppression of natural urges.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/4",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अत्यासनं चङ्क्रमणमुपवासं गुरूणि च |  तत्रादितो वातवृद्धौ त्रैवृतस्निग्धमातुरम् ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Excessive sitting, walking, fasting, and heavy foods should also be avoided. Initially, in cases of aggravated Vata, the patient should be administered the threefold oleation therapy.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/5",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "स्विन्नं चैनं यथान्यायं पाययेत विरेचनम् | कोशाम्रतिल्वकैरण्डफलतैलानि वा नरम् ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"After proper sudation, the patient should be given purgation therapy using the oil of bael, sesame, castor seeds, or other appropriate substances.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/6",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "सक्षीरं वा पिबेन्मासं तैलमेरण्डसम्भवम् | ततः कालेऽनिलघ्नानां क्वाथैः कल्कैश्च बुद्धिमान् ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The intelligent person should drink a month-long decoction of oils derived from sesame or castor beans, followed by decoctions or pastes that counteract the effects of wind.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/7",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "निरूहयेन्निरूढं च भुक्तवन्तं रसौदनम् | यष्टीमधुकसिद्धेन ततस्तैलेन योजयेत् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should mix the food that has been eaten with a preparation made from the root of licorice, combined with the oil obtained from this mixture.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/8",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "स्नेहोपनाहौ कुर्याच्च प्रदेहांश्चानिलापहान् | विदग्धां पाचयित्वा वा सेवनीं परिवर्जयेत् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should apply oily dressings and remove the vitiated doshas; after cooking the burned substances, one should avoid the intake of stimulating food.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/9",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "भिन्द्यात्ततः प्रभिन्नायां यथोक्तं क्रममाचरेत् |  पित्तजायामपक्वायां पित्तग्रन्थिक्रमो हितः ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should perform the prescribed procedures on the ruptured mass; in the case of a matured pitta-related condition, the procedure related to pitta nodules is beneficial.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/10",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "पक्वां वा भेदयेद्भिन्नां शोधयेत् क्षौद्रसर्पिषा | शुद्धायां च भिषग्दद्यात्तैलं कल्कं च रोपणम् ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should divide the matured mass or the ruptured one, and cleanse it with honey and ghee. Once purified, the physician should administer oil and a paste for planting.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/11",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "रक्तजायां जलौकोभिः शोणितं निर्हरेद्भिषक्  | पिबेद्विरेचनं वाऽपि शर्कराक्षौद्रसंयुतम् ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The physician should remove the blood from the blood-letting leeches. Alternatively, one can drink a purgative mixed with sugar and honey.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/12",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "पित्तग्रन्थिक्रमं कुर्यादामे पक्वे च सर्वदा |  वृद्धिं कफात्मिकामुष्णैर्मूत्रपिष्टैः प्रलेपयेत् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The physician should always perform the procedure for the bile-related disease. He should apply warm pastes made from urine and flour to promote growth related to kapha.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/13",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "पीतदारुकषायं च पिबेन्मूत्रेण संयुतम् | विम्लापनादृते वाऽपि श्लेष्मग्रान्थिक्रमो हितः ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should drink the decoction of yellow wood mixed with urine, as it is beneficial for the condition related to the phlegm glands, especially when there is no vomiting.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/14",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "पक्वायां च विभिन्नायां तैलं शोधनमिष्यते | सुमनारुष्कराङ्कोठसप्तपर्णेषु साधितम् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"In a mature and separated condition, oil should be purified. It is prepared with the herbs from the Sumanarushkaran and the seven leaves.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/15",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "मेदःसमुत्थां संस्वेद्य लेपयेत् सुरसादिना | शिरोविरेकद्रव्यैर्वा सुखोष्णैर्मूत्रसंयुतैः ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"After sweating out the fat, one should apply a paste mixed with aromatic substances or with warm urine.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/16",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "स्विन्नां चावेष्ट्य पट्टेन समाश्वास्य तु मानवम् | रक्षन् फले सेवनीं च वृद्धिपत्रेण दारयेत् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"After wrapping the patient in a cloth and comforting him, one should protect him and administer the medicinal fruit mixed with a rejuvenating potion.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/17",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "भेदस्ततः समुद्धृत्य दद्यात् कासीससैन्धवे | बध्नीयाच्च यथोद्दिष्टं शुद्धे तैलं च दापयेत् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"After distinguishing, one should administer the mixture of kasisa (a type of salt) and salt from the sea, and then apply the purified oil as directed.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/18",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "मनःशिलाललवणैः सिद्धमारुष्करेषु च |  मूत्रजां स्वेदयित्वा तु वस्त्रपट्टेन वेष्टयेत् ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"After steaming with the essence of mind-stone, salt, and the preparations made from the flowers of the red plant, one should wrap the affected area with a cloth bandage.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/19",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "सेवन्याः पार्श्वतोऽधस्ताद्विध्येद् व्रीहिमुखेन तु | अथात्र द्विमुखां नाडीं दत्त्वा विस्रावयेद्भिषक् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The physician should introduce a two-headed tube from the side of the affected area, using the mouth of a paddy plant, and then let it drain.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/20",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "मूत्रं, नाडीमथोद्धृत्य स्थगिकाबन्धमाचरेत् | शुद्धायां रोपणं दद्याद्वर्जयेदन्त्रहैतुकीम् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"After drawing out the urine, the physician should perform the ligation of the channel. In the purified condition, he should apply the remedies and avoid any complications caused by the intestines.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/21",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "अप्राप्तफलकोषायां वातवृद्धिक्रमो हितः | तत्र या वङ्क्षणस्था तां  दहेदर्धेन्दुवक्त्रया ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"In an unripe fruit decoction, the regimen for increasing vata is beneficial. There, the one that is associated with the Vangshana should be burned with half the juice of the moon.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/22",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "सम्यङ्मार्गावरोधार्थं कोशप्राप्तां तु वर्जयेत् | त्वचं भित्त्वाऽङ्गुष्ठमध्ये दहेच्चाङ्गविपर्ययात् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"To avoid obstruction in the proper path, one should exclude the obtained husk. By piercing the skin in the middle of the thumb, one should burn it due to the reversal of the body.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/23",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "अनेनैव विधानेन वृद्धी वातकफात्मिके | प्रदहेत् प्रयतः किन्तु स्नायुच्छेदोऽधिकस्तयोः ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"By this same method, one can alleviate the increase of wind and mucus. However, the cutting of nerves should be performed with greater caution.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/24",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "शङ्खोपरि च कर्णान्ते त्यक्त्वा यत्नेन सेवनीम् | व्यत्यासाद्वा सिरां विध्येदन्त्रवृद्धिनिवृत्तये ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Carefully avoiding the conch and the ear's edge, one should pierce the vein to eliminate the increase of wind.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/25",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": " उपदंशेषु साध्येषु स्निग्धस्विन्नस्य देहिनः | सिरां विध्येन्मेढ्रमध्ये पातयेद्वा जलौकसः ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"In cases where the bite of a poisonous creature is curable, one should pierce the vein in the middle of the thigh of the oily and sweating individual or let out water (from the body).\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/26",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "हरेदुभयतश्चापि दोषानत्यर्थमुच्छ्रितान् | सद्योऽपहृतदोषस्य रुक्शोफावुपशाम्यतः ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"From both the sides, when the doshas (defects) that have been greatly elevated are removed suddenly, the conditions of stiffness and pain will be alleviated.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/27",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "यदि वा दुर्बलो जन्तुर्न वा प्राप्तं विरेचनम् | निरूहेण हरेत्तस्य दोषानत्यर्थमुच्छ्रितान् ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"If the creature is weak, and if the purgative is not obtained, one should certainly use the enema to remove the defects that have been greatly elevated.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/28",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "प्रपौण्डरीकयष्ट्याह्ववर्षाभूकुष्ठदारुभिः | सरलागुरुरास्नाभिर्वातजं सम्प्रलेपयेत् ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should apply a paste made of prapaundarika, yasti, ahvavarsa, bhuka, kushta, and daru, mixed with simple and heavy substances, to alleviate the ailments caused by vata.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/29",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "निचुलैरण्डबीजानि यवगोधूमसक्तवः | एतैश्च वातजं स्निग्धैः सुखोष्णैः सम्प्रलेपयेत् ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"One should apply a paste made from nichulai, arandi seeds, barley, wheat, and these oily substances that are soothing and warm to alleviate ailments caused by vata.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/30",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "प्रपौण्डरीकपूर्वैश्च द्रव्यैः सेकः प्रशस्यते | गैरिकाञ्जनयष्ट्याह्वसारिवोशीरपद्मकैः ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"A sprinkling of the substances such as prapaundarika, along with gaerika, kajjala, yasti, and padmakas, is recommended.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/31",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "सचन्दनोत्पलैः स्निग्धैः पैत्तिकं सम्प्रलेपयेत् | पद्मोत्पलमृणालैश्च ससर्जार्जुनवेतसैः ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Apply a paste made with sandalwood, blue water lily, lotus stalk, sarja, arjuna, and vetasa to treat pitta-related conditions.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/32",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "सर्पिःस्निग्धैः समधुकैः पैत्तिकं सम्प्रलेपयेत् | सेचयेच्च घृतक्षीरशर्करेक्षुमधूदकैः ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Apply a paste made with ghee and licorice for pitta-related conditions. Bathe the affected area with a mixture of ghee, milk, sugar, sugarcane juice, and honey water.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/33",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "अथवाऽपि सुशीतेन कषायेण वटादिना | सालाश्वकर्णाजकर्णधवत्वग्भिः कफोत्थितम् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Alternatively, treat the kapha-related conditions with a cool decoction prepared from banyan, shala, ashvakarna, ajakarna, and dhava bark.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/34",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "सुरापिष्टाभिरुष्णाभिः सतैलाभिः प्रलेपयेत् | रजन्यतिविषामुस्तासुरसासुरदारुभिः ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Apply a warm paste made from fermented barley flour mixed with oil, turmeric, ativisha, musta, surasa, and devadaru.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/35",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "सपत्रपाठापत्तूरैरथवा सम्प्रलेपयेत् | सुरसारग्वधाद्योश्च क्वाथाभ्यां परिषेचयेत् ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Alternatively, apply a paste made from fresh leaves of patha and pattura. Also, perform pouring therapy using a decoction of surasa and aragvadha.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/36",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "एवं संशोधनालेपसेकशोणितमोक्षणैः | प्रतिकुर्यात् क्रियायोगैः प्राक्स्थानोक्तैर्हितैरपि ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"In this way, with cleansing, applications, pouring therapies, and bloodletting, treatment should be carried out through these beneficial procedures as previously described.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/37",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "न याति च यथा पाकं प्रयतेत तथा भिषक् | विदग्धैस्तु सिरास्नायुत्वङ्मांसैः क्षीयते ध्वजः ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"A physician should not force the process of cooking (preparing the remedy), as it does not occur naturally; instead, it is diminished by the seasoned expertise of those skilled in managing the balance of veins and tissues.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/38",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "शस्त्रेणोपचरेच्चापि पाकमागतमाशु वै | तदाऽपोह्य तिलैः सर्पिःक्षौद्रयुक्तैः प्रलेपयेत् ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Even if the cooking (preparation) is done with instruments, it should be attended to quickly; then, applying a paste mixed with sesame, ghee, and sugar, it should be used.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/39",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "करवीरस्य पत्राणि जात्यारग्वधयोस्तथा | प्रक्षालने प्रयोज्यानि वैजयन्त्यर्कयोरपि ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The leaves of Karavīra and those of Jātīr (Agarwood) should be used for washing; they are useful for the preparations of Vāyajāntī and Arka.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/40",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "सौराष्ट्रीं गैरिकं तुत्थं पुष्पकासीससैन्धवम् | रोध्रं रसाञ्जनं दार्वीं हरितालं मनःशिलाम् ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Saurāṣṭrī (a type of resin), red powder, the flower of Kāsī, salt, Rodhra, Rasāñjana, Dārvi, Haritāla, and Manahśilā should be used.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/41",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "हरेणुकैले च तथा सूक्ष्मचूर्णानि कारयेत् | तच्चूर्णं क्षौद्रसंयुक्तमुपदंशेषु पूजितम् ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Make fine powders with Hareṇuka and Kailāsa. This powder, mixed with honey, is applied as an offering in the mouth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/42",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "जम्ब्वाम्रसुमनानिम्बश्वेतकाम्बोजिपल्लवाः | शल्लकीबदरीबिल्वपलाशतिनिशत्वचः ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The leaves of rose apple, mango, jasmine, neem, white teak, and campaka, along with the leaves of sallaki, jujube, bilva, palasha, and tinisha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/43",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "क्षीरिणां च त्वचो योज्याः क्वाथे त्रिफलया सह | तेन क्वाथेन नियतं व्रणं प्रक्षालयेद्भिषक् ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bark of milky trees should be combined in a decoction with triphala. The physician should consistently wash the wound with that decoction."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/44",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "अस्मिन्नेव कषाये तु तैलं धीरो विपाचयेत् | गोजीविडङ्गयष्टीभिः सर्वगन्धैश्च संयुतम् ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this very decoction, the wise physician should prepare oil, mixed with goji, long pepper, licorice, and various fragrant substances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/45",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "एतत् सर्वोपदंशेषु श्रेष्ठं रोपणमिष्यते | स्वर्जिकातुत्थकासीसं शैलेयं च रसाञ्जनम् ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is considered the best remedy for all wounds: guggulu, turmeric, black pepper, rock salt, and red arsenic."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/46",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "मनःशिलासमैश्चूर्णं व्रणवीसर्पनाशनम् | गुन्द्रां दग्ध्वा कृतं भस्म हरितालं मनःशिला ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The powder of Manahshila is effective against wounds and creeping diseases. The ash created from burning Gundra and Haritala is known as Manahshila."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/47",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "उपदंशबिसर्पाणामेतच्छान्तिकरं परम् | मार्कवस्त्रिफला दन्ती ताम्रचूर्णमयोरजः ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is the ultimate pacifier for upadamsha and visarpa. It includes Markava, triphala, danti, copper powder, and peacock feathers."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/48",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "उपदंशं निहन्त्येष वृक्षमिन्द्राशनिर्यथा | उपदंशद्वयेऽप्येतां प्रत्याख्यायाचरेत् क्रियाम् ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This destroys upadamsha, like Indra's thunderbolt striking a tree. In both cases of upadamsha, having rejected this, one should perform the treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/49",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "तयोरेव च या योग्या वीक्ष्य दोषबलाबलम् | उपदंशे विशेषेण शृणु भूयस्त्रिदोषजे ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From those two, after assessing the strength and weakness of the doshas, listen further to the specific treatment for diseases originating from the three doshas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/50",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "दुष्टव्रणविधिं कुर्यात् कुथितं मेहनं त्यजेत् | जम्ब्वोष्ठेनाग्निवर्णेन पश्चाच्छेषं दहेद्भिषक् ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should carry out the treatment for a malignant wound and discard any swollen penis. Afterwards, the remaining part should be cauterized with the red-colored fruit of Jambū."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/51",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "सम्यग्दग्धं च विज्ञाय मधुसर्पिः प्रयोजयेत् | शुद्धे च रोपणं दद्यात् कल्कं तैलं हितं च यत् ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After confirming that it has been properly cauterized, one should apply honey and clarified butter. Once it is purified, a paste and the beneficial oil should be applied."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/52",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "स्नेहस्वेदोपपन्ने तु श्लीपदेऽनिलजे भिषक् | कृत्वा गुल्फोपरि सिरां विध्येत्तु चतुरङ्गुले ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of swelling caused by vata, which has been treated with oleation and sudation, the physician should puncture the vein four fingers above the ankle."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/53",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "समाप्यायितदेहं च बस्तिभिः समुपाचरेत् | मासमेरण्डजं तैलं पिबेन्मूत्रेण संयुतम् ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After completing the body with enemas, one should treat it with more enemas. For a month, one should drink oil made from castor seeds mixed with urine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/54",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "पयसौदनमश्नीयान्नागरक्वथितेन च | त्रैवृतं चोपयुञ्जीत शस्तो दाहस्तथाऽग्निना ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should eat rice cooked in milk along with boiled nagara. Trivṛta should also be consumed. Fire is advised for burning."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/55",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "गुल्फस्याधः सिरां विध्येच्छ्लीपदे पित्तसम्भवे | पित्तघ्नीं च क्रियां कुर्यात् पित्तार्बुदविसर्पवत् ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of swelling in the ankle due to Pitta, the vein should be punctured below the ankle. The treatment should be conducted similarly to that for Pitta-Arbuda and Visarpa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/56",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "सिरां सुविदितां विध्येदङ्गुष्ठे श्लैष्मिके भिषक् | मधुयुक्तानि चाभीक्ष्णं कषायाणि पिबेन्नरः ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should puncture the well-known vein in the thumb of a patient with phlegm. The patient should frequently drink decoctions mixed with honey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/57",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "पिबेद्वाऽप्यभयाकल्कं मूत्रेणान्यतमेन च | कटुकाममृतां शुण्ठीं विडङ्गं दारु चित्रकम् ||५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should drink the paste of Abhaya mixed with either type of urine, along with bitter herbs such as Amrita, dried ginger, Vidanga, Dāru, and Citraka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/58",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "हितं वा लेपने नित्यं भद्रदारु सचित्रकम् | विडङ्गमरिचार्केषु नागरे चित्रकेऽथवा ||५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should apply the paste of beneficial herbs like Bhadra Dāru and Citraka regularly, along with Vidanga, Maricha, and the decoctions of Nagara and Citraka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/59",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "भद्रदार्वेलुकाख्ये च सर्वेषु लवणेषु च | तैलं पक्वं पिबेद्वाऽपि यवान्नं च हितं सदा ||५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For Bhadradarva and Eluka, as well as in all types of salts, one should consume oil cooked with them, and barley food is always beneficial."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/60",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "पिबेत् सर्षपतैलं वा श्लीपदानां निवृत्तये | पूतीकरञ्जपत्राणां रसं वाऽपि यथाबलम् ||६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should drink mustard oil or the juice of the leaves of the Putikaranja tree, as per one’s strength, to alleviate the occurrence of varicose veins."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/61",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "अनेनैव विधानेन पुत्रञ्जीवकजं रसम् | प्रयुञ्जीत भिषक् प्राज्ञः कालसात्म्यविभागवित् ||६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The wise physician, aware of the appropriate timing and the patient’s constitution, should administer the Jīvakaputra Rasa in the same manner."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/62",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "केवुकाकन्दनिर्यासं लवणं त्वथ पाकिमम् | रसं दत्त्वाऽथ पूर्वोक्तं पेयमेतद्भिषग्जितम् ||६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The juice of the Kevuka bulb, mixed with salt and the juice of Pakima, should be administered as a drink, as previously mentioned, to overcome the disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/63",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "काकादनीं काकजङ्घां बृहतीं कण्टकारिकाम् | कदम्बपुष्पीं मन्दारीं लम्बां शुकनसां तथा ||६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Kaakadani, Kaakajangha, Brihati, Kantakarika, Kadambapushpi, Mandari, Lambaka, and Shukanasika."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/64",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "दग्ध्वा मूत्रेण तद्भस्म स्रावयेत् क्षारकल्पवत् | तत्र दद्यात् प्रतीवापं काकोदुम्बरिकारसम् ||६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After burning it with urine, one should extract the ash using the method of alkali. To this, the juice of Kaakodumbarika should be added."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/65",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "मदनाच्च फलात् क्वाथं शुकाख्यस्वरसं तथा | एष क्षारस्तु पानीयः श्लीपदं हन्ति सेवितः ||६५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A decoction from Madana and Phala, along with the juice known as Shuka, serves as an alkali that, when consumed, destroys Shlipada."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/66",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "अपचीं गलगण्डं च ग्रहणीदोषमेव च | भक्तस्यानशनं चैव हन्यात् सर्वविषाणि च ||६६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It eradicates leprosy, goitre, disorders of the gastrointestinal tract, and all poisons, as well as the effects of fasting."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/67",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "एष्वेव तैलं संसिद्धं नस्याभ्यङ्गेषु पूजितम एतानेवामयान् हन्ति ये च दुष्टव्रणा नृणाम् ||६७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This oil, when properly prepared, is esteemed for nasal applications and anointments. It eliminates these diseases as well as the chronic wounds of men."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/68",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "द्रवन्तीं त्रिवृतां दन्तीं नीलीं श्यामां तथैव च | सप्तलां शङ्खिनीं चैव दग्ध्वा मूत्रेण गालयेत् ||६८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Grind Trivṛt, Dantī, Nīlī, Śyāma, Saptala, and Śaṅkhinī, and then boil them in urine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/69",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "दद्याच्च त्रिफलाक्वाथमेष क्षारस्तु साधितः | अधो गच्छति पीतस्तु पूर्वैश्चाप्याशिषः समाः ||६९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should administer the decoction of Triphala. This prepared alkali, when consumed, descends and bestows the same benefits as before."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/19"
+      }
+    }
+  ]
+}

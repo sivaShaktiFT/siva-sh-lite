@@ -1,0 +1,515 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2",
+  "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2",
+  "lite:kind": "chapter",
+  "position": 2,
+  "name": "Raktapitta Nidana (Diagnosis and etiopathogenesis of Bleeding Disorders) ",
+  "alternativeHeadline": "रक्तपित्तनिदानम् ",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana"
+  },
+  "lite:totalVerses": 29,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/1",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातोरक्तपित्तनिदानंव्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter \"Raktapitta Nidana\" (Diagnosis and etiopathogenesis of Bleeding Disorders). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/2",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इतिहस्माहभगवानात्रेयः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Atreya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/3",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "पित्तं यथाभूतं लोहितपित्तमिति सञ्ज्ञां लभते, तद्व्याख्यास्यामः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Synonym of raktapitta] We shall also expound how Pitta dosha gets the term 'Lohitapitta'."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/4",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "यदा जन्तुर्यवकोद्दालककोरदूषप्रायाण्यन्नानि भुङ्क्ते, भृशोष्णतीक्ष्णमपि चान्यदन्नजातं निष्पावमाषकुलत्थसूपक्षारोपसंहितं, दधिदधिमण्डोदश्वित्कट्वराम्लकाञ्जिकोपसेकं वा, वाराहमाहिषाविकमात्स्यगव्यपिशितं, पिण्याकपिण्डालुशुष्कशाकोपहितं, मूलकसर्षपलशुनकरञ्जशिग्रुमधुशिग्रु(खडयूष) भूस्तृणसुमुखसुरसकुठेरकगण्डीरकालमालकपर्णासक्षवकफणिज्झकोपदंशं, सुरासौवीरतुषोदकमैरेयमेदकमधूलकशुक्तकुवलबदराम्लप्रायानुपानं वा, पिष्टान्नोत्तरभूयिष्ठम्; उष्णाभितप्तो वाऽतिमात्रमतिवेलं वाऽऽमं पयः पिबति, पयसा समश्नाति रौहिणीकं काणकपोतं वा सर्षपतैलक्षारसिद्धं, कुलत्थपिण्याकजाम्बवलकुचपक्वैः शौक्तिकैर्वा सह क्षीरं बत्युष्णाभितप्तः तस्यैवमाचरतः पित्तं प्रकोपमापद्यते, लोहितं च स्वप्रमाणमतिवर्तते तस्मिन् प्रमाणातिवृत्ते पित्तं प्रकुपितं शरीरमनुसर्पद्यदेव यकृत्प्लीहप्रभवाणां लोहितवहानां च स्रोतसां लोहिताभिष्यन्दगुरूणि मुखान्यासाद्य प्रतिरुन्ध्यात् तदेव लोहितं दूषयति ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Etiopathogenesis] When a person consumes a diet or food mainly of: 1.\tGrains such as barley (yavaka), Kodo millet or Paspalum scrobiculatum (uddalaka), and Ditch Millet (koradusha), in excess quantities, with other food items that are hot (ushna) and sharply acting (tikshna) such as legumes of Dolichos lablab Linn. (nishpaava), black gram (masha), horse gram (kulaththa) and alkali (kshara) , or with curd, whey, buttermilk, sour buttermilk or sour gruel 2.\tMeat of pig, buffalo, sheep, fish and cow 3.\tVegetables of oil cake (pinyaka), pindalu (a tuber) and dried potherbs 4.\tUpadamsha (chutney or salad) of radish (mulaka), mustard (sarshapa), garlic (lashuna), fruits of Indian beech tree (Pongamia Glabra) (karanja), drumsticks (Moringa oleifera) (shigru), its sweet variety (madhu shigru) , muskmelon (kharabusa), lemongrass (bhustruna), sumukha (Ocimum gratissimum L.), surasa (Ocimum sanctum L.), kutheraka (Ocimum basilicum L.), gandeera (Coleus barbatus (Andr.) Benth.) , kalamalaka (basil Ocimum tenuiflorum), parnasa (Ocimum basilicum L.), kshavaka (Brassica nigra (L.) Koch.) and phanijzaka (Origanum majorana L.) 5.\tConsumption of fermented beverages like sura (wine), sauvira (sour gruel), tushodaka (types of vinegar or fermented water of chaff of grain or corn or rice), maireya (a type of intoxicating drink), medaka (spirituous liquor used for distillation), madhulaka (arak distilled from the blossoms of the honey tree or any intoxicating drink [Madhuca longifolia -Bot.]), shukta (any sour liquor or gruel), sour preparations of kuvala (Zizyphus mauritiana Lam.) and badara (Zizyphus mauritiana Lam.) (both are types of jujube) 6.\tPreparations of (rice) flour in excess after meals 7.\tExcessive quantities of pishtanna (cake or pastries or food prepared from fine flour) 8.\tFrequent and/or excess consumption of raw milk, especially after being afflicted by intense heat, or when recovering from a heat-stroke 9.\tEating Rohini vegetable (Myrica nagi THUNB.) with milk 10.\tMeat of Kanakapota (a type of pigeon) cooked with mustard oil and alkali 11.\tConsumption of milk with sour beverages, or food cooked with horse gram (kulattha), oil cake (pinyaka), fruits of jambu (Syzygium cumini (L.) Skeels) and lakucha (Artocarpus lakoocha Roxb.) after being afflicted with intense heat With such food articles, a person’s pitta dosha is vitiated and the quantity of blood in his body exceeds its normal limits. Along with the increased quantity of vitiated blood in the system, vitiated pitta dosha gets into the circulation. It reaches the channels of tranformation of blood (raktavaha srotas) originating from organs like liver and spleen. Due to excess discharge or fluidity (abhishyandi) and heaviness (guru), the congestion in the channels occur. This leads to morbidity in rakta dhatu."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/5",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "संसर्गाल्लोहितप्रदूषणाल्लोहितगन्धवर्णानुविधानाच्च पित्तं लोहितपित्तमित्याचक्षते ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Lohitapitta] Pitta gets the name lohitapitta because after mixing with blood it acquires the color and smell of blood. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/6",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "तस्येमानि पूर्वरूपाणि भवन्ति; तद्यथा- अनन्नाभिलाषः, भुक्तस्य विदाहः, शुक्ताम्लगन्धरस उद्गारः, छर्देरभीक्ष्णमागमनं, छर्दितस्य बीभत्सता, स्वरभेदो, गात्राणां सदनं, परिदाहः, मुखाद्धूमागम इव, लोहलोहितमत्स्यामगन्धित्वमिव चास्यस्य, रक्तहरितहारिद्रत्वमङ्गावयवशकृन्मूत्रस्वेदलालासिङ्घाणकास्यकर्णमलपिडकोलिकापिडकानाम्, अङ्गवेदना, लोहितनीलपीतश्यावानामर्चिष्मतां च रूपाणां स्वप्ने दर्शनमभीक्ष्णमिति (लोहितपित्तपूर्वरूपाणि भवन्ति) ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Prodromal symptoms] The prodromal symptoms of raktapitta include aversion to food, hot eructation just after meal, belches with smell and aftertaste of sour gruel, frequent vomiting, ugliness of vomitus, hoarseness of voice, malaise, radiating burning sensation, emittance of smoke from the mouth, smell of metal, blood, or fish , mucus in the mouth, appearance of red, green or yellow spots in body parts, feces, urine, sweat, saliva, nose-secretion, excreta from mouth and ear and boils, bodyache, and frequent vision of red, blue, yellow, blackish and brilliant objects in dreams. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/7",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "उपद्रवास्तु खलु दौर्बल्यारोचकाविपाकश्वासकासज्वरातीसारशोफशोषपाण्डुरोगाः स्वरभेदश्च ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Complications] Complications (of raktapitta) include debility, anorexia, indigestion, dyspnea, cough, fever, diarrhea, edema, emaciation, anemia and hoarseness of voice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/8",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "मार्गौ पुनरस्य द्वौ ऊर्ध्वं, चाधश्च तद्बहुश्लेष्मणि शरीरे श्लेष्मसंसर्गादूर्ध्वं प्रतिपद्यमानं कर्णनासिकानेत्रास्येभ्यः प्रच्यवते, बहुवाते तु शरीरे वातसंसर्गादधः प्रतिपद्यमानं मूत्रपुरीषमार्गाभ्यां प्रच्यवते, बहुश्लेष्मवाते तु शरीरे श्लेष्मवातसंसर्गाद्द्वावपि मार्गौ प्रतिपद्यते, तौ मार्गौ प्रतिपद्यमानं सर्वेभ्य एव यथोक्तेभ्यः खेभ्यः प्रच्यवते शरीरस्य ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Disease pathways] There are two routes of the manifestation of raktapitta - upwards and downwards. In persons having an abundance of kapha, vitiated rakta goes up and bleeding occurs from ear, nose, eyes and mouth. In those having an excess of vata, rakta flows downwards along with vata and patients bleed through the urinary tract and rectum. Finally, in those having abundance of both kapha and vata, rakta comes out from the body with both the routes and thus bleeds through all the aforesaid orifices."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/9",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "तत्र यदूर्ध्वभागं तत् साध्यं, विरेचनोपक्रमणीयत्वाद्बह्वौषधत्वाच्च; यदधोभागं तद्याप्यं, वमनोपक्रमणीयत्वादल्पौषधत्वाच्च; यदुभयभागं तदसाध्यं, वमनविरेचनायोगित्वादनौषधत्वाच्चेति ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Prognosis] Amongst these, that which comes out of the upper orifices is curable and is treatable by purgation due to availability of plenty of drugs for the purpose. That coming out from the lower orifices is palliable because of being amenable to emesis and availability of lesser number of drugs for the purpose. That coming out from both the routes is incurable because of non-applicability of both emesis and purgation and in want of suitable drugs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/10",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "रक्तपित्तप्रकोपस्तु खलु पुरा दक्षयज्ञोद्ध्वंसे रुद्रकोपामर्षाग्निना प्राणिनां परिगतशरीरप्राणानामभवज्ज्वरमनु ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Origin of raktapitta] Hystorically, raktapitta occured after jwara because of Rudra’s anger pervaded the human being at the time of destruction of Daksha's sacrifice. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/11",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "तस्याशुकारिणो दावाग्नेरिवापतितस्यात्ययिकस्याशु प्रशान्त्यै प्रयतितव्यं मात्रां देशं कालं चाभिसमीक्ष्य सन्तर्पणेनापतर्पणेन वा मृदुमधुरशिशिरतिक्तकषायैरभ्यवहार्यैः प्रदेहपरिषेकावगाहसंस्पर्शनैर्वमनाद्यैर्वा तत्रावहितेनेति ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[General principles of management] The disease is acute in nature and becomes critical very quickly, by spreading like bush fire. Hence its treatment should be done immediately with saturating or de-saturating soft, sweet, cold, bitter and astringent diet and pastes, baths, emesis etc. after due consideration of dose, place and time. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/12",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "भवन्ति चात्र-  साध्यं लोहितपित्तं तद्यदूर्ध्वं प्रतिपद्यते|  विरेचनस्य योगित्वाद्बहुत्वाद्भेषजस्य च ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Virechana (therapeutic purgation) in raktapitta]  The upward variety of raktapitta is curable because of applicability of purgation and abundance of useful drugs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/13",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "विरेचनं तु पित्तस्य जयार्थे परमौषधम्|  यश्च तत्रान्वयः श्लेष्मा तस्य चानधमं स्मृतम् ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Purgation is the best remedy for alleviation of pitta and ambivalence to kapha. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/14",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "भवेद्योगावहं तत्र मधुरं चैव भेषजम्|  तस्मात् साध्यं मतं रक्तं यदूर्ध्वं प्रतिपद्यते ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sweet drugs are also applicable in this case. Hence, bleeding from the upper part is curable. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/15",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "रक्तं तु यदधोभागं तद्याप्यमिति निश्चितम्|  वमनस्याल्पयोगित्वादल्पत्वाद्भेषजस्य च ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Vamana (therapeutic emesis) in raktapitta] Hemorrhage from the lower parts is decidedly palliable because emesis has limited efficacy here and effective drugs are also a few. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/16",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "वमनं हि न पित्तस्य हरणे श्रेष्ठमुच्यते|  यश्च तत्रान्वयो वायुस्तच्छान्तौ चावरं स्मृतम् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Emesis is not so efficacious for elimination of pitta and it is also ineffective in alleviation of vata responsible for the downward flow."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/17",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "तच्चायोगावहं तत्र कषायं तिक्तकानि च|  तस्माद्याप्यं समाख्यातं यदुक्तमनुलोमगम् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Moreover, astringents and bitter drugs are not applicable there. Hence hemorrhage from the lower parts is considered palliable."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/18",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "रक्तपित्तं तु यन्मार्गौ द्वावपि प्रतिपद्यते|  असाध्यमिति तज्ज्ञेयं पूर्वोक्तादेव कारणात् ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Poor prognosis in severe bleeding]  In cases where blood comes out from both the routes, raktapitta is incurable because no effective evacuative measure is applicable. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/19",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "नहि संशोधनं किञ्चिदस्त्यस्य प्रतिमार्गगम्|  प्रतिमार्गं च हरणं रक्तपित्ते विधीयते ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In raktapitta, elimination of dosha from the opposite route is recommended."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/20",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "एवमेवोपशमनं सर्वशो नास्य विद्यते|  संसृष्टेषु च दोषेषु सर्वजिच्छमनं मतम् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, the three types (on the basis of the routes of bleeding) of raktapitta progression (udarka) have been described. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/21",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "इत्युक्तं त्रिविधोदर्कं रक्तं मार्गविशेषतः| एभ्यस्तु खलु हेतुभ्यः किञ्चित्साध्यं न सिध्यति ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Factors affecting prognosis] Some curable diseases do not get treated successfully (and lead to incurability) because of following factors: 1. Not following proper treatment protocol"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/22",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "प्रेष्योपकरणाभावाद्दौरात्म्याद्वैद्यदोषतः|  अकर्मतश्च साध्यत्वं कश्चिद्रोगोऽतिवर्तते ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "2\tlack of attendants and equipment 3\tMischievousness and fault of the physician."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/23",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "तत्रासाध्यत्वमेकं स्यात् साध्ययाप्यपरिक्रमात्| रक्तपित्तस्य विज्ञानमिदं तस्योपदिश्यते ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the disease is not treated, then it proceeds to incurability. If treated well, sometimes the incurable disease may become curable or palliable.  [Signs of incurable raktapitta]  Now described are types of raktapitta, identified (by their physical appearance). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/24",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "यत् कृष्णमथवा नीलं यद्वा शक्रधनुष्प्रभम्|  रक्तपित्तमसाध्यं तद्वाससो रञ्जनं च यत् ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Raktapitta is incurable if the blood is black, blue or of rainbow color and stains clothes. Bleeding with excessively fetid smell, in large quantities, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/25",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "भृशं पूत्यतिमात्रं च सर्वोपद्रववच्च यत्|  बलमांसक्षये यच्च तच्च रक्तमसिद्धिमत् ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and associated with all the complications, particularly in weak and emaciated patients is incurable. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/26",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "येन चोपहतो रक्तं रक्तपित्तेन मानवः|  पश्येद्दृश्यं वियच्चापि तच्चासाध्यं न संशयः ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " A patient, if sees things around him and the sky red, is certainly suffering from an incurable variant of the disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/27",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "तत्रासाध्यं परित्याज्यं, याप्यं यत्नेन यापयेत्|  साध्यं चावहितः सिद्धैर्भेषजैः साधयेद्भिषक् ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A patient suffering from the incurable variant should be avoided, while the one with the palliable variant should be managed with efforts and the curable one should be treated successfully with tried remedies."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/28",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "तत्र श्लोकौ-  कारणं नामनिर्वृत्तिं पूर्वरूपाण्युपद्रवान्|  मार्गौ दोषानुबन्धं च साध्यत्वं न च हेतुमत् ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Summary] Now summarizing the chapter–  Etiology, etymology of the disease, prodromal symptoms, complications, routes, association of dosha, curability (or otherwise), with reasoning –"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/29",
+      "url": "https://www.siva.sh/caraka-samhita/nidana-sthana/2/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "निदाने रक्तपित्तस्य व्याजहार पुनर्वसुः|  वीतमोहरजोदोषलोभमानमदस्पृहः ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "– all this has been addressed in the chapter on diagnosis of raktapitta by Punarvasu who has shed off tamas and rajas, dosha, greed, conceit and pride."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/nidana-sthana/2"
+      }
+    }
+  ]
+}

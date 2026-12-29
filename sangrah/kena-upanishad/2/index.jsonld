@@ -1,0 +1,105 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/kena-upanishad/2",
+  "url": "https://www.siva.sh/kena-upanishad/2",
+  "lite:kind": "chapter",
+  "position": 2,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/kena-upanishad"
+  },
+  "lite:totalVerses": 5,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/2/1",
+      "url": "https://www.siva.sh/kena-upanishad/2/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "यदि मन्यसे सुवेदेति दभ्रमेवापि नूनं त्वं वेत्थ ब्रह्मणो रूपम् । यदस्य त्वं यदस्य देवेष्वथ नु मीमाँस्यमेव ते मन्ये विदितम् ॥ १॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If thou thinkest that thou knowest It well, little indeed dost thou know the form of the Brahman. That of It which is thou, that of It which is in the gods, this thou hast to think out. I think It known."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/2/2",
+      "url": "https://www.siva.sh/kena-upanishad/2/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "नाहं मन्ये सुवेदेति नो न वेदेति वेद च । यो नस्तद्वेद तद्वेद नो न वेदेति वेद च ॥ २॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I think not that I know It well and yet I know that It is not unknown to me. He of us who knows It, knows That; he knows that It is not unknown to him."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/2/3",
+      "url": "https://www.siva.sh/kena-upanishad/2/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "यस्यामतं तस्य मतं मतं यस्य न वेद सः । अविज्ञातं विजानतां विज्ञातमविजानताम् ॥ ३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He by whom It is not thought out, has the thought of It; he by whom It is thought out, knows It not. It is unknown to the discernment of those who discern of It, by those who seek not to discern of It, It is discerned."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/2/4",
+      "url": "https://www.siva.sh/kena-upanishad/2/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "प्रतिबोधविदितं मतममृतत्वं हि विन्दते । आत्मना विन्दते वीर्यं विद्यया विन्दतेऽमृतम् ॥ ४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When It is known by perception that reflects It, then one has the thought of It, for one finds immortality; by the self one finds the force to attain and by the knowledge one finds immortality."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/2/5",
+      "url": "https://www.siva.sh/kena-upanishad/2/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "इह चेदवेदीदथ सत्यमस्ति न चेदिहावेदीन्महती विनष्टिः । भूतेषु भूतेषु विचित्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥ ५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If here one comes to that knowledge, then one truly is; if here one comes not to the knowledge, then great is the perdition. The wise distinguish That in all kinds of becomings and they pass forward from this world and become immortal."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/2"
+      }
+    }
+  ]
+}

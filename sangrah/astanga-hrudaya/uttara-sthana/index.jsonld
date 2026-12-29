@@ -1,0 +1,223 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana",
+  "url": "https://www.siva.sh/astanga-hrudaya/uttara-sthana",
+  "lite:kind": "book",
+  "position": 6,
+  "name": "Uttara Sthana",
+  "alternativeHeadline": "उत्तरस्थानम्  ",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/astanga-hrudaya"
+  },
+  "lite:totalChapters": 40,
+  "lite:totalVerses": 2235,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/1",
+      "lite:sha256": "6d84bff0b3cd81a79b15f600d34727cfaadf731d2cd8174323ee19e2c61b9d1a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/2",
+      "lite:sha256": "98f3e24749439d4ff102a6273bb947d2c6b6c240fdc439fb0b0e91bc6ddb483c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/3",
+      "lite:sha256": "dfedd377af3eccd9d4f46a89af94be188c7341a477c98efd604d7d2db2e7d3c5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/4",
+      "lite:sha256": "bc7820f1aa727a9717391043f47a59d4ba95588ccd27c7db8e3419afacd42a77"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/5",
+      "lite:sha256": "2db4d8b8538f93d776e782cd21df5f9e1a4438dbea0ba2f1bf72256338705be6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/6",
+      "lite:sha256": "c59bf9889cb6804378dba16226e4099c153294df23a1ab4d54e29a44c62b867c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/7",
+      "lite:sha256": "8c7d607848e356e925d4820d7f783e4b4652891f918aa6a7d45c5c57bd5d77d9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/8",
+      "lite:sha256": "7ec6d03c4b3b36ab4083444dea19146f7bf9ac671febc22367ad7e7c5bfeb047"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/9",
+      "lite:sha256": "594aa76b91ff5b322f79b9625ef961d26c329e9de703fa5d54b8835c55c95b2a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/10",
+      "lite:sha256": "eb4ba68db7d1753cf54d06acf6fab408e1fe0167e121102384eb641fdd2e0a90"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/11",
+      "lite:sha256": "8a92d67037a70675eca262480282b8540050717931e5f1214c5d5e9caac88346"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/12",
+      "lite:sha256": "cbb6d562598114885ee2cbc7c2d30aec96442b6f5440510869b285ac11c94450"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/13",
+      "lite:sha256": "4bb74e72d226785892f7ba4841882d8af5c128d0ae6c745d6ffee53b9f68e031"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/14",
+      "lite:sha256": "8e1ae12230c47c06fe6c7f041dfce5c87d2d51ee5a37b27c6a633a96427b9d55"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/15",
+      "lite:sha256": "526b3758200d5c7bf42c6515b14f8a3e0987547ff722901292bbce8a1a66644a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/16",
+      "lite:sha256": "8932beb54541a035736c19f632880a50755788516ceb3836a94906194ab1dfc8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/17",
+      "lite:sha256": "6cf7d1f79b7aea74416bc9d096eb936798a61ff1d54b7cac877e238f605d20c5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/18",
+      "lite:sha256": "e80eb7edad69db2d38331d84b1d8d0aa1f3e08a2bfdc2d36a2d7cbb8a3848589"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/19",
+      "lite:sha256": "6a9e2af71713018d971f587d73dd5f4a44df7aa38275f6067fb5c79188133fdd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/20",
+      "lite:sha256": "60f08c3b10af02f96552c048d3070e815c3ce25a250f67a84fabf6a799ce8b15"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/21",
+      "lite:sha256": "5c3d77e1663609b684f8b87887c2ed68fe172be988a57c2163189ae4040fbb0e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/22",
+      "lite:sha256": "edd02be3f82f1f90b24a7af1c70bd5bd4932265759ed332981b2c2818ca0f1d7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/23",
+      "lite:sha256": "6be8a0e36b4d4da1eaa6f2f22803f836057e9da67337457c53d4fabb8ebb2941"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/24",
+      "lite:sha256": "020857b7de88520baf47191bd5eba098b9eb2a4bfd128ffdc869fb362d3dbd84"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/25",
+      "lite:sha256": "740f86c00afbde2db975762aa31cdd523c493dd77c1177ead2050c3e299536bb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/26",
+      "lite:sha256": "8866728e3d663d37888a95de5c442d8fb1f9e38ff9b68388e39b38648e638441"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/27",
+      "lite:sha256": "9c3731aecb45937b181b4bb4dc8ffb311f20bb505146d3774d5bb47e6ea42817"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/28",
+      "lite:sha256": "6cb418fc609f3d4052e4b550bb7fb009adc13d849f35b38f674717318abf50e0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/29",
+      "lite:sha256": "5ed509ff10c515a1ab7551d87a8f2108342d9256b21a7b3e998b564385dcd7f6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/30",
+      "lite:sha256": "6e76b429e42ebf39ede4c6dc0494709d80e2126b16b947476bf2ed8d71550af3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/31",
+      "lite:sha256": "1d3e3d29c4139d0ffd4ab1edee9f87e6909823b7d718ef7d21e78a185dce33ae"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/32",
+      "lite:sha256": "72f19c6cfd30e1740ec2c07d908cd43f85a6f386a5b76f0ee65f27c3cd40f849"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/33",
+      "lite:sha256": "0f5dcceb1f420da080c9fef93b7d0b59a2823d9f49bb5bb5e57cec99ecb1d745"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/34",
+      "lite:sha256": "400f7c99c71d327d899b12fa75ce40344be112108a6e3af57f914d4f6efbe08e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/35",
+      "lite:sha256": "d62f587339702f5e6f3314492b701fd4db41a29a2c40f5826b299a2f25600e10"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/36",
+      "lite:sha256": "a935d8dbf4337f34dbf019272745cfabfdbf5d9654ce60a942c7c4a00028b3b5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/37",
+      "lite:sha256": "ef173de0a880edbaac132c8ed6ce954085642c2459822eb1bd9a1a38154f1a10"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/38",
+      "lite:sha256": "26d501419ae904c8db4f0866666dacfa0a11b744867e35d722e6fe7e27cfaec8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/39",
+      "lite:sha256": "b0082f00962f30470b999b4595ce334808dfe269eb020bcfc0874165a9e953b8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/astanga-hrudaya/uttara-sthana/40",
+      "lite:sha256": "e00205ce36c164bb75b4ebac0c3a6cfa466a6eb4992a2c2560242359139cb0a6"
+    }
+  ]
+}

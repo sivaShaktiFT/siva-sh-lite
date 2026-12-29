@@ -1,0 +1,71 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-10/190",
+  "url": "https://www.siva.sh/rig-veda/mandal-10/190",
+  "lite:kind": "chapter",
+  "position": 190,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-10"
+  },
+  "lite:totalVerses": 3,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-10/190/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-10/190/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ऋ॒तं च॑ स॒त्यं चा॒भी॑द्धा॒त्तप॒सोऽध्य॑जायत । ततो॒ रात्र्य॑जायत॒ तत॑: समु॒द्रो अ॑र्ण॒वः ॥ ऋतं च सत्यं चाभीद्धात्तपसोऽध्यजायत । ततो रात्र्यजायत ततः समुद्रो अर्णवः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Truth (of thought) and truthfulness (of speech) were born of arduous penance, thence was night generated, thence also the watery ocean."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-10/190"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-10/190/2",
+      "url": "https://www.siva.sh/rig-veda/mandal-10/190/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "स॒मु॒द्राद॑र्ण॒वादधि॑ संवत्स॒रो अ॑जायत । अ॒हो॒रा॒त्राणि॑ वि॒दध॒द्विश्व॑स्य मिष॒तो व॒शी ॥ समुद्रादर्णवादधि संवत्सरो अजायत । अहोरात्राणि विदधद्विश्वस्य मिषतो वशी ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From the watery ocean was the year afterwards produced, ordaining nights and days, the ruler of every moment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-10/190"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-10/190/3",
+      "url": "https://www.siva.sh/rig-veda/mandal-10/190/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "सू॒र्या॒च॒न्द्र॒मसौ॑ धा॒ता य॑थापू॒र्वम॑कल्पयत् । दिवं॑ च पृथि॒वीं चा॒न्तरि॑क्ष॒मथो॒ स्व॑: ॥ सूर्याचन्द्रमसौ धाता यथापूर्वमकल्पयत् । दिवं च पृथिवीं चान्तरिक्षमथो स्वः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dhātā in the beginning created the sun and moved the heaven, the earth, the firmament, and the happy (sky)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-10/190"
+      }
+    }
+  ]
+}

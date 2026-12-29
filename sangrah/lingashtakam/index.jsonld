@@ -1,0 +1,170 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/lingashtakam",
+  "url": "https://www.siva.sh/lingashtakam",
+  "lite:kind": "hymn",
+  "name": "Liṅgāṣṭakam",
+  "alternativeHeadline": "लिङ्गाष्टकं",
+  "lite:totalVerses": 9,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/lingashtakam/1",
+      "url": "https://www.siva.sh/lingashtakam/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ब्रह्ममुरारिसुरार्चितलिङ्गं निर्मलभासितशोभितलिङ्गम् ।  जन्मजदुःखविनाशकलिङ्गं तत् प्रणमामि सदाशिवलिङ्गम् ॥ १॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I bow before that Lingam, which is the eternal Shiva,\nWhich is worshipped by Brahma, Vishnu and other Devas,\nWhich is pure and resplendent,\nAnd which destroys sorrows of birth."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/lingashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/lingashtakam/2",
+      "url": "https://www.siva.sh/lingashtakam/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "देवमुनिप्रवरार्चितलिङ्गं कामदहम् करुणाकर लिङ्गम् । रावणदर्पविनाशनलिङ्गं तत् प्रणमामि सदाशिव लिङ्गम् ॥ २ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I bow before that Lingam, which is the eternal Shiva,\nWhich is worshipped by great sages and devas,\nWhich destroyed the god of love,\nWhich showers mercy,\nAnd which destroyed the pride of Ravana."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/lingashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/lingashtakam/3",
+      "url": "https://www.siva.sh/lingashtakam/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "सर्वसुगन्धिसुलेपितलिङ्गं बुद्धिविवर्धनकारणलिङ्गम् । सिद्धसुरासुरवन्दितलिङ्गं तत् प्रणमामि सदाशिव लिङ्गम् ॥ ३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Linga that is well anointed with all fragrance and that which is the cause of the growth of intellect, the Linga who is worshipped by the Siddhas, Devas, and Asuras, to that Linga, (representing) Sadashiva, my prostrations. ॥ 3 ॥"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/lingashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/lingashtakam/4",
+      "url": "https://www.siva.sh/lingashtakam/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "कनकमहामणिभूषितलिङ्गं फणिपतिवेष्टित शोभित लिङ्गम् । दक्षसुयज्ञविनाशन लिङ्गं तत् प्रणमामि सदाशिव लिङ्गम् ॥ ४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Linga adorned with gold and precious jewels, who is radiant and who has the king of serpents, coiled around him, the Linga who destroyed the yajna of DakSha, to that Linga, (representing) Sadashiva, my prostrations. ॥ 4 ॥"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/lingashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/lingashtakam/5",
+      "url": "https://www.siva.sh/lingashtakam/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "कुङ्कुमचन्दनलेपितलिङ्गं पङ्कजहारसुशोभितलिङ्गम् । सञ्चितपापविनाशनलिङ्गं तत् प्रणमामि सदाशिव लिङ्गम् ॥ ५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Linga anointed with saffron and sandal paste and appears radiant with a garland of lotuses, the Linga that destroys accumulated sins, to that Linga, (representing) Sadashiva, my prostrations. ॥ 5 ॥"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/lingashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/lingashtakam/6",
+      "url": "https://www.siva.sh/lingashtakam/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "देवगणार्चित सेवितलिङ्गं भावैर्भक्तिभिरेव च लिङ्गम् । दिनकरकोटिप्रभाकरलिङ्गं तत् प्रणमामि सदाशिव लिङ्गम् ॥ ६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Linga who is worshipped and archan is offered by the gods, the Linga who is worshipped with an attitude of devotion, the Linga who is effulgent like a million suns, to that Linga, (representing) Sadashiva, my prostrations. ॥ 6 ॥"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/lingashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/lingashtakam/7",
+      "url": "https://www.siva.sh/lingashtakam/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "अष्टदलोपरिवेष्टितलिङ्गं सर्वसमुद्भवकारणलिङ्गम् । अष्टदरिद्रविनाशनलिङ्गं तत् प्रणमामि सदाशिव लिङ्गम् ॥ ७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Linga that is enveloped with eight-fold petals, the Linga that is the cause of all creation and that which destroys the eightfold poverty, to that Linga, (representing) Sadashiva, my prostrations. ॥ 7 ॥"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/lingashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/lingashtakam/8",
+      "url": "https://www.siva.sh/lingashtakam/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "सुरगुरुसुरवरपूजित लिङ्गं सुरवनपुष्प सदार्चित लिङ्गम् । परात्परं परमात्मक लिङ्गं तत् प्रणमामि सदाशिव लिङ्गम् ॥ ८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I bow before that sadashivalinga, which is the Transcendent being and the Supreme Self, worshipped by all Suras and their Preceptor (Brihaspati), with innumerable flowers from the celestial gardens."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/lingashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/lingashtakam/9",
+      "url": "https://www.siva.sh/lingashtakam/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "लिङ्गाष्टकमिदं पुण्यं यः पठेत् शिवसन्निधौ । शिवलोकमवाप्नोति शिवेन सह मोदते ॥ ९ ॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Any one who chants the holy octet of the Lingam,\nIn the holy presence of Lord Shiva,\nWould in the end reach the world of Shiva,\nAnd keep him company."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/lingashtakam"
+      }
+    }
+  ]
+}

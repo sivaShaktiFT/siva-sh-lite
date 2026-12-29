@@ -1,0 +1,515 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8",
+  "url": "https://www.siva.sh/arthashastra/kantakazodhana/8",
+  "lite:kind": "chapter",
+  "position": 8,
+  "name": "Trial And Torture To Elicit Confessio",
+  "alternativeHeadline": "अपराधी और गवाहों का वर्णन",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/arthashastra/kantakazodhana"
+  },
+  "lite:totalVerses": 29,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/1",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "मुषित संनिधौ बाह्यानाम् अभ्यन्तराणां च साक्षिणाम् अभिशस्तस्य देश जाति गोत्र नाम कर्म सार सहाय निवासान् अनुयुञ्जीत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "WHETHER an accused is a stranger or a relative to a complainant, his defence witness shall, in the presence of the complainant, be asked as to the defendant's country, caste, family, name, occupation, property, friends, and residence. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/2",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "तांश् च अपदेशैः प्रतिसमानयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The answers obtained shall be compared with the defendant's own statements regarding the same. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/3",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "ततः पूर्वस्य अह्नः प्रचारं रात्रौ निवासं च चा  ग्रहणाद् इत्य् अनुयुञ्जीत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then the defendant shall be asked as to not only the nature of the work he did during the day previous to the theft, but also the place where he spent the night till he was caught hold of."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/4",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "तस्य अपसार प्रतिसंधाने शुद्धः स्यात्, अन्यथा कर्म प्राप्तः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If his answers for these questions are attested to by reliable referees or witnesses, he shall be acquitted. Otherwise he shall be subjected torture (anyatha karmapráptah)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/5",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "त्रि रात्राद् ऊर्ध्वम् अग्राह्यः शङ्कितकः पृच्छा अभावाद् अन्यत्र उपकरण दर्शनात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Three days after the commission of a crime, no suspected person (sankitakah) shall be arrested inasmuch as there is no room for questions unless there is strong evidence to bring home the charge. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/6",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "अचोरं चोर इत्य् अभिव्याहरतश् चोर समो दण्डः, चोरं प्रच्छादयतश् च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Persons who charge an innocent man with theft, or conceal a thief shall themselves be liable to the punishment for theft. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/7",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "चोरेण अभिशस्तो वैर द्वेषाभ्याम् अपदिष्टकः शुद्धः स्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When a person accused of theft proves in his defence the complainant's enmity or hatred towards himself he shall be acquitted. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/8",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "शुद्धं परिवासयतः पूर्वः साहस दण्डः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Any person who keeps an innocent man in confinement (parivásayatah suddham) shall be punished with the first amercement. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/9",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "शङ्का निष्पन्नम् उपकरण मन्त्रि सहाय रूप वैयावृत्य करान् निष्पादयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Guilt against a suspected person shall be established by the production of such evidences as the instruments made use of by the accused, his accomplices or abettors, the stolen article, and any middlemen involved in selling or purchasing the stolen article. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/10",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "कर्मणश् च प्रदेश द्रव्य आदान अंश विभागैः प्रतिसमानयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The validity of the above evidences shall also be tested with reference to both the scene of the theft and the circumstances connected with the possession and distribution of the stolen article. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/11",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "एतेषां कारणानाम् अनभिसंधाने विप्रलपन्तम् अचोरं विद्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When there are no such evidences and when the accused is wailing much, he shall be regarded as innocent."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/12",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "दृश्यते ह्य् अचोरो अपि चोर मार्गे यदृच्छया संनिपाते चोर वेष शस्त्र भाण्ड सामान्येन गृह्यमाणश् चोर भाण्डस्य उपवासेन वा, यथा अणि माण्डव्यः कर्म क्लेश भयाद् अचोरः \"चोरो अस्मि\" इति ब्रुवाणः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For owing to one's accidental presence on the scene of theft, or to one's accidental resemblance to the real thief in respect to his appearance, his dress, his weapons, or possession of articles similar to those stolen, or owing to one's presence near the stolen articles as in the case of Mándavya who under the fear of torture admitted himself to be the thief, one, though innocent, is often seized as a thief."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/13",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "तस्मात् समाप्त करणं नियमयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hence the production of conclusive evidences shall be insisted upon. (tasmátsamáptakaranam niyamayet = hence punishment shall be meted out only when the charge is quite established against the accused?) "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/14",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "मन्द अपराधं बालं वृद्धं व्याधितं मत्तम् उन्मत्तं क्षुत् पिपासा अध्व क्लान्तम् अत्याशितम् आमक अशितं दुर्बलं वा न कर्म कारयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ignoramuses, youngsters, the aged, the afflicted, persons under intoxication, lunatics, persons suffering from hunger, thirst, or fatigue from journey, persons who have just taken more than enough of meal, persons who have confessed of their own accord (átmakásitam), and persons who are very weak,--none of these shall be subjected to torture. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/15",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "तुल्य शील पुंश्चली प्रापाविक कथा अवकाश भोजन दातृभिर् अपसर्पयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among the spies such as harlots, suppliers of water and other drinks to travellers, story-tellers, hotel-keepers providing travellers with boarding and lodging, any one who happens to be acquainted with the work similar to that of the suspected may be let off to."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/16",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "एवम् अतिसंदध्यात्, यथा वा निक्षेप अपहारे व्याख्यातम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "watch his movements, as described in connection with misappropriation of sealed deposits. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/17",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "आप्त दोषं कर्म कारयेत्, न त्व् एव स्त्रियं गर्भिणीं सूतिकां वा मास अवर प्रजाताम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those whose guilt is believed to be true shall be subjected to torture (áptadosham karma kárayet). But not women who are carrying or who have not passed a month after delivery. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/18",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "स्त्रियास् त्व् अर्ध कर्म, वाक्य अनुयोगो वा ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Torture of women shall be half of the prescribed standard. Or women with no exception may be subjected to the trial of cross-examination (vákyanuyogo vá)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/19",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "ब्राह्मणस्य सत्त्रि परिग्रहः श्रुतवतस् तपस्विनश् च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those of Bráhman caste and learned in the Vedas as well as asceties shall only be subjected to espionage. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/20",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "तस्य अतिक्रम उत्तमो दण्डः कर्तुः कारयितुश् च, कर्मणा व्यापादनेन च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who violate or cause to violate the above rules shall be punished with the first amercement. The same punishment shall be imposed in case of causing death to any one by torture. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/21",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "व्यावहारिकं कर्म चतुष्कं षड् दण्डाः, सप्त कशाः, द्वाव् उपरि निबन्धौ, उदक नालिका च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are in vogue four kinds of torture (karma):-- Six punishments (shatdandáh), seven kinds of whipping (kasa), two kinds of suspension from above (upari nibandhau), and water-tube (udakanáliká cha). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/22",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "परं पाप कर्मणां नव वेत्र लताः, द्वादश कशाः, द्वाव् ऊरु वेष्टौ, विंशतिर् नक्त माल लताः, द्वात्रिंशत् तलाः, द्वौ वृश्चिक बन्धौ, उल्लंबने च द्वे, सूची हस्तस्य, यवागू पीतस्य एक पर्व दहनम् अङ्गुल्याः, स्नेह पीतस्य प्रतापनम् एकम् अहः, शिशिर रात्रौ बल्बज अग्र शय्या च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As to persons who have committed grave offences, the form of torture will be nine kinds of blows with a cane:--12 beats on each of the thighs; 28 beats with a stick of the tree (naktamála); 32 beats on each palm of the hands and on each sole of the feet; two on the knuckles, the hands being joined so as to appear like a scorpion; two kinds of suspensions, face downwards (ullambane chale); burning one of the joints of a finger after the accused has been made to drink rice gruel; heating his body for a day after be has been made to drink oil; causing him to lie on coarse green grass for a night in winter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/23",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "इत्य् अष्टादशकं कर्म ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These are the 18 kinds of torture. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/24",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "तस्य उपकरणं प्रमाणं प्रहरणं प्रधरणम् अवधारणं च खर पट्टाद् आगमयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The instruments of the accused such as ropes, clubs, arrows, spades, knives, etc., shall be paraded on the back of an ass."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/25",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "दिवस अन्तरम् एक एकं च कर्म कारयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Each day a fresh kind of the torture may be employed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/26",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "पूर्व कृत अपदानं प्रतिज्ञाय अपहरन्तम् एक देश दृष्ट द्रव्यं कर्मणा रूपेण वा गृहीतं राज कोशम् अवस्तृणन्तं कर्म वध्यं वा राज वचनात् समस्तं व्यस्तम् अभ्यस्तं वा कर्म कारयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Regarding those criminals who rob in accordance with the threat previously made by them, who have made use of the stolen articles in part, who have been caught hold of in the very act or with the stolen articles, who have attempted to seize the king's treasury, or who have committed culpable crime, may, in accordance with the order of the king, be subjected once or many times to one all of the above kinds of torture. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/27",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "सर्व अपराधेष्व् अपीडनीयो ब्राह्मणः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whatever may be the nature of the crime, no Bráhman offender shall be tortured. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/28",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "तस्य अभिशस्त अङ्को ललाटे स्याद् व्यवहार पतनाय, स्तेयो श्वा, मनुष्य वधे कबन्धः, गुरु तल्पे भगम्, सुरा पाने मद्य ध्वजः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The face of a Bráhman convict shall be branded so as to leave a mark indicating his crime:--the sign of a dog in theft, that of a headless body in murder; that of the female part (bhaga) in rape with the wife of a teacher, and that of the flag of vintners for drinking liquor. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8/29",
+      "url": "https://www.siva.sh/arthashastra/kantakazodhana/8/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "ब्राह्मणं पाप कर्माणम् उद्घुष्य अङ्क कृत व्रणम् । कुर्यान् निर्विषयं राजा वासयेद् आकरेषु वा ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After having thus branded to a wound and proclaimed his crime in public, the king shall either banish a Bráhman offender or send him to the mines for life. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/kantakazodhana/8"
+      }
+    }
+  ]
+}

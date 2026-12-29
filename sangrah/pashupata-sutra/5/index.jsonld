@@ -1,0 +1,751 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/pashupata-sutra/5",
+  "url": "https://www.siva.sh/pashupata-sutra/5",
+  "lite:kind": "chapter",
+  "position": 5,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/pashupata-sutra"
+  },
+  "lite:totalVerses": 45,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/1",
+      "url": "https://www.siva.sh/pashupata-sutra/5/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "असङ्गः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[The Yukta Sādhaka should be completely detached from all objects.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/2",
+      "url": "https://www.siva.sh/pashupata-sutra/5/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "योगी",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[One who has united himself with Maheśvara.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/3",
+      "url": "https://www.siva.sh/pashupata-sutra/5/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "नित्यात्मा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[He has constantly (or eternally) united his soul (with Maheśvara).]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/4",
+      "url": "https://www.siva.sh/pashupata-sutra/5/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अजः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[He is unborn.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/5",
+      "url": "https://www.siva.sh/pashupata-sutra/5/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "मैत्रः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[He is friendly.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/6",
+      "url": "https://www.siva.sh/pashupata-sutra/5/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "अभिजायते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[He is born, with special qualifications.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/7",
+      "url": "https://www.siva.sh/pashupata-sutra/5/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "इन्द्रियाणामभिजयात्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[This occurs] due to [his] total conquest of the senses."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/8",
+      "url": "https://www.siva.sh/pashupata-sutra/5/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "रुद्रः प्रोवाच तावत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus Rudra has taught."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/9",
+      "url": "https://www.siva.sh/pashupata-sutra/5/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "शून्यागारगुहावासी",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dwelling in an empty building or a cave,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/10",
+      "url": "https://www.siva.sh/pashupata-sutra/5/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "देवनित्यः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "constantly [focused] on God, his senses conquered."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/11",
+      "url": "https://www.siva.sh/pashupata-sutra/5/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "जितेन्द्रियः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "constantly [focused] on God, his senses conquered."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/12",
+      "url": "https://www.siva.sh/pashupata-sutra/5/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "षण्मासान्नित्ययुक्तस्य",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Of one who has constantly united oneself (with God) for six months.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/13",
+      "url": "https://www.siva.sh/pashupata-sutra/5/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "भूयिष्ठं सम्प्रवर्तते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[The merit begins to work (in him) either “mostly” or “by degrees”.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/14",
+      "url": "https://www.siva.sh/pashupata-sutra/5/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "भैक्ष्यम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Gathering his alms into a vessel; no faulty meat, optionally with salt;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/15",
+      "url": "https://www.siva.sh/pashupata-sutra/5/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "पात्रागतम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Gathering his alms into a vessel; no faulty meat, optionally with salt;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/16",
+      "url": "https://www.siva.sh/pashupata-sutra/5/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "मांसम् अदुष्यं लवणेन वा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Gathering his alms into a vessel; no faulty meat, optionally with salt;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/17",
+      "url": "https://www.siva.sh/pashupata-sutra/5/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "आपो वापि यथाकालमश्नीयादनुपूर्वशः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "he should eat, or else [just drink] water, according to [what he receives on each] occasion, in the proper manner."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/18",
+      "url": "https://www.siva.sh/pashupata-sutra/5/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "गोधर्मा मृगधर्मा वा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[He should cultivate] the quality of a cow or a wild animal."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/19",
+      "url": "https://www.siva.sh/pashupata-sutra/5/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "अद्भिरेव शुचिर्भवेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He will become pure, just [as though washed] by water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/20",
+      "url": "https://www.siva.sh/pashupata-sutra/5/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "सिद्धयोगी न लिप्यते कर्मणा पातकेन वा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[The Siddha-yogi (one who has been successful in uniting oneself with God) is not entangled with an action or a sin.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/21",
+      "url": "https://www.siva.sh/pashupata-sutra/5/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "ऋचमिष्टामधीयीत गायत्रीमात्मयन्त्रितः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[He should read the desired hymn (ṛch) and the Gāyatrī, after withdrawing himself from all objects.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/22",
+      "url": "https://www.siva.sh/pashupata-sutra/5/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "रौद्रीं वा बहुरूपीं वा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "either the Raudrī [Gāyatrī] or the Bahurūpī [Ṛc]."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/23",
+      "url": "https://www.siva.sh/pashupata-sutra/5/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "अतो योगः प्रवर्तते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Hence begins the work of yoga (union).]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/24",
+      "url": "https://www.siva.sh/pashupata-sutra/5/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "ॐकारमभिध्यायीत",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He should meditate on the syllable OṂ;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/25",
+      "url": "https://www.siva.sh/pashupata-sutra/5/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "हृदि कुर्वीत धारणाम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "he should focus [his awareness] in his heart."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/26",
+      "url": "https://www.siva.sh/pashupata-sutra/5/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "ऋषिर् विप्रो महानेषः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is the seer, the sage (vipra), the great one, the purifier of speech, the Great Lord [himself]."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/27",
+      "url": "https://www.siva.sh/pashupata-sutra/5/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "वाग्विशुद्धः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is the seer, the sage (vipra), the great one, the purifier of speech, the Great Lord [himself]."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/28",
+      "url": "https://www.siva.sh/pashupata-sutra/5/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "महेश्वरः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is the seer, the sage (vipra), the great one, the purifier of speech, the Great Lord [himself]."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/30",
+      "url": "https://www.siva.sh/pashupata-sutra/5/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "श्मशानवासी",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dwelling in a cremation ground, an embodiment of dharma, subsisting on whatever he finds there,\nhe attains union (sāyujya) with Rudra"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/31",
+      "url": "https://www.siva.sh/pashupata-sutra/5/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "धर्मात्मा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dwelling in a cremation ground, an embodiment of dharma, subsisting on whatever he finds there,\nhe attains union (sāyujya) with Rudra"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/32",
+      "url": "https://www.siva.sh/pashupata-sutra/5/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "यथालब्धोपजीवकः लभते रुद्रसायुज्यम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dwelling in a cremation ground, an embodiment of dharma, subsisting on whatever he finds there,\nhe attains union (sāyujya) with Rudra"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/33",
+      "url": "https://www.siva.sh/pashupata-sutra/5/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "सदा रुद्रमनुस्मरेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[One should remember Rudra always without break.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/34",
+      "url": "https://www.siva.sh/pashupata-sutra/5/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "छित्त्वा दोषाणां हेतुजालस्य मूलम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Cutting asunder the root of all the network of causes that produce the defects.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/35",
+      "url": "https://www.siva.sh/pashupata-sutra/5/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "बुद्ध्या",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[By means of intellect.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/37",
+      "url": "https://www.siva.sh/pashupata-sutra/5/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "स्थापयित्वा च रुद्रे",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[And placing (the mind) on Rudra.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/38",
+      "url": "https://www.siva.sh/pashupata-sutra/5/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "एकः क्षेमी सन् वीतशोकः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Being solitary, at ease & secure, free of sorrow,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/39",
+      "url": "https://www.siva.sh/pashupata-sutra/5/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "अप्रमादी गच्छेद् दुःखानामन्तम् ईशप्रसादात्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[He who is careful gets the end of sorrows by the grace of Īśa (Śiva or Paśupati).]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/40",
+      "url": "https://www.siva.sh/pashupata-sutra/5/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "अत्रेदं ब्रह्म जपेत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Here (the sādhaka) should mutter this Brahman.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/41",
+      "url": "https://www.siva.sh/pashupata-sutra/5/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "ईशानः सर्वविद्यानाम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[He is the Lord of all Vidyās (branches of learning).]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/42",
+      "url": "https://www.siva.sh/pashupata-sutra/5/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "ईश्वरः सर्वभूतानाम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[He is the Lord of all created beings.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/43",
+      "url": "https://www.siva.sh/pashupata-sutra/5/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "ब्रह्मणोऽधिपतिर्ब्रह्मा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[(Paśupati) is the Brahmā, the Lord over Brahman.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/45",
+      "url": "https://www.siva.sh/pashupata-sutra/5/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "सदा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Always.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/pashupata-sutra/5/46",
+      "url": "https://www.siva.sh/pashupata-sutra/5/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "शिवः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Śiva.]"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/pashupata-sutra/5"
+      }
+    }
+  ]
+}

@@ -1,0 +1,617 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49",
+  "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49",
+  "lite:kind": "chapter",
+  "position": 49,
+  "name": "Symptoms and Treatment of Vomiting (Chardi)",
+  "alternativeHeadline": "छर्दिप्रतिषेधाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra"
+  },
+  "lite:totalVerses": 35,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/1",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातश्छर्दिप्रतिषेधमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the chapter which deals with the (symptoms and) medical treatment of vomiting."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/2",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/3",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अतिद्रवैरतिस्निग्धैरहृद्यैर्लवणैरति | अकाले चातिमात्रैश्च तथाऽसात्म्यैश्च भोजनैः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By consuming excessively watery, excessively oily, unpalatable, overly salty foods, or by eating at an improper time, in excessive quantities, or foods incompatible with one’s constitution..."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/4",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "श्रमात् क्षयात्तथोद्वेगादजीर्णात् कृमिदोषतः | नार्याश्चापन्नसत्त्वायास्तथाऽतिद्रुतमश्नतः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vomiting can also be caused by overexertion, emaciation, agitation, indigestion, intestinal worms, or in women with weakened vitality, as well as by eating too quickly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/5",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "अत्यन्तामपरीतस्य छर्देर्वै सम्भवो ध्रुवम् | (बीभत्सैर्हेतुभिश्चान्यैर्द्रुतमुत्क्लेशितो बलात्  ) ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The occurrence of vomiting is certain in cases of extreme disgust, and also in cases where it is caused by other factors such as rapid eating or forced exertion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/6",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "छादयन्नाननं वेगैरर्दयन्नङ्गभञ्जनैः | निरुच्यते छर्दिरिति दोषो वक्त्राद्विनिश्चरन्  ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vomiting, which is caused by the forceful expulsion of matter through the mouth, is termed as such when the bodily Doshas exit from the mouth with intense force, causing strain on the face and body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/7",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "दोषानुदीरयन् वृद्धानुदानो व्यानसङ्गतः | ऊर्ध्वमागच्छति भृशं विरुद्धाहारसेवनात्  ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The aggravated Doshas, when influenced by the Udana-Vayu and Vyana-Vayu, rise upwards with great force, especially due to improper or incompatible food intake."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/8",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "प्रसेको  हृदयोत्क्लेशो भक्तस्यानभिनन्दनम् | पूर्वरूपं मतं छर्द्या... |  ... यथास्वं च विभावयेत् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The sequence of symptoms includes a sensation of discomfort in the heart, loss of appetite, and an inability to enjoy food. The initial signs of vomiting, along with its manifestations, should be evaluated and addressed according to their nature."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/9",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "प्रच्छर्दयेत्  फेनिलमल्पमल्पं शूलार्दितोऽभ्यर्दितपार्श्वपृष्ठः | श्रान्तः सघोषं बहुशः कषायं जीर्णेऽधिकं साऽनिलजा वमिस्तु ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The vomiting, characterized by small amounts of frothy matter and accompanied by severe pain in the sides and back, should be treated with attention. The patient, who is fatigued and distressed, experiences frequent, loud episodes of vomiting, often with a bitter or astringent taste, especially in cases of indigestion and excess bile."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/10",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "योऽम्लं भृशं वा कटुतिक्तवक्त्रः पीतं सरक्तं हरितं वमेद्वा | सदाहचोषज्वरवक्त्रशोषो मूर्च्छान्वितः  पित्तनिमित्तजा सा ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The vomiting caused by deranged Pitta is characterized by a strongly sour, bitter, or astringent taste in the mouth. The ejected matter may be yellow, greenish, or streaked with blood. The patient may also experience a persistent burning sensation, fever, dryness of the mouth, and fainting fits. This type of vomiting is typically accompanied by a feeling of exhaustion and weakness due to the intense action of Pitta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/11",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": " यो हृष्टरोमा मधुरं प्रभूतं शुक्लं हिमं सान्द्रकफानुविद्धम् | अभक्तरुग्गौरवसादयुक्तो  वमेद्वमी सा कफकोपजा स्यात् ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vomiting caused by deranged Kapha is characterized by the ejection of thick, white, sweet, and cold matter, which is often mucous in nature. The patient may experience heaviness, fatigue, and an aversion to food. This type of vomiting is also associated with a feeling of coldness, and it occurs in individuals who are prone to Kapha imbalances, often exacerbated by an excess of cold or heavy foods."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/12",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "सर्वाणि रूपाणि भवन्ति यस्यां सा सर्वदोषप्रभवा मता तु |  बीभत्सजा दौहृदजाऽऽमजा च सात्म्यप्रकोपात्  कृमिजा च या  हि | सा पञ्चमी तां  च विभावयेत्तु दोषोच्छ्रयेणैव यथोक्तमादौ ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The vomiting that arises from the combined action of all the Doshas (Vata, Pitta, and Kapha) is characterized by the manifestation of all the various types of symptoms. This type of vomiting can be caused by multiple factors: fear, excessive eating, improper food combinations, or indigestion. It can also be due to the presence of worms in the intestines, pregnancy, or other loathsome causes. This condition is described as the fifth type of vomiting (Pancha-mi), which is influenced by the aggravation of all the Doshas. It should be understood that the treatment for this type of vomiting requires addressing the root cause, as mentioned in the initial explanation of Dosha imbalances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/13",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": " शूलहृल्लासबहुला  कृमिजा च विशेषतः | कृमिहृद्रोगतुल्येन लक्षणेन च लक्षिता ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The vomiting that is accompanied by sharp pain in the abdomen (shool), distress, and a sense of fullness is particularly associated with the presence of worms (Krimija) in the intestines. It is characterized by symptoms similar to those of Krimi-Hridroga (heart disease caused by parasites). The specific features of this type of vomiting are evident in the distress caused by the worms, leading to a significant disturbance in digestion and general discomfort. This type of vomiting requires special attention and treatment aimed at removing the worms from the system."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/14",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "क्षीणस्योपद्रवैर्युक्तां सासृक्पूयां सचन्द्रिकाम् | छर्दि प्रसक्तां कुशलो नारभेत चिकित्सितुम् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A skilled physician should not undertake the treatment of vomiting in a patient who is emaciated and suffering from complications such as blood in the vomit (sāsṛk pūyā), a watery discharge, and a lunar-like complexion (indicative of severe debility). This type of vomiting is associated with severe depletion of bodily strength and requires cautious management. The physician should avoid immediate intervention and carefully assess the patient's overall condition before proceeding with treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/15",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "आमाशयोत्क्लेशभवा हि सर्वास्तस्माद्धितं लङ्घनमेव तासु  ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of vomiting arising from irritation of the stomach (āmaśayotklesha), the best treatment is to administer a therapeutic fasting or dietary restriction. Such vomiting, associated with disturbances in the stomach, should be addressed by gradually purging the body, allowing the digestion to normalize and the aggravated doshas to settle."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/16",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": " वमीषु बहुदोषासु छर्दनं हितमुच्यते | विरेचनं वा कुर्वीत यथादोषोच्छ्रयं भिषक् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of vomiting caused by multiple dosha imbalances, the recommended treatment is to administer emetics. Alternatively, the physician may choose to perform purgation (virechana), depending on the specific dosha or doshas that are aggravated in the individual. The treatment should be tailored to the predominant dosha imbalance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/17",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "संसर्गश्चानुपूर्वेण  यथास्वं भेषजायुतः |  लघूनि परिशुष्काणि सात्म्यान्यन्नानि चाचरेत् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment should proceed gradually and in a systematic manner, using appropriate medications. The diet should consist of light, dry foods that are suitable for the individual’s constitution, and they should be consumed in moderation. The food should be in harmony with the patient’s condition and temperament."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/18",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": " यथास्वं च कषायाणि ज्वरघ्नानि प्रयोजयेत् |  हन्यात् क्षीरघृतं पीतं छर्दिं पवनसम्भवाम् ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should use decoctions that are suitable for the patient's constitution and that have fever-reducing properties. Additionally, drinking milk or clarified butter should be avoided in cases where vomiting is caused by an imbalance of the Vayu (wind), as it could exacerbate the condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/19",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "ससैन्धवं पिबेत् सर्पिर्वातच्छर्दिनिवारणम् | मुद्गामलकयूषो वा ससर्पिष्कः ससैन्धवः | यवागूं मधुमिश्रां वा पञ्चमूलीकृतां पिबेत् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient suffering from vomiting due to Vata (wind) should consume clarified butter mixed with Saindhava salt, as it helps in alleviating the condition. Alternatively, a drink made from Mudga (green gram) and Amalaki (Indian gooseberry) with clarified butter and Saindhava salt can also be beneficial. Another option is to consume a gruel made from barley mixed with honey, or a decoction prepared from the five roots (Panchamoola), all of which are effective in managing Vata-induced vomiting."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/20",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "पिबेद्वा व्यक्तसिन्धूत्थं फलाम्लं वैष्किरं रसम् | सुखोष्णलवणं चात्र हितं स्नेहविरेचनम् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should drink a clarified, sour, and mildly astringent beverage prepared with fruit, which is useful in alleviating the symptoms. This should be of a pleasant warmth and slightly salty, as it aids in soothing the system. Additionally, this drink can be combined with oily substances or purgatives, depending on the specific needs of the patient. This combination helps in balancing the bodily doshas and improving digestion, especially when the vomiting is related to Vata or Pitta imbalances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/21",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "पित्तोपशमनीयानि पाक्यानि  शिशिराणि च | कषायाण्युपयुक्तानि घ्नन्ति पित्तकृतां वमीम् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Foods that are cooling, astringent, and prepared with ingredients that subdue Pitta are effective in treating vomiting caused by Pitta. These foods should be bitter, pungent, and capable of reducing the heat generated by Pitta, thus providing relief from the associated symptoms of vomiting. Such preparations help in balancing the aggravated Pitta dosha and can alleviate the discomfort caused by the excess of this dosha in the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/22",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "शोधनं मधुरैश्चात्र द्राक्षारससमायुतैः | बलवत्यां प्रशंसन्ति सर्पिस्तैल्वकमेव च ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In this context, cleansing (Shodhana) treatments are praised, especially when they involve the use of sweet substances combined with grape juice (Draksha-rasa). These treatments are considered effective in cases where the condition is aggravated by excess heat or toxins. The use of medicated clarified butter (tailvaka) is also mentioned as a powerful remedy, often recommended for strengthening the body and promoting recovery in patients afflicted by vomiting due to doshic imbalances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/23",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "आरग्वधादिनिर्यूहं  दशाङ्गयोगमेव वा | पाययेताथ सक्षौद्रं कफजायां चिकित्सकः ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should administer a decoction made from the Aragvadhadi group of herbs or a formulation with ten components (Dashanga Yoga), mixed with Saindhava salt (rock salt), for treating the Kaphaja (Kapha-related) type of vomiting. This remedy helps in balancing and reducing the aggravation of Kapha dosha, addressing the symptoms of vomiting that arise from excess Kapha in the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/24",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "कृतं गुडूच्या विधिवत् कषायं हिमसञ्ज्ञितम् | तिसृष्वपि भवेत् पथ्यं माक्षिकेण समन्वितम् ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A decoction made with Guduchi (Tinospora) following the proper method, called \"Hima\" (cold infusion), is beneficial for treating vomiting. This remedy, when combined with Maṣhika (a type of medicinal herb), becomes useful in all three types of vomiting, helping to balance the doshas and alleviate the symptoms. It is considered a therapeutic solution for this condition, especially for Kapha-related vomiting, by restoring balance in the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/25",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "बीभत्सजां हृद्यतमैर्दौहृदीं काङ्क्षितैः फलैः | लङ्घनैर्वमनैश्चामां सात्म्यैः  सात्म्यप्रकोपजाम् ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The vomiting caused by loathsome or disgust-inducing factors (Bibhatsaja) can be treated with the most pleasing and appropriate fruits that are desired by the individual. Remedies should focus on proper digestion (Langhana), emesis (Vamana), and the treatment of the imbalance caused by these factors. These measures should aim to restore balance to the doshas and alleviate the effects of the aggravated doshas that led to this condition. The goal is to correct the doshic disturbance with suitable therapies that promote balance and healing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/26",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "कृमिहृद्रोगवच्चापि कृमिजां साधयेद्वमीम् |  वितरेच्च यथादोषं शस्तं विधिमनन्तरम् ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vomiting caused by parasitic heart disease (Krimihṛdroga) should be treated in a similar manner to the treatment for parasitic vomiting (Krimija). The treatment should be carried out according to the aggravated dosha, with appropriate methods (Vidhim) applied to correct the imbalance. The physician should determine the best course of action based on the doshic involvement, ensuring the method aligns with the severity and nature of the dosha involved."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/27",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "दधित्थरससंसक्तां पिप्पलीं माक्षिकान्विताम् | मुहुर्मुहुर्नरो लीढ्वा छर्दिभ्यः प्रवि(ति)मुच्यते ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person should repeatedly lick a mixture of pepper (Pippali) and honey, which is combined with the juice of curd (Dadhittha) and the essence of the Maṇḍukī (a type of medicinal plant). This treatment helps relieve vomiting and expels the vomit from the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/28",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "समाक्षिका मधुरसा पीता वा तण्डुलाम्बुना | तर्पणं वा मधुयुतं तिसृणामपि भेषजम् ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The treatment for vomiting can involve drinking a mixture of sweetened rice water (Tandulambu) with honey, or administering a therapeutic solution made with honey. This can be used for all three types of doshic imbalances as a healing remedy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/29",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "स्वयङ्गुप्तां सयष्ट्याह्वां तण्डुलाम्बुमधुद्रवाम् | पिबेद्यवागूमथवा सिद्धां पत्रैः करञ्जजैः ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient may drink a medicinal preparation consisting of a mixture of rice water (Tandulambu), honey, and the essence of specific herbs like Yastimadhu (licorice) and Karanja (a type of tree or its leaves). Alternatively, one may drink a concoction made from the decoction of Yavagu (a barley-based preparation) and other herbs in the form of medicinal leaves or powders for effective treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/30",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "युक्ताम्ललवणाः पिष्टाः कुस्तुम्बुर्योऽथवा हिताः | तण्डुलाम्बुयुतं खादेत् कपित्थं त्र्यूषणेन वा ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should consume a mixture of ingredients like Kushtumburu (a specific medicinal paste), which can be either powdered or mixed with the appropriate preparations. Additionally, they can take rice water (Tandulambu) along with the fruit of Kapittha (Wood Apple) and Tri-ushana (a combination of three pungent or hot substances, likely including black pepper, ginger, and long pepper), which would help in the treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/31",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "सिताचन्दनमध्वाक्तं लिह्याद्वा मक्षिकाशकृत् | पिबेत् पयोऽग्नितप्तं च निर्वाप्य गृहगोधिकाम्  ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should apply or consume substances like sita-chandana (white sandalwood) and madhvāktā (honey or a sweet substance), which may be ingested or used as a topical application. Additionally, the patient can drink heated milk (prepared with fire) and consume it after filtering out impurities, possibly from gṛha-godhikā (a specific medicinal or herbal preparation). This combination would assist in managing the symptoms of vomiting and related conditions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/32",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "सर्पिःक्षौद्रयुतान् वाऽपि लाजशक्तून् पिबेत्तथा | सर्पिःक्षौद्रसितोपेतां मागधीं वा लिहेत्तथा ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient may drink clarified butter (ghee) mixed with salt or consume roasted grains such as lāja (puffed rice) or strong pulses. Alternatively, they can apply or ingest ghee mixed with salt and a special preparation known as māgadhī. These remedies are suggested for managing the symptoms of vomiting and related disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/33",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "धात्रीरसे चन्दनं वा घृष्टं मुद्गदलाम्बुना | कोलामलकमज्जानं लिह्याद्वा त्रिसुगन्धिकम् ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient may consume a mixture of Dhātrī (Indian gooseberry) juice with sandalwood, or ghee with mudga (green gram) and water. Alternatively, they may take a preparation made with Kola (banana) and Amalaki (Indian gooseberry) pulp, or use a mixture of three fragrant substances (trī-sugandhika) as a paste. These treatments help alleviate vomiting and related symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/34",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "सक्षौद्रां शालिलाजानां यवागूं वा पिबेन्नरः | घ्रेयाण्युपहरेच्चापि मनोघ्राणसुखानि च ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should drink a mixture of Yavāgū (a kind of gruel) with Saindhava (rock salt) and Shāli (rice) or Lājā (puffed rice). Additionally, they should be offered pleasant fragrances that provide a sense of mental and olfactory comfort to ease the symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/35",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "जाङ्गलानि च मांसानि शुभानि  पानकानि च | भोजनानि विचित्राणि कुर्यात्सर्वास्वतन्द्रितः ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The person should consume various types of foods, including Jāngala (wild) meats, auspicious beverages, and a variety of other dishes, all while being mindful of their natural instincts and avoiding indulgence. These should be taken in moderation to maintain balance and health."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/49"
+      }
+    }
+  ]
+}

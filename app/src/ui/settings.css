@@ -1,0 +1,100 @@
+.display-settings {
+  display: grid;
+  gap: 20px;
+  padding: 12px 8px 4px;
+}
+/* The entire 44px row remains clickable around the 24px switch. */
+.display-settings .setting {
+  margin-block: -10px;
+  padding-inline: 0;
+}
+.source-size label {
+  color: var(--sub);
+}
+.source-size strong {
+  margin-inline-start: 8px;
+  color: var(--ink);
+}
+.size-track {
+  position: relative;
+  margin-top: 8px;
+}
+.size-track progress {
+  margin: 0;
+  background: var(--soft);
+}
+.size-track input {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0;
+  width: 100%;
+  height: 32px;
+  appearance: none;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+.size-track input:focus-visible {
+  outline: none;
+}
+.size-track input::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  background: var(--bg);
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  box-shadow: 0 1px 3px #0002;
+}
+.size-track input::-moz-range-thumb {
+  width: 10px;
+  height: 10px;
+  background: var(--bg);
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  box-shadow: 0 1px 3px #0002;
+}
+.size-track input:is(:hover, :focus-visible)::-webkit-slider-thumb {
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--ink) 30%, transparent);
+}
+.size-track input:is(:hover, :focus-visible)::-moz-range-thumb {
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--ink) 30%, transparent);
+}
+@media (forced-colors: active) {
+  .size-track input {
+    appearance: auto;
+  }
+  .size-track input:focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: -6px;
+  }
+  .size-track progress {
+    visibility: hidden;
+  }
+}
+
+/* The default is 24px. Rem units preserve the browser's font preference. */
+[data-source-size="14"] [data-slot="verse-source"] {
+  font-size: 0.875rem;
+  line-height: 1.5rem;
+}
+[data-source-size="16"] [data-slot="verse-source"] {
+  font-size: 1rem;
+  line-height: 1.75rem;
+}
+[data-source-size="18"] [data-slot="verse-source"] {
+  font-size: 1.125rem;
+  line-height: 2rem;
+}
+[data-source-size="20"] [data-slot="verse-source"] {
+  font-size: 1.25rem;
+  line-height: 2.25rem;
+}
+[data-source-size="30"] [data-slot="verse-source"] {
+  font-size: 1.875rem;
+  line-height: 3rem;
+}
+[data-source-size="36"] [data-slot="verse-source"] {
+  font-size: 2.25rem;
+  line-height: 3.5rem;
+}

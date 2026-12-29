@@ -1,0 +1,394 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/shiva-sutra/1",
+  "url": "https://www.siva.sh/shiva-sutra/1",
+  "lite:kind": "chapter",
+  "position": 1,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/shiva-sutra"
+  },
+  "lite:totalVerses": 22,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/1",
+      "url": "https://www.siva.sh/shiva-sutra/1/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "चैतन्यम् आत्मा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Consciousness (chaiṭanya) is Āṭmâ."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/2",
+      "url": "https://www.siva.sh/shiva-sutra/1/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "ज्ञानं बन्धः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Knowledge is bondage."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/3",
+      "url": "https://www.siva.sh/shiva-sutra/1/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "योनिवर्गः कलाशरीरम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mayiya mala and karma mala are also the cause of bondage."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/4",
+      "url": "https://www.siva.sh/shiva-sutra/1/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "ज्ञानाधिष्ठानं मातृका",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mâṭrka is the basis of knowledge."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/5",
+      "url": "https://www.siva.sh/shiva-sutra/1/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "उद्यमो भैरवः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Sutra, therefore, means that a sudden flash or opening out of transcendental consciousness is Bhairava or Siva."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/6",
+      "url": "https://www.siva.sh/shiva-sutra/1/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "शक्तिचक्रसंधाने विश्वसंहारः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Universe is destroyed when the Shakṭichakra is attained (or joined)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/7",
+      "url": "https://www.siva.sh/shiva-sutra/1/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "जाग्रत्स्वप्नसुषुप्तभेदे तुर्याभोगसंभवः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bliss of the fourth state (Turyâ) is produced in the differences of Jâgraṭa, Svapna and Suṣhupṭi."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/8",
+      "url": "https://www.siva.sh/shiva-sutra/1/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "ज्ञानं जाग्रत्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Knowledge is Jâgraṭa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/9",
+      "url": "https://www.siva.sh/shiva-sutra/1/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "स्वप्नो विकल्पाः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Fancy (Vikalpa) is Svapna."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/10",
+      "url": "https://www.siva.sh/shiva-sutra/1/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "अविवेको माया सौषुप्तम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ignorance, Mâyâ, is Suṣhupṭi."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/11",
+      "url": "https://www.siva.sh/shiva-sutra/1/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "त्रितयभोक्ता वीरेशः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Being an enjoyer of the rapture of I-consciousness in the triad (of waking, dreaming and deep sleep), he is verily the master of his senses."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/12",
+      "url": "https://www.siva.sh/shiva-sutra/1/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "विस्मयो योगभूमिकाः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Surprise (Vismaya) is the Yoga-regions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/13",
+      "url": "https://www.siva.sh/shiva-sutra/1/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "इच्छा शक्तिर् उमा कुमारी",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Will-power of the yogi who is in communion with Siva is Uma (splendour of Siva) who is Kumari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/14",
+      "url": "https://www.siva.sh/shiva-sutra/1/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "दृश्यं शरीरम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The seen is the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/15",
+      "url": "https://www.siva.sh/shiva-sutra/1/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "हृदये चित्तसंघट्टाद्दृश्यस्वापदर्शनम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From the gathering together the mind in the heart, the sight of the ḍrishya and the dream."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/16",
+      "url": "https://www.siva.sh/shiva-sutra/1/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "शुद्धतत्त्वसंधानाद् वापशुशक्तिः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Or by constant awarenes of the Pure Principle, he becomes like one in whom the binding power existing in the limited self is absent."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/17",
+      "url": "https://www.siva.sh/shiva-sutra/1/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "वितर्क आत्मज्ञानम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Viṭarka is knowledge of Self."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/18",
+      "url": "https://www.siva.sh/shiva-sutra/1/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "लोकानन्दः समाधिसुखम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The bliss of Loka is the ecstasy of Samādhi."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/19",
+      "url": "https://www.siva.sh/shiva-sutra/1/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "शक्तिसंधाने शरीरोत्पत्तिः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When with one-pointedness the yogi is fully united with Iccha Sakti, then he can acquire the power of creating any kind of body according to his desire."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/20",
+      "url": "https://www.siva.sh/shiva-sutra/1/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "भूतसंधानभूतपृथक्त्वविश्वसंघट्टाः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The other supernormal powers of the yogi are: (1) The power of joining or putting together elements or parts in all existents i.e. synthetical power; (2) the power of separating elements of existents i.e. analytical power and (3) the power of bringing together everything (removed by space and time)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/21",
+      "url": "https://www.siva.sh/shiva-sutra/1/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "शुद्धविद्योदयाच् चक्रेशत्वसिद्धिः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By the rise of shuḍḍhavidyā, the siḍḍhi of being the Lord of chakras."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiva-sutra/1/22",
+      "url": "https://www.siva.sh/shiva-sutra/1/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "महाह्रदानुसंधानान् मन्त्रवीर्यानुभवः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By uniting with the great lake (the infinite reservoir of Divine Power), (he has) the experience of the Supreme I-consciousness which is the generative source (virya) of all mantras."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/shiva-sutra/1"
+      }
+    }
+  ]
+}

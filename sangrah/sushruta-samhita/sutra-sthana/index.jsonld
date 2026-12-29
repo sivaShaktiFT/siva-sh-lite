@@ -1,0 +1,252 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana",
+  "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana",
+  "lite:kind": "book",
+  "position": 1,
+  "name": "Sutra Sthana",
+  "alternativeHeadline": "सूत्रस्थानम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/sushruta-samhita"
+  },
+  "lite:totalChapters": 46,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/1",
+      "lite:sha256": "07ece7ee73a8c3fbf47fc9b3506fc29316833a09c30f01961ac2fa38e4f712d6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/2",
+      "lite:sha256": "043b0beac8d5497b9bc19196b5f941cc1a167943fbbc4ace96fef0eada5ca32c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/3",
+      "lite:sha256": "58dc4e3ebdaec064399fe4385f65fc04994956a02982a992516347ae1caba2ea"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/4",
+      "lite:sha256": "c8fb1d4a071c6f05666f5d04811df2ea597b366aa28c516000cdba309f806e45"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/5",
+      "lite:sha256": "61285493a22d5083e71f24d45a69cf66416007e2a056e6b5956c90d96a421152"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6",
+      "lite:sha256": "fc52f432a5f733226462b0154a29ba6148a95195a5bb3629b8e53b592066adfc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7",
+      "lite:sha256": "71c6861be4cdd8a7678a60187c6d3e12ec7f95db96b6372e4cc19dcad4484d15"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/8",
+      "lite:sha256": "10bd697fa12aebf11c20377ee8b1b1739d737af4d2c9c9e895df972d60cb161e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/9",
+      "lite:sha256": "ee0c3dd244aa1d0a1180686b8eae44ae8bb944155e7d92e7f6fa61f1d7cb62f6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/10",
+      "lite:sha256": "0a45aa737083e25d3156d1e4d6734c0a2f87ab1bf9a9094b6f39efbfb9722855"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/11",
+      "lite:sha256": "21ebc028aded154da99d9fbdf342f508116d8ac3d05902e024d041d96c92fe78"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/12",
+      "lite:sha256": "5048199fed67b270937700422d30b29e2027fe277dca2e34d435ce3d42cba1ab"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/13",
+      "lite:sha256": "671ef1fc7b0629e5c2297cc8d0b496fbeb87bff8fcbbc9e518294135372d9756"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/14",
+      "lite:sha256": "6abb4b4459371f852c933ebc22f05496fa495ccd2ebcfe8ab8cd034d3819c9f7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/15",
+      "lite:sha256": "34e2368a0e4faa3335afbeedf4ca8dcd7ee30673224541725805bf855768a7c6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/16",
+      "lite:sha256": "edb2ed52cb107112bc13d1754871ba5c2a9c98dc605d6a34baacd04b917d3e1c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/17",
+      "lite:sha256": "5d483afae387c8bf3546e24bc32121e27483c216fe8c5a767dc6bd9c35c94470"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/18",
+      "lite:sha256": "13407d39247457db4f818b0aa3a546dabe7ebf87ba3892c824160cae51758abd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/19",
+      "lite:sha256": "714f070a106de0f57de89a9167b2d60afc3f33495830d53ac88cf2027191c04f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/20",
+      "lite:sha256": "b210d3d11f72cb20da51b5ee590319c71a4c3de04dc3edb81d396a66d99a6b18"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/21",
+      "lite:sha256": "9a55fb1459ad874de4d7112377b82579a804da320f607f8ca1a0468a999a5ffa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/22",
+      "lite:sha256": "ae1aaec00d294da234a2fb26326e4ef9b4f594eafcb593720b605138f12fe3b0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/23",
+      "lite:sha256": "3391af1973161be30d1866aae21534d444fa6d9c961dd7837f0c0c96d2e9fa09"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/24",
+      "lite:sha256": "47b5006ea248eb0e300e99f73149fd47d044be4c331b31829c6da0aec5d88e60"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/25",
+      "lite:sha256": "e4e5f6604ba9992759e0e018696d5b22a8af1994260bc671a9b9c90c89b0eb30"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/26",
+      "lite:sha256": "63a1c1ff8551c05fd9a364bec7e2207ee366cb795534105d1d2a17717dac667b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/27",
+      "lite:sha256": "1bdd805304e4aae413a171d9896fc5b3fd27184db2ff226a3bd0fcef0d0c2310"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/28",
+      "lite:sha256": "f18375d7ef571c78f9ce19da070c9ddd4f783a335245135276c2f97cbc9faf90"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/29",
+      "lite:sha256": "55c57433846722343fd77a68f0910473c1d46ff8af5327ef059006b71d1f7b1f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/30",
+      "lite:sha256": "c028db66f1f594031e95b3622d4de2eda92016ccdaeaa6b799bd63433ea29750"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/31",
+      "lite:sha256": "c0ee2cd39a83fde1d31e4d3b69281e5235113e5f20fdb48d540bec99cd6b7e18"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/32",
+      "lite:sha256": "745b8e0f946f9714e160fdb87338f1ec301a7195dc865c9b03955d824882a7f1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33",
+      "lite:sha256": "b86afceac6def893d98df78abe52f25d0ecf71ab3bada44f118c9960506fd0c2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/34",
+      "lite:sha256": "52d69659e487f4da48afbaa207a16fc9fb78ee5b837d6ac3847e43611bc81628"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/35",
+      "lite:sha256": "5151aef6d2374951135182bb83b82d8e44d52671b922bf148529f42461ddc0e3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/36",
+      "lite:sha256": "367718d18ed41e210675e0013d930e504e9ddaa820a44da8411b30097eb09265"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/37",
+      "lite:sha256": "6bd3ee12bf438bcd0730c9ea6fbb4bb452de8367cc576eecce35593ac37cf320"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/38",
+      "lite:sha256": "1e85d0e7c8d79aa740a18c4fb877f69d04666cf6e10ac121a81de5feb2c49301"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/39",
+      "lite:sha256": "29dae15ab6882877778336c34f591ed134dc554c46b5e08c2c68bf9a8d306aa9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/40",
+      "lite:sha256": "7f2caeeff5f81742a745b8da0801a2bd86780ed4ee789de17619e78bc8a06357"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/41",
+      "lite:sha256": "085dada3dd2c4653584503837e87e0266b35002205ca6dbdfedfacab513ed549"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/42",
+      "lite:sha256": "602fc3bfde923849527ad2ce4177f2a870d459946b15cac264023d0df561a59c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/43",
+      "lite:sha256": "5aad9e2ce3346a50a4f7e8977ff2e906a2a85fd9156e21276aa8d240667143d1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/44",
+      "lite:sha256": "2cccb44cfd2090f139410c01a2714f2f324bf831d3430564b7ccd7e6e6694b2f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/45",
+      "lite:sha256": "0381ea3dbb227339ed06b76edda1dc84fb2f32de455370ff79c6c23c6ba79d7a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/46",
+      "lite:sha256": "f872b3bd51a5cfd13096ac1b901607e8856af5d95b081d2cade78056167144f6"
+    }
+  ]
+}

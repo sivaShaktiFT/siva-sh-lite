@@ -1,0 +1,583 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/arthashastra/abaliyasa/2",
+  "url": "https://www.siva.sh/arthashastra/abaliyasa/2",
+  "lite:kind": "chapter",
+  "position": 2,
+  "name": "Battle Of Intrigue ",
+  "alternativeHeadline": "बुद्धिमता से युद्ध करने के उपाय",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/arthashastra/abaliyasa"
+  },
+  "lite:totalVerses": 33,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/1",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "स चेत् संधौ न अवतिष्ठेत, ब्रूयाद् एनं \"इमे शत्रु षड् वर्ग वशगा राजानो विनष्टाः, तेषाम् अनात्मवतां न अर्हसि मार्गम् अनुगन्तुम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "IF the enemy does not keep peace, he should be told :--\n\"These kings perished by surrendering themselves to the\naggregate of the six enemies; it is not worthy of you to follow the\nlead of these unwise kings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/2",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "धर्मम् अर्थं च अवेक्षस्व ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " be mindful of virtue and wealth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/3",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "मित्र मुखा ह्य् अमित्रास् ते ये त्वा साहसम् अधर्मम् अर्थ अतिक्रमं च ग्राहयन्ति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "those who advise you to brave danger, sin and violation of wealth, are\nenemies under the guise of friends."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/4",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "शूरैस् त्यक्त आत्मभिः सह योद्धुं साहसम्, जन क्षयम् उभयतः कर्तुम् अधर्मः, दृष्टम् अर्थं मित्रम् अदुष्टं च त्यक्तुम् अर्थ अतिक्रमः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "it is danger to fight with men\nwho are reckless of their own lives; it is sin to cause the loss of life\non both sides; it is violation of wealth to abandon the wealth at\nhand and the friend of no mean character (meaning the addresser\nhimself)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/5",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "मित्रवांश् च स राजा, भूयश् च एतेन अर्थेन मित्राण्य् उद्योजयिष्यति यानि त्वा सर्वतो अभियास्यन्ति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "that king has many friends whom he will set against you\nwith the same wealth (that is acquired with your help at my\nexpense), and who will fall upon you from all sides."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/6",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "न च मध्यम उदासीनयोर् मण्डलस्य वा परित्यक्तः, भवांस् तु परित्यक्तः यत्त्वा समुद्युक्तम् उपप्रेक्षन्ते \"भूयः क्षय व्ययाभ्यां युज्यताम्, मित्राच् च भिद्यताम्, अथ एनं परित्यक्त मूलं सुखेन उच्छेत्स्यामः\" इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "that king has\nnot lost his influence over the Circle of the madhyama and neutral\nStates; but you have lost that power over them who are, therefore,\nwaiting for an opportunity to fall upon you; patiently bear the loss\nof men and money again; break peace with that friend; then we\nshall be able to remove him from that stronghold over which he has\nlost his influence."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/7",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "स भवान् न अर्हति मित्र मुखानाम् अमित्राणां श्रोतुम्, मित्राण्य् उद्वेजयितुम् अमित्रांश् च श्रेयसा योक्तुम्, प्राण संशयम् अनर्थं च उपगन्तुम्\" इति यच्छेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hence, it is not worthy of you to lend your ear to\nthose enemies with the face of friends, to expose your real friends\nto trouble, to help your enemies to attain success, and to involve\nyourself in dangers costing life and wealth.\" "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/8",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "तथा अपि प्रतिष्ठमानस्य प्रकृति कोपम् अस्य कारयेद् यथा संघ वृत्ते व्याख्यातं योग वामने च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If without caring for the advice, the enemy proceeds on his\nown way, the weak king should create disaffection among the\nenemy's people by adopting such measures as are explained in the\nchapters, \"The Conduct of Corporations,\" and \"Enticement of the\nenemy by secret contrivances.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/9",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "तीक्ष्ण रसद प्रयोगं च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He should also make use of fiery\nspies and poison."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/10",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "यद् उक्तम् आत्म रक्षितके रक्ष्यं तत्र तीक्ष्णान् रसदांश् च प्रयुञ्जीत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Against what is described as deserving protection\nin the chapter, \"Safety of his own person,\" fiery spies and poisoners\nshould be employed (in the enemy's court). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/11",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "बन्धकी पोषकाः परम रूप यौवनाभिः स्त्रीभिः सेना मुख्यान् उन्मादयेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Keepers of harlots\nshould excite love in the minds of the leaders of the enemy's army\nby exhibiting women endowed with youth and beauty."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/12",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "बहूनाम् एकस्यां द्वयोर् वा मुख्ययोः कामे जाते तीक्ष्णाः कलहान् उत्पादयेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Fiery spies\nshould bring about quarrels among them when one or two of them\nhave fallen in love. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/13",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "कलहे पराजित पक्षं परत्र अपगमने यात्रा साहाय्य दाने वा भर्तुर् योजयेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the affray that ensues they should prevail\nupon the defeated party to migrate elsewhere or to proceed to help\nthe master (of the spies) in the invasion undertaken by the latter. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/14",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "काम वशान् वा सिद्ध व्यञ्जनाः सांवदनिकीभिर् ओषधीभिर् अतिसंधानाय मुख्येषु रसं दापयेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Or to those who have fallen in love, spies, under the guise of ascetics, may administer poison under the plea that the medical\ndrugs given to them are capable of securing the object of love. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/15",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "वैदेहक व्यञ्जने वा राज महिष्याः सुभगायाः प्रेष्याम् आसन्नां काम निमित्तम् अर्थेन अभिवृष्य परित्यजेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A spy, under the guise of a merchant, may, under the plea of\nwinning the love of an immediate maid-servant of the beautiful\nqueen (of the enemy), shower wealth upon her and then give her\nup. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/16",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "तस्य एव परिचारक व्यञ्जन उपदिष्टः सिद्ध व्यञ्जनः सांवदनिकीम् ओषधीं दद्यात् \"वैदेहक शरीरे अवघातव्या\" इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A spy in the service of the merchant may give to another spy,\nemployed as a servant of the maid-servant, some medical drug,\ntelling the latter that (in order to regain the love of the merchant),\nthe drug may be applied to the person of the merchant (by the\nmaid-servant). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/17",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "सिद्धे सुभगाया अप्य् एनं योगम् उपदिशेत् \"राज शरीरे अवधातव्या\" इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On her attaining success (the maid-servant) may\ninform the queen that the same drug may be applied to the person\nof the king (to secure his love)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/18",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "ततो रसेन अतिसंदध्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and then change the drug for\npoison. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/19",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "कार्तान्तिक व्यञ्जनो वा महा मात्रं \"राज लक्षण सम्पन्नम्\" क्रम अभिनीतं ब्रूयात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A spy, under the guise of an astrologer, may gradually delude\nthe enemy's prime minister with the belief that he is possessed of\nall the physiognomical characteristics of a king"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/20",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "भार्याम् अस्य भिक्षुकी \"राज पत्नी राज प्रसविनी वा भविष्यसि\" इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "a mendicant\nwoman may tell the minister's wife that she has the characteristics\nof a queen and that she will bring forth a prince."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/21",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "भार्या व्यञ्जना वा महा मात्रं ब्रूयात् \"राजा किल माम् अवरोधयिष्यति, तव अन्तिकाय पत्त्र लेख्यम् आभरणं च इदं परिव्राजिकया आहृतम्\" इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " or a woman,\ndisguised as the minister's wife, may tell him that, \"The king is\ntroubling me; and an ascetic woman has brought to me this letter\nand jewellery.\" "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/22",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "सूद आरालिक व्यञ्जनो वा रस प्रयोग अर्थं राज वचनम् अर्थं च अस्य लोभनीयम् अभिनयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Spies, under the guise of cooks, may, under the pretence of\nthe king's (the enemy's) order, take some covetable wealth (to the\nminister) meant for use in an immediate expedition. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/23",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "तद् अस्य वैदेहक व्यञ्जनः प्रतिसंदध्यात्, कार्य सिद्धिं च ब्रूयात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A spy under\nthe guise of a merchant may, by some contrivance or other, take\npossession of that wealth and inform the minister of the readiness\nof all the preparations (for the expedition). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/24",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "एवम् एकेन द्वाभ्यां त्रिभिर् इत्य् उपायैर् एक एकम् अस्य महा मात्रं विक्रमाय अपगमनाय वा योजयेत्  इति ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus by the\nemployment of one, two, or three of the strategic means, the\nministers of each of the combined enemies may be induced to set\nout on the expedition and thus to be away from the inimical kings. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/25",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "दुर्गेषु च अस्य शून्य पाल आसन्नाः सत्त्रिणः पौर जानपदेषु मैत्री निमित्तम् आवेदयेयुः \"शून्य पालेन उक्ता योधाश् च अधिकरणस्थाश् च \"कृच्छ्र गतो राजा जीवन्न् आगमिष्यति, न वा, प्रसह्य वित्तम् आर्जयध्वम्, अमित्रांश् च हत\" इति ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Spies, under the service of the officer in charge of the enemy's\nwaste lands, may inform the citizens and country people residing in\nthe enemy's fortified towns of the condition of the officer's\nfriendship with the people, and say: \"The officer in charge of the\nwaste lands tells the warriors and departmental officers thus:--'The\nking has hardly escaped from danger and scarcely returns with life.\nDo not hoard up your wealth and thereby create enemies."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/26",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "बहुली भूते तीक्ष्णाः पौरान् निशास्व् आहारयेयुः, मुख्यांश् च अभिहन्युः \"एवं क्रियन्ते ये शून्य पालस्य न शुश्रूषन्ते\" इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "if so, you\nwill all be put to death.'\" When all the people are collected\ntogether, fiery spies may take the citizens out of the town and kill\ntheir leaders, saying: \"Thus will be treated those who do not hear\nthe officer in charge of the waste lands.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/27",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "शून्य पाल स्थानेषु च सशोणितानि शस्त्र वित्त बन्धनान्य् उत्सृजेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On the waste lands under\nthe charge of the officer, the spies may throw down weapons,\nmoney and ropes bespattered with blood."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/28",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "ततः सत्त्रिणः \"शून्य पालो घातयति विलोपयति च\" इत्य् आवेदयेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then other spies may\nspread the news that the officer in charge of the waste lands\ndestroys the people and plunders them."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/29",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "एवं जानपदान् समाहर्तुर् भेदयेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly, spies may cause\ndisagreement between the enemy's collector-general and the\npeople. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/30",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "समाहर्तृ पुरुषांस् तु ग्राम मध्येषु रात्रौ तीक्ष्णा हत्वा ब्रूयुः \"एवं क्रियन्ते ये जन पदम् अधर्मेण बाधन्ते\" इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Addressing the servants of the collector-general in the\ncentre of the village at night, fiery spies may say: \"Thus will be\ntreated those who subject the people to unjust oppression.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/31",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "समुत्पन्ने दोषे शून्य पालं समाहर्तारं वा प्रकृति कोपेन घातयेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When\nthe fault of the collector-general or of the officer in charge of the\nwaste lands is widely known, the spies may cause the people to\nslay either of them."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/32",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "तत् कुलीनम् अपरुद्धं वा प्रतिपादयेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and employ in his place one of his family or\none who is imprisoned. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa/2/33",
+      "url": "https://www.siva.sh/arthashastra/abaliyasa/2/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "अन्तः पुर पुर द्वारं द्रव्य धान्य परिग्रहान् ।\nदहेयुस् तांश् च हन्युर् वा ब्रूयुर् अस्य आर्त वादिनः ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Spreading the false news of the danger of the enemy, they\n(spies) may set fire to the harem, the gates of the town and the\nstore-house of grains and other things, and slay the sentinels who\nare kept to guard them. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/abaliyasa/2"
+      }
+    }
+  ]
+}

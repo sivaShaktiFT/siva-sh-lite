@@ -1,0 +1,39 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sri-skanda-mahapuranam/mahesvarakhanda/1/1",
+  "url": "https://www.siva.sh/sri-skanda-mahapuranam/mahesvarakhanda/1/1",
+  "lite:kind": "section",
+  "position": 1,
+  "name": "Chapter 1",
+  "alternativeHeadline": "अध्यायः १",
+  "isPartOf": {
+    "@type": "Chapter",
+    "@id": "https://www.siva.sh/sri-skanda-mahapuranam/mahesvarakhanda/1"
+  },
+  "lite:totalVerses": 46,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sri-skanda-mahapuranam/mahesvarakhanda/1/1/1",
+      "url": "https://www.siva.sh/sri-skanda-mahapuranam/mahesvarakhanda/1/1/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "व्यास उवाच ।\nयस्याज्ञया जगत्स्रष्टाविरिंचिः पालको हरिः ।\nसंहर्ता कालरुद्राख्यो नमस्तस्मै पिनाकिने ॥ १ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vyāsa said: Obeisance to that Lord, the wielder of Pināka bow, at whose bidding Viriñci (Brahmā) creates the universe, Hari (Viṣṇu) protects it and the god named Kālarudra annihilates it"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sri-skanda-mahapuranam/mahesvarakhanda/1/1"
+      }
+    }
+  ]
+}

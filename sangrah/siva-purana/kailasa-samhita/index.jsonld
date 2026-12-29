@@ -1,0 +1,139 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/siva-purana/kailasa-samhita",
+  "url": "https://www.siva.sh/siva-purana/kailasa-samhita",
+  "lite:kind": "book",
+  "position": 6,
+  "name": "Kailāsa-saṃhitā",
+  "alternativeHeadline": "कैलास संहिता",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/siva-purana"
+  },
+  "lite:totalChapters": 23,
+  "lite:chapterLabel": "अध्यायः ",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/1",
+      "lite:sha256": "a4a50ab6509882cf9c43306be52cf4a270843d5248093512a823bad57376ddea"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/2",
+      "lite:sha256": "818f098c6479cdb0c75d75b73a133488326cb088fdfef3cd2310ef72d49ff5d3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/3",
+      "lite:sha256": "a5091043f6848f1f90688cd8fa6829285ab8a90bbce110f914f49539fb245376"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/4",
+      "lite:sha256": "9a8178afac75c76912274506b354d9b30f8ecd83bb73b3197baeffb983d2c87e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/5",
+      "lite:sha256": "253c5e2b2605b39afc466cd200a92358135c393c5c91872c5eb22dc10083d998"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/6",
+      "lite:sha256": "f176249b8998e8d4df0ce1ce01f09317d4b4bb054bd7bf154180006281af9833"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/7",
+      "lite:sha256": "4e0fd014e494910a67881c1fb641aa774cbf19ddbd4b2cad9c7534bb69674a29"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/8",
+      "lite:sha256": "148790b73693e73362f9e6e8685e550623a17b79c0350332e6649a9b374dcdaa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/9",
+      "lite:sha256": "c78a561838bc1d8da392ea2d427a250807d7e5eed4d6776288d178bc9426ed82"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/10",
+      "lite:sha256": "527eb19143d4b9982ea127d1c287410f982cb2676a642e72dbbf9e066ef5288e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/11",
+      "lite:sha256": "970c281a172b024b4d25cf61bd18336712352deccf8986cb6ea4dc1bcf30028b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/12",
+      "lite:sha256": "43c83bd09568f734103906ddc1d94a7df7d6b475645ff0c18debfd7f6858e814"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/13",
+      "lite:sha256": "6112bb5d8a7618104f6f10669a0533115ee110a6ba163057ffb4e8a3dc390396"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/14",
+      "lite:sha256": "990e6a16559e243bf0f13315c843a1acbff64ce1c417088be167741e4501789a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/15",
+      "lite:sha256": "5c5d4984b98b0d98d430cf93f90085dfbddfb1d0f3661e4519ee0435ae5c9db6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/16",
+      "lite:sha256": "6c032efd0e2fc97d25128993d9ecedb2c8c8ee0a35311c5bb4553bf34056d537"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/17",
+      "lite:sha256": "fe51ce1afaace97096e34ca1a9825eb3da0d57a55cac626050b4e3678ad1608d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/18",
+      "lite:sha256": "13aa6d7f68a2ed91320e8855fdeeb5a3c2bab0d31cb951bb79a323b6a4255fc8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/19",
+      "lite:sha256": "e1e4597e629171f9da3a087e3c25c81036220b90a44d754596f110bb0df408fe"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/20",
+      "lite:sha256": "e4115d3b7baf25fb569fc25655344645ab18b24ab7804d7aa533561c7194d648"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/21",
+      "lite:sha256": "14b4804b72ce1869adbbe2e3efc2fbce85dfb2118d138d7f2b87ad9ef6d80f87"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/22",
+      "lite:sha256": "fd59acd0a340ae3cad7aad87b074b2e28a98b94acb50469292d6de4daee8dc7a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita/23",
+      "lite:sha256": "03aa851e30ac40db3a38e72ceaba5bc35296944268eab7e149f0f14fc8341351"
+    }
+  ]
+}

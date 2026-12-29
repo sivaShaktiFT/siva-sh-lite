@@ -1,0 +1,187 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/ganga-ashtakam",
+  "url": "https://www.siva.sh/ganga-ashtakam",
+  "lite:kind": "hymn",
+  "name": "Ganga Ashtakam",
+  "alternativeHeadline": "गंगा अष्टकम",
+  "lite:totalVerses": 10,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-ashtakam/1",
+      "url": "https://www.siva.sh/ganga-ashtakam/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "भगवति तव तीरे नीरमात्राशनोऽहं     विगतविषयतृष्णः कृष्णमाराधयामि । सकलकलुषभंगे स्वर्गसोपानगंगे     तरलतरतरंगे देवि गंगे प्रसीद ॥ १॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Goddess, I came to your shore, And sat there praying on Krishna, And taking nothing else but water. So Oh Ganga, who removes all dirt. Who is the ladder to the heaven, And who is full of spreading waves, Be pleased with me."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-ashtakam/2",
+      "url": "https://www.siva.sh/ganga-ashtakam/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "भगवति भवलीलामौलिमाले तवांभः     कणमणुपरिमाणं प्राणिनो ये स्पृशन्ति । अमरनगरनारिचामरमरग्राहिणीनां     विगतकलिकलंकातंकमंके लुठन्ति ॥ २॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Oh, Goddess who is the garland on the head of Shiva, And meant for his happiness, Those beings, who are lucky, To touch drops of your water, Get relieved of all black sins, And would enjoy the fondling, In the laps of those maidens of heaven, Who holds fans in their hands."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-ashtakam/3",
+      "url": "https://www.siva.sh/ganga-ashtakam/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "ब्रह्माण्डं खंडयन्ती हरशिरसि जटावल्लिमुल्लासयन्ती     खर्ल्लोकात् आपतन्ती कनकगिरिगुहागण्डशैलात् स्खलन्ती । क्षोणी पृष्ठे लुठन्ती दुरितचयचमूनिंर्भरं भर्त्सयन्ती     पाथोधिं पुरयन्ती सुरनगरसरित् पावनी नः पुनातु ॥ ३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Let the pure waters of the Ganga of heaven, Originating from the breaking of the universe into two, Watering the hair curls of Lord Shiva’s head, Falling from the heights of heaven, Coming out of the sandalwood trees of the caves of Meru, Falling torrentially on the earth, Washing away the crowds of sins, And making full the waters of the sea, Take care of all of us."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-ashtakam/4",
+      "url": "https://www.siva.sh/ganga-ashtakam/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "मज्जनमातंगकुंभच्युतमदमदिरामोदमत्तालिजालं     स्नानंः सिद्धांगनानां कुचयुगविगलत् कुंकुमासंगपिंगम् । सायंप्रातर्मुनीनां कुशकुसुमचयैः छन्नतीरस्थनीरं     पाय न्नो गांगमंभः करिकलभकराक्रान्तरं हस्तरंगम् ॥ ४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Let this waters of Ganga, Which is full of several crowds of bees rushing to drink, The water coming out of the bathing elephants, Which is fully red because of the saffron-colored water, Flowing from the head through the busts of holy ladies, Which is full of different types of floating grasses and flowers, After the dawn and dusk salutations done by saints in the morn and evening, And which is full of waves created by the playful elephants and calves, Because of their beating the water with their trunks, Save all of us."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-ashtakam/5",
+      "url": "https://www.siva.sh/ganga-ashtakam/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "आदावादि पितामहस्य नियमव्यापारपात्रे जलं     पश्चात् पन्नगशायिनो भगवतः पादोदकं पावनम् । भूयः शंभुजटाविभूषणमणिः जहनोर्महर्षेरियं     कन्या कल्मषनाशिनी भगवती भागीरथी दृश्यते ॥ ५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This Goddess was brought down by King Bhageerath, Was initially seen as the water of worship from the pot of Brahma, Later it became the purest holy water washing the feet of Vishnu, And then became an ornamental gem on the head of Lord Shiva, And then later was born as the daughter of sage Jahnu."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-ashtakam/6",
+      "url": "https://www.siva.sh/ganga-ashtakam/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "शैलेन्द्रात् अवतारिणी निजजले मज्जत् जनोत्तारिणी     पारावारविहारिणी भवभयश्रेणी समुत्सारिणी । शेषाहेरनुकारिणी हरशिरोवल्लिदलाकारिणी     काशीप्रान्तविहारिणी विजयते गंगा मनूहारिणो ॥ ६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Victory to that pretty Ganga, who took birth from the king of mountains, Who makes people who dip in her waters cross the ocean of life, Who reaches and plays in the ocean, Who completely uproots sorrows from life, Who imitates Adhisesha and bends and flows, Who appears like leaves on the hairs of Lord Shiva, And who flows very near the city of Kasi."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-ashtakam/7",
+      "url": "https://www.siva.sh/ganga-ashtakam/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "कुतो वीचिर्वीचिस्तव यदि गता लोचनपथं     त्वमापीता पीतांबरपुग्निवासं वितरसि । त्वदुत्संगे गंगे पतति यदि कायस्तनुभृतां     तदा मातः शातक्रतवपदलाभोऽप्यतिलघुः ॥ ७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hey river Ganga, Where are the pains of hell to him, Whose eyes see at least one of your waves? Hey Ganga, You give to anyone taking a sip of your water, Permanent residence in Vaikunta, And Oh, mother, to any being whose body falls on you, Even the post of Indra becomes worthless."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-ashtakam/8",
+      "url": "https://www.siva.sh/ganga-ashtakam/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "गंगे त्रैलोक्यसारे सकलसुरवधूधौतविस्तीर्णतोये     पूर्णब्रह्मस्वरूपे हरिचरणरजोहारिणि स्वर्गमार्गे । प्रायश्चितं यदि स्यात् तव जलकाणिक्रा ब्रह्महत्यादिपापे     कस्त्वां स्तोतुं समर्थः त्रिजगदघहरे देवि गंगे प्रसीद ॥ ८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hey Ganga, who is most important in all the three worlds, Who is so wide and big that all women of heaven dip and bathe in you, Who is having the full form of the eternal truth, Who flows carrying the dust of the feet of Lord Vishnu, Who flows in the paths of heaven, And whose one drop is the only cure for sins like the killing of Brahmana, Hey Ganga, who can be capable of praying for you adequately.? And who is more capable of washing any sin in the three worlds, Be pleased with me."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-ashtakam/9",
+      "url": "https://www.siva.sh/ganga-ashtakam/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "मातर्जाह्नवी शंभुसंगवलिते मौलै निधायाञ्जलिं     त्वत्तीरे वपुषोऽवसानसमये नारायणांध्रिद्वयम् । सानन्दं स्मरतो भविष्यति मम प्राणप्रयाणोत्सवे     भूयात् भक्तिरविच्युता हरिहरद्वैतात्मिका शाश्वती ॥ ९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hey mother Jahnavi, at the end of my wanderings devoted to search For the company of Lord Shiva, the end celebration of my travel of the soul, Would happen in your bank, while I would be meditating, Holding my two hands in salute over my head, With happiness, on the lotus feet of Lord Vishnu. Let my devotion to Vishnu and Shiva be permanent, Oh Goddess."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-ashtakam/10",
+      "url": "https://www.siva.sh/ganga-ashtakam/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "गंगाष्टकमिदं पुण्यं यः पठेत् प्रयतो नरः ।     सर्वपापविनिर्भुक्तो विष्णुलोकं स गच्छति ॥ १०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That holy devotee who reads this holy octet on Ganga, Would become free of all sins and reach the world of Vishnu."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-ashtakam"
+      }
+    }
+  ]
+}

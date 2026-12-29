@@ -1,0 +1,532 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50",
+  "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50",
+  "lite:kind": "chapter",
+  "position": 50,
+  "name": "Symptoms and Treatment of Hiccough (Hicca)",
+  "alternativeHeadline": "हिक्काप्रतिषेधाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra"
+  },
+  "lite:totalVerses": 30,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/1",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो हिक्काप्रतिषेधं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the chapter which deals with the (symptoms and) medical treatment of hic cough."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/2",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/3",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "विदाहिगुरुविष्टम्भिरूक्षाभिष्यन्दिभोजनैः | शीतपानासनस्थानरजोधूमानिलानलैः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Through the consumption of food that is heating, heavy, binding, dry, or that causes secretion (Abhishyandi), along with cold drinks, sitting or lying in cold places, and exposure to dust, smoke, wind, and fire, the body becomes affected."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/4",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "व्यायामकर्मभाराध्ववेगाघातापतर्पणैः | आमादोषाभिघातस्त्रीक्षयदोषप्रपीडनैः  ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Physical exercise, heavy labor, excessive movement, blows, and fatigue, along with fasting, accumulation of Ama (toxins), and aggravation of doshas, as well as the disturbance caused by excessive sexual activity, can lead to the increase of certain disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/5",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "विषमाशनाध्यनशनैस्तथा समशनैरपि | हिक्का श्वासश्च कासश्च नृणां समुपजायते ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Irregular eating, whether in excess or deficiency, leads to the onset of hiccough, breathlessness, and cough in humans."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/6",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "मुहुर्मुहुर्वायरुदेति सस्वनो यकृत्प्लिहान्त्राणि मुखादिवाक्षिपन् | स घोषवानाशु हिनस्त्यसून् यतस्ततस्तु हिक्केति भिषग्भिरुच्यते ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Repeatedly, wind (Vayu) rises, accompanied by sound, shaking the liver, spleen, and other organs, and producing a loud noise that disturbs the body. This condition is called hiccough, as described by physicians."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/7",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "अन्नजां यमलां क्षुद्रां गम्भीरां महतीं तथा | वायुः कफेनानुगतः पञ्च हिक्काः करोति हि ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are five types of hiccoughs: Annaja, Yamala, Kshudra, Gambhira, and Mahati. These are caused by the wind (Vayu) along with the deranged Kapha dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/8",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "मुखं कषायमरतिर्गौरवं कण्ठवक्षसोः | पूर्वरूपाणि हिक्कानामाटोपो जठरस्य च ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The premonitory symptoms of hiccough include a dry taste in the mouth, a sense of heaviness in the throat and chest, and a rumbling sound in the abdomen. These are signs that precede the onset of hiccough."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/9",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "त्वरमाणस्य चाहारं भुञ्जानस्याथवा घनम् | वायुरन्नैरवस्तीर्णः कटुकैरर्दितो भृशम्  ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The verse describes that when a person is hurriedly eating or consuming food in large quantities, the air (Vayu) in the stomach becomes disturbed. This leads to excessive discomfort, with the person suffering from the effects of indigestion, aggravated by the consumption of sharp or pungent foods."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/10",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "हिक्कयत्यूर्ध्वगो भूत्वा तां विद्यादन्नजां भिषक् |  चिरेण यमलैर्वेगैर्या हिक्का सम्प्रवर्तते ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The verse explains that when hiccough ascends upwards, it is caused by an imbalance due to undigested food. The hiccough arising from this condition is called \"Annaja\" (food-related). It is specifically induced by the prolonged force of the \"Yamala\" type of hiccough, which occurs over an extended period and involves intense, recurring spasms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/11",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "कम्पयन्ती शिरोग्रीवं यमलां तां विनिर्दिशेत् |  विकृष्टकालैर्या वेगैर्मन्दैः समभिवर्तते ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It shakes the head and neck, and this type of hiccough (Yamala) occurs with weaker, slower movements at longer intervals."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/12",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "क्षुद्रिका नाम सा हिक्का जत्रुमूलात् प्रधाविता |  नाभिप्रवृत्ता या हिक्का घोरा गम्भीरनादिनी ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The hiccough known as Kshudrika arises from the root of the clavicle and is mild. The hiccough that starts from the navel and is severe, accompanied by a deep sound, is called Gambhira."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/13",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "शुष्कौष्ठकण्ठजिह्वास्यश्वासपार्श्वरुजाकरी | अनेकोपद्रवयुता गम्भीरा नाम सा स्मृता ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The hiccough called Gambhira is accompanied by dryness of the lips, mouth, throat, and tongue, and causes difficulty in breathing, pain in the sides, and various other afflictions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/14",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "मर्माण्यापीडयन्तीव सततं या प्रवर्तते | देहमायम्य वेगेन घोषयत्यतितृष्यतः | महाहिक्केति सा ज्ञेया सर्वगात्रप्रकम्पिनी ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The hiccough known as Maha-Hicca is characterized by continuous pain in the vital points (marmas), intense exertion, and forceful movements of the body. It causes the body to become weak and shaken, accompanied by a loud sound and severe thirst. This type of hiccough causes tremors in all the limbs and is considered a very intense form of hiccough."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/15",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "आयम्यते हिक्काऽतोङ्गानि यस्य दृष्टिश्चोर्ध्वं ताम्यते यस्य गाढम् | क्षीणोऽन्नद्विट् कासते  यश्च हिक्की तौ द्वावन्त्यौ वर्जयेद्धिक्कमानौ ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The hiccough described in this verse involves a weakening or contraction of the body. It causes the eyes to become fixed upward, the vision dim, and leads to a deep exhaustion. Those suffering from this condition may experience a loss of appetite and persistent cough. Both types of hiccough—when they occur simultaneously—are to be avoided, as they are considered particularly harmful."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/16",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "प्राणायामोद्वेजनत्रासनानि सूचीतोदैः सम्भ्रमश्चात्र शस्तः |  यष्ट्याह्वं वा माक्षिकेणावपीडे पिप्पल्यो वा शर्कराचूर्णयुक्ताः ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pranayama, agitation, fear, and confusion are indicated as treatments for hiccoughs. Also, remedies like Yashtimadhu or Makshika, or Pippali mixed with sugar powder are beneficial in alleviating the condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/17",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "सर्पिः कोष्णं क्षीरमिक्षो रसो वा नातिक्षीणे छर्दनं शान्तिहेतोः |  नारीपयःपिष्टमशुक्लचन्दनं घृतं सुखोष्णं च ससैन्धवं तथा ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Clarified butter, warm milk, or a mixture of both with juice, not too diluted, can help soothe hiccoughs. Additionally, the milk of a woman, a paste of white sandalwood, clarified butter, warm and mixed with rock salt, is also beneficial for relief."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/18",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "चूर्णीकृतं सैन्धवमम्भसाऽथवा निहन्ति हिक्कां च हितं च नस्यतः |  युञ्ज्याद्धूमं शालनिर्यासजातं नैपालं वा गोविषाणोद्भवं वा ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Powdered rock salt mixed with water or used as nasal snuff can relieve hiccoughs. Additionally, fumigation with the smoke of the resin from the Shala tree, or Nepali (a type of medicinal herb), or cow's horn is also beneficial for treating hiccoughs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/19",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "सर्पिःस्निग्धैश्चर्मबालैः कृतं वा हिक्कास्थाने स्वेदनं चापि कार्यम् |  क्षौद्रोपेतं गैरिकं काञ्चनाह्वं लिह्याद्भस्म ग्राम्यसत्त्वास्थिजं वा ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Fomentation with clarified butter prepared with soft leather or animal pelts should be applied to the area affected by hiccoughs. Additionally, one should apply a paste made with sugar, gairika (red ochre), or gold dust, or a mixture of ashes, local animal fat, and bone marrow to treat hiccoughs effectively."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/20",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "तद्वच्छ्वाविन्मेषगोशल्य(ल्ल)कानां रोमाण्यन्तर्धूमदग्धानि चात्र | मध्वाज्याक्तं बर्हिपत्रप्रसूतमेवं भस्मौदुम्बरं तैल्वकं वा ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The verse describes using the ashes of burnt hair of dogs, sheep, or goats, which have been charred with smoke, as a remedy for hiccoughs. Additionally, ashes from the fruit of the Udumbara tree or from the bark, mixed with honey or with a paste made from barley straw, should be used as a treatment for hiccoughs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/21",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "स्वर्जिक्षारं बीजपूराद्रसेन क्षौद्रोपेतं हन्ति लीढ्वाऽऽशु हिक्काम् |  सर्पिःस्निग्धा घ्नन्ति हिक्कां यवाग्वः कोष्णग्रासाः पायसो वा सुखोष्णः ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The verse describes various treatments for hiccough. Sarjika-kshara, when mixed with the juice of Vijapura and honey, is beneficial in curing hiccoughs when licked. Clarified butter (ghee) and oily substances are also effective in relieving hiccoughs, especially those caused by dryness or irritation. Additionally, Yavagu (a type of gruel), lukewarm food, and warm milk can provide relief from hiccoughs. These treatments help soothe the digestive system and alleviate the symptoms of hiccough."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/22",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "शुण्ठीतोये साधितं क्षीरमाजं तद्वत् पीतं शर्करासंयुतं वा | आतृप्तेर्वा सेव्यमानं निहन्याद् घ्रातं हिक्कामाशु मूत्रं त्वजाव्योः ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Milk boiled with dried ginger and mixed with sugar, or goat or sheep urine consumed when not fully satisfied, can swiftly relieve hiccups."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/23",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "सपूतिकीटं लशुनोग्रगन्धाहिङ्ग्वब्जमाचूर्ण्य  सुभावितं तत् |  क्षौद्रं सितां वारणकेशरं च पिबेद्रसेनेक्षुमधूकजेन ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The essence of putikita mixed with garlic, strong-smelling hing, and the powdered seed of a bitter gourd, along with sugar, white mustard, and the juice of sugarcane or madhuka, should be consumed to alleviate hiccups."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/24",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "पिबेत् पलं वा लवणोत्तमस्य द्वाभ्यां पलाभ्यां हविषः समग्रम् |  हरीतकीं कोष्णजलानुपानां पिबेद्घृतं क्षारमधूपपन्नम् ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should drink two pala of the best salt mixed with two pala of clarified butter, along with a whole offering of havishya (sacrificial offerings). Additionally, Haritaki mixed with warm water should be consumed, followed by ghee, alkaline substances, and the fumes of incense."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/25",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "रसं कपित्थान्मधुपिप्पलीभ्यां शुक्तिप्रमाणं  प्रपिबेत् सुखाय ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should drink a solution of the juice of Kapittha, honey, and Pippali in the quantity of a coin of silver for relief."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/26",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "कृष्णां सितां चामलकं च लीढं सशृङ्गवेरं मधुनाऽथवाऽपि | कोलास्थिमज्जाञ्जनलाजचूर्णं हिक्का निहन्यान्मधुनाऽवलीढम् ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should lick a mixture of black and white Amalaki, along with the horn of a rhinoceros, mixed with honey, or alternatively, a powder of the bones and marrow of a deer, to cure hiccup."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/27",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "पाटलायाः फलं पुष्पं गैरिकं कटुरोहिणी | खर्जूरमध्यं मागध्यः काशीशं दधिनाम च ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The fruit and flower of Patalā, Gairika, Katu-rohini, the seed of Kharjura, and Magadha, along with Kasisa (sulphate of iron) and Dadhi (curd), are beneficial for curing hiccup."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/28",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "चत्वार एते योगाः स्युः प्रतिपादप्रदर्शिताः | मधुद्वितीयाः कर्तव्यास्ते हिक्कासु विजानता ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These four remedies, as demonstrated, should be practiced by those who are knowledgeable in treating hiccup: they should be made with honey as a key ingredient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/29",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": " कपोतपारावतलावश(ल्ल)कश्वदंष्ट्रगोधावृषदंशजान् रसान् | पिबेत् फलाम्लानहिमान् ससैन्धवान् स्निग्धांस्तथैवर्ष्यमृगद्विजोद्भवान् ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should drink the soups made from the meat of pigeons, parrots, wild cats, goats, wild cats, and different kinds of deer, along with sour fruits, cold drinks, and those mixed with salt, as well as those made from birds and animals, which are nourishing and rich in fat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/30",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "विरेचनं पथ्यतमं ससैन्धवं घृतं सुखोष्णं च सितोपलायुतम् | सदागतावूर्ध्वगतेऽनुवासनं वदन्ति केचिच्च हिताय हिक्किनाम् ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some say that purgation with clarified butter mixed with salt, or lukewarm clarified butter with white opal, is the most beneficial treatment for hiccough. Additionally, certain practitioners recommend the use of an enema for those who have chronic or recurring attacks of hiccough."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/50"
+      }
+    }
+  ]
+}

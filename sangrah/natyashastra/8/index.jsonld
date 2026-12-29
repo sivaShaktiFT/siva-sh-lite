@@ -1,0 +1,3048 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/natyashastra/8",
+  "url": "https://www.siva.sh/natyashastra/8",
+  "lite:kind": "chapter",
+  "position": 8,
+  "name": "Gestures of Minor Limbs (upāṅga)",
+  "alternativeHeadline": "अध्याय ८ ",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/natyashastra"
+  },
+  "lite:totalVerses": 178,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/1",
+      "url": "https://www.siva.sh/natyashastra/8/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ऋषयः ऊचुः  - भावानां च रसां च समुत्थानं यथाक्रमम् । त्वत्प्रसादाच्छ्रुतं सर्वमिच्छामो वेदितुं पुनः ॥१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Through your kindness we have heard in due order everything relating to the origin of the States and Sentiments. We wish to know them again."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/2",
+      "url": "https://www.siva.sh/natyashastra/8/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "नाट्ये कतिविधः कार्यः तज्ज्ञैरभिनयक्रमः । कतं वाभिनयो ह्येष कतिभेदस्तु कीर्तितः ॥ २॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "We shall now like to know also what the experts say about the different kinds of Histrionic Representation, their meanings and different subdivisions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/3",
+      "url": "https://www.siva.sh/natyashastra/8/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "सर्वमेतद्यथातत्त्वं कथयस्व महामुने । यो यथाभिनयो यस्मिन् योक्तव्यः सिद्धिमिच्छता ॥ ३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O the blessed one, you are also to tell us accurately what kinds of Histrionic Representation are to be applied to which [places or occasions] by persons aiming at Success."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/4",
+      "url": "https://www.siva.sh/natyashastra/8/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "तेषां तु वचनं श्रुत्वा मुनीनां भरतो मुनिः । प्रत्युवाच पुनर्वाक्यं चतुरोऽभिनयान् प्रति ॥ ४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On these words of the sages, Bharata spoke thus relating to the four kinds of Histrionic Representation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/5",
+      "url": "https://www.siva.sh/natyashastra/8/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "अहं वः कथयिष्यामि निखिलेन तपोधनाः । यस्मादभिनयो ह्येष विधिवत् समुदाहृतम् ॥ ५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“O sages, I shall now speak to you in detail so that the Histrionic Representation becomes properly explained to you."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/6",
+      "url": "https://www.siva.sh/natyashastra/8/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "यदुक्तं चत्वारोऽभिनय इति तान् वर्णयिष्यामः । अत्राह -- अभिनय इति कस्मात् । अत्रोच्यते -- अभीत्युपसर्गः णीञ् इति प्रापणार्थको धातुः । अस्याभिनीत्येवं व्यवस्थितस्य एरजित्यच्प्रत्यत्ययान्तस्याभिनय इत्येवं रूपं सिद्धम् । एतच्च धात्वर्थानुवचनेनावधार्यं भवति । अत्र श्लोकौ -- अभिपूर्वस्तु णीञ् धातुराभिमुख्यार्थनिर्णये । यस्मात्पदार्थान्नयति तस्मादभिनयः स्मृतः ॥ ६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "We shall speak of [the fact that] the abhinaya (Histrionic Representation) is of four kinds. The question is, “Why is it called the abhinaya?” It is said in reply to this that the abhinaya is derived from the prefix abhi, and the verbal root nī meaning ‘to cause to get’ (to attain), and the sufix ac attached to these two. Hence a [full] answer to this should be made after a consideration of the root and its meaning.  There is a Śloka on this point . As the root nī preceded by abhi means ‘carrying the performances (prayoga) of a play [to the point of direct] ascertainment of its meaning,’ so [the word made out of them] becomes abhinaya (carrying towards)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/7",
+      "url": "https://www.siva.sh/natyashastra/8/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "विभावयति यस्माच्च नानार्थान् हि प्रयोगतः । शाखाङ्गोपाङ्गसंयुक्तस्तस्मादभिनयः स्मृतः ॥ ७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Abhinaya is so called because in the performance [of a play] it together with the Śākha, the Aṅga and the Upāṅga explains the meaning of different [things]."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/8",
+      "url": "https://www.siva.sh/natyashastra/8/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "चतुर्विधश्चैव भवेन्नाट्यस्याभिनयो द्विजाः । अनेकभेदवाहूयं नाट्यं ह्यस्मिन् प्रतिष्ठितम् ॥ ८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " O Brahmins, the Histrionic Representation of a play takes place in four ways, and on this [Representation] the plays of different types rest."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/9",
+      "url": "https://www.siva.sh/natyashastra/8/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "आङ्गिको वाचिकश्चैव ह्याहार्यः सात्त्विकस्तथा । ज्ञेयस्त्वभिनयो विप्राः चतुर्धा परिकल्पितः ॥ ९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Brahmins, this Histrionic Representation is known to be fourfold: Gestures (āṅgika), Words, (vācika) Dresses and Make-up (āhārya) and the Sattva."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/10",
+      "url": "https://www.siva.sh/natyashastra/8/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "सात्त्विकः पूर्वमुक्तस्तु भावैश्च सहितो मया । अङ्गाभिनयमेवादौ गदतो मे निबोधत ॥ १०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of these, the Sattva has been described before, along with the States; now listen first of all above the Gestures."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/11",
+      "url": "https://www.siva.sh/natyashastra/8/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "त्रिविधस्त्वाङ्गिको द्य्नेयः शारीरो मुखजस्तथा । तथा चेष्टाकृतश्चैव शाखाङ्गोपाङ्गसंयुतः ॥ ११॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Gesture is of three kinds, viz. that of the limbs (śārira), that of the face (mukhaja) and that related to [different], movements of the entire body (ceṣṭākṛta) including the Śākhā, the Aṅga and the Upāṅga."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/12",
+      "url": "https://www.siva.sh/natyashastra/8/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "शिरोहस्तकटीदक्षः पार्श्वपादसमन्वितः । अङ्गप्रत्यङ्गसंयुक्तः षडङ्गो नाट्यसंग्रहः ॥ १२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Dramatic performance in its entirety relates to the six limbs including the major and the minor ones, such as head, hands, lips, breast, sides and feet."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/13",
+      "url": "https://www.siva.sh/natyashastra/8/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "तस्य शिरोहस्तोरःपार्श्वकटीपादतः षडङ्गानि । नेत्रभ्रूनासाधरकपोलचिबुकान्युपाङ्गानि ॥ १३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The six major limbs (aṅga) are head, hands, breast, sides, waist and feet, and the (six) minor limbs (upāṅga) are eyes, eyebrows, nose, lower lip and chin."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/14",
+      "url": "https://www.siva.sh/natyashastra/8/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "अस्य शाखा च नृत्तं च तथैवाङ्कुर एव च । वस्तून्यभिनयस्येह विज्ञेयानि प्रयोक्तृभिः ॥ १४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Producers of plays should reckon the Śākhā, dance (nṛtta) and the Aṅkura as the three aspects of the Histrionic Representation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/15",
+      "url": "https://www.siva.sh/natyashastra/8/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "आङ्गिकस्तु भवेच्छाखा ह्यङ्कुरः सूचना भवेत् । अङ्गहारविनिष्पन्नं नृत्तं तु करणाश्रयम् ॥ १५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Gestures are called the Śākhā; pantomiming through them is the Aṅkura and that which is based on the Karaṇas and consists of the Aṅgahāras is called dance (nṛtta)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/16",
+      "url": "https://www.siva.sh/natyashastra/8/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "मुखजेऽभिनये विप्रा!  नानाभावरसाश्रये । शिरसः प्रथमं कर्म गदतो मे निबोधत  ॥ १६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Brahmins, listen first of all about the different gestures of the head, which are included in the facial gestures and which support many Sentiments (rasa) and States (bhāva)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/17",
+      "url": "https://www.siva.sh/natyashastra/8/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "आकम्पितं कम्पितं च धूतं विधुतमेव च । परिवाहितमाधूतमवधूतं तथाञ्चितम् ॥ १७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ākampita, Kampita, Dhūta, and Vidhuta, Parivāhita, Ādhūta, Avadhūta, and Añcita,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/18",
+      "url": "https://www.siva.sh/natyashastra/8/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "निहञ्चितं परावृत्तमुत्क्षिप्तं चाप्यधोगतम् । लोलितं चैव विज्ञेयं त्रयोदशविधं शिरः ॥ १८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Nihañcita, Parāvṛtta, Utkṣipta, Adhogata, and Lolita are to be understood as well, making the head gestures of thirteen kinds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/19",
+      "url": "https://www.siva.sh/natyashastra/8/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "शनैराकम्पनादूर्ध्वमधश्चाकम्पितं भवेत् । द्रुतं तदेव बहुशः कम्पितं कम्पितं शिरः ॥ १९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ākampita: Moving the head slowly up and down is called the Ākampita. Kampita: When the movements in the Ākampita head are quick and copious the same is called Kampita."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/20",
+      "url": "https://www.siva.sh/natyashastra/8/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "ऋजुस्थितस्य चोर्ध्वाधः क्षेपादाकम्पितं भवेत् । बहुशश्चलितं यच्च तत्कम्पितमिहोच्यते ॥ २०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kampita: When the movements in the Ākampita head are quick and copious the same is called Kampita."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/21",
+      "url": "https://www.siva.sh/natyashastra/8/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "संज्ञोपदेशपृच्छासु स्वभावाभाषणे तथा । निर्देशावाहने चैव भवेदाकम्पितं शिरः ॥ २१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " (Uses): The Ākampita head is to be applied in giving a hint, teaching, questioning, addressing in an ordinary way (lit. naturally), and giving an order."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/22",
+      "url": "https://www.siva.sh/natyashastra/8/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "रोषे वितर्के विज्ञाने प्रतिज्ञानेऽथ तर्जने । प्रश्नातिशयवाक्येषु शिरः कम्पितमिष्यते ॥ २२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Kampita head is applicable (lit. desired) in anger, argument, understanding, asserting, threatening, sickness and intolerance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/23",
+      "url": "https://www.siva.sh/natyashastra/8/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "शिरसो रेचनं यत्तु शनैस्तद् धुतमिष्यते । द्रुतमारेचनादेतद्विधुतं तु भवेच्छिरः॥२३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dhuta and Vidhuta: A slow movement of the head is called the Dhuta, and when this movement is quick, it is called the Vidhuta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/24",
+      "url": "https://www.siva.sh/natyashastra/8/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "अनीप्सिते विषादे च विस्मये प्रत्ययं तथा । पार्श्वावलोकने शून्ये प्रतिषेधे धुतं शिरः ॥ २४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Uses): The Dhuta head is applicable in unwillingness, sadness, astonishment, confidence, looking sideways, emptiness and forbidding."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/25",
+      "url": "https://www.siva.sh/natyashastra/8/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "शीतग्रस्ते भयार्ते च त्रासिते ज्वरिते तथा । पीतमात्रे तथा मद्ये विधुतं तु भवेच्छिरः ॥ २५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Vidhuta head is to be applied in an attack of cold, terror, panic, fever and the first stage of drinking."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/26",
+      "url": "https://www.siva.sh/natyashastra/8/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "पर्यायशः पार्श्वगतं शिरः  स्यात्  परिवाहितम्  । आधूतमुच्यते तिर्यक् सकृदुद्वाहितं तु यत् ॥ २६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Parivāhita and Udvāhita: When the head is alternately turned to the two sides it is called Parivāhita, and when it is once turned upwards it is known as Udvāhita."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/27",
+      "url": "https://www.siva.sh/natyashastra/8/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "साधने विस्मये हर्षे स्मिते चामर्षिते तथा । विचारे विहृते चैव लीलायां परिवाहितम् ॥ २७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Uses): The Parivāhita head is applicable in demonstration, surprise, joy, remembering, intolerance, cogitation, concealment and [amorous] sporting."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/28",
+      "url": "https://www.siva.sh/natyashastra/8/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "गर्वेच्छादर्शने चैव पार्श्वस्थोर्ध्वनिरीक्षणे आधुतं तु शिरो ज्ञेयमात्मसम्भावनादिषु ॥ २८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " The Udvāhita head is to be applied in pride, showing height, looking high up, self-esteem and the like."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/29",
+      "url": "https://www.siva.sh/natyashastra/8/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "यदधः सकृदाक्षिप्तमवधूतं तु तच्छिरः । सन्देशावाहनालापसंज्ञादिषु नदिष्यते ॥ २९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Avadhuta: When the head is lowered once after turning it up it is called Avadhuta. (Uses): It is to be applied in [communicating] a message, invoking [a deity], conversation and beckoning [one to come near]."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/30",
+      "url": "https://www.siva.sh/natyashastra/8/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "किञ्चित्  पार्श्वनतग्रीवं शिरो विज्ञेयमञ्चितम् । व्याधिते मूर्छिते मत्ते चिन्तायां हनुधारणम् ॥ ३०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Añcita: When the neck is slightly bent on one side the Añcita head is the result. (Uses) It is applicable in sickness, swoon, intoxication, anxiety and sorrow."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/31",
+      "url": "https://www.siva.sh/natyashastra/8/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "उत्क्षिपांसावसक्तं यत्कुञ्चितभ्रूलतं शिरः । निहञ्चितं  तु  विज्ञेयं  स्त्रीणामेतत् प्रयोजयेत् ॥ ३१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Nihañcita: When two shoulders are raised up the neck bent on one side, the Nihañcita head is produced. (Uses): It is to be used by women in pride,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/32",
+      "url": "https://www.siva.sh/natyashastra/8/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "गर्वे माने विलासे च बिव्वोके किलकिञ्चिते । मोट्टायिते  कुट्टमिते स्तम्भमाने निहञ्चितम् ॥ ३२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Uses): It is to be used by women in pride, Amorousness (vilāsa), Light-heartedness (lalita) Affected Indifference, (bibboka), Hysterical Mood, (kilakiñcita), Silent Expression of Affection (moṭṭāyita), Pretended anger, (kuṭṭamita), Paralysis and Jealous anger (māna)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/33",
+      "url": "https://www.siva.sh/natyashastra/8/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "परावृत्तानुकरणात् परावृत्तमिहोच्यते । तत् स्यान्मुखापहरणे पृष्ठतः प्रेक्षणादिषु ॥ ३३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Parāvṛtta: When the face is turned round, the Parāvṛtta head is the result. (Uses): It is to be used in turning away the face and looking back and the like."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/34",
+      "url": "https://www.siva.sh/natyashastra/8/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "उत्क्षिप्तं चापि  विज्ञेयमुन्मुखावस्थितं शिरः  । प्रांशुदिव्यास्त्रयोगेषु  स्यादुत्क्षिप्तं प्रयोगतः ॥ ३४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Utkṣipta: When the face remains is raised up, the Utkṣipta head is the result. (Uses): It is used to indicate lofty objects and application of divine weapons."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/35",
+      "url": "https://www.siva.sh/natyashastra/8/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "अधोमुखं स्थितं चापि बुधाः  प्राहुरधोगतम् । लज्जायां च प्रणामे च दुःखे चाधोगतं शिरः ॥ ३५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Adhogata: The head with the face looking downwards is called Adhogata. (Uses): It is used in shame, bowing [in salutation] and sorrow."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/36",
+      "url": "https://www.siva.sh/natyashastra/8/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "सर्वतो भ्रमणाच्चैव शिरः स्यात् परिलोलितम् । मूर्च्छाव्याधिमदावेशग्रहनिद्रादिषु स्मृतम् ॥३६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Parilolita: When the head is moving on all sides, it is called Parilolita. (Uses): It is used in fainting, sickness, power of intoxication being possessed by an evil spirit, drowsiness and the like."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/37",
+      "url": "https://www.siva.sh/natyashastra/8/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "ऋजुस्वभावसंस्थानं प्राकृतं तु स्वभावजम् । मंगल्याध्ययनध्यानस्वभावजयकर्मसु ॥ ३७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Besides these there are many other gestures of the head, which are based on popular acting. These are to be used according to the popular practice (lit. nature)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/38",
+      "url": "https://www.siva.sh/natyashastra/8/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "एभ्योऽन्ये बहवो भेदा लोकाभिनयसंश्रिताः । ते च लोकस्वभावेन प्रयोक्तव्या प्रयोक्तृभिः ॥ ३८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In addition to these, there are many other variations of gestures, based on the conventions of daily life. These should be performed by actors in accordance with the natural behavior of people."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/39",
+      "url": "https://www.siva.sh/natyashastra/8/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "त्रयोदशविधं ह्येतच्छिरःकर्म मयोदितम् । अतः परं प्रवक्ष्यामि दृष्टीनामिह लक्षणम् ॥ ३९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I have spoken about the thirteen gestures of the head. Now I shall discuss the characteristics of the Glances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/40",
+      "url": "https://www.siva.sh/natyashastra/8/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "कान्ता भयानका हास्या करुणा चाद्भुता तथा । रौद्रो वीरा च बीभत्सा विज्ञेया रसदृष्टयः ॥ ४०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Glances expressing the Sentiments are Kāntā, Bhayānakā, Hāsyā, Karuṇā, Adbhutā, Raudrī, Vīrā, and Bībhatsā."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/41",
+      "url": "https://www.siva.sh/natyashastra/8/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "स्निग्धा हृष्टा च दीना च क्रुद्धा दृप्ता भयान्विता । जुगुप्सिता विस्मिता च स्थायिभावेषु  दृष्टयः ॥ ४१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Glances to be used in the Dominant States are Snigdhā, Hṛṣṭā, Dīnā, Kruddhā, Dṛptā, Bhayānvitā, Jugupsitā and Vismitā."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/42",
+      "url": "https://www.siva.sh/natyashastra/8/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "शून्या च मलिना चैव  श्रान्ता लज्जान्विता तथा । ग्लाना  च  शङ्किता चैव विषण्णा मुकुला तथा ॥ ४२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Glances to be used in the Transitory States such as Śūnyā, Malinā, Śrāntā, Lajjānvitā, Glānā, Śaṅkitā, Viṣaṇṇā, Muktā,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/43",
+      "url": "https://www.siva.sh/natyashastra/8/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "कुञ्चिता चाभितप्ता च जिह्मा सललिता  तथा  । वितर्कितार्धमुकुला विभ्रान्ता विलुप्ता तथा ॥ ४३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kuñcitā, Abhitaptā, Jihmā, Lalitā, Vitarkitā, Ardhamukulā, Vibhrāntā, Viplutā,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/44",
+      "url": "https://www.siva.sh/natyashastra/8/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "आकेकरा  विकोशा च त्रस्ता च मदिरा  तथा । षट्त्रिंशद् दृष्टयो ह्येता तासु नाट्यं प्रतिष्ठितम् ॥ ४४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Ākekarā, Vikośā, Trastā and Madira, make up their number thirty-six."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/45",
+      "url": "https://www.siva.sh/natyashastra/8/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "अस्य दृष्टिविधानस्य नानाभावरसाश्रयम्  । लक्षणं सम्प्रवक्ष्यमि यथाकर्म प्रयोगतः ॥  ४५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " I shall now explain the characteristics of these Glances in connexion with the various Sentiments and the States, and shall describe their functions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/46",
+      "url": "https://www.siva.sh/natyashastra/8/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "हर्षप्रसादजनिता कान्तात्यर्थं  समन्यथा । सभ्रूक्षेपकटाक्षा च श‍ृङ्गारे दृष्टिरिक्ष्यते ॥ ४६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kāntā: When with a feeling of love a person contracts his eyebrows and castes a sidelong look, he is said to have a Kāntā (pleasing) Glance which has its origin in joy and pleasure. It is used in the Erotic Sentiment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/47",
+      "url": "https://www.siva.sh/natyashastra/8/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "प्रोद्वृत्तनिष्टब्धपुटा स्फुरदुद्वृत्ततारका । दृष्टिर्भयानाकात्यर्थं भीता ज्ञेया भयानके ॥ ४७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bhayānakā: The Glance in which the eyelids are drawn up and fixed, and the eyeballs are gleaming and turning up is called Bhayānakā (terrible). It indicates a great fear and is used in the Terrible Sentiment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/48",
+      "url": "https://www.siva.sh/natyashastra/8/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "क्रमादाकुञ्चितपुटा विभ्रान्ताकुलतारका । हास्या दृष्टिस्तु  कर्तव्या कुहकाभिनयं प्रति  ॥ ४८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hāsyā: In the Hāsyā (smiling) Glance the two eyelids are by turns contracted, and they open with the eyeballs moving and slightly visible; it should be used in representing jugglery."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/49",
+      "url": "https://www.siva.sh/natyashastra/8/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "पतितोर्ध्वपुटा सास्रा मन्युमन्थरतारका । नासाग्रानुगता दृष्टिः करुणा करुणे रसे ॥ ४९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Karuṇā: The Glance in which the upper eyelid has descended, the eyeball is at rest due to mental agony, and the gaze is fixed at the tip of the nose, and there is tear, is called Karuṇā (pathetic)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/50",
+      "url": "https://www.siva.sh/natyashastra/8/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "या त्वाकुञ्चितपक्ष्माग्रा साश्चर्योद्धत्ततारका । सौम्या विकसितान्ता  च  साद्भुता दृष्टिरद्भुते॥ ५०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Adbhutā: The Glance in which eyelashes are slightly curved at the end, eyeballs are raised in wonder, and the eyes are charmingly windened till the end, is called the Adbhutā (of wonder)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/51",
+      "url": "https://www.siva.sh/natyashastra/8/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "क्रूरा  रूक्षारुणोद्वृतनिष्टब्धपुटतारका । भ्रुकुटीकुटिला दृष्टिः रौद्रे रौद्री रसा स्मृता ॥ ५१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Raudrī: The pitiless Glance in which the eyeballs are rough, red, raised, and the eyelids are still and the eyebrows knitted, is called Raudrī (cruel), and it is used in the Furious Sentiment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/52",
+      "url": "https://www.siva.sh/natyashastra/8/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "दीप्ता विकसिता क्षुब्धा गम्भीरा समतारका । उत्फुल्लमध्या दृष्टिस्तु वीरा वीररसाश्रया ॥ ५२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vīrā: The Glance which is bright, fully open, agitated, serious, and in which eyeballs are at the centre of the eye (lit. leyel) is called Vīrā (heroic), and it is used in the Heroic Sentiment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/53",
+      "url": "https://www.siva.sh/natyashastra/8/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "निकुञ्चितपुटापाङ्गा घूर्णोपप्लुततारका । संश्लिष्टस्थिरपक्ष्मा च बीभत्सा दृष्टिरिष्यते ॥ ५३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bībhatsā: The Glance in which the cornets of the eyes are nearly covered by eyelids, the eyeballs arc disturbed in disgust and the eyelashes are still and close to each other, is called Bībhatsā (odious)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/54",
+      "url": "https://www.siva.sh/natyashastra/8/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "नासाग्रसक्ता निमिषा तथाधोभागचारिणी । आकेकरपुटा शान्ते शान्ता दृष्टिर्भवेदसौ ॥ ५४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the gaze is fixed on the tip of the nose, with occasional blinking and a downward movement, and when the eyelids are slightly contracted, such a gaze is called Śāntā (the calm or serene gaze)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/55",
+      "url": "https://www.siva.sh/natyashastra/8/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "रसजा दृष्टयो ह्येता विज्ञेया लक्षणान्विता । अतः परं प्रवक्ष्यामि स्थायिभावसमाश्रयाः ॥ ५५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Glances defined here are known to occur in relation to the Sentiments. I shall now explain the Glances relating to the Dominant States."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/56",
+      "url": "https://www.siva.sh/natyashastra/8/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "व्याकोशमध्या मधुरा स्थितताराभिलाषिणी । सानन्दाश्रुप्लुता दृष्टिः स्निग्धेयं रतिभावजा ॥ ५६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Snigdhā: The Glance which is not much widened (lit. medium widened), is sweet, and in which eyeballs are still, and there are tears of joy, is called Snigdhā (loving); it is used in love (lit. grows out of love)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/57",
+      "url": "https://www.siva.sh/natyashastra/8/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "चला हसितगर्भा च विशत्तारानिमेषिणी । किञ्चिदाकुञ्चिता दृष्टिः हृष्टा हासे प्रकीर्तिता ॥ ५७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hṛṣtā: The Glance which is moving, slightly bent and in which eyeballs are not wholly visible (lit. entering), and there is winking, is called Hṛṣtā (joyful); it is used in laughter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/58",
+      "url": "https://www.siva.sh/natyashastra/8/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "अवस्रस्तोत्तरपुटा किञ्चित्सरंब्धतारका । मन्दसञ्चारिणी दीना सा शोके दृष्टिरिष्यते ॥ ५८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dīnā: The Glance in which the lower eyelid is slightly fallen, eyeballs are slightly swollen, and which is moving very slowly, is called Dīnā (pitiable); it is used in sorrow."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/59",
+      "url": "https://www.siva.sh/natyashastra/8/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "रूक्षा स्थिरोद्धतपुटा निष्टब्धोद्धृत्ततारका । कुटिला भ्रुकुटिर्दृष्टिः क्रुद्धा क्रोधे विधीयते ॥ ५९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kruddhā: The rough Glance in which eyelids are motionless and drawn up, eyeballs are immobile and turned up, and the eyebrows are knitted, is called Kruddhā (angry); it is used in anger."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/60",
+      "url": "https://www.siva.sh/natyashastra/8/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "संस्थिते तार्के यस्याः स्थिता विकसिता तथा । सत्त्वमुद्गिरती दृप्ता दृष्टिरुत्साहसंभवा ॥ ६०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dṛptā: The steady and widely opened Glance in which eyeballs are motionless, and which shows forth (lit. emits) prowess is called Dṛptā (haughty); it is used in showing energy (lit. grows out of energy)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/61",
+      "url": "https://www.siva.sh/natyashastra/8/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "विस्फारितोभयपुटा भयकम्पिततारका । निष्क्रान्तमध्या दृष्टिस्तु भयभावे भयान्विता ॥ ६१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bhayānvita: The Glance in which the eyes are widely opened, the eyeballs are mobile in fear and are away from the centre [of the eye], is called Bhayānvitā (awestricken); it is used in fear."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/62",
+      "url": "https://www.siva.sh/natyashastra/8/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "संकोचितपुटाध्यामा दृष्टिर्मीलिततारका  । पक्ष्मोद्देशात् समुद्विग्ना जुगुप्सायां जुगुप्सिता ॥ ६२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Jugupsitā: The Glance in which eyelids are contracted but not joined together, and the eyeballs are covered and are turning away from the object coming in view (lit. the place in view) is called Jugupsitā (disgusting); it is used in disgust."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/63",
+      "url": "https://www.siva.sh/natyashastra/8/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "भृशमुद्वृत्ततारा च नष्टोभयपुटान्विता । समा विकसिता दृष्टिर्विस्मिता विस्मये स्मृता ॥ ६३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vismitā: The level Glance which is fully blown and in which eyeballs are throughly turned up and the two eyelids are motionless, is called Vismitā (astonished); it is used in astonishment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/64",
+      "url": "https://www.siva.sh/natyashastra/8/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "स्थायिभावाश्रया ह्येता विज्ञेयाः दृष्टयो बुधैः । संचारिणीनां दृष्टीनां सम्प्रवक्ष्यामि लक्षणम् ॥ ६४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These are the Glances relating to the Dominant States, that I have just defined. I shall now explain the characteristics of the Glances in the Transitory States."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/65",
+      "url": "https://www.siva.sh/natyashastra/8/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "समतारा समपुटा निष्कम्पा शून्यदर्शना  । बाह्यार्थाग्राहिणी ध्यामा शून्या दृष्टिः प्रकीर्तिता ॥ ६५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Śūnyā: The Glance which is weak and motionless and in which the eyeballs and the eyelids are in ordinary position (lit. level), and which turns to the space and is not attentive to external objects is called Śūnyā (vacant)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/66",
+      "url": "https://www.siva.sh/natyashastra/8/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "प्रस्पन्दमानपक्ष्माग्रा नात्यर्थमुकुलैः पुटैः । मलिनान्ता च मलिना दृष्टिर्विस्मिततारका ॥ ६६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Malinā: The Glance in which ends of the eyelashes are not shaking and ends of the eyes are pale, and which is characterised very much by half-shut eyelids, is called Malinā (pale)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/67",
+      "url": "https://www.siva.sh/natyashastra/8/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "श्रमप्रम्लापितपुटा क्षामा कुञ्चितलोचना । सन्ना पतिततारा च श्रान्ता दृष्टिः प्रकीर्तिता ॥ ६७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Śrāntā: The resting Glance in which eyelids have been let down due to fatigue, corners of the eyes are narrowed, and the eyeballs are fallen, is called Śrāntā (tired)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/68",
+      "url": "https://www.siva.sh/natyashastra/8/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "किञ्चिदञ्चितपक्ष्माग्रा पतितोर्ध्वपुटा ह्रिया । त्रपाधोगततारा च दृष्टिर्लज्जान्विता तु सा ॥ ६८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Lajjānvitā: The Glance in which ends of the eyelashes are slightly bent, the upper eyelid is descending in shyness, the eyeballs are lowered due to shame, is called Lajjānvitā (bashful)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/69",
+      "url": "https://www.siva.sh/natyashastra/8/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "म्लानभ्रुपुटपक्ष्मा या शिथिला मन्दचारिणी । क्रमप्रवृष्टतारा च ग्लाना दृष्टिस्तु सा स्मृता॥६९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Glānā: The languid Glance in which the eyebrows and the eyelashes are slowly moving and eyeballs are covered [under the eyelids] due to fatigue, is called Glānā (lazy)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/70",
+      "url": "https://www.siva.sh/natyashastra/8/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "किञ्चिच्चला स्थिरा किञ्चिदुद्गता तिर्यगायता । गूढा चकिततारा  च शङ्किता दृष्टिरिष्यते॥७०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Śaṅkitā: The concealed Glance which is once moved, and once at rest, slightly raised, obliquely open and in which the eyeballs are timid, is Śaṅkitā (apprehensive)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/71",
+      "url": "https://www.siva.sh/natyashastra/8/71",
+      "position": 71,
+      "inLanguage": "sa",
+      "text": "विषादविस्तीर्णपुटा पर्यस्तान्ता निमेषिणी । किञ्चिन्निष्टब्धतारा च कार्या दृष्टीर्विषादिनी ॥ ७१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Viṣaṇṇā: The bewildered Glance in which eyelids are down wide apart in dejection, and there is no winking and the eyeballs are slightly motionless, is called Viṣaṇṇā (dejected)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/72",
+      "url": "https://www.siva.sh/natyashastra/8/72",
+      "position": 72,
+      "inLanguage": "sa",
+      "text": "स्फुरदाश्लिष्टपक्ष्माग्रा मुकुलोर्ध्वपुटाञ्चिता । सुखोन्मीलिततारा च मुकुला दृष्टिरिष्यते॥७२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Mukulā: The Glance in which eyelashes are slightly trembling, the upper eyelids are of the Mukula type and the eyeballs are opened in happiness, is called Mukulā."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/73",
+      "url": "https://www.siva.sh/natyashastra/8/73",
+      "position": 73,
+      "inLanguage": "sa",
+      "text": "आनिकुञ्चितपक्ष्माग्रा पुटैराकुञ्चितैस्तथा । संनिकुञ्चिततारा च कुञ्चिता दृष्टिरिष्यते ॥ ७३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kuñcitā: The Glance in which ends of eyelashes are bent due to the eyelids being contracted and the eyeballs are also contracted, is called Kuñcitā (contracted)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/74",
+      "url": "https://www.siva.sh/natyashastra/8/74",
+      "position": 74,
+      "inLanguage": "sa",
+      "text": "मन्दायमानतारा या पुटैः प्रचलितैस्तथा । सन्तापोपप्लुता दृष्टिरभितप्ता तु सव्यथा ॥ ७४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Abhitaptā: The Glance in which the eyeballs are slowly moving due to the movement of the eyelids, and which indicates much distress and pain, is called Abhitaptā (distressed)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/75",
+      "url": "https://www.siva.sh/natyashastra/8/75",
+      "position": 75,
+      "inLanguage": "sa",
+      "text": "लम्बिताकुञ्चितपुटा शनैस्तिर्यङ्‍ निरीक्षिणी । निगूढा गूढतारा च जिह्मा दृष्टिरुदाहृता ॥ ७५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Jihmā: The Glance in which the eyelids are hanging down and slightly contracted and the eyeballs are concealed, and which casts itself obliquely and slyly is called Jihmā (crooked)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/76",
+      "url": "https://www.siva.sh/natyashastra/8/76",
+      "position": 76,
+      "inLanguage": "sa",
+      "text": "मधुराकुञ्चितान्ता च सभ्रूक्षेपा च सस्मिता । सममन्यविकारा च दृष्टिः सा ललिता स्मृता ॥ ७६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Lalitā: The Glance which is sweet, and contracted at the end [of the eye] and which is smiling and has movement of the eyebrows, and shows signs of love is called Lalitā (amorous)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/77",
+      "url": "https://www.siva.sh/natyashastra/8/77",
+      "position": 77,
+      "inLanguage": "sa",
+      "text": "वितर्कोद्वर्तितपुटा तथैवोत्फुल्लतारका । अधोगतविचारा च दृष्टिरेषा वितर्किता॥७७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vitarkitā: The Glance in which the eyelids are turned up for guessing, the eyeballs are full blown and moving downwards is called the Vitarkitā (conjecturing)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/78",
+      "url": "https://www.siva.sh/natyashastra/8/78",
+      "position": 78,
+      "inLanguage": "sa",
+      "text": "अर्धव्याकोशपक्ष्मा च ह्लादार्धमुकुलैः पुटैः । स्मितार्शमुकुला दृष्टिः किञ्चिल्लुलिततारका ॥ ७८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ardhamukulā: The Glance in which owing to joy the eyelids are of the Ardhamukulā: type, the eyeballs are half-blown and slightly mobile is called Ardhamukulā."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/79",
+      "url": "https://www.siva.sh/natyashastra/8/79",
+      "position": 79,
+      "inLanguage": "sa",
+      "text": "अनवस्थिततारा च विभ्रान्ताकुलदर्शना । विस्तीर्णोत्फुल्लमध्या च विभ्रान्ता दृष्टिरुच्यते ॥ ७९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Vibhrāntā: The Glance in which the eyeballs are moving and so are the eyelids, and the middle [of the eye] is wide open and full-blown, is called Vibhrāntā (confused)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/80",
+      "url": "https://www.siva.sh/natyashastra/8/80",
+      "position": 80,
+      "inLanguage": "sa",
+      "text": "पुटौ प्रस्फुरितौ यस्य निष्टब्धौ पतितौ पुनः । विलुप्तोद्वृत्ततारा च दृष्टिरेषा तु विप्लुता ॥ ८०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Viplutā: The Glance in which the eyelids [first] tremble and then become motionless and the eyeballs are [again] disturbed, is called Viplutā (disturbed)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/81",
+      "url": "https://www.siva.sh/natyashastra/8/81",
+      "position": 81,
+      "inLanguage": "sa",
+      "text": "आकुञ्चितपुटापाङ्गा सङ्गतार्धनिमेषिणी । मुहुर्व्यावृत्ततारा च दृष्टिराकेकरा स्मृता ॥ ८१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ākekarā: The Glance in which the eyelids and the corner of the eyes are slightly contracted and joined together, and is half-winking, and the eyeballs are repeatedly turning up, is called Ākekarā (half-shut)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/82",
+      "url": "https://www.siva.sh/natyashastra/8/82",
+      "position": 82,
+      "inLanguage": "sa",
+      "text": "विकोशितोभयपुटा प्रोत्फुल्ला चानिमेषिणी । अनवस्थितसञ्चारा विकोशा दृष्टिरुच्यते ॥ ८२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vikośā: The joyful Glance in which the two eyelids are wide open and there is no winking and the eyeballs are not immobile, is called Vikośā (full blown)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/83",
+      "url": "https://www.siva.sh/natyashastra/8/83",
+      "position": 83,
+      "inLanguage": "sa",
+      "text": "त्रासोद्वृत्तपुटा या तु तथोत्कम्पिततारका । सन्त्रासोत्फुल्लमध्या च त्रस्ता दृष्टिरुदाहृता ॥ ८३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Trastā: The Glance in which the eyelids are drawn up in fear, the eyeballs are trembling and the middle of the eye is full-blown due to panic, is called Trastā (frightened)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/84",
+      "url": "https://www.siva.sh/natyashastra/8/84",
+      "position": 84,
+      "inLanguage": "sa",
+      "text": "आघुर्णमानमध्या या क्षामान्ताञ्चितलोचना । दृष्टिर्विकसितापाङ्गा मदिरा तरुणे मदे ॥ ८४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Madirā: The Glance in which the middle of the eye is rolling, the ends of the eyes are thin, the eyes are bent, and the corners of the eyes are fully widened, is called Madirā (intoxicated). It is to be used in representing light intoxication."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/85",
+      "url": "https://www.siva.sh/natyashastra/8/85",
+      "position": 85,
+      "inLanguage": "sa",
+      "text": "किञ्चिदाकुऽचितपुटा ह्यनवस्थिततारका । तथा चलितपक्ष्मा च दृष्टिर्मध्यमदे भवेत् ॥ ८५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " In medium intoxication this Glance should have its eyelids slightly contracted, the eyeballs and and the eyelashes slightly mobile."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/86",
+      "url": "https://www.siva.sh/natyashastra/8/86",
+      "position": 86,
+      "inLanguage": "sa",
+      "text": "सनिमेषानिमेषा च किञ्चिद् दर्शिततारका । अधोभागचरी दृष्टिरधमे तु मदे स्मृता ॥ ८६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In excessive (lit. the worst) intoxication the Glance should have [either too] much winking or no winking at all, and the eyeballs in it should be slightly visible, and it (the look) should be turned downwards."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/87",
+      "url": "https://www.siva.sh/natyashastra/8/87",
+      "position": 87,
+      "inLanguage": "sa",
+      "text": "इत्येवं लक्षिता ह्येता षटत्रिंशद् दृष्टयो मया । रसजा सहजाश्चासां विनियोगं निबोधत ॥ ८७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " These are the thirty-six Glances due to the Sentiments and the Dominant States described by me. Now listen about their uses."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/88",
+      "url": "https://www.siva.sh/natyashastra/8/88",
+      "position": 88,
+      "inLanguage": "sa",
+      "text": "रसजास्स्तु रसेष्वेव स्थायिषु स्थायिदृष्टयः । श‍ृणुत व्यभिचारिण्यः सञ्चारिषु यथास्थिताः ॥ ८८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Glances due to the Sentiments are to be used in representing them, while Glances due to the Dominant (States) should be used in expressing these. Now listen about the uses of Glances due to the Transitory States in representing these (States)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/89",
+      "url": "https://www.siva.sh/natyashastra/8/89",
+      "position": 89,
+      "inLanguage": "sa",
+      "text": "शून्या दृष्टिस्तु चिन्तायां स्तम्भे चापि प्रकीर्तिता । निर्वेदे चापि मलिना वैवर्ण्ये च विधीयते ॥ ८९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Śūnyā (vacant) gaze is prescribed in states of anxiety and paralysis (motionlessness). The Malinā (pale) gaze is used in discouragement and change of color."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/90",
+      "url": "https://www.siva.sh/natyashastra/8/90",
+      "position": 90,
+      "inLanguage": "sa",
+      "text": "श्रान्ता श्रमार्ते स्वेदे च लजायां ललिता तथा । अपस्मारे तथा व्याधौ ग्लान्यां ग्लाना विधीयते ॥ ९०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Śrāntā (tired) gaze is prescribed in weariness and perspiration, and the Lalitā (amorous) gaze in shame. The Glānā (lazy) gaze is used in epilepsy, sickness, and weakness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/91",
+      "url": "https://www.siva.sh/natyashastra/8/91",
+      "position": 91,
+      "inLanguage": "sa",
+      "text": "शङ्कायां शङ्किता ज्ञेया विषादार्थे विषादिनी । निद्रास्वप्नसुखार्थेषु मुकुला दृष्टिरिष्यते ॥ ९१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Śaṅkitā (apprehensive) gaze is to be used in states of apprehension, and the Viṣaṇṇā (dejected) gaze in despair. The Mukulā (bud-like) gaze is prescribed for sleep, dreams, and happiness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/92",
+      "url": "https://www.siva.sh/natyashastra/8/92",
+      "position": 92,
+      "inLanguage": "sa",
+      "text": "कुञ्चितासूयितानिष्टदुष्प्रेक्षाक्षिव्यथाषु च । अभितप्ता च निर्वेदे ह्यभिघाताभितापयोः ॥ ९२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Kuñcitā (contracted) gaze is used in envy, undesirable objects, difficulty in seeing, and pain in the eyes. The Abhitaptā (distressed) gaze is applied in discouragement, accidental hurt, and affliction caused by distress."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/93",
+      "url": "https://www.siva.sh/natyashastra/8/93",
+      "position": 93,
+      "inLanguage": "sa",
+      "text": "जिह्मा दृष्टिरसूयायां जडतालस्ययोस्तथा । धृतौ हर्षे सललिता स्मृतौ तर्के च तर्किता ॥ ९३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Jihmā (crooked) gaze is used in envy, stupor, and indolence. The Lalitā (amorous) gaze is employed in contentment and joy. The Vitarkitā (conjecturing) gaze is used in recollection and deliberation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/94",
+      "url": "https://www.siva.sh/natyashastra/8/94",
+      "position": 94,
+      "inLanguage": "sa",
+      "text": "आह्लादिष्वर्धमुकुला गन्धस्पर्शसुखादिषु । विभ्रान्ता दृष्टिरावेगे सम्भ्रमे विभ्रमे तथा ॥ ९४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Ardhamukulā (half-bud-like) gaze is used in joy due to the experience of pleasant smell or touch. The Vibhrāntā (confused) gaze is employed in haste, agitation, and confusion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/95",
+      "url": "https://www.siva.sh/natyashastra/8/95",
+      "position": 95,
+      "inLanguage": "sa",
+      "text": "विलुप्ता चपलोन्माददुःखार्तिमरणादिषु । आकेकरा दुरालोके विच्छेदप्रेअक्षितेषु च ॥ ९५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Viplutā (disturbed) gaze is used in instability, madness, sorrow, affliction, and death. The Ākekarā (half-shut) gaze is used in looking at distant objects, separation, and during consecration."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/96",
+      "url": "https://www.siva.sh/natyashastra/8/96",
+      "position": 96,
+      "inLanguage": "sa",
+      "text": "विबोधगर्वामर्शौग्र्यमतिषु स्याद्विकोशिता । त्रस्ता त्रासे भवेद् दृष्टिर्मदिरा च मदेष्विति ॥ ९६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Vikośā (full-blown) gaze is used in awakening, arrogance, indignation, cruelty, and assurance. The Trastā (frightened) gaze is employed in fear, and the Madirā (intoxicated) gaze in intoxication."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/97",
+      "url": "https://www.siva.sh/natyashastra/8/97",
+      "position": 97,
+      "inLanguage": "sa",
+      "text": "षटत्रिंशद् दृष्टयो ह्येता यथावत् समुदाहृताः । रसजानां तु दृष्टीनां भावजानां तथैअव च ॥ ९७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These thirty-six gazes are described here accurately, and the gazes related to sentiments (rasas) and emotions are similarly explained."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/98",
+      "url": "https://www.siva.sh/natyashastra/8/98",
+      "position": 98,
+      "inLanguage": "sa",
+      "text": "तारापुटभ्रुवां कर्म गदतो मे निबोधत । भ्रमणं वलनं पातश्चलनं सम्प्रवेशनम् ॥ ९८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Listen now to the actions of the eyebrow, such as the circular motion, rolling, falling, shifting, and entering."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/99",
+      "url": "https://www.siva.sh/natyashastra/8/99",
+      "position": 99,
+      "inLanguage": "sa",
+      "text": " विवर्तनं समुद्वृत्तं निष्क्रामः प्राकृतं तथा । पुटान्तर्मण्डलावृत्तिस्तारयोर्भ्रमणं स्मृतम् ॥ ९९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vivartana, (turning sideways), Samudvṛtta (raising up), Niṣkrama (going out) and Prākṛta (natural). Bhramaṇa (moving round)—turning round the eyeballs at random."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/100",
+      "url": "https://www.siva.sh/natyashastra/8/100",
+      "position": 100,
+      "inLanguage": "sa",
+      "text": "वलनं गमनं त्र्यस्रं पातनं स्रस्तता तथा । चलनं कम्पनं ज्ञेयं प्रवेशोऽन्तःप्रवेशनम् ॥ १००॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Valana (turning)—moving (the eyeballs) obliquely. Pātana = Pāta (relaxing)—relaxation (of the eyeballs.) Calana (trembling)—tremor (of the eyeballs.) Saṃpraveśana = Praveśa (drawing inside)—drawing (the eyeballs) in."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/101",
+      "url": "https://www.siva.sh/natyashastra/8/101",
+      "position": 101,
+      "inLanguage": "sa",
+      "text": "विवर्तनं कटाक्षस्तु  समुद्वृत्तं समुन्नतिः । निष्क्रामो निर्गमः प्रोक्तः प्राकृतं तु स्वभावजम् ॥ १०१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vivartana (turning)—turning the eyeballs sideways in a sidelong glance. Samudvṛtta (raising up)—raising up of the eyeballs. Niṣkramaṇa (going out)—going out [as it were of the eyeballs.] Prākṛta (natural)—eyeballs in the natural (glance.)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/102",
+      "url": "https://www.siva.sh/natyashastra/8/102",
+      "position": 102,
+      "inLanguage": "sa",
+      "text": "अथैषां रसभावेषु विनियोगं निबोधत । भ्रमणं चलनोद्वृत्ते निष्क्रामो वीररौद्रयोः ॥ १०२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now listen about their uses in [different] Sentiments and States. Bhramaṇa (moving round), Valana (turning) and Samudvṛtta (raising of eyeballs)—in the Heroic and the Furious Sentiments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/103",
+      "url": "https://www.siva.sh/natyashastra/8/103",
+      "position": 103,
+      "inLanguage": "sa",
+      "text": "निष्क्रामणं संवलनं कर्तव्यं तु भयानके । हास्यबीभत्सयोश्चापि प्रवेशनमिहेष्यते ॥ १०३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Niṣkramaṇa (going out), and Valana (turning of the eyeballs)—in the Terrible Sentiment. Saṃpraveśana (drawing of the eyeball)—in the Comic and the Odious Sentiments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/104",
+      "url": "https://www.siva.sh/natyashastra/8/104",
+      "position": 104,
+      "inLanguage": "sa",
+      "text": "पातनं करुणे कार्यं निष्क्रामणमथाद्भुते । प्राकृतं शेषभावेषु श‍ृङ्गारे च विवर्तितम् ॥ १०४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pātana (relaxed eyeballs) in the Pathetic Sentiment. Niṣkramaṇa (going out of the eyeballs)—in the Marvellous Sentiment. Prākṛta (natural) eyeballs—in the remaining Sentiments (lit. States). Vivartana (turning sideways of the eyeball)—in the Erotic Sentiment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/105",
+      "url": "https://www.siva.sh/natyashastra/8/105",
+      "position": 105,
+      "inLanguage": "sa",
+      "text": "स्वभावसिद्धमेवैतत् कर्मं लोकक्रियाश्रयम् । एवं रसेषु भावेषु ताराकर्माणि योजयेत् ॥ १०५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These are the natures of eyeballs based on the popular practice. They are to be applied [suitably] to all the different States."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/106",
+      "url": "https://www.siva.sh/natyashastra/8/106",
+      "position": 106,
+      "inLanguage": "sa",
+      "text": "अथाऽत्रैव प्रवक्ष्यामि प्रकारन् दर्शनस्य तु । समं साचय्नुवृत्ते च ह्यालोकितविलोकिते ॥ १०६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I shall speak about the varieties of Glance in special relation of these (lit. there). These are of eight kinds, viz. Sama (level), Sācī (sidelong), Anuvṛtta (inspecting), Ālokita (casual), Vilokita (looking round),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/107",
+      "url": "https://www.siva.sh/natyashastra/8/107",
+      "position": 107,
+      "inLanguage": "sa",
+      "text": "प्रलोकितोल्लोकिते चाप्यवलोकितमेव च । समतारं च सौम्यं च यद्दृष्टं तत् समं स्मृतम् ॥ १०७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pralokita (carefully looking), Ullokita (looking up), and Avalokita (looking down).  Sama (level)—the eyeballs are in a level position and at rest."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/108",
+      "url": "https://www.siva.sh/natyashastra/8/108",
+      "position": 108,
+      "inLanguage": "sa",
+      "text": "पक्ष्मान्तरगततारं च त्र्यस्रं साचीकृतं तु तत् । रूपनिर्वर्णना युक्तमनुवृत्तमिति स्मृतम् ॥ १०८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sācī (side-long)—the eyeballs are covered by eyelashes. Anuvṛtta (inspecting)—Glance which carefully observes any form."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/109",
+      "url": "https://www.siva.sh/natyashastra/8/109",
+      "position": 109,
+      "inLanguage": "sa",
+      "text": "सहसा दर्शनं यत्  स्यात्तदालोकितमुच्यते । विलोकितं पृष्टतस्तु पार्श्वाभ्यां तु प्रलोकितम् ॥ १०९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ālokita (casual)—(the eyeballs) in suddenly seeing any object. Vilokita (looking round)—(eyeballs) in looking back. Pralokita (carefully looking)—turning (eyeballs) from side to side."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/110",
+      "url": "https://www.siva.sh/natyashastra/8/110",
+      "position": 110,
+      "inLanguage": "sa",
+      "text": "ऊर्ध्वमुल्लोकितं ज्ञेयमवलोकितमप्यधः । इत्येषु दर्शनविधिः सर्वभावरसाश्रयः ॥ ११०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ullokita (looking up)—(turning the eyeballs) upwards. Avalokita (looking down)—(turning the eyeballs) towards the ground.  These are the gestures of eyaballs in relation to all the Sentiments and the States."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/111",
+      "url": "https://www.siva.sh/natyashastra/8/111",
+      "position": 111,
+      "inLanguage": "sa",
+      "text": "ताराकृतोऽस्यानुगतं पुटकर्म निबोधत । उन्मेषश्च निमेषश्च प्रसृतं कुञ्चितं समम् ॥ १११॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now listen about the gestures of eyelids which follow the movements of eyeballs. They are: Unmeṣa (opening), Nimeṣa (closing), Prasṛta (expanding), Kuñcita (contracted), Sama (level),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/112",
+      "url": "https://www.siva.sh/natyashastra/8/112",
+      "position": 112,
+      "inLanguage": "sa",
+      "text": "विवर्तितं स स्फुरितं पिहितं सविताडितम् । विश्लेषः पुटयोर्यस्तु स तून्मेषः प्रकीर्तितः ॥ ११२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vivartita (raising up), Sphurita (throbbing), Pihita (resting), and Vitāḍita (driven).  Unmeṣa (opening)—separating the eyelids."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/113",
+      "url": "https://www.siva.sh/natyashastra/8/113",
+      "position": 113,
+      "inLanguage": "sa",
+      "text": "समागमो निमेषः स्यादायामः प्रसृतं भवेत् । आकुऽचितं कुञ्चितं स्यात्  समं स्वाभाविकं स्मृतम् ॥ ११३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Nimeṣa (closing)—bringing together the eyelids. Prasṛta (expanding)—separating the eyelids widely. Kuñcita (contracted)—contracting the eyelids. Sama (level)—eyelids in a natural position."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/114",
+      "url": "https://www.siva.sh/natyashastra/8/114",
+      "position": 114,
+      "inLanguage": "sa",
+      "text": " विवर्तितं समुद्वृत्तं स्फुरितं स्पन्दितं तथा । स्थगितं पिहितं प्रोक्तमाहतं तु विताडितम् ॥ ११४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vivartita (raising up)—raising up the eyelids. Sphurita (throbbing)—when the eyelids are throbbing. Pihita (resting)—when the eyelids are at rest (lit. closed). Vitāḍita (driven)—when the eyelids are struck [accidentally]."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/115",
+      "url": "https://www.siva.sh/natyashastra/8/115",
+      "position": 115,
+      "inLanguage": "sa",
+      "text": "अथैषं रसभावेषु विनियोगं निबोधत । क्रोधे विवर्तितं कार्यो निमेषोन्मेषणैः सह ॥ ११५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now listen about their uses in different Sentiments and States:  Vivartita (raising up)—in anger. Nimeṣa (closing)—in anger. Unmeṣa (opening)—in anger."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/116",
+      "url": "https://www.siva.sh/natyashastra/8/116",
+      "position": 116,
+      "inLanguage": "sa",
+      "text": " विस्मयार्थेषु हर्षे च वीरे च प्रसृतं स्मृतम् । अनिष्टदर्शने गन्धे रसे स्पर्शे च कुञ्चितम् ॥ ११६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Prasṛta (expanding)—in objects causing wonder, joy, and heroism. Kuñcita (contracted)—in seeing undesired objects. [sweet] scent, flavour and touch."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/117",
+      "url": "https://www.siva.sh/natyashastra/8/117",
+      "position": 117,
+      "inLanguage": "sa",
+      "text": "श‍ृङ्गारे च समं कार्यमीर्ष्यासु स्फुरितं तथा । सुप्तमूर्च्छितवातोष्णधूमवर्षाञ्जनार्तिषु ॥ ११७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sama (level)—in love. Sphurita (throbbing)—in jealousy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/118",
+      "url": "https://www.siva.sh/natyashastra/8/118",
+      "position": 118,
+      "inLanguage": "sa",
+      "text": "नेत्ररोगे च पिहितमभिघाते विताडितम् । इत्येवं रसभावेषु तारकापुटयोर्विधिः ॥ ११८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pihita (resting)—in dreaming, fainting, affliction due to storm, hot smoke, rains and collyrium and eye-disease. Vitāḍita (driven)—in accidental injury.  These are the uses of eyeballs and eyelids in expressing the Sentiments and the States."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/119",
+      "url": "https://www.siva.sh/natyashastra/8/119",
+      "position": 119,
+      "inLanguage": "sa",
+      "text": "कार्यानुगतमस्यैव भ्रुवोः कर्म निबोधत । उत्क्षेपः पातनश्चैव भ्रुकुटी चतुरं भ्रुवोः ॥११९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, listen about the gestures of eyebrows, which accord with those of the eyeballs and the eyelids. [They] are seven in number and are as follows: Utkṣepa (raising), Pātana (lowering), Bhrukuṭī (knitting), Catura (clever),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/120",
+      "url": "https://www.siva.sh/natyashastra/8/120",
+      "position": 120,
+      "inLanguage": "sa",
+      "text": "कुञ्चितं रेचितं चैव सहजं चेति सप्तधा । भ्रुवोरुन्नतिरुत्क्षेपः  सममेकैकशोऽपि वा॥१२०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kuñcita (contracted), Recita (moving) and Sahaja (natural).  Utkṣepa (raising)—raising of eyebrows simultaneously or one by one."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/121",
+      "url": "https://www.siva.sh/natyashastra/8/121",
+      "position": 121,
+      "inLanguage": "sa",
+      "text": "अनेनैव क्रमेणैव पातनं स्यादधोमुखम् । भ्रुवोर्मूलसमुत्क्षेपात् भ्रुकुटी परिकीर्तिता ॥ १२१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pātana (lowering)—lowering of eyebrows simultaneously or one by one. Bhrukuṭī (knitting)—raising the root of the eyebrows."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/122",
+      "url": "https://www.siva.sh/natyashastra/8/122",
+      "position": 122,
+      "inLanguage": "sa",
+      "text": "चतुरं किऽचिदुच्छ्वासान्मधुरायतया भ्रुवोः । एकस्या उभयोर्वापि मृदुभङ्गस्तु कुञ्चितम् ॥ १२२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Catura (clever)—slightly moving and excending (?) the eyebrows in a pleasing manner. Kuñcita (contracted)—slightly bending of eyebrows one by one or the both at once."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/123",
+      "url": "https://www.siva.sh/natyashastra/8/123",
+      "position": 123,
+      "inLanguage": "sa",
+      "text": "एकस्या एव ललितादुत्क्षेपाद्रेचितं भ्रुवः । सहजातं तु सहजं कर्म स्वाभाविकं स्मृतम् ॥ १२३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Recita (moving)—raising of one of the eyebrows in an amorous way. Sahaja (natural)—the position which the eyebrows maintain by nature."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/124",
+      "url": "https://www.siva.sh/natyashastra/8/124",
+      "position": 124,
+      "inLanguage": "sa",
+      "text": "अथैषां सम्प्रवक्ष्यामि रसभावप्रयोजनम् । कोपे वितर्के हेलायां लीलादौ सहजे तथा ॥ १२४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now I shall tell you about the purpose of the sentiments and emotions in these (acts), in anger, in doubt, in playfulness, in sport and the like, and in the natural (state)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/125",
+      "url": "https://www.siva.sh/natyashastra/8/125",
+      "position": 125,
+      "inLanguage": "sa",
+      "text": "श्रवणे दर्शने चैव भ्रुवमेकां समुत्क्षिपेत् । उत्क्षेपो विस्मये हर्षे रोषे चैअव द्वयोरपि ॥ १२५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Utkṣepa —in anger, deliberation, passion, sportiveness, in seeing and hearing only one eyebrow is raised, and in surprise, joy and violent anger both the eyebrows are raised up."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/126",
+      "url": "https://www.siva.sh/natyashastra/8/126",
+      "position": 126,
+      "inLanguage": "sa",
+      "text": "आसूयितजुगुप्सायां हास्ये घ्राणे च पातनम् । क्रोधस्थानेषु दीप्तेषु योजयेत् भ्रुकुटिं बुधः ॥ १२६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pātana (lowering)—in envy, disgust, smile, and smelling. Bhrukuṭī (knitting)—in objects of anger, dazzling light."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/127",
+      "url": "https://www.siva.sh/natyashastra/8/127",
+      "position": 127,
+      "inLanguage": "sa",
+      "text": "श‍ृङ्गारे ललिते सौम्ये सुखे स्पर्शे प्रबोधने । एवं विधेषु भावेषु चतुरं तु प्रयोजयेत् ॥ १२७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Catura (clever)—in love, sportiveness, pleasing [object], [pleasing] touch and awakening."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/128",
+      "url": "https://www.siva.sh/natyashastra/8/128",
+      "position": 128,
+      "inLanguage": "sa",
+      "text": "स्त्रीपुरुषयोश्च संलापे नानावस्थान्तरात्मके । मोट्टायिते कुट्टमिते विलासे किलकिञ्चिते ॥ १२८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kuñcita (contracted)—in manifestation of affection, pretended anger and hysterical mood."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/129",
+      "url": "https://www.siva.sh/natyashastra/8/129",
+      "position": 129,
+      "inLanguage": "sa",
+      "text": "निकुञ्चितं तु कर्तव्यं नृत्ते योज्यं तु रेचितम् । अनाविद्धेषु भावेषु विद्यात् स्वाभाविकं बुधः॥१२९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Recita (moving)—in dance. Sahaja (natural)—in simple (anāviddha) conditions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/130",
+      "url": "https://www.siva.sh/natyashastra/8/130",
+      "position": 130,
+      "inLanguage": "sa",
+      "text": "इत्येवं तु भ्रुवः प्रोक्तं नासाकर्म निबोधत । नता मन्दा विकृष्टा च सोच्छ्वासा च विकूणिता ॥ १३०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Gestures of the eyebrows have been described; now listen about those of the nose. They are of six kinds: Natā, Mandā, Vikṛṣṭā, Socchvāsā, Vtkūṇitā."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/131",
+      "url": "https://www.siva.sh/natyashastra/8/131",
+      "position": 131,
+      "inLanguage": "sa",
+      "text": "स्वाभाविका चेति बुधैः षड्विधा नासिका स्मृता । नता मुहुःश्लिष्टपुटा मन्दा तु निभृता स्मृता ॥ १३१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "he wise say that the nose is of six kinds: Svābhāvikā and so on.  Natā—lobes cling for a while [to the base] Mandā—lobes are at rest."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/132",
+      "url": "https://www.siva.sh/natyashastra/8/132",
+      "position": 132,
+      "inLanguage": "sa",
+      "text": "विकृष्टोत्फुल्लितपुटा सोच्छ्वासा कृष्टमारुता । विकूणिता संकुचिता समा स्वाभाविका स्मृता ॥ १३२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vikṛṣṭā—lobes are blown. Socchvāsā—lobes when air is drawn in. Vikūṇitā—lobes in the contracted nose. Svābhāvikā—lobes in the natural nose."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/133",
+      "url": "https://www.siva.sh/natyashastra/8/133",
+      "position": 133,
+      "inLanguage": "sa",
+      "text": "नासिकालक्षणं ह्येतत्  विनियोगं निबोधत । मदोत्कम्पसमायुक्ते नारीणामनुरोधने ॥ १३३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is the characteristic of the nose. Understand its application: it is used in situations involving intoxication, trembling, and in pleasing women."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/134",
+      "url": "https://www.siva.sh/natyashastra/8/134",
+      "position": 134,
+      "inLanguage": "sa",
+      "text": "निःश्वासे च नता कार्या नासिका नाट्ययोक्तृभिः । विच्छिन्नमन्दरुदिते सोच्छ्वासे च नता स्मृता ॥ १३४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"In the case of sighing, the nose should be depicted as bent by performers of drama. It is considered bent when breathing is interrupted, during soft crying, and with heavy breaths.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/135",
+      "url": "https://www.siva.sh/natyashastra/8/135",
+      "position": 135,
+      "inLanguage": "sa",
+      "text": "निर्वेगौत्सुक्यचिन्तासु मन्दा शोके च योजयेत् । तीव्रगन्धे विकृष्टां तौ रौद्रे वीरे तथैव च ॥ १३५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mandā (gentle nose movement) should be used in states of indifference, eagerness, anxiety, and grief. Vikṛṣṭā (drawn-out nose movement) is to be applied in cases of intense smell, as well as in the Furious and Heroic Sentiments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/136",
+      "url": "https://www.siva.sh/natyashastra/8/136",
+      "position": 136,
+      "inLanguage": "sa",
+      "text": "इष्टघ्राणे तथोच्छ्वासे दीर्घोच्छ्वासां प्रयोजयेत् । विकूणिता च कर्तव्या जुगुप्सायामसूयादिषु ॥ १३६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Socchvāsā (deep nose movement) should be employed during the perception of a pleasant fragrance or deep breathing. Vikūṇitā (wrinkled nose movement) should be used in situations of disgust, envy, and similar emotions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/137",
+      "url": "https://www.siva.sh/natyashastra/8/137",
+      "position": 137,
+      "inLanguage": "sa",
+      "text": "कार्या शेषु भावेषु तज्ञैः स्वाभाविका तथा । क्षामं फुल्लं च घूर्णं च कम्पितं कुञ्चितं समम् ॥ १३७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the remaining emotional states, the natural (svābhāvikā) type should be employed by the experts, along with the depressed (kṣāma), blown (phulla), full (pūrṇa), trembling (kampita), contracted (kuñcita), and natural (sama) types."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/138",
+      "url": "https://www.siva.sh/natyashastra/8/138",
+      "position": 138,
+      "inLanguage": "sa",
+      "text": "षड्विधं गण्डमुद्दिष्टं तस्य लक्षणमुच्यते । क्षामं चावनतं ज्ञेयं फुल्लं विकसितं भवेत् ॥ १३८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The cheeks are described as being of six types, and their characteristics are stated as follows:   The depressed (kṣāma) type is to be understood as sunken, while the blown (phulla) type is considered as expanded."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/139",
+      "url": "https://www.siva.sh/natyashastra/8/139",
+      "position": 139,
+      "inLanguage": "sa",
+      "text": "विततं घूर्णमत्रोक्तं कम्पितं स्फुरितं भवेत् । स्यात् कुञ्चितं संकुञ्चितं समं प्राकृतमुच्यते ॥ १३९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The expanded (ghūrṇa) type is described as spread out, while the trembling (kampita) type is characterized by throbbing.   The contracted (kuñcita) type is narrowed, and the natural (sama) type is described as being in its natural state."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/140",
+      "url": "https://www.siva.sh/natyashastra/8/140",
+      "position": 140,
+      "inLanguage": "sa",
+      "text": "गण्डयोर्लक्षणं प्रोक्तं विनियोगं निबोधत । क्षामं दुःखेषु कर्तव्यं प्रहर्षे फुल्लमेव च ॥ १४०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Cheeks have been described. Now listen about their uses.  Kṣāma (depressed)—in sorrow. Phulla (blown)—in joy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/141",
+      "url": "https://www.siva.sh/natyashastra/8/141",
+      "position": 141,
+      "inLanguage": "sa",
+      "text": "पूर्णमुत्साहगर्वेषु रोमहर्षेषु कम्पितम् । कुञ्चितं च सरोमाञ्चं स्पर्शे शीते भये ज्वरे॥ १४१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pūrṇa (full)—in energy and arrogance. Kampita (trembling)—in anger and joy. Kuñcita (contracted)—in horripilation (sensitive) touch, cold, fear and fever."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/142",
+      "url": "https://www.siva.sh/natyashastra/8/142",
+      "position": 142,
+      "inLanguage": "sa",
+      "text": "प्राकृतं शेषभावेषु गण्डकर्म भवेदिति । विवर्तनं कम्पनं च विसर्गो विनिगूहनम्॥१४२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sama (natural)—in the remaining conditions. Gestures of the lips are six in number. (They are): Vivartana (narrowing), Kampana (trembling), Visarga (spreading out), Vinigūhana (concealing)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/143",
+      "url": "https://www.siva.sh/natyashastra/8/143",
+      "position": 143,
+      "inLanguage": "sa",
+      "text": "सन्दष्टकं समुद्गं च षट् कर्माण्यधरस्य तु । विकूणितं विवर्तस्तु वेपनं कम्पनं स्मृतम् ॥ १४३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sandaṣṭaka (biting) and Samudgaka (contracting) are six gestures of lips .  Vivartana (narrowing)—lips narrowed down. Kampana (trembling)—throbbing (of lips)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/144",
+      "url": "https://www.siva.sh/natyashastra/8/144",
+      "position": 144,
+      "inLanguage": "sa",
+      "text": "विनिष्क्रामो विसर्गस्तु प्रवेशो विनिगूहनम् । सन्दष्टकं द्विजैअर्दष्टं समुद्गः सहजोन्नति ॥ १४४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Visarga (spreading out)—to spread out (lips). Vinigūhana (concealing)—drawing in (of lips). Sandaṣṭaka (biting)—(lips) bitten by teeth. Samudgaka (joining)—moving the lips together."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/145",
+      "url": "https://www.siva.sh/natyashastra/8/145",
+      "position": 145,
+      "inLanguage": "sa",
+      "text": "इत्योष्ठलक्षणं प्रोक्तं विनियोगं निबोधत । असूयावेदनावज्ञाभयादिषु विवर्तनम् ॥  १४५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These are the gestures of the lower lips; now listen about their uses.  Vivartana (narrowing)—in envy, pain, contempt, laziness and the like."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/146",
+      "url": "https://www.siva.sh/natyashastra/8/146",
+      "position": 146,
+      "inLanguage": "sa",
+      "text": "कम्पनं वेपनं शीतभयरोषजवादिषु । स्त्रीअणां विलासे विव्वोके विसर्गो रञ्जने तथा ॥ १४६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kampana (trembling)—in pain, cold, fear, anger, japa and the like. Visarga (spreading out)—in women’s amour, affected indifference and painting of lips."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/147",
+      "url": "https://www.siva.sh/natyashastra/8/147",
+      "position": 147,
+      "inLanguage": "sa",
+      "text": "विनिगूहनमायासे सन्दष्टं क्रोधकर्मसु । समुद्गस्त्वनुकम्पायां चुम्बने चाभिनन्दने  ॥१४७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vinigūhana (concealing)—in making efforts. Sandaṣṭaka (biting)—in manifestation of anger. Samudgaka (contracting)—in pity, kissing and greeting."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/148",
+      "url": "https://www.siva.sh/natyashastra/8/148",
+      "position": 148,
+      "inLanguage": "sa",
+      "text": "इत्योष्ठकर्माण्युक्तानि चिबुकस्य निबोधत । कुट्टनं खण्डनं छिन्नं चुक्कितं लेहनं समम् ॥ १४८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "So much about the gestures of lips; now listen about those of the chin; (they are): Kuṭṭana, Khaṇḍana, Chinna, Cukṣita, Lehita, Sama and Daṣṭa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/149",
+      "url": "https://www.siva.sh/natyashastra/8/149",
+      "position": 149,
+      "inLanguage": "sa",
+      "text": "दष्टं च दन्तक्रियया चिबुकं त्विह लक्ष्यते । कुट्टनं दन्तसंघर्षः संस्फोटः खण्डनं मुहुः ॥ १४९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and Daṣṭa.  Kuṭṭana—when the upper teeth clatter with the lower ones. Khaṇḍana—when (the two lips) repeatedly come together with each other."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/150",
+      "url": "https://www.siva.sh/natyashastra/8/150",
+      "position": 150,
+      "inLanguage": "sa",
+      "text": "छिन्नं  तु गाढसंश्लेषश्चुक्कितं दूरविच्युतिः । लेहनं जिह्वया लेहः किञ्चित् श्लेषः समं भवेत् ॥१५०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Chinna—when (the two lips) very closely meet each other. Cukṣita—when (the two lips) are held widely apart. Lehita—in licking the (lips) with the tongue. Sama—when (the two lips) slightly parted from each other."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/151",
+      "url": "https://www.siva.sh/natyashastra/8/151",
+      "position": 151,
+      "inLanguage": "sa",
+      "text": "दन्तैर्दष्टेऽधरे दष्टमित्येषां विनियोजनम् । भयशीतज्वरक्रोधग्रस्तानां कुट्टनं भवेत् ॥ १५१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Daṣṭa—when the lower lip. is bitten by the teeth. The application of these is as follows:  Kuṭṭana—in fear, cold, attack of old age, and sickness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/152",
+      "url": "https://www.siva.sh/natyashastra/8/152",
+      "position": 152,
+      "inLanguage": "sa",
+      "text": "जपाध्ययनसंलापभक्ष्ययोगे च खण्डनम् । छिन्नं व्याधौ भये शीते व्यायामे रुदिते मृते  ॥ १५२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Khaṇḍana—in muttering mantras (japa), studying, speaking and eating. Chinna—in sickness, fear, cold, (taking) exercise, and angry look."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/153",
+      "url": "https://www.siva.sh/natyashastra/8/153",
+      "position": 153,
+      "inLanguage": "sa",
+      "text": "जृम्भणे चुक्कितं कार्यं तथा लेह्ये  च लेहनम् । समं स्वभावभावेषु सन्दष्टं  क्रोधकर्मसु ॥  १५३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Cukṣita—in yawning. Lehita = Lehana—in greediness. Sama—in a natural position. Daṣṭa—in angry efforts."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/154",
+      "url": "https://www.siva.sh/natyashastra/8/154",
+      "position": 154,
+      "inLanguage": "sa",
+      "text": "इति  दन्तोष्ठजिह्वानां करणाच्चिबुकक्रिया । विधुतं विनिवृत्तं च  निर्भुग्नं भुग्नमेव च ॥ १५४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "So much about the gestures of the chin in relation to the teeth, the lips and the tongue.  Gestures of the mouth are: Vidhuta, Vinivṛtta, Nirbhugna, Bhugna, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/155",
+      "url": "https://www.siva.sh/natyashastra/8/155",
+      "position": 155,
+      "inLanguage": "sa",
+      "text": "विवृतं च तथोद्वाहि कर्माण्यत्रास्यजानि तु । व्यावृत्तं विनिवृत्तं स्याद्विधुतं तिर्यगायतम्॥ १५५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vivṛta and Udvāhī are the gestures of mouth. Vidhuta—the obliquely open (mouth). Vinivṛtta—spread out (mouth)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/156",
+      "url": "https://www.siva.sh/natyashastra/8/156",
+      "position": 156,
+      "inLanguage": "sa",
+      "text": "अवाङ्मुखत्वं निर्भुग्नं व्याभुग्नं किञ्चिदायतम् । विश्लिष्टोष्ठं च विवृतमुद्वाह्युत्क्षिप्तमेव च ॥ १५६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Nirbhugna—(the mouth) very much crooked Bhugna = Vyābhugna—(the mouth) slightly spread out. Vivṛta—the mouth with the lips kept apart. Udvāhī—(the mouth) turned up."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/157",
+      "url": "https://www.siva.sh/natyashastra/8/157",
+      "position": 157,
+      "inLanguage": "sa",
+      "text": "विनिवृत्तमसूयायामीर्ष्याक्रोधकृतेन च । अवज्ञाविवृतादौ च स्त्रीणा कार्या प्रयोक्तृभिः ॥ १५७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Uses of the mouth: Vinivṛtta—in women’s envy, jealousy, anger, contempt and bashfulness and the like."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/158",
+      "url": "https://www.siva.sh/natyashastra/8/158",
+      "position": 158,
+      "inLanguage": "sa",
+      "text": "विधुतं वारणे चैव नैवमित्येवमादिषु । निर्भुग्नं चापि विज्ञेयं गम्भीरालोकनादिषु ॥ १५८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vidhuta—in restraining, saying ‘not so’ and the like. Nirbhugna—in looking into depth and the like."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/159",
+      "url": "https://www.siva.sh/natyashastra/8/159",
+      "position": 159,
+      "inLanguage": "sa",
+      "text": "भुग्नं लजान्विते योज्यं यतीनां तु स्वभावजम् । निर्वेदौत्सुक्यचिन्तासु नये च विनिमन्त्रणे ॥ १५९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bhugna—in being ashamed, despondency, impatience, anxiety, summoning. It is natural for the ascetics."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/160",
+      "url": "https://www.siva.sh/natyashastra/8/160",
+      "position": 160,
+      "inLanguage": "sa",
+      "text": "विवृत्तं चापि विज्ञेयं हास्यशोकभयादिषु । स्त्रीणामुद्वाहि  लीलायां गर्वे गच्छत्यनादरे ॥१६०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vivṛta—in laughter, sorrow and fear. Udvāhī—in sportiveness and pride of women, in saying ‘go away,’ and disregard, in saying ‘so indeed’ and angry words."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/161",
+      "url": "https://www.siva.sh/natyashastra/8/161",
+      "position": 161,
+      "inLanguage": "sa",
+      "text": "एव नामेति कार्यं च कोपवाक्ये विचक्षणैः । समं साच्यनुवृत्तादि यच्च दृष्टिविकल्पितम् ॥ १६१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " The experts should also use the mouth in conformity with the varieties of Glances such as, Sama and Sācī and the like mentioned by others."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/162",
+      "url": "https://www.siva.sh/natyashastra/8/162",
+      "position": 162,
+      "inLanguage": "sa",
+      "text": "तज्ज्ञैस्तेनानुसारेण कार्यं तदनुगं मुखम् । अथातो मुखरागस्तु चतुर्धा परिकीर्तितः ॥ १६२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The face should be made to follow that, by those who know that.The colour of the face according to the circumstances (lit. meaning) is of four kinds:"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/163",
+      "url": "https://www.siva.sh/natyashastra/8/163",
+      "position": 163,
+      "inLanguage": "sa",
+      "text": "स्वाभाविकः प्रसन्नश्च रक्तः श्यामोऽर्थसंश्रयः । स्वाभाविकस्तु कर्तव्यः स्वभावाभिनयाश्रयः  ॥ १६३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "natural (svābhāvika) bright (prasanna), reddened (rakta) and dark (śyāma). Natural face—in a natural and indifferent (mood)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/164",
+      "url": "https://www.siva.sh/natyashastra/8/164",
+      "position": 164,
+      "inLanguage": "sa",
+      "text": "मध्यस्थादिषु भावेषु मुखरागः प्रयोक्तृभिः । प्रसन्नस्त्वद्भुते कार्यो  हास्यश‍ृङ्गारयोस्तथा ॥ १६४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For neutral and similar states, the facial complexion should be natural. In the wondrous (adbhuta) sentiment, it should be bright, and in the comic (hāsya) and erotic (śṛṅgāra) sentiments, it should also be pleasant."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/165",
+      "url": "https://www.siva.sh/natyashastra/8/165",
+      "position": 165,
+      "inLanguage": "sa",
+      "text": "वीररौद्रमदाद्येषु रक्तः स्यात् करुणे तथा । भयानके सबीभत्से श्यामं सञ्जायते मुखम् ॥ १६५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Reddened face—in intoxication and in the Heroic, the Terrible and the Pathetic Sentiments. Dark face—in the Terrible and the Odious Sentiments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/166",
+      "url": "https://www.siva.sh/natyashastra/8/166",
+      "position": 166,
+      "inLanguage": "sa",
+      "text": "एवं भावरसार्थेषु  मुखरागं प्रयोजयेत् । शाखाङ्गोपाङ्गसंयुक्तः कृतोऽप्यभिनयः शुभः ॥ १६६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The colour of the face should be thus used to represent the States and the Sentiments. The acting done with the Gestures of the Śākhā, the Aṅga and the Upāṅga is good."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/167",
+      "url": "https://www.siva.sh/natyashastra/8/167",
+      "position": 167,
+      "inLanguage": "sa",
+      "text": "मुखरागविहीनस्तु नैव शोभान्वितो भवेत् । शरीराभिनयोऽल्पोऽपि मुखरागसम्न्वितः ॥ १६७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "but without proper colour of the face it will not be charming (lit. beautiful).  162-163. Even a few Gestures when combined with the proper colour of the face"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/168",
+      "url": "https://www.siva.sh/natyashastra/8/168",
+      "position": 168,
+      "inLanguage": "sa",
+      "text": "द्विगुणां लभते शोभां रात्राविव निशाकरः । नयनाभिनयोऽपि स्यान्नानाभावरसास्फुटः ॥ १६८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "will double their charm (lit. beauty) just as the moon will enhance the charm of the night. Eye expressions too become distinct in conveying various states and sentiments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/169",
+      "url": "https://www.siva.sh/natyashastra/8/169",
+      "position": 169,
+      "inLanguage": "sa",
+      "text": "मुखरागान्वितो यस्मान्नाट्यमत्र प्रतिष्ठितम् । यथा नेत्रं प्रसर्पेत मुखभूदृष्टिसंयुतम् ॥ १६९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Since dramatic representation is established through facial expression, the movement of the eyes should be accompanied by the appropriate color of the face and glance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/170",
+      "url": "https://www.siva.sh/natyashastra/8/170",
+      "position": 170,
+      "inLanguage": "sa",
+      "text": "तथा भावरसोपेतं मुखरागं प्रयोजयेत् । इत्येवं मुखरागस्तु प्रोक्तो भावरसाश्रयः ॥ १७०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, the facial color should be applied in accordance with the bhāvas and rasas. In this way, the facial color has been described as the basis of the bhāvas and rasas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/171",
+      "url": "https://www.siva.sh/natyashastra/8/171",
+      "position": 171,
+      "inLanguage": "sa",
+      "text": "अतः परं प्रवक्ष्यामि ग्रीवाकर्माणि वै द्विजाः ! । समा नतोन्नता त्र्यस्रा रेचिता कुञ्चिताञ्चिता ॥ १७१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, O Brahmins, I shall describe the movements of the neck. They are Samā, Natā, Unnatā, Tryasrā, Recitā, Kuñcitā, and Añcitā."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/172",
+      "url": "https://www.siva.sh/natyashastra/8/172",
+      "position": 172,
+      "inLanguage": "sa",
+      "text": "वलिता च निवृत्ता च ग्रीवा नवविधार्थतः । समा स्वाभाविकी ध्यानस्वभाजपकर्मसु ॥ १७२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Valitā and Nivṛttā are also included, making the neck movements ninefold in total. Samā is natural and is used in meditation, a neutral stance, and the recitation of mantras."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/173",
+      "url": "https://www.siva.sh/natyashastra/8/173",
+      "position": 173,
+      "inLanguage": "sa",
+      "text": "नता नतास्यालङ्कारबन्धे कण्ठावलम्बने , उन्नताभ्युन्नतमुखी  ग्रीवा चोर्ध्वनिवेशने ॥ १७३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Natā is when the face is bent downward and is used in wearing ornaments and embracing the neck. Unnatā is when the face is upturned and is used in looking upwards."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/174",
+      "url": "https://www.siva.sh/natyashastra/8/174",
+      "position": 174,
+      "inLanguage": "sa",
+      "text": "त्र्यस्रा पार्श्वगता ज्ञेया स्कन्धभारेऽति दुःखिते । रेचिता विधुतभ्रान्ता हावे मथनृत्तयोः ॥ १७४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Tryasrā is when the neck is turned sideways and is used in carrying weight on the shoulders and expressing deep sorrow. Recitā is when the neck is shaken or moved and is used in emotions (hāva), churning, and dance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/175",
+      "url": "https://www.siva.sh/natyashastra/8/175",
+      "position": 175,
+      "inLanguage": "sa",
+      "text": "कुञ्चिताकुञ्चिते मूर्ध्नि धारिते गलरक्षणे । अञ्चितापसृतोद्बन्धकेशकर्षोर्ध्वदर्शने ॥ १७५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kuñcitā is when the neck is turned back, used in situations involving pressure on the neck or in protecting it. Añcitā is when the neck is turned back with the head, used in actions like hanging, arranging hair, or looking very high up."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/176",
+      "url": "https://www.siva.sh/natyashastra/8/176",
+      "position": 176,
+      "inLanguage": "sa",
+      "text": "पार्श्वोन्मुखी स्याद्वलिता ग्रीवाभेदैश्च वीक्षणे । निवृताभिमुखीभूता स्वस्थानाभिमुखादिषु ॥ १७६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vāhitā is when the neck turns sideways, used in looking around. Nivṛttā is when the neck faces forward, indicating a return to one’s place or direction."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/177",
+      "url": "https://www.siva.sh/natyashastra/8/177",
+      "position": 177,
+      "inLanguage": "sa",
+      "text": "इत्यादि लोकभावार्था ग्रीवाभङ्गैरनेकधा । ग्रीवाकर्माणि सर्वाणि शिरः कर्मानुगानि हि ॥१७७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, the various gestures of the neck, representing different emotional states, are explained. All neck gestures follow the movements of the head."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/8/178",
+      "url": "https://www.siva.sh/natyashastra/8/178",
+      "position": 178,
+      "inLanguage": "sa",
+      "text": "शिरसः कर्मणः कर्म ग्रीवायाः सम्प्रवर्तते । इत्येतल्लक्षणं प्रोक्तं शीर्षोपाङ्गसमाश्रयम् । अङ्गकर्माणि शेषाणि गदतो मे निबोधत  ॥ १७८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The actions of the neck arise from the actions of the head. This is the description of the connection between the head and its supporting limbs. Now, listen as I explain the actions of the remaining limbs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/8"
+      }
+    }
+  ]
+}

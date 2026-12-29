@@ -1,0 +1,173 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/kena-upanishad/4",
+  "url": "https://www.siva.sh/kena-upanishad/4",
+  "lite:kind": "chapter",
+  "position": 4,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/kena-upanishad"
+  },
+  "lite:totalVerses": 9,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/4/1",
+      "url": "https://www.siva.sh/kena-upanishad/4/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "सा ब्रह्मेति होवाच ब्रह्मणो वा एतद्विजये महीयध्वमिति ततो हैव विदाञ्चकार ब्रह्मेति ॥ १॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "She replied: ‘It is Brahman. It is through the victory of Brahman that you have thus become great.’ After that he knew that it was Brahman."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/4/2",
+      "url": "https://www.siva.sh/kena-upanishad/4/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "तस्माद्वा एते देवा अतितरामिवान्यान्देवान्यदग्निर्वायुरिन्द्रस्ते ह्येनन्नेदिष्ठं पस्पर्शुस्ते ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥ २॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore verily those gods, Agni, Vâju and Indra, became excellent before the other gods; for they nearest touched that Brahma; they first knew that Brahma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/4/3",
+      "url": "https://www.siva.sh/kena-upanishad/4/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "तस्माद्वा इन्द्रोऽतितरामिवान्यान्देवान्स ह्येनन्नेदिष्ठं पस्पर्श स ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥ ३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore verily Indra became excellent before the other gods; for he nearest touched that Brahma; he first knew that Brahma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/4/4",
+      "url": "https://www.siva.sh/kena-upanishad/4/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "तस्यैष आदेशो यदेतद्विद्युतो व्यद्युतदा३इतीन् न्यमीमिषदा३ इत्यधिदैवतम् ॥ ४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now this is the indication of That, — as is this flash of the lightning upon us or as is this falling of the eyelid, so in that which is of the gods."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/4/5",
+      "url": "https://www.siva.sh/kena-upanishad/4/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "अथाध्यात्मं यदेतद्गच्छतीव च मनोऽनेन चैतदुपस्मरत्यभीक्ष्णँ सङ्कल्पः ॥५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then in that which is of the Self, — as the motion of this mind seems to attain to That and by it afterwards the will in the thought continually remembers It."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/4/6",
+      "url": "https://www.siva.sh/kena-upanishad/4/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "तद्ध तद्वनं नाम तद्वनमित्युपासितव्यं स य एतदेवं वेदाभि हैन‍ सर्वाणि भूतानि संवाञ्छन्ति ॥ ६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That Brahman is called Tadvana, by the name of Tadvana it is to be meditated on. All beings have a desire for him who knows this."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/4/7",
+      "url": "https://www.siva.sh/kena-upanishad/4/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "उपनिषदं भो ब्रूहीत्युक्ता त उपनिषद्ब्राह्मीं वाव त उपनिषदमब्रूमेति ॥७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Teacher: “As you have asked me to tell you the Upanishad, the Upanishad has now been told you. We have told you the Brâhmî Upanishad.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/4/8",
+      "url": "https://www.siva.sh/kena-upanishad/4/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "तस्यै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि सत्यमायतनम् ॥ ८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of this knowledge austerity and self-conquest and works are the foundation, the Vedas are all its limbs, truth is its dwelling place."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/4/9",
+      "url": "https://www.siva.sh/kena-upanishad/4/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "यो वा एतामेवं वेदापहत्य पाप्मानमनन्ते स्वर्गे लोके ज्येये प्रतितिष्ठति प्रतितिष्ठति ॥ ९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who knows this knowledge, smites evil away from him and in that vaster world and infinite heaven finds his foundation, yea, he finds his foundation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/4"
+      }
+    }
+  ]
+}

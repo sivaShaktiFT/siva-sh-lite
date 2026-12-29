@@ -1,0 +1,156 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/kena-upanishad/1",
+  "url": "https://www.siva.sh/kena-upanishad/1",
+  "lite:kind": "chapter",
+  "position": 1,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/kena-upanishad"
+  },
+  "lite:totalVerses": 8,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/1/1",
+      "url": "https://www.siva.sh/kena-upanishad/1/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "  ॐ केनेषितं पतति प्रेषितं मनः केन प्राणः प्रथमः प्रैति युक्तः । केनेषितां वाचमिमां वदन्ति चक्षुः श्रोत्रं क उ देवो युनक्ति ॥ १॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(The disciple asks): By whom decreed, (by whom) appointed, does the mind speed (to its work)? By whom ordained does the first life proceed? By whom decreed, is the word pronounced? Which god assigns (their functions to) the eye and ear?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/1/2",
+      "url": "https://www.siva.sh/kena-upanishad/1/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "श्रोत्रस्य श्रोत्रं मनसो मनो यद्वाचो ह वाचं स उ प्राणस्य प्राणः । चक्षुषश्चक्षुरतिमुच्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥ २॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That which is hearing of our hearing, mind of our mind, speech of our speech, that too is life of our life-breath and sight of our sight. The wise are released beyond and they pass from this world and become immortal."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/1/3",
+      "url": "https://www.siva.sh/kena-upanishad/1/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "न तत्र चक्षुर्गच्छति न वाग्गच्छति नो मनः । न विद्मो न विजानीमो यथैतदनुशिष्यादन्यदेव तद्विदितादथो अविदितादधि । इति शुश्रुम पूर्वेषां ये नस्तद्व्याचचक्षिरे ॥ ३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There sight travels not, nor speech, nor the mind. We know It not nor can distinguish how one should teach of It: for It is other than the known; It is there above the unknown. It is so we have heard from men of old who declared That to our understanding."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/1/4",
+      "url": "https://www.siva.sh/kena-upanishad/1/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "यद्वाचाऽनभ्युदितं येन वागभ्युद्यते । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That which is unexpressed by the word, that by which the word is expressed, know That to be the Brahman and not this which men follow after here."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/1/5",
+      "url": "https://www.siva.sh/kena-upanishad/1/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "यन्मनसा न मनुते येनाहुर्मनो मतम् । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That which thinks not by the mind, that by which the mind is thought, know That to be the Brahman and not this which men follow after here."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/1/6",
+      "url": "https://www.siva.sh/kena-upanishad/1/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "  यच्चक्षुषा न पश्यति येन चक्षूंषि पश्यति । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That which sees not with the eye, that by which one sees the eye's seeings, know That to be the Brahman and not this which men follow after here."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/1/7",
+      "url": "https://www.siva.sh/kena-upanishad/1/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "यच्छ्रोत्रेण न शृणोति येन श्रोत्रमिदं श्रुतम् । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That which hears not with the ear, that by which the ear's hearing is heard, know That to be the Brahman and not this which men follow after here."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/kena-upanishad/1/8",
+      "url": "https://www.siva.sh/kena-upanishad/1/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "यत्प्राणेन न प्राणिति येन प्राणः प्रणीयते । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That which breathes not with the breath, that by which the life-breath is led forward in its paths, know That to be the Brahman and not this which men follow after here."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/kena-upanishad/1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/natyashastra/6",
+  "url": "https://www.siva.sh/natyashastra/6",
+  "lite:kind": "chapter",
+  "position": 6,
+  "name": "Sentiments (rasa)",
+  "alternativeHeadline": "अध्याय ६ ",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/natyashastra"
+  },
+  "lite:totalSections": 9,
+  "lite:totalVerses": 83,
+  "lite:chapterType": "sectioned",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/6/1",
+      "lite:sha256": "ff86047ef7201aca04538210c696b06081a711565aa9e2ca68b2c0feb710deab"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/6/2",
+      "lite:sha256": "86c8abfe402d64da8ef08129aa479833d9b772c740630c06cd2d28e0d5886543"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/6/3",
+      "lite:sha256": "9b4589b9275301606b9537622c98a6d1e4dff1a38bb775362d6bf54e8f3af928"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/6/4",
+      "lite:sha256": "dfb6d5a8604c9d4ab169c10e4bc816f03e7709582e4a64cb64496145abfbab0f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/6/5",
+      "lite:sha256": "2bd5793bb4bcf045488aaacb71663efdec5782ae0bb03f8a639918826019eaf0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/6/6",
+      "lite:sha256": "9365573b2376924e84a3dd0574679582b5d5e020a5fb73b0530773855639f825"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/6/7",
+      "lite:sha256": "a38ef6244f3f22d498e6bf7223297c9716544a99076bfca9ca16d006bacacc95"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/6/8",
+      "lite:sha256": "ae6de2edbcc484906c7d7097daae6da14a2b017b99d592f24b43f4b2117ad34d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/natyashastra/6/9",
+      "lite:sha256": "9b554d7679319f19feae04388ab80f5b65cfc686083c2634f84f9a2d4c03e6b7"
+    }
+  ]
+}

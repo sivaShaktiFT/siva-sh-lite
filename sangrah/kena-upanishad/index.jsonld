@@ -1,0 +1,39 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/kena-upanishad",
+  "url": "https://www.siva.sh/kena-upanishad",
+  "lite:kind": "book",
+  "name": "Kenopaniṣad",
+  "alternativeHeadline": "केनोपनिषद्",
+  "lite:totalChapters": 4,
+  "lite:totalVerses": 34,
+  "lite:chapterLabel": "खंड",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kena-upanishad/1",
+      "lite:sha256": "f7741606a3db2e0cee0a30d13bb1ff2615026e150ad401117686ba75bcb263ff"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kena-upanishad/2",
+      "lite:sha256": "c91df80fd3fcf9fbf10df4c16704893ae85ad7328bf689acf499f5111d61e601"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kena-upanishad/3",
+      "lite:sha256": "b7610e73cbd087af3141be4d022d91654af1b04e863baa612a857f87e16013c2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kena-upanishad/4",
+      "lite:sha256": "b5645b1f74bcd9bb439639da000fa704809fb78cf32626e4b77fe4fea93de4ec"
+    }
+  ]
+}

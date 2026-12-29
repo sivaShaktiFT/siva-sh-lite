@@ -1,0 +1,938 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/siva-purana/uma-samhita/26",
+  "url": "https://www.siva.sh/siva-purana/uma-samhita/26",
+  "lite:kind": "chapter",
+  "position": 26,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/siva-purana/uma-samhita"
+  },
+  "lite:totalVerses": 54,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/1",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "देव्युवाच ।। कथितं तु त्वया देव कालज्ञानं यथार्थतः ।। कालस्य वंचनं ब्रूहि यथा तत्त्वेन योगिनः ।। १ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The goddess said:— O lord, the perfect knowledge of Kāla has been mentioned by you. Now please mention the dodging of Kāla by a Yogin, factually."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/2",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "कालस्तु सन्निकृष्टो हि वर्तते सर्वजंतुषु ।। यथा चास्य न मृत्युश्च वंचते कालमागतम् ।। २ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Time, however, is imminent for all living beings. And so that he does not escape death and the time has come."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/3",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "तथा कथय मे देव प्रीतिं कृत्वा ममोपरि ।। योगिनां च हिताय त्वं ब्रूहि सर्वसुखप्रद ।। ३ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Please tell me so, O Lord, and please me. And for the benefit of the yogis, O bestower of all happiness, tell me."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/4",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "।। शंकर उवाच ।। शृणु देवि प्रवक्ष्यामि पृष्टोहं यत्त्वया शिवे ।। समासेन च सर्वेषां मानुषाणां हितार्थतः ।। ४ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Śiva said:— O Goddess Śivā listen. I shall explain briefly what I have been asked by you for the benefit of all men."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/5",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "पृथिव्यापस्तथा तेजो वायुराकाशमेव च ।। एतेषां हि समायोगः शरीरं पांचभौतिकम् ।। ५ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The body is a conglomeration of earth, water, fire, wind and ether. It consists of five elements."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/6",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "आकाशस्तु ततो व्यापी सर्वेषां सर्वगः स्थितः।। आकाशे तु विलीयंते संभवंति पुनस्ततः ।। ६ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The ether is all-pervasive. The elements merge in ether and are reborn therefrom."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/7",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "वियोगे तु सदा कस्य स्वं धाम प्रतिपेदिरे ।। तस्या स्थिरता चास्ति सन्निपातस्य सुंदरि ।। ७ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the ether is disintegrated the elements resort to their causes. O beautiful woman, there is no stability for this conglomeration."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/8",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "ज्ञानिनोऽपि तथा तत्र तपोमंत्रबलादपि ।। ते सर्वे सुविजानंति सर्वमेतन्न संशयः ।। ८।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There is no doubt that the wise know all this perfectly through the power of austerity and mantras."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/9",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "देव्युवाच ।। खं तेन यन्नश्यति घोररूपः कालः करालस्त्रिदिवैकनाथः ।। दग्धस्त्वया त्वं पुनरेव तुष्टः स्तोत्रै स्तुतः स्वां प्रकृतिं स लेभे ।। ९।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The goddess said:— Kāla of terrible form, the awful sole lord of the gods, perishes while taking them to the Ether. He was burnt by you. When eulogised you were pleased and then you revived him to life."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/10",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "त्वया स चोक्तः कथया जनानामदृष्टरूपः प्रचरिष्यसीति ।। दृष्टस्त्वया तत्र महाप्रभावः प्रभोर्वरात्ते पुनरुत्थितश्च।। १०।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kāla was addressed by you. “In the talk of the people you will be moving about in the invisible form.” He of great power was seen by you there. By means of the boon granted by you he was reborn."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/11",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "तदद्य भोः काल इहास्थि किंचिन्निहन्यते येन वदस्व तन्मे ।। त्वं योगिवर्यः प्रभुरात्मतंत्रः परोपकारात्ततनुर्महेश ।। ११ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hence there is Kāla here. Something is killed by him. Please mention that to me. You are the foremost among Yogins. You are self-controlled lord. O lord Śiva, you take up physical bodies for helping others."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/12",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "शंकर उवाच ।। न हन्यते देववरैस्तु दैत्यैस्सयक्षरक्षोरगमानुषैश्च ।। ये योगिनो ध्यानपरास्सदेहा भवंति ते घ्नंति सुखेन कालम् ।। १२।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Śiva said:— Kāla is not killed by the leading gods, Daityas, Yakṣas, Rākṣasas, serpents and human beings. But those embodied beings who are Yogins engrossed in meditation can easily kill Kāla."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/13",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "सनत्कुमार उवाच ।। एतच्छ्रुत्वा त्रिभुवनगुरोः प्राह गौरी विहस्य सत्यं त्वं मे वद कथमसौ हन्यते येन कालः ।। शम्भुस्तामाह सद्यो हि मकरवदने योगिनो ये क्षिपंति कालव्यालं सकलमनघास्तच्छृणुष्वैकचित्ता ।। १३ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sanatkumāra said:— On hearing this from Śiva, the preceptor of the three worlds, Gaurī laughed and said “Please tell me the truth. How is this Kāla killed? By whom is it killed? Śiva told her immediately “O moon-faced lady, those who are sinless Yogins hurl the serpent Kāla entirely. Listen to that with concentration.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/14",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "शङ्कर उवाच ।। पंचभूतात्मको देहस्सदायुक्तस्तु तद्गुणैः ।। उत्पाद्यते वरारोहे तद्विलीनो हि पार्थिवः ।। १४ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Śiva said:— O beautiful lady, the physical body consists of five elements. It arises from them and merges in them. It is always endowed with their attributes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/15",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "आकाशाज्जायते वायुर्वायोस्तेजश्च जायते ।। तेजसोऽम्बु विनिर्द्दिष्टं तस्माद्धि पृथिवी भवेत् ।। १५ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " From the ether the wind is produced. From the wind, fire is generated. Water is said to be produced from fire and from it the earth comes out."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/16",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "पृथिव्यादीनि भूतानि गच्छंति क्रमशः परम् ।। धरा पंचगुणा प्रोक्ता ह्यापश्चैव चतुर्गुणाः ।। १६ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The earth and other beings gradually move to the next. The earth is said to be five times greater and the water four times greater."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/17",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "त्रिगुणं च तथा तेजो वायुर्द्विगुण एव च ।। शब्दैकगुणमाकाशं पृथिव्यादिषु कीर्तितम् ।। १७ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Three times as much as the effulgence and twice as much as the air The sky is described as the one quality of sound in the earth and other things."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/18",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "शब्दस्स्पर्शश्च रूपं च रसो गन्धश्च पंचमः ।। विजहाति गुणं स्वं स्वं तदा भूतं विपद्यते ।। १८ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The five attributes are sound, touch, colour, taste and smell. When it is relieved of its attributes the element perishes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/19",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "तदा गुणं विगृह्णाति प्रादुर्भूतं तदुच्यते ।। एवं जानीहि देवेशि पंचभूतानि तत्त्वतः ।। १९ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When it takes up the attributes the element manifests itself. O goddess, know thus all the elements factually."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/20",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "तस्माद्धि योगिना नित्यं स्वस्वकालेंऽशजा गुणाः ।। चिंतनीयाः प्रयत्नेन देवि कालजिगीषुणा ।। २०।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hence O goddess, the partial attributes shall be thought of by the Yogin assiduously if he is desirous of conquering Kāla."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/21",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "देव्युवाच ।। कथं जेजीय्यते कालो योगिभिर्योगवित्प्रभो ।। ध्यानेन चाथ मन्त्रेण तत्सर्वं कथयस्व मे ।। २१।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The goddess said:— O lord of the knowers of Yoga, how is Kāla wished to be conquered by the Yogins? Is it by meditation or incantations? Please mention everything to me."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/22",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "शङ्कर उवाच।। शृणु देवि प्रवक्ष्यामि योगिनां हितकाम्यया ।। परज्ञानप्रकथनं न देयं यस्य कस्यचित् ।। २२।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Śiva said:— O goddess, listen. I shall explain it for the benefit of the Yogins. The perfect knowledge shall not be imparted to anyone and everyone."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/23",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "श्रद्दधानाय दातव्यं भक्तियुक्ताय धीमते ।। अनास्तिकाय शुद्धाय धर्मनित्याय भामिनि ।। २३।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O fair lady, it is to be imparted to the faithful, to the intelligent, to one who is endowed with devotion, to the pious who is not an atheist and to oie who is always virtuous."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/24",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "सुश्वासेन सुशय्यायां योगं युंजीत योगवित् ।। दीपं विनांधकारे तु प्रजाः सुप्तेषु धारयेत् ।। २४।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The knower of Yoga shall practise it taking breath normally sitting on a good bed. If he practises in darkness he shall not keep any lamp. He shall practise when people are asleep."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/25",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "तर्जन्या पिहितौ कर्णौ पीडयित्वा मुहूर्त्तकम्।। तस्मात्संश्रूयते शब्दस्तुदन्वह्निसमुद्भवः ।। २५ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the ears are closed with the index finger for a short while a kind of sound is heard as that of a blazing fire."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/26",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "सन्ध्यातो भुक्तमेवं हि चावसन्नं क्षणादपि ।। सर्वरोगान्निहत्याशु ज्वरोपद्रवकान्बहून् ।। २६ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The practice of Yoga quells all ailments, fevers and many other distressing ills."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/27",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "यश्चोपलक्षयेन्नित्यैराकारं घटिकाद्वयम्।। जित्वा मृत्युं तथा कामं स्वेच्छया पर्य्यटेदिह ।। २७।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who visualises the form of death for two Ghaṭikās conquers death and lust and can roam about as he pleases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/28",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "सर्वज्ञस्सर्वदर्शी च सर्वसिद्धिमवाप्नुयात्।। यथा नदति खेऽब्दो हि प्रावृडद्भिस्सुसंयतः ।। २८।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who knows everything and sees everything attains all perfection. Just as the year roars in the sky, it is well controlled by the rainy season."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/29",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "तं श्रुत्वा मुच्यते योगी सद्यः संसारबन्धनात्।। ततस्स योगिभिर्न्नित्यं सूक्ष्मात्सूक्ष्मतरो भवेत्।। २९।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hearing Him the Yogi is immediately liberated from the bondage of this world. Then he becomes ever more subtle than the subtle by the Yogis."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/30",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "एष ते कथितो देवि शब्दब्रह्मविधिक्रमः ।। पलालमिव धान्यार्थी त्यजेद्बन्धमशेषतः।। ३०।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Goddess; thus the order and procedure of the meditation of Śabdabrahman has been narrated to you. Just as the seeker of grains eschews husks, he shall eschew bondage."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/31",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "शब्दब्रह्मत्विदं प्राप्य ये केचिदन्यकांक्षिणः ।। घ्नंति ते मुष्टिनाकाशं कामयंते क्षुधां तृषाम् ।। ३१।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " If after attaining the Śabdabrahman he were to aspire for other things he will be hitting the sky with his fist, he will be loving hunger and thirst."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/32",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "ज्ञात्वा परमिदं ब्रह्म सुखदं मुक्तिकारणम्।। अवाह्यमक्षरं चैव सर्वोपाधिविवर्जितम् ।। ३२ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After knowing the great Brahman, the cause of salvation, the bestower of happiness, the non-external, the imperishable, freed from all limitations, nothing else need be aspired after."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/33",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "मोहिताः कालपाशेन मृत्युपाशवशंगताः ।। शब्दब्रह्म न जानंति पापिनस्ते कुबुद्धयः।। ३३।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sinners of crooked intellect deluded by the noose of Kāla, fastened into death’s bondage do not realise Śabdabrahman."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/34",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "तावद्भवंति संसारे यावद्धाम न विंदते ।। विदिते तु परे तत्त्वे मुच्यते जन्मबन्धनात् ।। ३४।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One remains in the world as long as he has not obtained the supreme abode. When the great reality is understood he is released from the bondage of life."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/35",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "निद्रालस्यं महा विघ्नं जित्वा शत्रुं प्रयत्नतः।। सुखासने स्थितो नित्यं शब्दब्रह्माभ्यसन्निति ।। ३५।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Laziness of sleep is a great obstacle to conquering the enemy with great effort Sitting in a comfortable seat, he is always practicing the Brahman of sound."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/36",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "शतवृद्धः पुमांल्लब्ध्वा यावदायुस्समभ्यसेत् ।। मृत्युञ्जयवपुस्तम्भ आरोग्यं वायुवर्द्धनम् ।। ३६।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A hundred-year-old man should practice for as long as he lives. It is the pillar of the body that conquers death and enhances health and air."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/37",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "प्रत्ययो दृश्यते वृद्धे किं पुनस्तरुणे जने।। न चोंकारो न मन्त्रोपि नैव बीजं न चाक्षरम् ।। ३७।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Confidence is seen in the elderly what to speak of the young There is no chonkara, no mantra, no seed, no syllable."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/38",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "अनाहतमनुच्चार्य्यं शब्दब्रह्म शिवं परम् ।। ध्यायन्ते देवि सततं सुधिया यत्नतः प्रिये ।। ३८ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The unaffected and unpronounceable Brahman of sound is the Supreme Lord Shiva. O dear one, meditate on them constantly with intelligence and diligence."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/39",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "तस्माच्छब्दा नव प्रोक्ताः प्राणविद्भिस्तु लक्षिताः ।। तान्प्रवक्ष्यामि यत्नेन नादसिद्धिमनुक्रमात् ।। ३९।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hence the Śabdas are ninefold as explained by those who know the science of breath. I shall explain them assiduously in the proper order according to the Siddhi of Nāda."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/40",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "घोषं १ कांस्यं २ तथा शृंगं ३ घण्टां ४ वीणा ५ दिवंशजान् ६ ।। दुन्दुभिं ७ शंखशब्दं ८ तु नवमं मेघगर्जितम् ९ ।। ४० ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "They are Ghoṣa (sound of the soft consonant), Kāṃsya(sound of bell metal), Śṛṅga (sound of horn), Ghaṇṭā (bell), Vīṇā (lute), Vaṃśaja (flute), Dundubhi (drum), Śaṅkha (conch) and Meghagarjita (the rumbling thunder)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/41",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "नव शब्दान्परित्यज्य तुंकारं तु समभ्यसेत् ।। ध्यायन्नेवं सदा योगी पुण्यैः पापैर्न लिप्यते ।। ४१ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After eschewing all these sounds, one shall practise Tuṃkāra? Meditating thus for ever the Yogin is not affected by either virtues or sins."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/42",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "न शृणोति यदा शृण्वन्योगाभ्यासेन देविके ।। म्रियतेभ्यसमानस्तु योगी तिष्ठेद्दिवानिशम् ।। ४२ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O goddess, what others do not hear the Yogin hears by the practice of Yoga. While practising, if he dies, he may stay in that posture for days and nights."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/43",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "तस्मादुत्पद्यते शब्दो मृ त्सप्तभिर्दिनैः ।। स वै नवविधो देवि तं ब्रवीमि यथार्थतः ।। ४३।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " From him the sound of conquest of death rises up in seven days. O goddess, it is of nine varieties. I shall mention it factually."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/44",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "प्रथमं नदते घोषमात्मशुद्धिकरं परम् ।। सर्वव्याधिहरं नादं वश्याकर्षणमुत्तमम् ।। ४४ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The first sound is Ghoṣa. It purifies the soul. It dispels sickness. It is excellent. It attracts and controls."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/45",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "द्वितीयं नादते कांस्यस्तम्भयेत्प्राणिनां गतिम् ।। विषभूतग्रहान्सर्वान्बध्नीयान्नात्र संशयः ।। ४५ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The second sound is Kāṃsya. It stops the movement of living beings. There is no doubt that it stops the effect of poison, evil spirits and evil planets."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/46",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "तृतीयं नादते शृंगमभिचारि नियोजयेत् ।। विद्विडुच्चाटने शत्रोर्मारणे च प्रयोजयेत्।। ४६।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The third sound is Śṛṅga. It is employed in black magic for exorcizing enemies and killing them."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/47",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "घंटानादं चतुर्थ तु वदते परमेश्वरः ।। आकर्षस्सर्वदेवानां किं पुनर्मानुषा भुवि।। ४७।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The fourth is Ghaṇṭānāda, so says lord Śiva. It is one that attracts the gods even. What then of human beings on this earth?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/48",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "यक्षगन्धर्वकन्याश्च तस्याकृष्टा ददंति हि ।। यथेप्सितां महासिद्धिं योगिने कामतोऽपि वा ।। ४८।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Attracted by him the virgins of Yakṣas and Gandharvas give him great Siddhis as desired by him or out of their own accord."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/49",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "वीणा तु पंचमो नादः श्रूयते योगिभिस्सदा।। तस्मादुत्पद्यते देवि दूरादर्शनमेव हि ।। ४९ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vīṇā is the fifth sound. It is heard by Yogins always. O goddess, from it arises the power of vision from a great distance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/50",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "ध्यायतो वंशनादं तु सर्वतत्त्वं प्रजायते ।। दुन्दुभिं ध्यायमानस्तु जरामृत्युविवर्जितः ।। ५०।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " All principles are understood by one who meditates on Vaṃśa Nāda. One who meditates on Dundubhi is devoid of old age and death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/51",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "शंखशब्देन देवेशि कामरूपं प्रपद्यते ।। योगिनो मेघनादेन न विपत्संगमो भवेत् ।। ५१।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O goddess, through the conch sound he assumes any form as he wishes. By means of Megha Nāda the Yogin wards off all adversities."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/52",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "यश्चैकमनसा नित्यं तुंकारं ब्रह्मरूपिणम् ।। किमसाध्यं न तस्यापि यथामति वरानने ।। ५२।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And he who with one mind always chants the tunkara in the form of Brahman. What is impossible for him even as he thinks, O beautiful one?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/53",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "सर्वज्ञस्सर्वदर्शी च कामरूपी व्रजत्यसौ ।। न विकारैः प्रयुज्येत शिव एव न संशयः ।। ५३ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who knows everything and sees everything goes about in the form of desire It is undoubtedly Shiva alone who should not be used by transformations. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita/26/54",
+      "url": "https://www.siva.sh/siva-purana/uma-samhita/26/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "एतत्ते परमेशानि शब्दब्रह्मस्वरूपकम् ।। नवधा सर्वमाख्यातं किं भूयः श्रोतुमिच्छसि ।। ५४ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O goddess, thus the form of Śabdabrahman with its nine aspects has been wholly narrated to you. What else do you wish to hear?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/siva-purana/uma-samhita/26"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/hamsa-sandesha",
+  "url": "https://www.siva.sh/hamsa-sandesha",
+  "lite:kind": "book",
+  "name": "Haṃsasandeśa",
+  "alternativeHeadline": "हंससन्देशः",
+  "lite:totalChapters": 2,
+  "lite:totalVerses": 110,
+  "lite:chapterLabel": "आश्वास",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/hamsa-sandesha/1",
+      "lite:sha256": "1d0f2f3a59cac8a497fc908ddbed54329bdd6744720be6996c812ab37349cbd9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/hamsa-sandesha/2",
+      "lite:sha256": "aa599d069aeb613629410b6b7d1a0ca66abeee7bd0302030a9c033507af5cab9"
+    }
+  ]
+}

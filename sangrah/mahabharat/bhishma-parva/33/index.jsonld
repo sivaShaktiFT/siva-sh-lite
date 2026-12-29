@@ -1,0 +1,955 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33",
+  "url": "https://www.siva.sh/mahabharat/bhishma-parva/33",
+  "lite:kind": "chapter",
+  "position": 33,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/mahabharat/bhishma-parva"
+  },
+  "lite:totalVerses": 55,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/1",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अर्जुन उवाच । मदनुग्रहाय परमं गुह्यमध्यात्मसंज्ञितम् । यत्त्वयोक्तं वचस्तेन मोहोऽयं विगतो मम||६-३३-१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Arjuna said: For my sake, you have spoken the supreme secret, called the teaching concerning the ātman. By that instruction of yours, my confusion has been dispelled."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/2",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "भवाप्ययौ हि भूतानां श्रुतौ विस्तरशो मया । त्वत्तः कमलपत्राक्ष माहात्म्यमपि चाव्ययम्॥६-३३-२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For I have heard from you in detail the origination and dissolution of beings, O lotus-eyed one, and also your imperishable greatness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/3",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "एवमेतद्यथात्थ त्वमात्मानं परमेश्वर । द्रष्टुमिच्छामि ते रूपमैश्वरं पुरुषोत्तम॥६-३३-३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is so, as You have described Yourself, O Supreme Lord. I long to behold Your sovereign, divine form, O Puruṣottama."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/4",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "मन्यसे यदि तच्छक्यं मया द्रष्टुमिति प्रभो । योगेश्वर ततो मे त्वं दर्शयात्मानमव्ययम्॥६-३३-४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If You deem it possible for me to behold it, O Lord—O Yogēśvara, Master of Yoga—then reveal to me Your imperishable Self."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/5",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "श्रीभगवानुवाच । पश्य मे पार्थ रूपाणि शतशोऽथ सहस्रशः । नानाविधानि दिव्यानि नानावर्णाकृतीनि च॥६-३३-५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Blessed Lord said: Behold, O Pārtha, My forms—by the hundreds and by the thousands—diverse in kind, divine, and of varied colors and shapes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/6",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "पश्यादित्यान्वसून्रुद्रानश्विनौ मरुतस्तथा । बहून्यदृष्टपूर्वाणि पश्याश्चर्याणि भारत॥६-३३-६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Behold the Ādityas, the Vasus, the Rudras, the Aśvins, and the Maruts. Behold, O Bhārata, many wonders never seen before."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/7",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "इहैकस्थं जगत्कृत्स्नं पश्याद्य सचराचरम् । मम देहे गुडाकेश यच्चान्यद्द्रष्टुमिच्छसि॥६-३३-७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Behold today, O Guḍākeśa, the entire universe—moving and unmoving—gathered here in one place within My body, and whatever else you wish to see."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/8",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "न तु मां शक्यसे द्रष्टुमनेनैव स्वचक्षुषा । दिव्यं ददामि ते चक्षुः पश्य मे योगमैश्वरम्॥६-३३-८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But you cannot see Me with these ordinary eyes. I grant you divine sight; behold My sovereign yogic power."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/9",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "संजय उवाच । एवमुक्त्वा ततो राजन्महायोगेश्वरो हरिः । दर्शयामास पार्थाय परमं रूपमैश्वरम्॥६-३३-९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sañjaya said: Having spoken thus, O King, Hari—the great Lord of Yoga—then revealed to Pārtha the supreme sovereign form."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/10",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "अनेकवक्त्रनयनमनेकाद्भुतदर्शनम् । अनेकदिव्याभरणं दिव्यानेकोद्यतायुधम् ।। ६-३३-१० ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "with countless mouths and eyes (anekavaktranayanam), with countless wondrous sights (anekādbhutadarśanam), adorned with countless celestial ornaments (anekadivyābharaṇam), and brandishing countless uplifted divine weapons (divyānekodyatāyudham);"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/11",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "दिव्यमाल्याम्बरधरं दिव्यगन्धानुलेपनम् । सर्वाश्चर्यमयं देवमनन्तं विश्वतोमुखम् ।। ६-३३-११ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "wearing celestial garlands and raiment (divyamālyāmbaradharam), anointed with heavenly fragrances (divyagandhānulepanam), full of every marvel (sarvāścaryamayam), resplendent (devam), infinite (anantam), facing every quarter (viśvatomukham)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/12",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "दिवि सूर्यसहस्रस्य भवेद्युगपदुत्थिता । यदि भाः सदृशी सा स्याद्भासस्तस्य महात्मनः॥६-३३-१२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If, in the sky, the radiance of a thousand suns were to arise all at once, that might resemble the radiance of that great being."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/13",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "तत्रैकस्थं जगत्कृत्स्नं प्रविभक्तमनेकधा । अपश्यद्देवदेवस्य शरीरे पाण्डवस्तदा॥६-३३-१३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There the Pāṇḍava then beheld the entire universe—though differentiated in many ways—abiding in a single place within the body of the God of gods."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/14",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "ततः स विस्मयाविष्टो हृष्टरोमा धनंजयः । प्रणम्य शिरसा देवं कृताञ्जलिरभाषत॥६-३३-१४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then Dhanaṃjaya, overwhelmed with astonishment and with hair standing on end, bowed his head to the Divine and spoke with hands joined in reverence."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/15",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "अर्जुन उवाच । पश्यामि देवांस्तव देव देहे सर्वांस्तथा भूतविशेषसंघान् । ब्रह्माणमीशं कमलासनस्थमृषींश्च सर्वानुरगांश्च दिव्यान्॥६-३३-१५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Arjuna said: I behold, O God, within Your body all the gods, and likewise the multitudes of distinct classes of beings; I behold Brahmā, the Lord, seated upon the lotus, and all the ṛṣis, and the divine serpentine beings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/16",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "अनेकबाहूदरवक्त्रनेत्रं पश्यामि त्वा सर्वतोऽनन्तरूपम् । नान्तं न मध्यं न पुनस्तवादिं पश्यामि विश्वेश्वर विश्वरूप॥६-३३-१६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I behold You with many arms, bellies, mouths, and eyes—an infinite form on every side. I do not perceive Your end, nor Your middle, nor again Your beginning, O Lord of the universe, O Universal Form."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/17",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "किरीटिनं गदिनं चक्रिणं च तेजोराशिं सर्वतो दीप्तिमन्तम् । पश्यामि त्वां दुर्निरीक्ष्यं समन्ताद्दीप्तानलार्कद्युतिमप्रमेयम्॥६-३३-१७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I behold You crowned, bearing the mace and the discus—an accumulation of radiance, luminous on every side. I behold You as difficult to gaze upon from all directions, with a brilliance like blazing fire and the sun, immeasurable."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/18",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "त्वमक्षरं परमं वेदितव्यं त्वमस्य विश्वस्य परं निधानम् । त्वमव्ययः शाश्वतधर्मगोप्ता सनातनस्त्वं पुरुषो मतो मे॥६-३३-१८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "You are the imperishable, the supreme object of knowledge; You are the ultimate foundation of this universe. You are undecaying, the protector of the eternal dharma; You are, in my understanding, the primordial Person."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/19",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "अनादिमध्यान्तमनन्तवीर्यमनन्तबाहुं शशिसूर्यनेत्रम् । पश्यामि त्वां दीप्तहुताशवक्त्रं स्वतेजसा विश्वमिदं तपन्तम्॥६-३३-१९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I behold You as without beginning, middle, or end; of infinite potency; with infinite arms; with the moon and sun as eyes. I behold You with mouths like blazing fire, illuminating and heating this universe by Your own radiance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/20",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "द्यावापृथिव्योरिदमन्तरं हि व्याप्तं त्वयैकेन दिशश्च सर्वाः । दृष्ट्वाद्भुतं रूपमिदं तवोग्रं लोकत्रयं प्रव्यथितं महात्मन्॥६-३३-२०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Indeed, the space between heaven and earth is pervaded by You alone, and so are all the directions. Having seen this wondrous and formidable form of Yours, O great-souled one, the three worlds are profoundly unsettled."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/21",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "अमी हि त्वा सुरसंघा विशन्ति केचिद्भीताः प्राञ्जलयो गृणन्ति । स्वस्तीत्युक्त्वा महर्षिसिद्धसंघाः स्तुवन्ति त्वां स्तुतिभिः पुष्कलाभिः॥६-३३-२१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For these hosts of gods enter into You; some, fearful, praise You with joined hands. Having uttered “svasti,” the assemblies of great sages and siddhas extol You with abundant hymns."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/22",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "रुद्रादित्या वसवो ये च साध्या विश्वेऽश्विनौ मरुतश्चोष्मपाश्च । गन्धर्वयक्षासुरसिद्धसंघा वीक्षन्ते त्वा विस्मिताश्चैव सर्वे॥६-३३-२२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Rudras, Ādityas, Vasus, and Sādhyas; the Viśvedevas; the Aśvins; the Maruts; and the Uṣmapas; the hosts of Gandharvas, Yakṣas, Asuras, and Siddhas—all gaze upon You, astonished."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/23",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "रूपं महत्ते बहुवक्त्रनेत्रं महाबाहो बहुबाहूरुपादम् । बहूदरं बहुदंष्ट्राकरालं दृष्ट्वा लोकाः प्रव्यथितास्तथाहम्॥६-३३-२३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Seeing your immense form—possessing many faces and eyes, O mighty-armed one; with many arms, thighs, and feet; with many bellies; and with many formidable fangs—the worlds are deeply shaken, and so am I."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/24",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "नभःस्पृशं दीप्तमनेकवर्णं व्यात्ताननं दीप्तविशालनेत्रम् । दृष्ट्वा हि त्वां प्रव्यथितान्तरात्मा धृतिं न विन्दामि शमं च विष्णो॥६-३३-२४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Seeing you touching the sky, radiant and multicolored, with gaping mouths and blazing, vast eyes—my inner self is profoundly unsettled; I find neither steadiness nor calm, O Viṣṇu."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/25",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "दंष्ट्राकरालानि च ते मुखानि दृष्ट्वैव कालानलसंनिभानि । दिशो न जाने न लभे च शर्म प्रसीद देवेश जगन्निवास॥६-३३-२५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having seen your mouths with formidable fangs, resembling the fire of time and dissolution, I no longer recognize the directions, nor do I find relief. Be gracious, O Lord of the gods, abode of the world."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/26",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "अमी च त्वां धृतराष्ट्रस्य पुत्राः सर्वे सहैवावनिपालसंघैः । भीष्मो द्रोणः सूतपुत्रस्तथासौ सहास्मदीयैरपि योधमुख्यैः॥६-३३-२६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And these sons of Dhṛtarāṣṭra, all together with the assemblies of kings—Bhīṣma, Droṇa, and that son of a charioteer as well—along with our own foremost warriors too,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/27",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "वक्त्राणि ते त्वरमाणा विशन्ति दंष्ट्राकरालानि भयानकानि । केचिद्विलग्ना दशनान्तरेषु संदृश्यन्ते चूर्णितैरुत्तमाङ्गैः॥६-३३-२७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "They hasten into your mouths—terrifying, with formidable fangs. Some are seen caught between the teeth, with their heads crushed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/28",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "यथा नदीनां बहवोऽम्बुवेगाः समुद्रमेवाभिमुखा द्रवन्ति । तथा तवामी नरलोकवीरा विशन्ति वक्त्राण्यभिविज्वलन्ति॥६-३३-२८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As the many swift currents of rivers flow toward the ocean alone, so these heroes of the human world enter your mouths, blazing on all sides."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/29",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "यथा प्रदीप्तं ज्वलनं पतंगा विशन्ति नाशाय समृद्धवेगाः । तथैव नाशाय विशन्ति लोकास्तवापि वक्त्राणि समृद्धवेगाः॥६-३३-२९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As moths, with intensified momentum, enter a blazing fire for their own destruction, so too do beings enter your mouths for dissolution, with intensified momentum."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/30",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "लेलिह्यसे ग्रसमानः समन्ताल्लोकान्समग्रान्वदनैर्ज्वलद्भिः । तेजोभिरापूर्य जगत्समग्रं भासस्तवोग्राः प्रतपन्ति विष्णो॥६-३३-३०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "You lick repeatedly, consuming all beings on every side with your blazing mouths. Filling the entire universe with radiance, your fierce splendors scorch it, O Viṣṇu."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/31",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "आख्याहि मे को भवानुग्ररूपो नमोऽस्तु ते देववर प्रसीद । विज्ञातुमिच्छामि भवन्तमाद्यं न हि प्रजानामि तव प्रवृत्तिम्॥६-३३-३१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Tell me: who are you in this formidable form? Homage to you, O best of gods; be gracious. I wish to understand you, the primordial one, for I do not comprehend your operation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/32",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "श्रीभगवानुवाच । कालोऽस्मि लोकक्षयकृत्प्रवृद्धो लोकान्समाहर्तुमिह प्रवृत्तः । ऋतेऽपि त्वा न भविष्यन्ति सर्वे येऽवस्थिताः प्रत्यनीकेषु योधाः॥६-३३-३२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Blessed Lord said: I am Time, grown vast, the agent of the dissolution of worlds, set in motion here to bring beings to their end. Even without you, all these warriors stationed in the opposing ranks will not continue to exist."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/33",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "तस्मात्त्वमुत्तिष्ठ यशो लभस्व जित्वा शत्रून्भुङ्क्ष्व राज्यं समृद्धम् । मयैवैते निहताः पूर्वमेव निमित्तमात्रं भव सव्यसाचिन्॥६-३३-३३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore, rise and win renown. Having conquered the foes, enjoy a prosperous sovereignty. They have already been slain by Me beforehand; become merely an instrument, O Savyasācin (Arjuna)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/34",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "द्रोणं च भीष्मं च जयद्रथं च कर्णं तथान्यानपि योधवीरान् । मया हतांस्त्वं जहि मा व्यथिष्ठा युध्यस्व जेतासि रणे सपत्नान्॥६-३३-३४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Drona and Bhīṣma, Jayadratha, Karṇa, and other heroic warriors as well—already struck down by Me—do you slay; do not be distressed. Fight; you will conquer your rivals in battle."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/35",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "संजय उवाच । एतच्छ्रुत्वा वचनं केशवस्य कृताञ्जलिर्वेपमानः किरीटी । नमस्कृत्वा भूय एवाह कृष्णं सगद्गदं भीतभीतः प्रणम्य॥६-३३-३५॥\n\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sañjaya said: Hearing these words of Keśava, the diademed Arjuna, with palms joined and trembling, bowed down. Then, prostrating again and again, he addressed Kṛṣṇa once more in a choked voice, overcome with awe and fear."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/36",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "अर्जुन उवाच । स्थाने हृषीकेश तव प्रकीर्त्या जगत्प्रहृष्यत्यनुरज्यते च । रक्षांसि भीतानि दिशो द्रवन्ति सर्वे नमस्यन्ति च सिद्धसंघाः॥६-३३-३६॥\n\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Arjuna said: Rightly, O Hṛṣīkeśa, the world rejoices and is drawn toward You by Your glory. The rākṣasas, terrified, flee in all directions, and all the hosts of siddhas bow down in reverence."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/37",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "कस्माच्च ते न नमेरन्महात्मन्गरीयसे ब्रह्मणोऽप्यादिकर्त्रे । अनन्त देवेश जगन्निवास त्वमक्षरं सदसत्तत्परं यत्॥६-३३-३७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And why should they not bow to You, O great-souled One—greater even than Brahmā, the primordial creator? O Ananta, Lord of the gods, abode of the universe: You are the imperishable, the Supreme beyond both being and non-being."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/38",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "त्वमादिदेवः पुरुषः पुराणस्त्वमस्य विश्वस्य परं निधानम् । वेत्तासि वेद्यं च परं च धाम त्वया ततं विश्वमनन्तरूप॥६-३३-३८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "You are the primal Deity, the ancient Purusha; You are the supreme repository of this universe. You are the knower, the knowable, and the highest abode. By You, O One of infinite forms, the universe is pervaded."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/39",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "वायुर्यमोऽग्निर्वरुणः शशाङ्कः प्रजापतिस्त्वं प्रपितामहश्च । नमो नमस्तेऽस्तु सहस्रकृत्वः पुनश्च भूयोऽपि नमो नमस्ते॥६-३३-३९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "You are Vāyu, Yama, Agni, Varuṇa, and the Moon; You are Prajāpati and the great-grandfather as well. Homage—homage to You a thousand times; and again, and yet again, homage—homage to You."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/40",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "नमः पुरस्तादथ पृष्ठतस्ते नमोऽस्तु ते सर्वत एव सर्व । अनन्तवीर्यामितविक्रमस्त्वं सर्वं समाप्नोषि ततोऽसि सर्वः॥६-३३-४०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Homage to You from the front and from behind; homage to You from every side, O All. Of infinite power and immeasurable might, You pervade and encompass everything; therefore You are all."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/41",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "सखेति मत्वा प्रसभं यदुक्तं हे कृष्ण हे यादव हे सखेति । अजानता महिमानं तवेदं मया प्रमादात्प्रणयेन वापि॥६-३३-४१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thinking of You as a friend, whatever I said impulsively—“O Kṛṣṇa, O Yādava, O friend”—not knowing this greatness of Yours, whether from carelessness or from affection,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/42",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "यच्चावहासार्थमसत्कृतोऽसि विहारशय्यासनभोजनेषु । एकोऽथ वाप्यच्युत तत्समक्षं तत्क्षामये त्वामहमप्रमेयम्॥६-३३-४२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And if, for the sake of jest, I treated You with disrespect in recreation, in resting, in sitting, or in eating—whether alone or in the presence of others—O Acyuta, I ask You, the immeasurable One, to forgive that."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/43",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "पितासि लोकस्य चराचरस्य त्वमस्य पूज्यश्च गुरुर्गरीयान् । न त्वत्समोऽस्त्यभ्यधिकः कुतोऽन्यो लोकत्रयेऽप्यप्रतिमप्रभाव॥६-३३-४३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "You are the Father of this world of moving and unmoving beings; you are its venerable object of worship and the most weighty Teacher. None is equal to you—how could there be anyone superior?—even across the three worlds, O one of incomparable power."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/44",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "तस्मात्प्रणम्य प्रणिधाय कायं प्रसादये त्वामहमीशमीड्यम् । पितेव पुत्रस्य सखेव सख्युः प्रियः प्रियायार्हसि देव सोढुम्॥६-३३-४४॥\n\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore, bowing down and placing my body in prostration, I seek your gracious acceptance—you, the Lord worthy of praise. As a father bears with a son, as a friend with a friend, as a beloved with the beloved—so, O Deva, you ought to forbear my familiarities."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/45",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "अदृष्टपूर्वं हृषितोऽस्मि दृष्ट्वा भयेन च प्रव्यथितं मनो मे । तदेव मे दर्शय देव रूपं प्रसीद देवेश जगन्निवास॥६-३३-४५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having seen what was never seen before, I am exhilarated; yet my mind is also deeply unsettled by fear. Show me again that very form, O Deva; be gracious, O Lord of the gods, abode of the world."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/46",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "किरीटिनं गदिनं चक्रहस्तमिच्छामि त्वां द्रष्टुमहं तथैव । तेनैव रूपेण चतुर्भुजेन सहस्रबाहो भव विश्वमूर्ते॥६-३३-४६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I wish to see you as before—wearing the diadem, bearing the mace, and holding the discus. Become again that same four-armed form, O thousand-armed one, O embodiment of the universe."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/47",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "श्रीभगवानुवाच । मया प्रसन्नेन तवार्जुनेदं रूपं परं दर्शितमात्मयोगात् । तेजोमयं विश्वमनन्तमाद्यं यन्मे त्वदन्येन न दृष्टपूर्वम्॥६-३३-४७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Blessed Lord said: Out of graciousness toward you, O Arjuna, this supreme form has been shown by me through my own yogic power—radiant, universal, infinite, primordial—such as has not been seen before by anyone other than you."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/48",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "न वेदयज्ञाध्ययनैर्न दानैर्न च क्रियाभिर्न तपोभिरुग्रैः । एवंरूपः शक्य अहं नृलोके द्रष्टुं त्वदन्येन कुरुप्रवीर॥६-३३-४८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Not by Vedic study, nor by sacrifice and learning, nor by gifts, nor by ritual acts, nor by fierce austerities can this form of Mine be seen in the human world by anyone other than you, O foremost hero of the Kurus."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/49",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "मा ते व्यथा मा च विमूढभावो दृष्ट्वा रूपं घोरमीदृङ्ममेदम् । व्यपेतभीः प्रीतमनाः पुनस्त्वं तदेव मे रूपमिदं प्रपश्य॥६-३३-४९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Let there be no distress for you, nor any bewilderment, upon seeing this formidable form of Mine. With fear dispelled and your mind made calm, now behold again this very form of Mine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/50",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "संजय उवाच । इत्यर्जुनं वासुदेवस्तथोक्त्वा स्वकं रूपं दर्शयामास भूयः । आश्वासयामास च भीतमेनं भूत्वा पुनः सौम्यवपुर्महात्मा॥६-३३-५०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sañjaya said: Having thus spoken to Arjuna, Vāsudeva again revealed his own form. And the great-souled one, returning once more to a gentle appearance, reassured him who had been overcome by fear."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/51",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "अर्जुन उवाच । दृष्ट्वेदं मानुषं रूपं तव सौम्यं जनार्दन । इदानीमस्मि संवृत्तः सचेताः प्रकृतिं गतः॥६-३३-५१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Arjuna said: Having seen your gentle human form, O Janārdana, I am now restored; my mind is clear, and I have returned to my natural state."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/52",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "श्रीभगवानुवाच । सुदुर्दर्शमिदं रूपं दृष्टवानसि यन्मम । देवा अप्यस्य रूपस्य नित्यं दर्शनकाङ्क्षिणः॥६-३३-५२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Blessed Lord said: This form of Mine which you have seen is exceedingly difficult to behold. Even the gods continually long for the sight of this form."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/53",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "नाहं वेदैर्न तपसा न दानेन न चेज्यया । शक्य एवंविधो द्रष्टुं दृष्टवानसि मां यथा ।। ६-३३-५३ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Not by the Vedas, nor by austerity, nor by charity, nor yet by sacrifice (nāhaṃ vedair na tapasā na dānena na cejyayā) can I be seen in such a Form as you have beheld Me."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/54",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "भक्त्या त्वनन्यया शक्य अहमेवंविधोऽर्जुन । ज्ञातुं द्रष्टुं च तत्त्वेन प्रवेष्टुं च परंतप॥६-३३-५४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But by exclusive devotion I, in this form, can be known, truly seen, and also entered into, O Arjuna, scorcher of foes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33/55",
+      "url": "https://www.siva.sh/mahabharat/bhishma-parva/33/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "मत्कर्मकृन्मत्परमो मद्भक्तः सङ्गवर्जितः । निर्वैरः सर्वभूतेषु यः स मामेति पाण्डव॥६-३३-५५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One who acts for My sake, who takes Me as the supreme goal, who is devoted to Me, free from attachment, and without hostility toward any being—he comes to Me, O Pāṇḍava."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/bhishma-parva/33"
+      }
+    }
+  ]
+}

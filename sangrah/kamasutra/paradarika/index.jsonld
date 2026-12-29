@@ -1,0 +1,52 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/kamasutra/paradarika",
+  "url": "https://www.siva.sh/kamasutra/paradarika",
+  "lite:kind": "book",
+  "position": 5,
+  "name": "Other Men's Wives",
+  "alternativeHeadline": "पारदारिकम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/kamasutra"
+  },
+  "lite:totalChapters": 6,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/paradarika/1",
+      "lite:sha256": "29dee8e70dc98b9a7e96ca66a4b5384f58ae71e5b9ffdc8be30c75a2c2ae13a9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/paradarika/2",
+      "lite:sha256": "1548e4a0d8a91d4f460293533c7ba7d30b6959044e682fafa7858a20d8241baa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/paradarika/3",
+      "lite:sha256": "ada9b6e246967632d835b53552cfc47ee1dca2dce5ae9ce2a229026a01aae56b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/paradarika/4",
+      "lite:sha256": "d65c6ef0f3cfab8a7e7c994959d4ee582031a74f61d3a7e2c1eb4e7d891c029a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/paradarika/5",
+      "lite:sha256": "4c0c2c6440d8094b83ffb90e62c392228d9fd907cb29cc1860e39709cfdc86be"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/paradarika/6",
+      "lite:sha256": "3dde4b44e092393b284e0160cbbba3242b91ab15ac509ff39334b4cc88958418"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-9/54",
+  "url": "https://www.siva.sh/rig-veda/mandal-9/54",
+  "lite:kind": "chapter",
+  "position": 54,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-9"
+  },
+  "lite:totalVerses": 4,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-9/54/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-9/54/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अ॒स्य प्र॒त्नामनु॒ द्युतं॑ शु॒क्रं दु॑दुह्रे॒ अह्र॑यः । पय॑: सहस्र॒सामृषि॑म् ॥ अस्य प्रत्नामनु द्युतं शुक्रं दुदुह्रे अह्रयः । पयः सहस्रसामृषिम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Towards Soma's ancient body the seers milk the flashing fluid, the sage who grants a thousand boons."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-9/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-9/54/2",
+      "url": "https://www.siva.sh/rig-veda/mandal-9/54/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "अ॒यं सूर्य॑ इवोप॒दृग॒यं सरां॑सि धावति । स॒प्त प्र॒वत॒ आ दिव॑म् ॥ अयं सूर्य इवोपदृगयं सरांसि धावति । सप्त प्रवत आ दिवम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He like the sun is the supervisor (of all acts); he hastens to the lakes, he unites with the seven down-descending rivers from heaven."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-9/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-9/54/3",
+      "url": "https://www.siva.sh/rig-veda/mandal-9/54/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अ॒यं विश्वा॑नि तिष्ठति पुना॒नो भुव॑नो॒परि॑ । सोमो॑ दे॒वो न सूर्य॑: ॥ अयं विश्वानि तिष्ठति पुनानो भुवनोपरि । सोमो देवो न सूर्यः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The purified Soma, like the divine sun, abides above all regions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-9/54"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-9/54/4",
+      "url": "https://www.siva.sh/rig-veda/mandal-9/54/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "परि॑ णो दे॒ववी॑तये॒ वाजाँ॑ अर्षसि॒ गोम॑तः । पु॒ना॒न इ॑न्दविन्द्र॒युः ॥ परि णो देववीतये वाजाँ अर्षसि गोमतः । पुनान इन्दविन्द्रयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Purified Indu, who are devoted to Indra, pour down for our sacrifice, food with milk and curds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-9/54"
+      }
+    }
+  ]
+}

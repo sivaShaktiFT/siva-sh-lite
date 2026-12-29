@@ -1,0 +1,73 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/taittiriya-upanishad/1/1",
+  "url": "https://www.siva.sh/taittiriya-upanishad/1/1",
+  "lite:kind": "section",
+  "position": 1,
+  "name": "Anuvāka 1 · Invocation to God",
+  "alternativeHeadline": "अनुवाक १",
+  "isPartOf": {
+    "@type": "Chapter",
+    "@id": "https://www.siva.sh/taittiriya-upanishad/1"
+  },
+  "lite:totalVerses": 3,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/1/1",
+      "url": "https://www.siva.sh/taittiriya-upanishad/1/1/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "शं नो मित्रः शं वरुणः । शं नो भवत्वर्यमा । शं न इन्द्रो बृहस्पतिः । शं नो विष्णुरुरुक्रमः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Om. May Mitra be propitious to us, and Varuna propitious be; may Aryaman propitious be to us; propitious be Indra and Brihaspati to us; to us propitious may Vishnu of vast extent be."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/1/2",
+      "url": "https://www.siva.sh/taittiriya-upanishad/1/1/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "नमो ब्रह्मणे । नमस्ते वायो । त्वमेव प्रत्यक्षं ब्रह्मासि । त्वामेव प्रत्यक्षं ब्रह्म वदिष्यामि । ऋतं वदिष्यामि । सत्यं वदिष्यामि । तन्मामवतु । तद्वक्तारमवतु । अवतु माम् । अवतु वक्तारम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bow to Brahman! Bow to Thee, Vayu! Thou art indeed Brahman perceptible. Thee indeed will I declare Brahman perceptible. The right will I declare; and I will declare the true. May That protect me; may That protect the teacher. Me may That protect; may It protect the teacher."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/1/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/1/3",
+      "url": "https://www.siva.sh/taittiriya-upanishad/1/1/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "ॐ शान्तिः शान्तिः शान्तिः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Om! Peace! Peace! Peace!"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/1/1"
+      }
+    }
+  ]
+}

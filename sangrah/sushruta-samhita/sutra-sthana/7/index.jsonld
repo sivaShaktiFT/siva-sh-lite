@@ -1,0 +1,396 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7",
+  "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7",
+  "lite:kind": "chapter",
+  "position": 7,
+  "name": "Surgical appliances",
+  "alternativeHeadline": "यन्त्रविध्यध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 22,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/1",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो यन्त्रविधिमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, we will explain the chapter on the principles of mechanical devices."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/2",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus spoke Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/3",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "यन्त्रशतमेकोत्तरम्; अत्र हस्तमेव प्रधानतमं यन्त्राणामवगच्छ, (किं कारणं  ? यस्माद्धस्तादृते यन्त्राणामप्रवृत्तिरेव) तदधीनत्वाद्यन्त्रकर्मणाम् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Among various instruments, the hand is the most important. Why? Because, without the hand, there is no way to operate any instrument. Therefore, the functioning of instruments depends on the hand.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/4",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "तत्र, मनःशरीराबाधकराणि शल्यानि; तेषामाहरणोपायो यन्त्राणि  ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Instruments that are used for extracting or handling objects that cause harm to the body or mind are termed 'instruments.' These are specifically used for removing harmful elements.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/5",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "तानि षट्प्रकाराणि; तद्यथा- स्वस्तिकयन्त्राणि, सन्दंशयन्त्राणि, तालयन्त्राणि, नाडीयन्त्राणि, शलाकायन्त्राणि, उपयन्त्राणि चेति ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those six types are as follows: Svastika instruments, forceps instruments, lattice instruments, tubular instruments, rod instruments, and auxiliary instruments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/6",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "तत्र चतुर्विंशतिः स्वस्तिकयन्त्राणि  , द्वे सन्दंशयन्त्रे, द्वे एव तालयन्त्रे  , विंशतिर्नाड्यः, अष्टाविंशतिः शलाकाः, पञ्चविंशतिरुपयन्त्राणि ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are twenty-four Svastika machines, two forceps machines, two Tala machines, twenty tubes, twenty-eight rods, and twenty-five auxiliary machines."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/7",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "तानि प्रायशो लौहानि भवन्ति; तत्प्रतिरूपकाणि वा तदलाभे ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those are mostly made of iron, or of substitutes for that when it is not available."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/8",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "तत्र, नानाप्रकाराणां व्यालानां  मृगपक्षिणां मुखैर्मुखानि यन्त्राणां प्रायशः  सदृशानि; तस्मात्तत्सारूप्यादागमादुपदेशादन्ययन्त्रदर्शनाद्युक्तितश्च कारयेत् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Among these, the instruments are usually similar in appearance to the various types of animals and birds, and they should be made accordingly, based on authoritative texts, instructions, and reasoning from observing similar instruments.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/9",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "समाहितानि यन्त्राणि खरश्लक्ष्णमुखानि च | सुदृढानि सुरूपाणि सुग्रहाणि च कारयेत् ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The instruments should be well-designed, with a strong and appropriate structure, having clear and accurate features, and should be easy to handle.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/10",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": " तत्र स्वस्तिकयन्त्राणि- अष्टादशाङ्गुलप्रमाणानि, सिंहव्याघ्रवृकतरक्ष्वृक्षद्वीपिमार्जारशृगालमृगैर्वारुककाककङ्ककुररचासभासशशघात्युलूकचिल्लिश्येन- गृध्रक्रौञ्चभृङ्गराजाञ्जलिकर्णावभञ्जननन्दीमुखमुखानि , मसूराकृतिभिः कीलैरवबद्धानि  , मूलेऽङ्कुशवदावृत्तवारङ्गाणि  , अस्थिविदष्टशल्योद्धरणार्थमुपदिश्यन्ते  ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"In the case of Swastika instruments, which are eighteen fingers in measurement, they are typically made in the shapes of various animals and birds such as lions, tigers, wolves, jackals, trees, islands, cats, and so on. They may also resemble shapes like the crow, crane, vulture, owl, etc. The instruments are designed to have specific forms, such as those shaped like lentils, with specific purposes including the extraction of foreign objects from the body, indicated by their construction and the presence of pointed or circular parts. These instruments are used in the removal of splinters and other foreign bodies.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/11",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "सनिग्रहोऽनिग्रहश्च  सन्दंशौ षोडशाङ्गुलौ भवतः, त्वङ्मांससिरास्नायुगतशल्योद्धरणार्थमुपदिश्येते  ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The forceps are of two types - with and without teeth. They are sixteen fingers long and are recommended for extracting foreign bodies lodged in the skin, flesh, veins and ligaments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/12",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "तालयन्त्रे  - द्वादशाङ्गुले मत्स्यतालवदेकतालद्वितालके, कर्णनासानाडीशल्यानामाहरणार्थम् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the Tāla instrument - twelve fingers long, like a fish-tail, one tāla, two tālas, For the purpose of extracting foreign bodies from the ear, nose, channels, and wounds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/13",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "नाडीयन्त्राणि  - अनेकप्रकाराणि, अनेकप्रयोजनानि, एकतोमुखान्युभयतोमुखानि च; तानि स्रोतोगतशल्योद्धरणार्थं, रोगदर्शनार्थम्, आचूषणार्थं, क्रियासौकर्यार्थं चेति; तानि स्रोतोद्वारपरिणाहानि, यथायोगदीर्घाणि च | तत्र भगन्दरार्शोव्रणबस्त्युत्तरबस्तिमूत्रवृद्धिदकोदरधूमनिरुद्धप्रकशसन्निरुद्धगुदयन्त्राण्यलाबूशृङ्गयन्त्राणि  चोपरिष्टाद्वक्ष्यामः  ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Naadi Yantras - There are many types and purposes of naadi yantras, with one or two openings, for removing foreign bodies lodged in the channels, for examining diseases, for suction, and for ease of treatment; they are made according to the size of the channel opening and are of appropriate length. Among them, we will describe later the yantras for fistula-in-ano, hemorrhoids, wounds, enema, urethral douche, hydrocele, ascites, flatulence, and obstructed flatus, as well as the gourd-horn yantras. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/14",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "शलाकायन्त्राण्यपि नानाप्रकाराणि, नानाप्रयोजनानि, यथायोगपरिणाहदीर्घाणि च; तेषां गण्डूपदसर्पफणशरपुङ्खबडिशमुखे  द्वे द्वे, एषणव्यूहनचालनाहरणार्थमुपदिश्येते  ; मसूरदलमात्रमुखे  द्वे किञ्चिदानताग्रे स्रोतोगतशल्योद्धरणार्थं; षट् कार्पासकृतोष्णीषाणि , प्रमार्जनक्रियासु; त्रीणि दर्व्याकृतीनि खल्लमुखानि, क्षारौषधप्रणिधानार्थं  ; त्रीण्यन्यानि जाम्बववदनानि, त्रीण्यङ्कुशवदनानि, षडेवाग्निकर्मस्वभिप्रेतानि; नासार्बुदहरणार्थमेकं कोलास्थिदलमात्रमुखं खल्लतीक्ष्णौष्ठं  ; अञ्जनार्थमेकं कलायपरिमण्डलमुभयतो मुकुलाग्रं; मूत्रमार्गविशोधनार्थमेकं मालतीपुष्पवृन्ताग्रप्रमाणपरिमण्डलमिति  ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are also various types of rod-like instruments, with various purposes, and of appropriate size and length. Of those, two with the shape of the head, hood, and tail of a centipede, a snake, and a peacock feather, are taught for the purposes of probing, spreading, moving, and extracting. Two with the shape of a lentil leaf, slightly bent at the tip, are for extracting foreign matter lodged in the channels. Six made of cotton are for wiping. Three with the shape of a ladle, with a mouth like a mortar, are for applying alkaline medicines. Three others with the shape of a mongoose's face, three with the shape of a goad, and six are intended for cauterization procedures. One with a mouth the size of a kola-nut leaf, sharp at the edge like a mortar, is for removing tumors of the nose. One with the shape of a kalaya seed, with a closed tip on both sides, is for applying collyrium. One with the size and shape of the tip of a malati flower bud is for cleansing the urethra."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/15",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "उपयन्त्राण्यपि- रज्जुवेणिकापट्टचर्मान्तवल्कललतावस्त्राष्ठीलाश्ममुद्गरपाणिपादतलाङ्गुलिजिह्वा- दन्तनखमुखबालाश्वकटकशाखाष्ठीवनप्रवाहणहर्षायस्कान्तमयानि क्षाराग्निभेषजानि चेति ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The instruments are also: rope, girdle, cloth, leather, bark, creeper, garment, pin, stone, hammer, hand, foot, finger, tongue, teeth, nail, mouth, hair, horse, chariot, branch, bone, current, conveyance, joy, and iron-magnet, as well as alkaline, fiery, and medicinal substances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/16",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "एतानि देहे सर्वस्मिन् देहस्यावयवे तथा | सन्धौ कोष्ठे धमन्यां च यथायोगं प्रयोजयेत् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These should be applied to the entire body, to the parts of the body, to the joints, the abdomen, and the arteries, as appropriate."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/17",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": " यन्त्रकर्माणि तु- निर्घातनपूरणबन्धनव्यूहनवर्तनचालनविवर्तनविवरणपीडनमार्गविशोधनविकर्षणाहरणाञ्छनोन्नमन- विनमनभञ्जनोन्मथनाचूषणैषणदारणर्जूकरणप्रक्षालनप्रधमनप्रमार्जनानि  चतुर्विंशतिः ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As for the mechanical actions: striking, filling, binding, arranging, turning, moving, revolving, opening, pressing, clearing the path, dragging, carrying, cutting, raising, lowering, breaking, uprooting, sucking, searching, crushing, straightening, washing, blowing, wiping - these are the twenty-four."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/18",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "स्वबुद्ध्या चापि विभजेद्यन्त्रकर्माणि बुद्धिमान् | असङ्ख्येयविकल्पत्वाच्छल्यानामिति निश्चयः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And the wise one should also classify the mechanical actions by his own intellect. This is the conclusion due to the innumerable variations of the weapons."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/19",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "तत्र, अतिस्थूलम्, असारम्, अतिदीर्घम्, अतिह्रस्वम्, अग्राहि, विषमग्राहि, वक्रं, शिथिलम्, अत्युन्नतम्, मृदुकीलं, मृदुमुखं, मृदुपाशम्, इति द्वादश यन्त्रदोषाः ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There, the twelve faults of a machine are: too thick, insubstantial, too long, too short, ungraspable, unevenly graspable, crooked, loose, too high, soft-pointed, soft-mouthed, and soft-strung."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/20",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "एतैर्दोषैर्विनिर्मुक्तं यन्त्रमष्टादशाङ्गुलम् | प्रशस्तं भिषजा ज्ञेयं तद्धि कर्मसु योजयेत् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The instrument free from these defects, measuring eighteen finger-breadths, should be known as excellent by physicians and should be employed in surgical procedures. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/21",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "दृश्यं सिंहमुखाद्यैस्तु गूढं कङ्कमुखादिभिः | निर्हरेत शनैः शल्यं शास्त्रयुक्तिव्यपेक्षया ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The visible should be removed by lion-faced [deities], etc., and the hidden by heron-faced [deities], etc. One should slowly extract the dart, considering the scriptures and reasoning. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/22",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "नि(वि)वर्तते साध्ववगाहते च शल्यं निगृह्योद्धरते च यस्मात् | यन्त्रेष्वतः कङ्कमुखं प्रधानं स्थानेषु सर्वेष्वधि(वि)कारि चैव ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Because it turns back, penetrates well, and removes the dart by restraining it, Therefore the hook-like instrument is the best among instruments, and is also the most important in all procedures."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/7"
+      }
+    }
+  ]
+}

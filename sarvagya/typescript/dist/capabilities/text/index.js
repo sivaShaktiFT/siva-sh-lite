@@ -1,0 +1,1 @@
+import"../../index-ab174qsk.js";import{t}from"../../index-skdrw5pc.js";var o=t("collate"),c=t("align"),n=t("review"),r=t("vedic_check"),a=t("annotate");export{c as align,a as annotate,o as collate,n as review,r as vedicCheck};

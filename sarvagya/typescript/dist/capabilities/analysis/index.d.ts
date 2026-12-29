@@ -1,0 +1,20 @@
+export type { GrammaticalPreference } from "../../word-transitions.js";
+export type { PrefixWord } from "../../prefix-words.js";
+export type { AdjacentCuts, AnalysisPath, AttestedDivision, ContactDesignation, FunctionDivision, GapRecovery, InternalDesignation, Interpretation, JoinedWord, LexicalDesignation, PersonalName, PrefixLemma, ShortPair, VowelChoice, Word, Span } from "../../protocol.js";
+export { grammaticalPassage, grammaticalWindows, passageCitations, passageWindows, preferredMembers } from "../../index.js";
+export { NominalPassage, type NominalJoin, type NominalReading } from "../../nominal-passage.js";
+export { WholeNominals, type WholeNominalJoin, type WholeNominalReading, type WholeNominalWitness } from "../../whole-nominals.js";
+export { WitnessedVowels, type VowelDivision, type VowelReading, type VowelWitness } from "../../witnessed-vowels.js";
+export { WitnessedCompounds, type CompoundDivision, type CompoundReading, type CompoundWitness } from "../../witnessed-compounds.js";
+export declare function capabilities(fields?: {}): {
+    name: "Sarvagya";
+    edition: string;
+    operations: import("../../protocol.js").Operation[];
+    encoding: "IAST";
+    span_unit: "utf8_byte";
+    entries: number;
+    rules: number;
+};
+export declare const read: import("../operation.js").Capability<"read">;
+export declare const interpret: import("../operation.js").Capability<"interpret">;
+export declare const analyze: import("../operation.js").Capability<"analyze">;

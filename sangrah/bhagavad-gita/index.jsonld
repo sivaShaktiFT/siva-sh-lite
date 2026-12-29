@@ -1,0 +1,110 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/bhagavad-gita",
+  "url": "https://www.siva.sh/bhagavad-gita",
+  "lite:kind": "book",
+  "name": "Shrimad Bhagavad Gita",
+  "alternativeHeadline": "श्रीमद्भगवद्गीता",
+  "lite:totalChapters": 18,
+  "lite:totalVerses": 700,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/1",
+      "lite:sha256": "46e861b9c4764aec92f9ea3bb9e9482c98a184453401927eb93bb6efc976a1b3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/2",
+      "lite:sha256": "c49c39ed39aceade403d94f4c09d5dad7ee5fe0102de8575a19d24b1480f52a8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/3",
+      "lite:sha256": "7b0738713433a71f9f5a0f13b0cb32b2e45862af0d088847e81d14337af3e787"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/4",
+      "lite:sha256": "8de32d0aa50feb0e73627b47c627b8fd408dc028d502afbb14199ffe65ea9fee"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/5",
+      "lite:sha256": "806440ca7b4ca47b0725c57e88426a2b32b67096480fbb8d35a8790ae9a43191"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/6",
+      "lite:sha256": "9172446729a3906a9075373a89e872334f19aef04b78b1818d9cd4d15e2faaf6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/7",
+      "lite:sha256": "e012f4b122d14cb353135c38749e33bb27422e549e14df7124c056f6b7dfcf4b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/8",
+      "lite:sha256": "6602b069975cea1e5850414c41e3d40ae00ead92d40f2ae7c4f28d2518c19447"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/9",
+      "lite:sha256": "d7ce10770432cfb51cc57947a3071412ab9630b9b4db1e9c6100225ba80e3ec8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/10",
+      "lite:sha256": "dac7d5c861e02d1558ba76be938887df3a6499bd74d9133d5112a368769d08e9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/11",
+      "lite:sha256": "89ab672c30b2bab494e38270b855e74524b8f2d3acdd91f719eec91f8bdcd0d0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/12",
+      "lite:sha256": "2e38d804e3ab56f9353f13b97e195763b70ee8c6d79034f1ff07880f8c9e7bdd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/13",
+      "lite:sha256": "c7b06bcdfbd8c30eba836924d65ece2400632f1cd0c8a6b7a594dea978dee1d2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/14",
+      "lite:sha256": "4c0c5972d3b8e97ef67cf803facda39d88eb7ac7c2b445ad513053fa0b01137c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/15",
+      "lite:sha256": "943c2e8171a1c6088b4c58f769596000acf96a142a031dcf473ac97a06223443"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/16",
+      "lite:sha256": "49d08ddd1c9e0acf814a13a1874cda8e05ca30a7fec0f06ebb8c27b9336314b4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/17",
+      "lite:sha256": "62ec40571f91d71ad915b2fee7d0cf2d9fee5726704a872998426610716358a9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/bhagavad-gita/18",
+      "lite:sha256": "4683eaf6be766d1de81ca8e0c300b2d292a08f2e7e5090243068152e0434039d"
+    }
+  ]
+}

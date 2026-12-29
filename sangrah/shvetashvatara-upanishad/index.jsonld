@@ -1,0 +1,49 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/shvetashvatara-upanishad",
+  "url": "https://www.siva.sh/shvetashvatara-upanishad",
+  "lite:kind": "book",
+  "name": "Śvetāśvataropaniṣad",
+  "alternativeHeadline": "श्वेताश्वतरोपनिषद्",
+  "lite:totalChapters": 6,
+  "lite:totalVerses": 113,
+  "lite:chapterLabel": "अध्याय",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/shvetashvatara-upanishad/1",
+      "lite:sha256": "8f7e42f8354da01423bf43cad4da8a489098ae1b2fb6dadb68f79efbc5056dc1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/shvetashvatara-upanishad/2",
+      "lite:sha256": "184c17a7ea726562970765858766d25588d4eb3c069a3701def017e7bc07b335"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/shvetashvatara-upanishad/3",
+      "lite:sha256": "248bf780045f4636711863ee9846dd21419bbf247ada36a5d9239c715741801a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/shvetashvatara-upanishad/4",
+      "lite:sha256": "1c273ea8c8a05823c8c59c404d04289f6fdb20fb484d0d57d347f245718bc0a9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/shvetashvatara-upanishad/5",
+      "lite:sha256": "7bc3704be00deb22986b7ff273b8c10acac2ae8338842f0931eae8e3973e5d43"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/shvetashvatara-upanishad/6",
+      "lite:sha256": "ec3a36ca07744fa1155283b7c118708f055552067fba873f10b671d337b67c9b"
+    }
+  ]
+}

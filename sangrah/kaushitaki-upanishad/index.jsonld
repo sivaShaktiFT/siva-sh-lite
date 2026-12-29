@@ -1,0 +1,40 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/kaushitaki-upanishad",
+  "url": "https://www.siva.sh/kaushitaki-upanishad",
+  "lite:kind": "book",
+  "name": "Kauṣītaki Brāhmaṇa Upaniṣad",
+  "alternativeHeadline": "कौषीतकिब्राह्मणोपनिषत्",
+  "lite:totalChapters": 4,
+  "lite:totalVerses": 50,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "खण्ड",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kaushitaki-upanishad/1",
+      "lite:sha256": "760b5f40bfd1d592d7834ab40bc5e3b8492c271c607182cc110cd0bb0def1423"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kaushitaki-upanishad/2",
+      "lite:sha256": "2cabd328b4b6a344ccca274ba72eadc0a47d56f3f96456cec44c7cec0bbb4eb5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kaushitaki-upanishad/3",
+      "lite:sha256": "09b28e7f221c00a9ed4cb2a8c08a6ccca075869afe3786716384299242365b35"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kaushitaki-upanishad/4",
+      "lite:sha256": "1a74f95bb415f64c77667098d55e7348f6907be6b5b228c0a44b66b74103ded7"
+    }
+  ]
+}

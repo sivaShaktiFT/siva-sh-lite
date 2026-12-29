@@ -1,0 +1,40 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/brahma-sutras",
+  "url": "https://www.siva.sh/brahma-sutras",
+  "lite:kind": "book",
+  "name": "Brahma Sutras",
+  "alternativeHeadline": " ब्रह्म सूत्रम्",
+  "lite:totalChapters": 4,
+  "lite:totalVerses": 555,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "सूत्र",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/brahma-sutras/1",
+      "lite:sha256": "761257929cc5c4f77fb015cc686055765a121588597db9bfe44d86d3767746cb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/brahma-sutras/2",
+      "lite:sha256": "da0d6079ebdd82dd0f519a3933a400bc1e32d591c55dbf10a8bd69bdd9c38be4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/brahma-sutras/3",
+      "lite:sha256": "f102c451139f5d647546f43adf744cddbc68d719675ce6037bdcb630983445e2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/brahma-sutras/4",
+      "lite:sha256": "54469d9e532c3b1d426be1de16e649a634edf17b1a7764899f1414ed2ce01022"
+    }
+  ]
+}

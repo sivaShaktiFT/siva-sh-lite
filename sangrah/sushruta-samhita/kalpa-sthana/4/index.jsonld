@@ -1,0 +1,787 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4",
+  "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4",
+  "lite:kind": "chapter",
+  "position": 4,
+  "name": "Description of the poison of a snakebite",
+  "alternativeHeadline": "सर्पदष्टविषविज्ञानीयकल्पः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana"
+  },
+  "lite:totalVerses": 45,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/1",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातः सर्पदष्टविषविज्ञानीयं कल्पं  व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the Chapter which treats of the specific features of the poison of a snakebite."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/2",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/3",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "धन्वन्तरिं महाप्राज्ञं सर्वशास्त्रविशारदम् | पादयोरुपसङ्गृह्य सुश्रुतः परिपृच्छति ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sushruta, with reverence, asks Lord Dhanvantari, the great wise one, who is well-versed in all sciences, while holding his feet."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/4",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "सर्पसङ्ख्यां विभागं च दष्टलक्षणमेव च | ज्ञानं च विषवेगानां भगवन् ! वक्तुमर्हसि ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Lord, you are worthy to explain the classification of snakes, the signs of their bites, and the knowledge of the venomous effects."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/5",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "तस्य तद्वचनं श्रुत्वा प्राब्रवीद्भिषजां वरः | असङ्ख्या वासुकिश्रेष्ठा  विख्यातास्तक्षकादयः ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hearing these words, the best of physicians spoke: \"There are countless snakes, the most eminent being Vasuki, and the renowned Takshaka and others.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/6",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "महीधराश्च नागेन्द्रा हुताग्निसमतेजसः | ये चाप्यजस्रं गर्जन्ति वर्षन्ति च तपन्ति च ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"There are also the great serpents of the mountains, whose fiery brilliance is like that of sacrificial fire, and those that roar incessantly, rain, and scorch.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/7",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "ससागरगिरिद्वीपा यैरियं धार्यते मही | क्रुद्धा निःश्वासदृष्टिभ्यां ये हन्युरखिलं जगत् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Those serpents who, enraged, with their exhalations and glances, destroy the entire world, are the ones who support this earth, which is held by the oceans and mountain islands.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/8",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "नमस्तेभ्योऽस्ति नो तेषां कार्यं किञ्चिच्चिकित्सया | ये तु दंष्ट्राविषा भौमा ये दशन्ति च मानुषान् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Salutations to those who have no task in the treatment, but to those whose venomous fangs are terrestrial and who bite human beings.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/9",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "तेषां सङ्ख्यां प्रवक्ष्यामि यथावदनुपूर्वशः |  अशीतिस्त्वेव सर्पाणां भिद्यते पञ्चधा तु सा ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"I will describe their number in order, as it is: eighty are the serpents, and they are classified into five categories.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/10",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "दर्वीकरा मण्डलिनो राजिमन्तस्तथैव च | निर्विषा वैकरञ्जाश्च त्रिविधास्ते पुनः स्मृताः ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The serpents with round bodies, those with circular markings, and those with poisonous venom like the 'Vaikarañja' are remembered as three distinct types."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/11",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "दर्वीकरा मण्डलिनो राजिमन्तश्च पन्नगाः | तेषु दर्वीकरा ज्ञेया विंशतिः षट् च पन्नगाः  ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The serpents with round bodies, those with circular markings, and the serpents with markings resembling a royal diadem are to be known. Among them, the serpents with round bodies are twenty in number, and six are the serpents with other distinct markings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/12",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "द्वाविंशतिर्मण्डलिनो राजिमन्तस्तथा दश | निर्विषा द्वादश ज्ञेया वैकरञ्जास्त्रयस्तथा ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The serpents with circular markings and those with royal markings are twenty-two in number. The non-venomous serpents are twelve, and the serpents with dark markings (resembling black dye) are three in number."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/13",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "वैकरञ्जोद्भवाः सप्त चित्रा  मण्डलिराजिलाः |  पादाभिमृष्टा दुष्टा वा क्रुद्धा ग्रासार्थिनोऽपि वा ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The serpents that originate from the plant Vaikaranja are seven in number. They are of a spotted variety, with circular markings. These serpents may become harmful if touched by the feet, or if they are angry, or if they are seeking to devour their prey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/14",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "ते दशन्ति महाक्रोधास्त्रिविधं भीमदर्शनाः |  सर्पितं रदितं चापि तृतीयमथ निर्विषम् | सर्पाङ्गाभिहतं केचिदिच्छन्ति खलु तद्विदः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "They are ten in number, exhibiting great anger, and have three terrifying forms. The first is the serpent with venom, the second is the one with a rattle, and the third is the harmless one. Some of them, knowledgeable in this matter, wish to strike at the serpent's body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/15",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "पदानि यत्र दन्तानामेकं द्वे वा बहूनि वा | निमग्नान्यल्परक्तानि यान्युद्वृत्य करोति हि ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Where the feet, whether one, two, or many, are submerged and the teeth are slightly bloody, those are the ones that, when provoked, cause harm."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/16",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "चञ्चुमालकयुक्तानि वैकृत्यकरणानि च | सङ्क्षिप्तानि सशोफानि विद्यात्तत् सर्पितं भिषक् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The ones that are equipped with a coiled tongue and have peculiar movements, when they appear shortened and swollen, are known to be snakebites, as understood by the knowledgeable physician."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/17",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "राज्यः सलोहिता यत्र नीलाः पीताः सितास्तथा | विज्ञेयं रदितं तत्तु  ज्ञेयमल्पविषं च तत् ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Where the marks are red, blue, yellow, or white, it is understood that the bite is a result of a snake. If it produces a rattling sound, it is known to be a mild poison."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/18",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "अशोफमल्पदुष्टासृक् प्रकृतिस्थस्य देहिनः | पदं पदानि वा विद्यादविषं तच्चिकित्सकः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If there is mild swelling, slight blood impurity, and the condition is in its natural state, the physician should understand it to be a non-poisonous bite."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/19",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "सर्पस्पृष्टस्य भीरोर्हि भयेन कुपितोऽनिलः | कस्यचित् कुरुते शोफं सर्पाङ्गाभिहतं तु तत् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The air, enraged due to fear from a snake's touch, causes swelling in some individuals, while it may lead to the effects of a snakebite in others."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/20",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "व्याधितोद्विग्नदष्टानि ज्ञेयान्यल्पविषाणि तु | तथाऽतिवृद्धबालाभिदष्टमल्पविषं  स्मृतम् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms of a mild venomous bite, caused by an afflicted or agitated individual, should be recognized. Likewise, a bite from a young or growing snake that is slightly venomous is also known to produce similar effects."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/21",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "सुपर्णदेवब्रह्मर्षियक्षसिद्धनिषेविते | विषघ्नौषधियुक्ते च देशे न क्रमते विषम् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In a place where the divine eagle (Garuda), the Brahmarishi (great sages), the Yakshas, and Siddhas (perfected beings) are worshipped, and where the land is endowed with medicinal herbs that neutralize poison, poison does not spread or affect the area."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/22",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "रथाङ्गलाङ्गलच्छत्रस्वस्तिकाङ्कुशधारिणः | ज्ञेया दर्वीकराः सर्पाः फणिनः शीघ्रगामिनः ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The serpents that are known as Darvīkaras are those with wheel-shaped marks (rathāṅga), plough-like marks (laṅgala), umbrellas (chatra), swastika-shaped marks, and those holding a goad (ankusha). They are also characterized by their rapid movements and are considered highly dangerous."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/23",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "मण्डलैर्विविधैश्चित्राः पृथवो मन्दगामिनः | ज्ञेया मण्डलिनः सर्पा ज्वलनार्कसमप्रभाः  ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The serpents known as Mandalinas are those with various circular or disk-like marks (mandalas) and are characterized by their slow movements. They are recognized by their appearance, which is similar to the brilliance of the sun or fire."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/24",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "स्निग्धा विविधवर्णाभिस्तिर्यगूर्ध्वं च राजिभिः | चित्रिता इव ये भान्ति राजिमन्तस्तु ते स्मृताः ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The serpents known as Rajimantas are described as smooth and of various colors. They are marked with stripes or bands that run both horizontally and vertically. These serpents appear as if they are painted with various patterns, and they are identified by their characteristic markings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/25",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "मुक्तारूप्यप्रभा ये च कपिला ये च पन्नगाः | सुगन्धयः सुवर्णाभास्ते जात्या ब्राह्मणाः स्मृताः ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The serpents that possess the appearance of pearls or silver, as well as those that are golden in color, are known to emit a pleasant fragrance. These serpents are considered to be of the Brahmin variety, based on their characteristics and lineage."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/26",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "क्षत्रियाः स्निग्धवर्णास्तु पन्नगा भृशकोपनाः | सूर्यचन्द्राकृतिच्छत्रलक्ष्म तेषां तथाऽम्बुजम् ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The serpents with a smooth complexion, who are of the Kshatriya class, and possess a fierce temperament, resemble the shapes of the Sun and Moon, as well as the crest of a royal umbrella. They are also likened to the lotus in their appearance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/27",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "कृष्णा वज्रनिभा  ये च लोहिता वर्णतस्तथा | धूम्राः पारावताभाश्च वैश्यास्ते पन्नगाः स्मृताः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The serpents that are black like a thunderbolt, and those that are red in color, as well as the smoky ones resembling the color of the parrot, are considered to belong to the Vaishya class."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/28",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "महिषद्वीपिवर्णाभास्तथैव परुषत्वचः | भिन्नवर्णाश्च ये केचिच्छूद्रास्ते परिकीर्तिताः ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The serpents that are of the color of the Mahishadvipa (a mythical land) and those with rough skin, as well as those with variegated colors, are considered to belong to the Shudra class."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/29",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "कोपयन्त्यनिलं जन्तोः फणिनः सर्व एव तु | पित्तं मण्डलिनश्चापि कफं चानेकराजयः ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All serpents, including the ones that agitate the wind element in living beings, as well as the mandalinas, also provoke bile and various forms of bodily humors."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/30",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "अपत्यमसवर्णाभ्यां द्विदोषकरलक्षणम् | ज्ञेयौ दोषैश्च दम्पत्यो... |  ...र्विशेषश्चात्र वक्ष्यते ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The offspring born of mismatched or discolored parents, exhibiting characteristics caused by two doshas, are to be recognized. The special features of such cases will be described here."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/31",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "रजन्याः पश्चिमे यामे सर्पाश्चित्राश्चरन्ति हि | शेषेषूक्ता मण्डलिनो दिवा दर्वीकराः स्मृताः ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the western direction during the night, serpents with varied colors move around. The remaining serpents, with circular markings, are known as Dārvikaras during the day."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/32",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "दर्वीकरास्तु तरुणा वृद्धा मण्डलिनस्तथा | राजिमन्तो वयोमध्या जायन्ते मृत्युहेतवः ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dārvikara serpents are typically young, while Mandalina serpents are elderly. Rajimanta serpents are of middle age. These serpents are the cause of death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/33",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": " नकुलाकुलिता बाला वारिविप्रहताः कृशाः | वृद्धा मुक्तत्वचो भीताः सर्पास्त्वल्पविषाः स्मृताः ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Serpents that are surrounded by mongooses, young ones, emaciated by lack of water, elderly, shedding their skin, or frightened, are considered to have mild venom."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/34",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "तत्र, दर्वीकराः- कृष्णसर्पो, महाकृष्णः, कृष्णोदरः श्वेतकपोतो, महाकपोतो, बलाहको, महासर्पः, शङ्खकपालो , लोहिताक्षो, गवेधुकः, परिसर्पः, खण्डफणः, ककुदः, पद्मो, महापद्मो, दर्भपुष्पो, दधिमुखः, पुण्डरीको, भ्रूकुटीमुखो, विष्किरः, पुष्पाभिकीर्णो, गिरिसर्पः, ऋजुसर्पः, श्वेतोदरो, महाशिरा, अलगर्द, आशीविष इति (१); मण्डलिनस्तु- आदर्शमण्डलः, श्वेतमण्डलो, रक्तमण्डलः, चित्रमण्डलः, पृषतो, रोध्रपुष्पो, मिलिन्दको, गोनसो, वृद्धगोनसः, पनसो, महापनसो, वेणुपत्रकः, शिशुको मदनः, पालिन्दिरः, पिङ्गलः  , तन्तुकः पुष्पपाण्डुः, षडङ्गो, अग्निको बभ्रुः, कषायः, कलुषः पारावतो, हस्ताभरणः, चित्रकः, एणीपद इति (२); राजिमन्तस्तु- पुण्डरीको राजिचित्रो, अङ्गुलराजिः, बिन्दुराजिः, कर्दमकः, तृणशोषकः, सर्षपकः श्वेतहनुः, दर्भपुष्पश्चक्रको, गोधूमकः, किक्किसाद इति (३); निर्विषास्तु- गलगोली, शूकपत्रो, अजगरो, दिव्यको, वर्षाहिकः, पुष्पशकली, ज्योतीरथः, क्षीरिकापुष्पको, अहिपताको, अन्धाहिको, गौराहिको, वृक्षेशय इति (४); वैकरञ्जास्तु त्रयाणां दर्वीकरादीनां व्यतिकराज्जाताः, तद्यथा- माकुलिः, पोटगलः, स्निग्धराजिरिति | तत्र, कृष्णसर्पेण गोनस्यां वैपरीत्येन वा जातो माकुलिः; राजिलेन गोनस्यां वैपरीत्येन वा जातः पोटगलः; कृष्णसर्पेण राजिमत्यां वैपरीत्येन वा जातः स्निग्धराजिरिति | तेषामाद्यस्य पितृवद्विषोत्कर्षो, द्वयोर्मातृवदित्येके (५) |  त्रयाणां वैकरञ्जानां पुनर्दिव्येलकरोध्रपुष्पकराजिचित्रकपोटगलपुष्पाभिकीर्णदर्भपुष्पवेल्लितकाः सप्त; तेषामाद्यास्त्रयो राजिलवत्, शेषा मण्डलिवत्, एवमेतेषां सर्पाणामशीतिर्व्याख्याता ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among these serpents, there are the following types:  1. Darvikaras: Krishna-sarpa, Maha-krishna, Krishna-udara, Shweta-kapota, Maha-kapota, Balaahaka, Maha-sarpa, Shankha-kapala, Lohita-aksha, Gavedhuka, Parisarpa, Khandaphana, Kakuda, Padma, Maha-padma, Darbha-pushpa, Dadhimukha, Pundarika, Bhru-kuti-mukha, Vishkira, Pushpa-abhikirna, Giri-sarpa, Riju-sarpa, Shweta-udara, Maha-shira, Alagarda, Ashivisha.  2. Mandalis: Adarsha-mandala, Shweta-mandala, Rakta-mandala, Chitra-mandala, Prishata, Rodhra-pushpa, Milindaka, Gonasa, Vriddha-gonasa, Panasa, Maha-panasa, Venu-patraka, Shishuka, Madana, Palindira, Pingala, Tantuka, Pushpa-pandu, Shadanga, Agnika, Babhru, Kashaya, Kalusha, Paravata, Hasta-abharana, Chitraka, Eni-pada.  3. Rajimantas: Pundarika, Raji-chitra, Angula-raji, Bindu-raji, Kardamaka, Trina-shoshaka, Sarshapaka, Shweta-hanu, Darbha-pushpa-chakraka, Godhuma, Kikkisada.  4. Non-poisonous (Nirvishas): Galagoli, Shuka-patra, Ajagara, Divyaka, Varshahika, Pushpa-shakali, Jyotiratha, Kshirika-pushpaka, Ahipataka, Andhahika, Gaurahika, Vrikshesha.  5. Vaikaranjas: Originating from crossbreeding between three groups (Darvikaras, Mandalis, and Rajimantas), namely:    - Makuli: Derived from the Krishna-sarpa crossbred with Mandalis.    - Potagala: Derived from a Raji snake crossbred with Mandalis.    - Snigdha-raji: Originating from the Krishna-sarpa and Rajimantas.  Among these, Makuli is considered highly potent, like a father’s venom, while Potagala and Snigdha-raji have venom intensity like that of the mother, according to some experts.  Further classifications of the seven Vaikaranjas include Divyelaka, Rodhra-pushpa, Raji-chitra, Potagala, Pushpa-abhikirna, Darbha-pushpa, and Vellitaka. The first three types are akin to the Rajimantas, and the remaining resemble the Mandalis. In this way, the total of eighty serpents has been described."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/35",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "तत्र महानेत्रजिह्वास्यशिरसः पुमांसः, सूक्ष्मनेत्रजिह्वास्यशिरसः स्त्रियः, उभयलक्षणा मन्दविषा अक्रोधा नपुंसका इति ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among them, those with large eyes, tongues, mouths, and heads are considered male serpents. Those with small eyes, tongues, mouths, and heads are considered female serpents. Those with characteristics of both males and females are weakly venomous, devoid of aggression, and are classified as neuter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/36",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": " तत्र सर्वेषां सर्पाणां सामान्यत एव दष्टलक्षणं वक्ष्यामः | किं कारणं? विषं हि निशितनिस्त्रिंशाशनिहुतवहदेश्यमाशुकारि मुहर्तमप्युपेक्षितमातुरमतिपातयति, न चावकाशोऽस्ति वाक्समूहमुपसर्तुं प्रत्येकमपि दष्टलक्षणेऽभिहिते सर्वत्र  त्रैविध्यं भवति, तस्मात् त्रैविध्यमेव वक्ष्यामः; एतद्ध्यातुरहितमसम्मोहकरं च, अपि चात्रैव सर्वसर्पव्यञ्जनावरोधः ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, we shall describe the general symptoms of snakebite applicable to all serpents. Why is this necessary? Poison, akin to the swift action of a sharp sword or fire, quickly spreads and can fatally affect the patient if neglected even for a moment. There is no time to elaborate on each individual symptom; thus, three classifications cover all types of bites. Therefore, we will only present these three classifications, as it is practical, avoids confusion, and encompasses the characteristics of all snakes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/37",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "तत्र, दर्वीकरविषेण त्वङ्नयननखदशनवदनमूत्रपुरीषदंशकृष्णत्वं रौक्ष्यं शिरसो गौरवं सन्धिवेदना कटीपृष्ठग्रीवादौर्बल्यं जृम्भणं वेपथुः स्वरावसादो घुर्घुरको जडता शुष्कोद्गारः कासश्वासौ हिक्का वायोरूर्ध्वगमनं शूलोद्वेष्टनं तृष्णा लालास्रावः फेनागमनं स्रोतोऽवरोधस्तास्ताश्च वातवेदना भवन्ति; मण्डलिविषेण त्वगादीनां पीतत्वं शीताभिलाषः परिधूपनं दाहस्तृष्णा मदो मूर्च्छा ज्वरः शोणितागमनमूर्ध्वमधश्च मांसानामवशातनं श्वयथुर्दंशकोथः पीतरूपदर्शनमाशुकोपस्तास्ताश्च पित्तवेदना भवन्ति; राजिमद्विषेण शुक्लत्वं त्वगादीनां शीतज्वरो रोमहर्षः स्तब्धत्वं गात्राणामादंशशोफः सान्द्रकफप्रसेकश्छर्दिरभीक्ष्णमक्ष्णोः कण्डूः कण्ठे श्वयथुर्घुर्घुरक उच्छ्वासनिरोधस्तमःप्रवेशस्तास्ताश्च कफवेदना भवन्ति ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of poisoning by Darvikara snakes, symptoms include blackening of the skin, eyes, nails, teeth, mouth, urine, and feces; dryness; heaviness in the head; joint pain; weakness in the lower back, waist, and neck; yawning; trembling; hoarseness; a croaking sound; lethargy; dry belching; cough; breathlessness; hiccups; upward movement of air (vayu); pain and twisting sensations; thirst; excessive saliva; frothy discharge; obstruction in bodily channels; and various types of pain caused by vayu.  With Mandali snake venom, symptoms include yellow discoloration of the skin and other areas; a desire for coolness; burning sensation; thirst; intoxication; fainting; fever; blood discharge both upward and downward; softening of muscles; swelling; itching at the bite site; yellowish vision; sudden outbursts of rage—all indicative of pitta-associated pain.  In cases of Rajiman snake venom, symptoms include whitening of the skin and other areas; chills with fever; horripilation; stiffness in limbs; swelling at the bite site; thick phlegm discharge; frequent vomiting; itching in the eyes; swelling in the throat; croaking sounds; breathlessness; and a sensation of darkness—all suggestive of kapha-associated pain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/38",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": " पुरुषाभिदष्ट ऊर्ध्वं प्रेक्षते, अधस्तात् स्त्रिया सिराश्चोत्तिष्ठन्ति ललाटे, नपुंसकाभिदष्टस्तिर्यक्प्रेक्षी भवति, गर्भिण्या पाण्डुमुखोध्मातश्च, सूतिकया कुक्षिशूलार्तः सरुधिरं मेहत्युपजिह्विका चास्य भवति, ग्रासार्थिनाऽन्नं काङ्क्षति, वृद्धेन चिरान्मन्दाश्च वेगाः, बालेनाशु मृदवश्च, निर्विषेणाविषलिङ्गं, अन्धाहिकेनान्धत्वमित्येके, ग्रसनात् अजगरः शरीरप्राणहरो न विषात् | तत्र सद्यःप्राणहराहिदष्टः पतति शास्त्राशनिहत इव भूमौ, स्रस्ताङ्गः स्वपिति ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A man bitten by a snake looks upwards, while a woman bitten shows veins protruding on the forehead and looks downwards. A eunuch bitten looks sideways. A pregnant woman bitten develops a pale, bloated face, and a postpartum woman experiences abdominal pain, urinates blood, and has swelling under the tongue. If bitten by a hungry snake, the person shows a craving for food. In the elderly, venom effects appear slowly and mildly, whereas in children, the effects are quick and gentle. If bitten by a non-venomous snake, no signs of poisoning appear. It is said that a person bitten by an \"Andhahika\" snake may go blind. When attacked by a python, death occurs due to constriction, not poison.  In cases of an immediately fatal snakebite, the individual collapses to the ground as if struck by a weapon or lightning, with slackened limbs, and falls into sleep."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/39",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "तत्र सर्वेषां सर्पाणां विषस्य सप्त वेगा भवन्ति | तत्र, दर्वीकराणां प्रथमे वेगे विषं शोणितं दूषयति, तत् प्रदुष्टं कृष्णतामुपैति, तेन कार्ष्ण्यं पिपीलिकापरिसर्पणमिव चाङ्गे भवति; द्वितीये मांसं दूषयति, तेनात्यर्थं कृष्णता शोफो ग्रन्थयश्चाङ्गे भवन्ति; तृतीये मेदो दूषयति, तेन दंशक्लेदः शिरोगौरवं  स्वेदश्चक्षुर्ग्रहणं च; चतुर्थे कोष्ठमनुप्रविश्य कफप्रधानान् दोषान् दूषयति, तेन तन्द्राप्रसेकसन्धिविश्लेषा भवन्ति; पञ्चमेऽस्थीन्यनुप्रविशति प्राणमग्निं च दूषयति, तेन पर्वभेदो हिक्का दाहश्च भवति; षष्ठे मज्जानमनुप्रविशति ग्रहणीं चात्यर्थं दूषयति, तेन गात्राणां गौरवमतीसारो हृत्पीडा मूर्च्छा च भवति; सप्तमे शुक्रमनुप्रविशति व्यानं चात्यर्थं कोपयति कफं च सूक्ष्मस्रोतोभ्यः प्रच्यावयति, तेन श्लेष्मवर्तिप्रादुर्भावः कटीपृष्ठभङ्गः सर्वचेष्टाविघातो लालास्वेदयोरतिप्रवृत्तिरुच्छ्वासनिरोधश्च भवति | मण्डलिनां प्रथमे वेगे विषं शोणितं दूषयति, तत् प्रदुष्टं पीततामुपैति, तत्र परिदाहः पीतावभासता चाङ्गानां भवति; द्वितीये मांसं दूषयति, तेनात्यर्थं पीतता परिदाहो दंशे श्वयथुश्च भवति; तृतीये मेदो दूषयति, तेन पूर्ववच्चक्षुर्ग्रहणं तृष्णा दंशक्लेदः स्वेदश्च; चतुर्थे कोष्ठमनुप्रविश्य ज्वरमापादयति; पञ्चमे परिदाहं सर्वगात्रेषु करोति, षष्ठसप्तमयोः पूर्ववत् | राजिमतां प्रथमे वेगे विषं शोणितं दूषयति तत् प्रदुष्टं पाण्डुतामुपैति, तेन रोमहर्षः शुक्लावभासश्च पुरुषो भवति; द्वितीये मांसं दूषयति, तेन पाण्डुताऽत्यर्थं जाड्यं शिरःशोफश्च भवति; तृतीये मेदो दूषयति, तेन चक्षुर्ग्रहणं दंशक्लेदः स्वेदो घ्राणाक्षिस्रावश्च भवति; चतुर्थे कोष्ठमनुप्रविश्य मन्यास्तम्भं शिरोगौरवं चापादयति; पञ्चमे वाक्सङ्गं शीतज्वरं च करोति; षष्ठसप्तमयोः पूर्ववदिति ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The venom of all snakes has seven stages of progression:  For Darvikara snakes: 1. In the first stage, the venom contaminates the blood, turning it black and causing a sensation of ants crawling on the skin. 2. In the second stage, it affects the flesh, leading to severe blackening, swelling, and formation of nodules. 3. In the third stage, it impacts the fat, resulting in discharge from the bite, heaviness in the head, sweating, and visual impairment. 4. In the fourth stage, the venom penetrates the intestines, aggravating kapha-dominant doshas, causing drowsiness, excessive salivation, and joint dislocation. 5. In the fifth stage, it reaches the bones, disturbing vitality and digestive fire, causing joint pain, hiccups, and burning sensation. 6. In the sixth stage, it affects the bone marrow and severely harms the digestive system, leading to heaviness in limbs, diarrhea, chest pain, and fainting. 7. In the seventh stage, it reaches the reproductive fluid, intensely aggravating the vyana and expelling kapha from delicate channels, resulting in mucus plugs, breaking of the waist and back, impaired motor functions, excessive salivation and sweating, and breathlessness.  For Mandalini snakes: 1. In the first stage, the venom contaminates the blood, turning it yellow, causing burning sensation and yellowish appearance of the limbs. 2. In the second stage, it affects the flesh, leading to extreme yellowing, burning, and swelling around the bite. 3. In the third stage, it contaminates the fat, leading to visual impairment, thirst, discharge from the bite, and sweating. 4. In the fourth stage, it invades the intestines, causing fever. 5. In the fifth stage, it causes burning throughout the body. 6. In the sixth and seventh stages, the effects resemble those of earlier stages.  For Rajiman snakes: 1. In the first stage, the venom affects the blood, turning it pale and causing horripilation and a whitish appearance. 2. In the second stage, it contaminates the flesh, causing severe paleness, stiffness, and swelling of the head. 3. In the third stage, it affects the fat, causing visual impairment, discharge from the bite, sweating, and nasal and eye secretions. 4. In the fourth stage, it invades the intestines, causing stiffness of the neck and heaviness in the head. 5. In the fifth stage, it causes speech impairment and chills with fever. 6. In the sixth and seventh stages, the effects are similar to the previous ones."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/40",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "भवन्ति चात्र- धात्वन्तरेषु याः सप्त कलाः सम्परिकीर्तिताः | तास्वेकैकामतिक्रम्य वेगं प्रकुरुते विषम् ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The seven stages of venom progression in different bodily tissues are as follows:  1. The venom first affects the blood, causing it to become contaminated and exhibiting symptoms such as blackening or yellowing of the skin, swelling, and burning. 2. It then spreads to the flesh, resulting in further discoloration, excessive swelling, and intense pain at the bite site. 3. The venom reaches the fat, causing heaviness in the head, sweating, and visual impairment, among other symptoms. 4. Next, it penetrates the intestines, affecting the digestive system and causing symptoms like drowsiness, salivation, and joint dislocation. 5. The venom then reaches the bones, disturbing the body's vitality, leading to joint pain, hiccups, and fever. 6. In the sixth stage, it contaminates the marrow, severely disturbing the digestion, resulting in diarrhea, chest pain, and fainting. 7. Finally, the venom reaches the reproductive fluid, intensely aggravating the vyana and causing obstruction of subtle channels, leading to paralysis, excessive salivation, and breathlessness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/41",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "येनान्तरेण तु कलां कालकल्पं भिनत्ति हि | समीरणेनोह्यमानं तत्तु वेगान्तरं स्मृतम् ||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The venom, by the action of air (vayu), disturbs the sequential stages of bodily tissues, effectively splitting or disrupting the normal progression over time, which is referred to as the \"interval velocity\" of venom."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/42",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "शूनाङ्गः प्रथमे वेगे पशुर्ध्यायति दुःखितः | लालास्रावो द्वितीये तु कृष्णाङ्गः  पीड्यते हृदि ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the first stage of the venom's action, the animal, troubled and in pain, meditates with a feeling of emptiness. In the second stage, blood oozes from the body, and the animal experiences a heart-related affliction, with the body turning black."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/43",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "तृतीये च शिरोदुःखं कण्ठग्रीवं च भज्यते | चतुर्थे वेपते मूढः खादन् दन्तान् जहात्यसून् ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the third stage, the animal experiences pain in the head, and the throat and neck are affected. In the fourth stage, it trembles, becomes senseless, eats its own teeth, and loses its senses."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/44",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "केचिद्वेगत्रयं प्राहुरन्तं चैतेषु तद्विदः | ध्यायति प्रथमे वेगे पक्षी मुह्यत्यतः परम् ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some experts describe three stages of the venom's effect: in the first stage, the bird is confused and lost in thought. In the second stage, it becomes completely dazed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/45",
+      "url": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "द्वितीये विह्वलः प्रोक्तस्तृतीये  मृत्युमृच्छति | केचिदेकं विहङ्गेषु विषवेगमुशन्ति हि | मार्जारनकुलादीनां विषं नातिप्रवर्तते  ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the second stage, the creature becomes confused and in the third stage, it experiences death-like symptoms. Some experts say that the venom's effect progresses gradually in birds. As for the venom of animals like cats and mongooses, it does not escalate as much."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/kalpa-sthana/4"
+      }
+    }
+  ]
+}

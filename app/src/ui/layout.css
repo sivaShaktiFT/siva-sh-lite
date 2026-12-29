@@ -1,0 +1,219 @@
+.layout {
+  --strip-height: 0px;
+  --search-top: calc(var(--header-height) + var(--strip-height));
+  --search-height: 64px; /* 48px field with 8px above and below */
+  --search-bottom: calc(var(--search-top) + var(--search-height));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr);
+  grid-template-areas: "left centre right";
+  align-items: start;
+  gap: 48px;
+  padding: 24px 32px;
+  margin: auto;
+  max-width: 1440px;
+}
+.rail {
+  min-width: 0;
+  position: sticky;
+  top: 72px;
+  padding: 32px 0;
+  max-height: calc(100dvh - 104px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  font-size: 14px;
+  line-height: 20px;
+}
+.left {
+  grid-area: left;
+}
+.right {
+  grid-area: right;
+}
+.mobile-strip,
+.drawer-bar,
+.shade {
+  display: none;
+}
+main {
+  grid-area: centre;
+  width: 100%;
+  min-width: 0;
+  margin: 0 auto;
+}
+:is(.library-layout, .search-layout) main {
+  padding-top: 32px;
+}
+.page-content {
+  min-height: calc(100svh - 80px);
+}
+.page-content > :is(.library, .contents, .find) {
+  min-height: inherit;
+}
+.mono :is(main, .rail) {
+  --brand-shadow: none;
+  filter: grayscale(1);
+}
+.focus
+  :is(.rail .group, .progress, .adjacent, footer):not(
+    :hover,
+    :focus-within,
+    :active
+  ) {
+  opacity: 0.4;
+}
+@media (prefers-reduced-motion: no-preference) {
+  :is(.rail .group, .progress, .adjacent, footer) {
+    transition: opacity 200ms;
+  }
+}
+
+@media (min-width: 1536px) {
+  .layout {
+    padding-inline: 48px;
+  }
+}
+@media (min-width: 1216px) {
+  .rail {
+    margin-top: 8px;
+  }
+  .contents-layout {
+    grid-template-areas: "centre centre" "left right";
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-top: 0;
+  }
+  .wide .layout {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+    grid-template-areas: "centre right";
+  }
+  .wide .left {
+    display: none;
+  }
+  .wide main {
+    max-width: 65ch;
+  }
+}
+@media (max-width: 1215px) {
+  .layout {
+    --strip-height: 60px;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "strip" "centre" "left" "right";
+    padding: 0 4px;
+    gap: 0;
+  }
+  main,
+  .mobile-strip {
+    max-width: 65ch;
+  }
+  :is(.reader-layout, .issue-layout) main {
+    padding-top: 24px;
+  }
+  :is(.library-layout, .search-layout) main {
+    padding-top: 0;
+  }
+  .mobile-strip {
+    grid-area: strip;
+    display: grid;
+    grid-template-columns: minmax(56px, 1fr) minmax(0, auto) minmax(56px, 1fr);
+    align-items: center;
+    position: sticky;
+    top: var(--header-height);
+    z-index: 18;
+    text-align: center;
+    background: var(--bg);
+    border-radius: 0 0 8px 8px;
+    color: var(--sub);
+    height: var(--strip-height);
+    justify-self: center;
+    width: 100%;
+  }
+  .mobile-strip > span {
+    grid-row: 1;
+    grid-column: 2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-transform: lowercase;
+    font-size: 14px;
+    line-height: 20px;
+    padding: 0 16px;
+  }
+  .mobile-strip a {
+    grid-row: 1;
+    font-size: 0.6rem;
+    line-height: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 4px 6px;
+    border-radius: 6px;
+  }
+  .mobile-strip a svg {
+    color: var(--ink);
+  }
+  .mobile-strip a:first-child {
+    justify-self: start;
+  }
+  .mobile-strip a:nth-child(2) {
+    grid-column: 3;
+    justify-self: end;
+  }
+  .mobile-strip a:hover,
+  .close:hover {
+    background-color: var(--hover);
+  }
+  .rail {
+    position: static;
+    scroll-margin-top: var(--search-top);
+    padding: 8px 16px;
+    max-height: none;
+  }
+  .ready .rail {
+    display: none;
+  }
+  .ready .rail.open {
+    display: block;
+    position: fixed;
+    inset-block: 0;
+    width: 100%;
+    padding: 0 16px 16px;
+    box-shadow: var(--shadow);
+    background: var(--bg);
+    z-index: 42;
+    max-height: 100dvh;
+  }
+  .rail.left {
+    left: 0;
+  }
+  .rail.right {
+    right: 0;
+  }
+  .shade {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: #0008;
+    z-index: 41;
+  }
+  .rail.open .drawer-bar {
+    display: flex;
+    justify-content: end;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: var(--bg);
+    padding-block: 16px 12px;
+  }
+  .close {
+    padding: 9px;
+    border-radius: 6px;
+  }
+}
+@media (min-width: 640px) and (max-width: 1215px) {
+  .ready .rail.open {
+    width: min(384px, 75%);
+  }
+}

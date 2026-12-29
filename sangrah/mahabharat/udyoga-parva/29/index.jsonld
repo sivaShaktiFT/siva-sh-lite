@@ -1,0 +1,887 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29",
+  "url": "https://www.siva.sh/mahabharat/udyoga-parva/29",
+  "lite:kind": "chapter",
+  "position": 29,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/mahabharat/udyoga-parva"
+  },
+  "lite:totalVerses": 51,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/1",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "वासुदेव उवाच । अविनाशं संजय पाण्डवानामिच्छाम्यहं भूतिमेषां प्रियं च । तथा राज्ञो धृतराष्ट्रस्य सूत सदाशंसे बहुपुत्रस्य वृद्धिम् ||५-२९-१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vāsudeva said: I desire, Sañjaya, that the Pāṇḍavas not be destroyed, and that they attain prosperity and well-being. Likewise, O charioteer, I ever wish for the growth and flourishing of King Dhṛtarāṣṭra, father of many sons."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/2",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "कामो हि मे संजय नित्यमेव नान्यद्ब्रूयां तान्प्रति शाम्यतेति । राज्ञश्च हि प्रियमेतच्छृणोमि मन्ये चैतत्पाण्डवानां समर्थम्॥५-२९-२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For my constant desire, Sañjaya, is this alone: to say nothing else to them but, ‘be reconciled.’ And I hear this is pleasing to the king as well; and I deem it acceptable to the Pāṇḍavas too."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/3",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "सुदुष्करश्चात्र शमो हि नूनं प्रदर्शितः संजय पाण्डवेन । यस्मिन्गृद्धो धृतराष्ट्रः सपुत्रः कस्मादेषां कलहो नात्र मूर्च्छेत्॥५-२९-३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Indeed, O Saṃjaya, the Pāṇḍava has displayed here a restraint exceedingly hard to achieve—while Dhṛtarāṣṭra, together with his sons, remains driven by greed. Why, then, should their quarrel not intensify in this matter?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/4",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "तत्त्वं धर्मं विचरन्संजयेह मत्तश्च जानासि युधिष्ठिराच्च । अथो कस्मात्संजय पाण्डवस्य उत्साहिनः पूरयतः स्वकर्म । यथाख्यातमावसतः कुटुम्बं पुराकल्पात्साधु विलोपमात्थ॥५-२९-४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Saṃjaya, you know the truth of dharma as it is practiced here—both from me and from Yudhiṣṭhira. Why, then, do you speak approvingly of the former deprivation of the Pāṇḍava’s household, though he was energetic, fulfilled his own duty, and lived as prescribed?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/5",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "अस्मिन्विधौ वर्तमाने यथावदुच्चावचा मतयो ब्राह्मणानाम् । कर्मणाहुः सिद्धिमेके परत्र हित्वा कर्म विद्यया सिद्धिमेके । नाभुञ्जानो भक्ष्यभोज्यस्य तृप्येद्विद्वानपीह विदितं ब्राह्मणानाम्॥५-२९-५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "While this established order prevails, the views of the brāhmaṇas are diverse. Some declare that attainment in the other world is won through action; others, abandoning action, declare attainment through knowledge. Yet even the learned are not satisfied by food and drink unless they truly partake of them—this is well known among brāhmaṇas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/6",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "या वै विद्याः साधयन्तीह कर्म तासां फलं विद्यते नेतरासाम् । तत्रेह वै दृष्टफलं तु कर्म पीत्वोदकं शाम्यति तृष्णयार्तः ॥५-२९-६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those forms of knowledge that here bring action to accomplishment bear fruit; the others do not. For action has a visible result in this world—just as one tormented by thirst is relieved by drinking water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/7",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "सोऽयं विधिर्विहितः कर्मणैव तद्वर्तते संजय तत्र कर्म । तत्र योऽन्यत्कर्मणः साधु मन्येन्मोघं तस्य लपितं दुर्बलस्य॥५-२९-७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This order is established by action alone; there, O Saṃjaya, action is what operates. Whoever in that sphere deems something other than action to be the proper means—his speech is futile, betraying weakness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/8",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "कर्मणामी भान्ति देवाः परत्र कर्मणैवेह प्लवते मातरिश्वा । अहोरात्रे विदधत्कर्मणैव अतन्द्रितो नित्यमुदेति सूर्यः ॥५-२९-८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By action the gods shine in the world beyond; by action here Mātariśvan, the Wind, moves. By action day and night are set in order, and the sun rises ever, untiring."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/9",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "मासार्धमासानथ नक्षत्रयोगानतन्द्रितश्चन्द्रमा अभ्युपैति । अतन्द्रितो दहते जातवेदाः समिध्यमानः कर्म कुर्वन्प्रजाभ्यः॥५-२९-९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Untiring, the moon proceeds through months, half-months, and its conjunctions with the constellations. Untiring, Jātavedas—Fire—when kindled, burns, performing its appointed function for living beings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/10",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "अतन्द्रिता भारमिमं महान्तं बिभर्ति देवी पृथिवी बलेन । अतन्द्रिताः शीघ्रमपो वहन्ति संतर्पयन्त्यः सर्वभूतानि नद्यः॥५-२९-१०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Untiring, the goddess Earth bears this mighty burden by her strength. Untiring, rivers swiftly carry their waters, nourishing all beings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/11",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "अतन्द्रितो वर्षति भूरितेजाः संनादयन्नन्तरिक्षं दिवं च । अतन्द्रितो ब्रह्मचर्यं चचार श्रेष्ठत्वमिच्छन्बलभिद्देवतानाम्॥५-२९-११॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Untiring, the mighty one pours down rain, making the midair and the heavens resound. Untiring, the strength-shattering deity (Indra) practiced brahmacarya, seeking pre-eminence among the gods."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/12",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "हित्वा सुखं मनसश्च प्रियाणि तेन शक्रः कर्मणा श्रैष्ठ्यमाप । सत्यं धर्मं पालयन्नप्रमत्तो दमं तितिक्षां समतां प्रियं च । एतानि सर्वाण्युपसेवमानो देवराज्यं मघवान्प्राप मुख्यम्॥५-२९-१२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Abandoning comfort and what is pleasing to the mind, Śakra attained excellence through action. Vigilant, he upheld truth and dharma, together with self-control, forbearance, equanimity, and what is beneficial. By cultivating all these, Maghavān attained the foremost sovereignty among the gods."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/13",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "बृहस्पतिर्ब्रह्मचर्यं चचार समाहितः संशितात्मा यथावत् । हित्वा सुखं प्रतिरुध्येन्द्रियाणि तेन देवानामगमद्गौरवं सः॥५-२९-१३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bṛhaspati duly practiced brahmacarya, with a concentrated mind and a disciplined self. Renouncing pleasure and restraining the senses, he thereby attained honor and esteem among the gods."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/14",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "नक्षत्राणि कर्मणामुत्र भान्ति रुद्रादित्या वसवोऽथापि विश्वे । यमो राजा वैश्रवणः कुबेरो गन्धर्वयक्षाप्सरसश्च शुभ्राः । ब्रह्मचर्यं वेदविद्याः क्रियाश्च निषेवमाणा मुनयोऽमुत्र भान्ति॥५-२९-१४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There, the constellations shine as the fruits of actions; so too shine the Rudras, Ādityas, Vasus, and Viśvedevas. King Yama, Vaiśravaṇa (Kubera), and the radiant Gandharvas, Yakṣas, and Apsarases shine there; and sages who cultivate brahmacarya, Vedic knowledge, and ritual disciplines also shine there."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/15",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "जानन्निमं सर्वलोकस्य धर्मं ब्राह्मणानां क्षत्रियाणां विशां च । स कस्मात्त्वं जानतां ज्ञानवान्सन्व्यायच्छसे संजय कौरवार्थे॥५-२९-१५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Knowing this dharma of all people—of Brāhmaṇas, Kṣatriyas, and Vaiśyas—why do you, though wise among the informed, exert yourself, Saṃjaya, for the Kauravas’ cause?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/16",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "आम्नायेषु नित्यसंयोगमस्य तथाश्वमेधे राजसूये च विद्धि । संयुज्यते धनुषा वर्मणा च हस्तत्राणै रथशस्त्रैश्च भूयः॥५-२९-१६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Know that, in the transmitted traditions, this is held to be in constant association with kingship, and likewise in the Aśvamedha and Rājasūya rites. Again and again it is joined with the bow, armor, protective gear for the hands, chariots, and weapons."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/17",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "ते चेदिमे कौरवाणामुपायमधिगच्छेयुरवधेनैव पार्थाः । धर्मत्राणं पुण्यमेषां कृतं स्यादार्ये वृत्ते भीमसेनं निगृह्य॥५-२९-१७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If these Pārthas were to secure a means regarding the Kauravas through non-lethal restraint alone, it would be for them a meritorious safeguarding of dharma—by restraining Bhīmasena within noble conduct."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/18",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "ते चेत्पित्र्ये कर्मणि वर्तमाना आपद्येरन्दिष्टवशेन मृत्युम् । यथाशक्त्या पूरयन्तः स्वकर्म तदप्येषां निधनं स्यात्प्रशस्तम्॥५-२९-१८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If, while engaged in ancestral duty, they should meet death under the compulsion of fate, even so—provided they fulfilled their own dharma to the best of their ability—that end would be deemed commendable for them."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/19",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "उताहो त्वं मन्यसे सर्वमेव राज्ञां युद्धे वर्तते धर्मतन्त्रम् । अयुद्धे वा वर्तते धर्मतन्त्रं तथैव ते वाचमिमां शृणोमि॥५-२९-१९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Or do you think that the entire framework of kings’ dharma operates only in war and stratagem? Or does the framework of dharma operate also in non‑engagement? Thus I hear this statement of yours."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/20",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "चातुर्वर्ण्यस्य प्रथमं विभागमवेक्ष्य त्वं संजय स्वं च कर्म । निशम्याथो पाण्डवानां स्वकर्म प्रशंस वा निन्द वा या मतिस्ते॥५-२९-२०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "First examine, Saṃjaya, the primary division of the four‑varṇa order, and also your own duty. Then, having considered the Pāṇḍavas’ own dharma, commend it or censure it—according to your judgment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/21",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "अधीयीत ब्राह्मणोऽथो यजेत दद्यादियात्तीर्थमुख्यानि चैव । अध्यापयेद्याजयेच्चापि याज्यान्प्रतिग्रहान्वा विदितान्प्रतीच्छेत्॥५-२९-२१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A Brahmin should study; perform yajñas (sacrifices); give in charity; and go to the foremost pilgrimage‑sites. He should teach, officiate sacrifices for those entitled, and accept gifts known to be proper."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/22",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "तथा राजन्यो रक्षणं वै प्रजानां कृत्वा धर्मेणाप्रमत्तोऽथ दत्त्वा । यज्ञैरिष्ट्वा सर्ववेदानधीत्य दारान्कृत्वा पुण्यकृदावसेद्गृहान्॥५-२९-२२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Likewise, a rājanya (Kṣatriya) should protect the people, acting in accordance with dharma and remaining vigilant; he should give in charity, perform sacrifices, study all the Vedas, establish a household, and—doing meritorious deeds—dwell as a householder."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/23",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "वैश्योऽधीत्य कृषिगोरक्षपण्यैर्वित्तं चिन्वन्पालयन्नप्रमत्तः । प्रियं कुर्वन्ब्राह्मणक्षत्रियाणां धर्मशीलः पुण्यकृदावसेद्गृहान्॥५-२९-२३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having studied, a Vaiśya should gather and safeguard wealth through agriculture, the protection of cattle, and trade, remaining ever vigilant; acting in ways pleasing to Brāhmaṇas and Kṣatriyas, steadfast in dharma and performing meritorious deeds, he should uphold the life of the householder."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/24",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "परिचर्या वन्दनं ब्राह्मणानां नाधीयीत प्रतिषिद्धोऽस्य यज्ञः । नित्योत्थितो भूतयेऽतन्द्रितः स्यादेष स्मृतः शूद्रधर्मः पुराणः॥५-२९-२४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Service and reverent attendance upon Brāhmaṇas are prescribed; he should not undertake Vedic study, and sacrifice (yajña) is restricted for him. Ever active for livelihood and welfare, and never indolent—this is remembered as the ancient dharma of the Śūdra."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/25",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "एतान्राजा पालयन्नप्रमत्तो नियोजयन्सर्ववर्णान्स्वधर्मे । अकामात्मा समवृत्तिः प्रजासु नाधार्मिकाननुरुध्येत कामान्॥५-२९-२५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Protecting these norms with vigilance, the king should uphold them and set all varṇas in their own proper duties (svadharma). Free from self-serving desire and even-handed toward the subjects, he should not yield to unlawful, dharma-opposed demands."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/26",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "श्रेयांस्तस्माद्यदि विद्येत कश्चिदभिज्ञातः सर्वधर्मोपपन्नः । स तं दुष्टमनुशिष्यात्प्रजानन्न चेद्गृध्येदिति तस्मिन्न साधु॥५-२९-२६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If there exists someone superior—competent and well-grounded in every aspect of dharma—he should, for the people’s sake, discipline that wrongful person; but if he would act from greed, then in that case it is not proper."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/27",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "यदा गृध्येत्परभूमिं नृशंसो विधिप्रकोपाद्बलमाददानः । ततो राज्ञां भविता युद्धमेतत्तत्र जातं वर्म शस्त्रं धनुश्च । इन्द्रेणेदं दस्युवधाय कर्म उत्पादितं वर्म शस्त्रं धनुश्च॥५-२९-२७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When a ruthless ruler covets another’s land and, by disrupting the rightful order, seizes power, then war arises among kings; from that condition emerge armor, weapons, and the bow. This martial apparatus—armor, weapons, and bow—is said to have been instituted by Indra for the suppression of predatory aggressors."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/28",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "स्तेनो हरेद्यत्र धनं ह्यदृष्टः प्रसह्य वा यत्र हरेत दृष्टः । उभौ गर्ह्यौ भवतः संजयैतौ किं वै पृथक्त्वं धृतराष्ट्रस्य पुत्रे । योऽयं लोभान्मन्यते धर्ममेतं यमिच्छते मन्युवशानुगामी॥५-२९-२८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A thief takes wealth where he is unseen; or, by coercion, he takes even when seen. Both are blameworthy, Sañjaya—what real difference is there in the son of Dhṛtarāṣṭra? For, driven by greed, he deems this to be dharma and pursues what he desires under the sway of anger."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/29",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "भागः पुनः पाण्डवानां निविष्टस्तं नोऽकस्मादाददीरन्परे वै । अस्मिन्पदे युध्यतां नो वधोऽपि श्लाघ्यः पित्र्यः परराज्याद्विशिष्टः । एतान्धर्मान्कौरवाणां पुराणानाचक्षीथाः संजय राज्यमध्ये॥५-२९-२९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Pāṇḍavas’ allotted share was duly established; others should not seize it without cause. If we must contend at this position, even our death would be commendable—ancestral and superior to living under another’s rule. Declare these ancient Kaurava norms, Sañjaya, within the kingdom."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/30",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "ये ते मन्दा मृत्युवशाभिपन्नाः समानीता धार्तराष्ट्रेण मूढाः । इदं पुनः कर्म पापीय एव सभामध्ये पश्य वृत्तं कुरूणाम्॥५-२९-३०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those foolish persons, overcome by the power of death, were assembled by the son of Dhṛtarāṣṭra in delusion. Observe again this still more blameworthy conduct—the events that occurred among the Kurus in the assembly hall."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/31",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "प्रियां भार्यां द्रौपदीं पाण्डवानां यशस्विनीं शीलवृत्तोपपन्नाम् । यदुपेक्षन्त कुरवो भीष्ममुख्याः कामानुगेनोपरुद्धां रुदन्तीम्॥५-२९-३१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Draupadī, the beloved wife of the Pāṇḍavas—renowned and endowed with virtuous conduct—was disregarded by the Kurus, with Bhīṣma foremost, while she was constrained by one acting under desire and was weeping."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/32",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "तं चेत्तदा ते सकुमारवृद्धा अवारयिष्यन्कुरवः समेताः । मम प्रियं धृतराष्ट्रोऽकरिष्यत्पुत्राणां च कृतमस्याभविष्यत्॥५-२९-३२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If at that time the Kurus—young and old—had collectively restrained him, Dhṛtarāṣṭra would have done what was agreeable to me, and his sons’ purpose would have been fulfilled."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/33",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "दुःशासनः प्रातिलोम्यान्निनाय सभामध्ये श्वशुराणां च कृष्णाम् । सा तत्र नीता करुणान्यवोचन्नान्यं क्षत्तुर्नाथमदृष्ट कंचित्॥५-२९-३३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Duḥśāsana, in a transgressive and shameless act, brought Kṛṣṇā into the midst of the assembly, before the elders of her husband’s house. Led there, she uttered words of anguish; and she saw no protector save the chamberlain Vidura."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/34",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "कार्पण्यादेव सहितास्तत्र राज्ञो नाशक्नुवन्प्रतिवक्तुं सभायाम् । एकः क्षत्ता धर्म्यमर्थं ब्रुवाणो धर्मं बुद्ध्वा प्रत्युवाचाल्पबुद्धिम्॥५-२९-३४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Through moral faintness, the kings assembled there could not speak in reply within the hall. Only the chamberlain Vidura, uttering counsel both dharmic and purposeful, understood dharma’s principle and answered the man of scant judgment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/35",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "अनुक्त्वा त्वं धर्ममेवं सभायामथेच्छसे पाण्डवस्योपदेष्टुम् । कृष्णा त्वेतत्कर्म चकार शुद्धं सुदुष्करं तद्धि सभां समेत्य । येन कृच्छ्रात्पाण्डवानुज्जहार तथात्मानं नौरिव सागरौघात्॥५-२९-३५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having not spoken of dharma in that very assembly, how do you now wish to instruct the Pāṇḍava? Kṛṣṇā, entering the hall, performed a pure deed, exceedingly hard to accomplish; by it she drew the Pāṇḍavas—and herself as well—out of distress, like a boat lifted from an oceanic surge."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/36",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "यत्राब्रवीत्सूतपुत्रः सभायां कृष्णां स्थितां श्वशुराणां समीपे । न ते गतिर्विद्यते याज्ञसेनि प्रपद्येदानीं धार्तराष्ट्रस्य वेश्म । पराजितास्ते पतयो न सन्ति पतिं चान्यं भामिनि त्वं वृणीष्व ||५-२९-३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There in the assembly, the sūta’s son Karṇa spoke to Kṛṣṇā as she stood near the elders of her husband’s house: “Yājñasenī, you have no refuge; now enter the dwelling of the Dhārtarāṣṭras. Your husbands, defeated, are as though no longer husbands; choose another husband, O proud woman.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/37",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "यो बीभत्सोर्हृदये प्रौढ आसीदस्थिप्रच्छिन्मर्मघाती सुघोरः । कर्णाच्छरो वाङ्मयस्तिग्मतेजाः प्रतिष्ठितो हृदये फल्गुनस्य॥५-२९-३७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That “arrow” from Karṇa—wrought of words and keen in its force—became lodged fast in the heart of Phalguna (Arjuna): dreadful, striking the vital points, as though it split the bone."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/38",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "कृष्णाजिनानि परिधित्समानान्दुःशासनः कटुकान्यभ्यभाषत् । एते सर्वे षण्ढतिला विनष्टाः क्षयं गता नरकं दीर्घकालम् ॥५-२९-३८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As they were preparing to put on black antelope-skins, Duḥśāsana assailed them with bitter words: “All these are ruined—impotent like sterile sesame—bound for destruction and for a long hell.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/39",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "गान्धारराजः शकुनिर्निकृत्या यदब्रवीद्द्यूतकाले स पार्थान् । पराजितो नकुलः किं तवास्ति कृष्णया त्वं दीव्य वै याज्ञसेन्या॥५-२९-३९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is what Śakuni, king of Gandhāra, said deceitfully to the Pārthas at the time of the dice game: “Nakula has been defeated—what remains to you? Gamble with Kṛṣṇā, with Yājñasenī.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/40",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "जानासि त्वं संजय सर्वमेतद्द्यूतेऽवाच्यं वाक्यमेवं यथोक्तम् । स्वयं त्वहं प्रार्थये तत्र गन्तुं समाधातुं कार्यमेतद्विपन्नम्॥५-२९-४०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "You know all this, Saṃjaya—how, in the affair of the dice, such unspeakable words were uttered, just as reported. I myself wish to go there and set right this matter that has gone awry."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/41",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "अहापयित्वा यदि पाण्डवार्थं शमं कुरूणामथ चेच्चरेयम् । पुण्यं च मे स्याच्चरितं महोदयं मुच्येरंश्च कुरवो मृत्युपाशात्॥५-२९-४१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If, for the sake of the Pāṇḍavas, I could bring about peace among the Kurus and act accordingly, it would be for me a great and auspicious merit—and the Kurus too would be released from the noose of death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/42",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "अपि वाचं भाषमाणस्य काव्यां धर्मारामामर्थवतीमहिंस्राम् । अवेक्षेरन्धार्तराष्ट्राः समक्षं मां च प्राप्तं कुरवः पूजयेयुः॥५-२९-४२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If I were to speak a refined, well-wrought discourse—delighting in dharma, rich in meaning, and non-injurious—perhaps the Dhārtarāṣṭras would listen in my presence, and the Kurus, upon my arrival, would honor me."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/43",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "अतोऽन्यथा रथिना फल्गुनेन भीमेन चैवाहवदंशितेन । परासिक्तान्धार्तराष्ट्रांस्तु विद्धि प्रदह्यमानान्कर्मणा स्वेन मन्दान्॥५-२९-४३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Otherwise, know the Dhārtarāṣṭras to be cast down—those imprudent men, consumed by the consequences of their own deeds—by Phalguna (Arjuna), the chariot-warrior, and by Bhīma, roused to enter the fray with strategic purpose."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/44",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "पराजितान्पाण्डवेयांस्तु वाचो रौद्ररूपा भाषते धार्तराष्ट्रः । गदाहस्तो भीमसेनोऽप्रमत्तो दुर्योधनं स्मारयित्वा हि काले॥५-२९-४४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Dhārtarāṣṭra utters harsh words, shaped like wrath, about the Pāṇḍavas as though they were already defeated; yet Bhīmasena, vigilant and mace in hand, will in due time remind Duryodhana of what is real."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/45",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "सुयोधनो मन्युमयो महाद्रुमः स्कन्धः कर्णः शकुनिस्तस्य शाखाः । दुःशासनः पुष्पफले समृद्धे मूलं राजा धृतराष्ट्रोऽमनीषी॥५-२९-४५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Suyodhana (Duryodhana) is a great tree made of anger; Karṇa is its trunk, and Śakuni its branches. Duḥśāsana is rich in flowers and fruits; and the root is King Dhṛtarāṣṭra, lacking discernment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/46",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "युधिष्ठिरो धर्ममयो महाद्रुमः स्कन्धोऽर्जुनो भीमसेनोऽस्य शाखाः । माद्रीपुत्रौ पुष्पफले समृद्धे मूलं त्वहं ब्रह्म च ब्राह्मणाश्च॥५-२९-४६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Yudhiṣṭhira is a great tree made of dharma; Arjuna is its trunk, and Bhīmasena its branches. The sons of Mādrī are rich in flowers and fruits; and its root is ‘I’—and the sacred order (brahma) and the Brāhmaṇas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/47",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "वनं राजा धृतराष्ट्रः सपुत्रो व्याघ्रा वने संजय पाण्डवेयाः । मा वनं छिन्धि सव्याघ्रं मा व्याघ्रान्नीनशो वनात्॥५-२९-४७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Sañjaya, King Dhṛtarāṣṭra together with his sons is the forest; the Pāṇḍavas are the tigers within that forest. Do not cut down the forest together with its tigers, and do not drive the tigers out of the forest."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/48",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "निर्वनो वध्यते व्याघ्रो निर्व्याघ्रं छिद्यते वनम् । तस्माद्व्याघ्रो वनं रक्षेद्वनं व्याघ्रं च पालयेत्॥५-२९-४८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Without a forest, the tiger is brought down; without a tiger, the forest is cut down. Therefore the tiger should protect the forest, and the forest should preserve the tiger as well."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/49",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "लताधर्मा धार्तराष्ट्राः शालाः संजय पाण्डवाः । न लता वर्धते जातु अनाश्रित्य महाद्रुमम्॥५-२९-४९॥\n\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Sañjaya, the Dhārtarāṣṭras have the nature of a vine; the Pāṇḍavas are like śāla trees. A vine never grows without taking support from a great tree."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/50",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "स्थिताः शुश्रूषितुं पार्थाः स्थिता योद्धुमरिंदमाः । यत्कृत्यं धृतराष्ट्रस्य तत्करोतु नराधिपः॥५-२९-५०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Pārthas stand ready to render service; those subduers of enemies also stand ready for battle. Let the king do what is to be done for Dhṛtarāṣṭra."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29/51",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/29/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "स्थिताः शमे महात्मानः पाण्डवा धर्मचारिणः । योधाः समृद्धास्तद्विद्वन्नाचक्षीथा यथातथम्॥५-२९-५१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The great-souled Pāṇḍavas, practitioners of dharma, remain established in restraint; yet they are fully equipped as combatants. Knowing this, do not represent matters to him in a distorted way."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/29"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "BookSeries",
+  "@id": "https://www.siva.sh/siva-purana",
+  "url": "https://www.siva.sh/siva-purana",
+  "lite:kind": "epic",
+  "name": "Shiva Purana",
+  "alternativeHeadline": "शिवपुराणम्",
+  "lite:totalBooks": 7,
+  "hasPart": [
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita",
+      "lite:sha256": "bd9bc5c1cd6a8c0efa6345a3c7a1d3bff4f01107aaa01c240f1595e3856eb148"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita",
+      "lite:sha256": "88d332249a2a8c539deaa233019711a0770864e2d60c0a748a89f3da4f965977"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita",
+      "lite:sha256": "906d444aaaa94c32c1a2751b94956aea2571c8c0e6b480612cf88ea5db4ea434"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/siva-purana/kotirudra-samhita",
+      "lite:sha256": "0201c539d30ad6f4369914e478b740b1e482d3ae7d7cbddde1a9714fc76ff2cf"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/siva-purana/uma-samhita",
+      "lite:sha256": "3d7d275ee5241e509000fd8ae8f8efc7d45465c388c72279e201b74c13237916"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/siva-purana/kailasa-samhita",
+      "lite:sha256": "d44a1e3a5777123cf2c4f92f15c3505cd0c5ff525fdc51cc8391bd0f594f1914"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/siva-purana/vayaviya-samhita",
+      "lite:sha256": "a3f4a01650ab8772d1a72a8461782b5f649c1b2f899df75cf859fd1e40af5994"
+    }
+  ]
+}

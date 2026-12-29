@@ -1,0 +1,119 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/aatma-panchakam",
+  "url": "https://www.siva.sh/aatma-panchakam",
+  "lite:kind": "hymn",
+  "name": "Ātmapañcakam",
+  "alternativeHeadline": "आत्मपञ्चकम्",
+  "lite:totalVerses": 6,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aatma-panchakam/1",
+      "url": "https://www.siva.sh/aatma-panchakam/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "नाहं देहो नेन्द्रियाण्यन्तरंगं नाहंकारः प्राणवर्गो न बुद्धिः दारापत्यक्षेत्रवित्तादिदूरः साक्षी नित्यः प्रत्यगात्मा शिवोऽहम् ॥१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I am neither the body, the senses, the mind, the ego, the vital airs nor the intellect; I am beyond all ideas of wife, son, land, and wealth; I am the Witness, the eternal, the Internal Self, I am Shiva Himself."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aatma-panchakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aatma-panchakam/2",
+      "url": "https://www.siva.sh/aatma-panchakam/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "रज्ज्वज्ञानाद्भाति रज्जुर्यथाहिः स्वात्माज्ञानादात्मनो जीवभावः। आप्तोक्त्या हि भ्रान्तिनाशे स रज्जु- र्जीवो नाहं देशिकोक्त्या शिवोऽहम् ॥२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A rope through ignorance appears to be a snake; even so, through ignorance of the Self is the individualised selfhood of the Atman. When told by a person in whom one has faith, the illusion disappears and one sees the rope; even so, I realise through the words of the Guru, that I am not the individualised soul but Shiva Himself am I."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aatma-panchakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aatma-panchakam/3",
+      "url": "https://www.siva.sh/aatma-panchakam/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "आभातीदं विश्वमात्मन्यसत्यं सत्यज्ञानानन्दरूपे विमोहात् । निद्रामोहात् स्वप्नवत् तन्नसत्यं शुद्धः पूर्णो नित्य एकः शिवोऽहम् ॥३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the Self that is Truth, Knowledge, and Bliss, this world shines falsely owing to ignorance; it is not true, even as dreams under the benumbing influence of sleep; the pure, infinite, eternal, the One Shiva Himself am I."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aatma-panchakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aatma-panchakam/4",
+      "url": "https://www.siva.sh/aatma-panchakam/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "मत्तो नान्यत् किञ्चिदत्रास्ति विश्वं सत्यं बाह्यं वस्तुमायोपक्लिप्तं । आदर्शान्तर्भासमानस्यतुल्यं मय्यद्वैते भाति तस्माच्छिवोऽहम् ॥४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Besides me there is naught here; the outer world is really a product of Mâyâ and shines in me that am one without a second, even as an image shines in a mirror; therefore I am Shiva Himself."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aatma-panchakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aatma-panchakam/5",
+      "url": "https://www.siva.sh/aatma-panchakam/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "नाहं जातो न प्रवृद्धो न नष्टो देहस्योक्ताः प्राकृताः सर्वधर्माः। कर्तृत्वादिश्चिन्मयस्यास्ति नाहं- कारस्यैव  ह्यात्मनो मे शिवोऽहम् ॥५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I am neither born, nor do I grow, nor die; all the qualities born of Prakriti are spoken of the body. The agentship etc. are but of the Ego and not of the Atman which is pure intelligence; I am Shiva Himself."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aatma-panchakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aatma-panchakam/6",
+      "url": "https://www.siva.sh/aatma-panchakam/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "नाहं जातो जन्ममृत्यू कुतो मे नाहं प्राणः क्षुत्पिपासे कुतो मे । नाहं चित्तं शोकमोहौ कुतो मे नाहं कर्ता बन्धमोक्षौ कुतो मे ॥६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I am not born, how can there be birth and death to me? I am not Prâna, how can I hunger and thirst? I am not the mind, so whence can there be misery and delusion to me? I am not the doer, so whence can there be bondage and freedom to me?"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aatma-panchakam"
+      }
+    }
+  ]
+}

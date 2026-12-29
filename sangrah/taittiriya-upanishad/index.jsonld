@@ -1,0 +1,35 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/taittiriya-upanishad",
+  "url": "https://www.siva.sh/taittiriya-upanishad",
+  "lite:kind": "book",
+  "name": "Taittirīya Upaniṣad",
+  "alternativeHeadline": "तैत्तिरीयोपनिषद्",
+  "lite:totalChapters": 3,
+  "lite:totalVerses": 172,
+  "lite:chapterLabel": "वल्ली",
+  "lite:verseLabel": "मन्त्र",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1",
+      "lite:sha256": "0638613d2727748a068b1fa242e900d02b14a7e41736c0b42cd2a6bd6db7e6a8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/2",
+      "lite:sha256": "f72e4b913d8fbfdd296f38dc3c3ec4a2ef3f47555b5c7f350a6aa61f6bd5161e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3",
+      "lite:sha256": "fa7e0bbf1dc23e44891554234afd60fcd8a888727017fa7480efde022d960edb"
+    }
+  ]
+}

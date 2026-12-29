@@ -1,0 +1,1008 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/siva-purana/rudra-samhita",
+  "url": "https://www.siva.sh/siva-purana/rudra-samhita",
+  "lite:kind": "book",
+  "position": 2,
+  "name": "Rudra-saṃhitā",
+  "alternativeHeadline": "रुद्रसंहिता",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/siva-purana"
+  },
+  "lite:totalChapters": 197,
+  "lite:chapterLabel": "अध्यायः",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/1",
+      "lite:sha256": "2a3b3fc11b17272df4a56bd2aea2a8bc33d42fa460594f5d8269372274100539"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/2",
+      "lite:sha256": "0e3235835df014d906e8e151df2eb400f771bba3a07d7105b5afea55b2da4848"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/3",
+      "lite:sha256": "9ed68bec769f4fe379024f17047ab82201233be4ded4aa4da7a89cfdfa559286"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/4",
+      "lite:sha256": "ac44ef057b62a3d94a5623ca58f5f713217ab3a09531cf9a020a0779b3b80b57"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/5",
+      "lite:sha256": "db34110c65f0cc4da6b2ec690699a8a328f96d32b0c6d144fdb43c11cfb6aa43"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/6",
+      "lite:sha256": "1ef0cb18b1c05a20aba2b770da74bfd6a845482748a4669532aea56e7273d3c1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/7",
+      "lite:sha256": "7e0bd35b12bb1fc3f2fd98ceeffc2e6db22d8ed14ae3747e60ff680b265c264e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/8",
+      "lite:sha256": "4df2342aa7dea93980cec1204d510b0a7322d289f8eb8e0d1387556bf213c28e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/9",
+      "lite:sha256": "c2a182b364bf092bcedab864767d7cc5995246138f2a9a789e76a9e1d193da79"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/10",
+      "lite:sha256": "aae5f0ed2a1c9e9b2add7917db6efaa0dba117f1dbe52742171aee9e3cb0438c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/11",
+      "lite:sha256": "c1e48fb2710e39d65175c9f3c1eb24171e918d100fee6436c3ec77cecac23ab4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/12",
+      "lite:sha256": "54b63570b9283349975a3105bd27184daf2c21af7f108dcac93f7da220501774"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/13",
+      "lite:sha256": "16a670052ef1d2e8a8962e08c7377c0ef463ace6b4f66922add29486b5a8602d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/14",
+      "lite:sha256": "396796a3ae78a7f4166bfe6923d74257ed16c8a3c4bca77bc5d9a7791da1d9b6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/15",
+      "lite:sha256": "d6dad55bfc0e44e792943597913bdd4999b0b7a6db4c7153afd8d2f511a49952"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/16",
+      "lite:sha256": "6d75d52a26b1e22537204a55ae45ba826ebdeea685c1a52697fd1854af6490b1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/17",
+      "lite:sha256": "bf49be81814f51fd3b1b2aa1b3b3585c16884724acbc3a2195c239536541c51b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/18",
+      "lite:sha256": "9894fea3f0571d595e7e81e57eba4ed5187719ba6701e391940d3da8e893e8ea"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/19",
+      "lite:sha256": "362633cb20ea95b0f23a017d349f31a3d0bf791879a9324f2aa3f1c9de69f0bb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/20",
+      "lite:sha256": "458c3e324f640bd78218fc581a1e361960108cdcf61d50cf931fc3d71ddc5c32"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/21",
+      "lite:sha256": "a4cc491bf07ef96398ec638938944984f2ec5ce05c1794c6a36b71fed65d2286"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/22",
+      "lite:sha256": "f0e3355a20e338977176f576bc49f11993cae38e1b301d070bd469eac0bf2c73"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/23",
+      "lite:sha256": "d968391047506e8a7e311e9ca9cb5c420c55280e2025a60eded11667a3f1358b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/24",
+      "lite:sha256": "71e3e00a93081df0c1b7d17763d2beac887ec4216c60a2cb02c07b09e7d0ca4c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/25",
+      "lite:sha256": "b1790520be1af29dd9a986f224bf43296f1b01585fb334340c4f79e10e0f2e67"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/26",
+      "lite:sha256": "2410cf6f1e8932e3c5a5d96f6d23037a8c86cb3f479831b97bf2086047acd4c5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/27",
+      "lite:sha256": "8c020b85d511d9ed27b547bb89cb412b1f828ee9b41d1481a139e5acea9b20a5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/28",
+      "lite:sha256": "cf3e9a1ca567dec3636d0cac32be5c9276bd562f0b17ef17b58366fcecb8a0ad"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/29",
+      "lite:sha256": "aa7c774c4d66c46598c7048d2b9fef0e531e2cfc5e6374052bfc63c1b803d183"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/30",
+      "lite:sha256": "2db4c8e218bae6ee03a2ea6c42ab585e39c59ec5751fd8217158ed9d52b26a37"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/31",
+      "lite:sha256": "847afeefb9283f3deb08ef7d52c13712442d66bb927a230e5ff47eb8a6582e9d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/32",
+      "lite:sha256": "c212219529f4b5ed9735cba57a362e0168f017abdd4a995bf27a107d0cd29122"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/33",
+      "lite:sha256": "396ed4e8a3b9c9df9f2d6db05350d2770946360464f2582c35adf57e2715fb0e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/34",
+      "lite:sha256": "37edb10146ce0d9d14164bc9c6c96ad7bd30af6563e655d99f4cf1a808ee44ac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/35",
+      "lite:sha256": "7ee2b2d36d18b1696ed0be4d9aebee8f3a92c46f64cfcd897a2e32d6f6a3c1fa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/36",
+      "lite:sha256": "201d25e12c42393e52b96fadbc8ce9d5abd137975479d9f4009db31d5cb71e51"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/37",
+      "lite:sha256": "c81ff0e3de66895bb78c4312c1096ae9b4c567f5929d7e1f726fe55e020faef6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/38",
+      "lite:sha256": "c32e4fd9f1e0fecd02e5c591c4556102ae1bfefd540a5b2673495b10c7a64e85"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/39",
+      "lite:sha256": "30e4caa9e03f2fad5536e3092b0008f7fe69d915244b874dc32ca69334ab6eb0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/40",
+      "lite:sha256": "9f6684a2a831398c36e74772f24d165c55836839222274587775eb88b6f694bd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/41",
+      "lite:sha256": "55e4706044bea3f920299e4e5e5e8e06f347550bb78571d6120e81321e4a2ae8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/42",
+      "lite:sha256": "62b9ddfecb85dd796e96d35fe558b9238c57815bdf8a55bb27d1e8da0d53e2f9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/43",
+      "lite:sha256": "9cc8262f6d157b6a646b02513fcb967d0ec158194ecf72687e4a149db3c90c06"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/44",
+      "lite:sha256": "643a86f1e50c240dc0191ce51ca443b8446dcfa3460b300adc5ce772a85074c2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/45",
+      "lite:sha256": "846097ea3c685d7d1eea2bee7260c419c5d339a77e1bd971524d0372fb6780cd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/46",
+      "lite:sha256": "6dab2625a23c6e4e4c65370ccbd7b56cfb8006c797b461d6a87b55c92c8c574e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/47",
+      "lite:sha256": "5983bb63b7dd431f0bee2489b0906df2cb3e08faa9d6881a91900a37c8e82645"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/48",
+      "lite:sha256": "6a0900f06a21cc01e76d865847b9fdc5ca26eea64e5b2f8d2b2a1563da167106"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/49",
+      "lite:sha256": "0643b24a643d2c7d37dada45d9964ec94e92acd809ceada320a4d75c744e0e8b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/50",
+      "lite:sha256": "6010e319b2639ced6507737ab434a02f7ffd132ed01a47ca6b43a40d013a5771"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/51",
+      "lite:sha256": "ec4c1960f7cc47e02690c310983f41ab6f9cebd4dfa2502b6cf74f635e4040f2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/52",
+      "lite:sha256": "4926c25fb140ebe722eca779fc116afddd0803ecb4bb29b4c2077b3b713c35e7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/53",
+      "lite:sha256": "49c1885ef83c60329fabb226b9a2634aa8008cabf693bede9ee60769b3468137"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/54",
+      "lite:sha256": "365e093b731c61546712c662b176b1d1faff4c6c8239a85c70ec6048e586235f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/55",
+      "lite:sha256": "2dba3c4e532512898af735bce224f9836ebd65d2a11ef7c9822eff2e1132c828"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/56",
+      "lite:sha256": "65f6f873896b61a1300497791d787de1d836040521045f6ab7d695e7d0d0e261"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/57",
+      "lite:sha256": "f711697f041c4193d1baf6c5a876448e4c7e8979db573a2a4e26b367c37a48a3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/58",
+      "lite:sha256": "f1eb76be1c7d90a969c2f34486591b770368892698771b6563a996dc4a6b333c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/59",
+      "lite:sha256": "cc14157fb04ef3af4e9d8dede65ce5519845ddf2875782e3f9f8c25946a01035"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/60",
+      "lite:sha256": "b9999d63879965d8bbd94a86759e1fad635da8647eea9d02a7d8a77359c88de6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/61",
+      "lite:sha256": "e1e6fb5b6166dbdb1eafc0262d528aa924e7b8476c17de0b4b8c9c36308f7163"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/62",
+      "lite:sha256": "c4bd05eeb8053e9156d0a9d5c5e20efc400888ed61e7aaf6b6fcaf2116f2a271"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/63",
+      "lite:sha256": "a3e94e2d8066b9cb548b907be3fe89163ebc993752e06fe3af5b13ba2e0c49bb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/64",
+      "lite:sha256": "60f4c7c0b39945b20019451fc48581f9103228fb1d9147843829c072fd0f13ac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/65",
+      "lite:sha256": "1b97e5b532a74a209c4722a6a219a6e5ec2d8ed0c1b216b1ea06e1946768680c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/66",
+      "lite:sha256": "27ef517c39de26819c7ce87964ed375eb6e32e85265ad617d017a1b62733c6e4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/67",
+      "lite:sha256": "266b63b5dff7710afec7ec83edd5e5a9e5f19e8b46911908ffd8845641154bda"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/68",
+      "lite:sha256": "fdce3937356ea992ef538fca5a7c817d2e9b200c9e2efbbfa1331fe092526a15"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/69",
+      "lite:sha256": "ef9b4f57b0288b334fcfa0e77e9915854254b1edafda2dba48d1d25c4d182cb7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/70",
+      "lite:sha256": "7e8c32824c909e36ba25cc4d7625b04fe9e56f300ca0734e6cbd4c1c51de33c1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/71",
+      "lite:sha256": "be0bbdbc0a47dbd082491c731a8a2d6ba0eebfd8cfc379ed38808e1c1a4c4b36"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/72",
+      "lite:sha256": "98c6c7d7c35c5d9505b0c488f62628a442721f45e8b938450b4bae0164eebcd6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/73",
+      "lite:sha256": "e85fdf784c6da890557cdc27598ac0ab2c3c9e53825ea61392b77142b82ce212"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/74",
+      "lite:sha256": "8f1ae6e7f9e0f87e49bc87556ad6a9fa890daa2add28501030c5dfabbd4d2795"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/75",
+      "lite:sha256": "681a7744d15a37f901b071a06cbd8cafd47a9279a11690cc19cd3c648c9b399c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/76",
+      "lite:sha256": "d8f9bd5f3a6c371d8d7e9b8298cc10137a6984cdcb06b5c65292827c739ed381"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/77",
+      "lite:sha256": "6abad857af805fd577cfaf30f6151975573d22e087e20ed9024e57aa0271e00b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/78",
+      "lite:sha256": "6adf2bfc99d75034249bd4544746282d1f6adf7f3725d2363cea1aa99da6f3ce"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/79",
+      "lite:sha256": "0038ff2cbaa3a6ae1add5efc59b3ccf124bccbd928f1b4f5f1ecd139b1988a39"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/80",
+      "lite:sha256": "373e56484878c03f0713b79ee2d4cd3a6ab0e4f27dde5f5fe28497a209382d43"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/81",
+      "lite:sha256": "cdcc74aceb7fac45ff85c16d6fc0cd051519e3357d794f342131b715879b84b5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/82",
+      "lite:sha256": "831888ef00b50935045b3e430312504f582c5ccca26a84d240d6ee71bb9912b6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/83",
+      "lite:sha256": "5438d872b88c9791b880e744dc758ea87b0ede192df2028790862eaf3a00432d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/84",
+      "lite:sha256": "de76e16037f0604226162d069bfa09ec5ebd3c0c99435b023d515d0a843fc69a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/85",
+      "lite:sha256": "5c03f3e3343fccc9b09558b39883bb692ab3729cb1fd67c6b32fe93355b5a2a6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/86",
+      "lite:sha256": "e3bb233d66c18fc6b1d9acacf2c5a83fd0f3df9d8b1b482e59547c7dd9d92239"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/87",
+      "lite:sha256": "93e0b8eabdb0af4a568768c255822ab6bccb60fcb2f760660d5714646c91e41f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/88",
+      "lite:sha256": "1297d8fa74222cd4cf444ee3d191ed852a6b32127a608afb6123e2152bdb5c9d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/89",
+      "lite:sha256": "3405085e837d6ee8c16365a6602039f297b363a4c9bcb26b56ad049ca888f54a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/90",
+      "lite:sha256": "976ba6f534b2bfe0f0dfb5772182c78a41d165eae9da90fcdc15fe331fa86635"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/91",
+      "lite:sha256": "01bfff4619532b8284845b6d80598d8df5aa251d913cd59c193aa1a3278a866a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/92",
+      "lite:sha256": "cc48c83e61cfd53d3e5b0032d92e5de24b3ccb5c56c60e4fc8ea742e15bf2067"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/93",
+      "lite:sha256": "8264b9ede92614267a783034bc27c7f8d819f278ead577c9851dcf42d0c9fb2a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/94",
+      "lite:sha256": "711eab7713ea9864f2870a0f40be848975152648ac610a92704210ac2828110a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/95",
+      "lite:sha256": "23f4beb9e233423728ac9bfdb47cd8dc0f68dafec6f7a5d1b3edb02699574d49"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/96",
+      "lite:sha256": "dcb17650e5f58fabec8cd3f09e2451adab8cc85a33fe0e4e5f971711da9f0deb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/97",
+      "lite:sha256": "d93c2cf36835114758eb623d4720ffe42061bd59c5df24379bcd65e5b9eb0b93"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/98",
+      "lite:sha256": "44c9731e57b1264cc9b5c9c85462320ab7e30460717afe4b37643f65aaaf0280"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/99",
+      "lite:sha256": "24eeb20faa79e884df565f0272b22791e8155905b9a4fd4151345aed0e4403cb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/100",
+      "lite:sha256": "fd9b8e2c6b6c86251293eed2b4e8bc044210004aec79e90135cfa684e1fbc9c1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/101",
+      "lite:sha256": "d3841f4ca8bf3e9010f4738b92ce7cb5b4763590cc6fb0db89c1adbe299bf76e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/102",
+      "lite:sha256": "3d88f0e89ea8e15d7474f91a2bdeda23041b3e4affdfab9716aacae0821fb4ed"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/103",
+      "lite:sha256": "41ef138e5c2b9ebbbd76de9fef8240e549f90773ef17d21bbabc1a2188e6bb07"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/104",
+      "lite:sha256": "be61ed1371a416a8ae23298a3ac000c4585a80e9753dca29d14fd82e0b5de19c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/105",
+      "lite:sha256": "126f9b27ad4e1f94ce7bad5fa7d3bf0c839fd1e4d98998684e064b76eb9aad60"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/106",
+      "lite:sha256": "30aca3486feb6476b0fd4a9ef94c05ca61056e1273b790c818b548c06a2be7db"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/107",
+      "lite:sha256": "0dd96d5d587fd4027d3014744d655a79a2c626953156a295f7cf1d973aa72314"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/108",
+      "lite:sha256": "9dfce05117a2b1951d1c84c30b7a3a952f4729fe6a7549fd009a983a518828e0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/109",
+      "lite:sha256": "23039baf35243caf7660f93349634745e41a15012ceb491e325fe4003f736191"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/110",
+      "lite:sha256": "1da05afb72cc96e8a92ef3b2c5d8b2374476f3e6e3a162570301e7c4b71109c0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/111",
+      "lite:sha256": "42b42a6be24c8db55baababa5cddfe7a6041005a1bbef138146c8109666c9a88"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/112",
+      "lite:sha256": "7680c4e99e851bc4e098469af5eaca68253ca6e762f081f7fe2ffbc228958ebd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/113",
+      "lite:sha256": "ceccc01aa2f26ad90dc1c7b91fde0050f2a97add7e431dc3165c4d4c155ec5b5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/114",
+      "lite:sha256": "11c8502a84dddb6df2642a4ae12977383071825806d24831428492bbcbf71455"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/115",
+      "lite:sha256": "0c5ba161c414a2ebe69c27f5bc5e5a9258a0e15689b73da60f99b7cafaad24f6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/116",
+      "lite:sha256": "8218aa86e23859acf504c72c5148a5d105f05d7d6e1e60ad741dbbffd1219b10"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/117",
+      "lite:sha256": "ce2a82f07f8ac1d18180ebb202c10dae988b9a5fde8c51d9cd8e58dad7beeb71"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/118",
+      "lite:sha256": "67e1de32128d702bfe4901434a1322b20a6db986de42e60155cbefcca7d2091e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/119",
+      "lite:sha256": "95d7227be0fb48838f0e0ee154514ade2df160cd561b3d82b39f0d5970c6c16e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/120",
+      "lite:sha256": "3513adff72798779b841c868c757bddca03e986e29276226b4708ac24ef726f3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/121",
+      "lite:sha256": "b93ca7b597353e4ee4a348369b03caf224240ebac567abd792d7f68a73efb48b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/122",
+      "lite:sha256": "4f0278ede5440c2643199cb5071382e9c262667a8a3910b053e5e8ab9ec27555"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/123",
+      "lite:sha256": "13f8ce160917566c83fe818a0be6a739d68c345abe41fd49746358fce58fb923"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/124",
+      "lite:sha256": "1eb1e53a7681272f05b553e08c5bc21727b6601b0f48ba60fe3bc7949add614a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/125",
+      "lite:sha256": "845e314286f3851cc8bd115202c564758192e9bce8308326111c6bd67115cb71"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/126",
+      "lite:sha256": "4770cb420262d7a202f94eb3fd566505ff9bccf86c88ba167411014e73eff39f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/127",
+      "lite:sha256": "4a8cd89400d1f6c99fb5ceb298457f19cfb171d3fc27e86529cc8c1a0cda6ee0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/128",
+      "lite:sha256": "f608b7a91f1e079f85e17ddd9e24f1d8514f6fc6ffdaea9464a722ce89393d8c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/129",
+      "lite:sha256": "3b31bb9ee44fb758571fe4ccf425a05b957f5de3f900aeec4ecdefa4d23ab54c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/130",
+      "lite:sha256": "274a8dcea30757bee0cd76956cfc2ce55e14430dbf2d4962135ae05da760dcb3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/131",
+      "lite:sha256": "e4c1b335593167ca26ab67e7fb509c999a207ff53fa29a901f4f3e90c220e502"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/132",
+      "lite:sha256": "f3708b5ccbb227d9d1c08114bc751ae528e46e04e1fccc390cf69195ca7cd592"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/133",
+      "lite:sha256": "4778e5246c1f87e98f1f4f62f45ba515ddba7c21819a343ea1342effc130e93d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/134",
+      "lite:sha256": "5232c4b95ef44cfa53b3658e22281b4bb1422621c872c81d54e98ecb2a3ab486"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/135",
+      "lite:sha256": "161bd76c9afb6a9187e889b75dfe443b84a781f6704bf80c33c41e825f57e46d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/136",
+      "lite:sha256": "f29a20805270ce1548041a96039a4d71a6ef6e027ae21fcaf4048689fbe0b35d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/137",
+      "lite:sha256": "898e16f81c46f2e96e8dd1b492f4bd822f857f14bc58229e3092954cd337df3f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/138",
+      "lite:sha256": "b9224a0423ba7819a62e65804020e24894be2f880b96fe46a2d300ca7e029fa8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/139",
+      "lite:sha256": "b43943058fd6f532a50c1e90a270777b755bd6b266fe3d0dd323394af122659d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/140",
+      "lite:sha256": "ccfa1b5c3be821d667a366704b6b9f2612149a1d6d64d09a215e47fd60a6cffa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/141",
+      "lite:sha256": "e9ae7fe2eff2e41a19a8b356c4d93ed2a7ab80ed953e46526bb31fc5c576bc0e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/142",
+      "lite:sha256": "b86480b283d725b2c90346e61c1581da3d21b1edf67152e8b97869088e0686c7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/143",
+      "lite:sha256": "41e47d6476ef6c7b070c5ebbdd6050995b88dc28250e96fb193c67d58814df5d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/144",
+      "lite:sha256": "09d6ad7e2cfa7c13ae9a4e74149086876928b0e772968c296e218129adec46ec"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/145",
+      "lite:sha256": "612e4c9b7bd31b51d102a54786ce4bc52a26bad993cf31c6ad01731d4c65d9aa"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/146",
+      "lite:sha256": "6546b5e471ab292656f6d02b93684a7544923b09cdf7d939eb58749e8b9c2f63"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/147",
+      "lite:sha256": "855ce8f2a4339282118332f3b4491f70c5ae1877197853cc9e76dca8defe6d2d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/148",
+      "lite:sha256": "00d4396992f41b32ef6a9dfea3d0a287b5159d495f7c9d7170a7c3ee7efb843a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/149",
+      "lite:sha256": "f8adaaf9d8b2884154358ee0c4b8ec1ba613c219bfe4e27076f426aaffc5d660"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/150",
+      "lite:sha256": "ef4a46192a3a2b654de2b5fd8d009c9c2dd776e4dc790af9734f76f6cf0a9265"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/151",
+      "lite:sha256": "d1037eb391a28b6512c4bf21780cd472e9d3d4a2bb06cc6f059faa27d4a6d093"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/152",
+      "lite:sha256": "2977d70f55b51b388e39ade14d5b4718838a810f2458658d879f35c2318613f5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/153",
+      "lite:sha256": "5ce6acd03e18ca8bcf0cd06aa452eb0735231fbce9b69cecc1eb1f32cdba6e81"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/154",
+      "lite:sha256": "7a081fe56fb811baf55e7b56c35beee5fa6c7d66c24fa7f623d0f89932d2aa3f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/155",
+      "lite:sha256": "42ad0aaae3d04f2f0c18856ebaed64abcf812364f731c8d6a843e7965a500307"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/156",
+      "lite:sha256": "17b75b8a008d34d57ba9424203ee50d1678ec48d86c6e33154f959e79adaa7f0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/157",
+      "lite:sha256": "ab32e53b32f1c985280938daa9ab4965aa44c116b0f62239d37c87e58c91425c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/158",
+      "lite:sha256": "0fc9e6b8f58ddb414e73b9f2f34bdf64411c4f4ca95291b20abd909011d7292d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/159",
+      "lite:sha256": "ceaddae5775f803fbc8e6e422fa558cb461d194dfab0a9fb0cc2eefc901fc40b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/160",
+      "lite:sha256": "9c5e83c3554aa2a18688f5c0f136528dbbd5ea0655dd827741477322ecc484e3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/161",
+      "lite:sha256": "05c2dc40e615bb617d947a0431d6d5746d15d23773a938fdf3885034795ca968"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/162",
+      "lite:sha256": "865e9d650e5f5d2f827c92de0cbf883d8679b3a6fdd54b2a5c86c7b01bbba1ed"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/163",
+      "lite:sha256": "7b84cc2acc4a5b4a41cd4421a49205a4cf6cf62b9088045457a49d10eadbf788"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/164",
+      "lite:sha256": "f07a758938274c2a0e42e4c8d8ddf40e3b02bdc269af2b243a3983d8d49b809a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/165",
+      "lite:sha256": "06ffea69022fa8853fe6ec7394cb3e31cca8bce2205dc2eae0965aa57de6d5e2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/166",
+      "lite:sha256": "db646bf44396150348d88ea9f762894f9aa55c37b01c74e01a2e2c5296e4da1f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/167",
+      "lite:sha256": "66064a4704bcd224119866a3cda0e0144c8498f86ac19f9b997267c46a7bcc3e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/168",
+      "lite:sha256": "7f52c758194cbe4f1c867a171f2259787271b6b06c01fef43d4c32f313ead0e1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/169",
+      "lite:sha256": "13ebdd94397e9ada680ddb4db62663ec262a5603c5506d9f430fa92dd3df6f77"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/170",
+      "lite:sha256": "63750930e6aa3083367dd41a8e9c5c0d5864008366b826b05f798448f6b1b028"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/171",
+      "lite:sha256": "b71ca5f708b57724051b964562857eff5c587f287ea815421e4d316ebb0f8d05"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/172",
+      "lite:sha256": "62754dd0e8c24cae58ef9348368dafd4ca7a7ee1929394c20aa48a0da4c86a21"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/173",
+      "lite:sha256": "16da722e8500cbf6f8fef72ec375884c05b39abdbd1657a4fb838e34bb143ff6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/174",
+      "lite:sha256": "dd9c88d9a2bbb16ee7c07f37e2ff20bcc9841e09bf6a297b633d3accf036602f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/175",
+      "lite:sha256": "f4a4e139e16414d35ca15870857947a1bb1b200cda9e5cfe9e443ee816491038"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/176",
+      "lite:sha256": "7a8608e2b7e9a769d1468f6ec01894239910bab6fe3c8c50b8c76f6aa2658d1c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/177",
+      "lite:sha256": "79ebf9527dde1c46c4a30388f56ef91e84ed3b883fcdef27f754c8c044368ce1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/178",
+      "lite:sha256": "8d669c3fdf331576f7fc7eb29a2424bd0e9a5cdda5dbdaee1e37e3b21c997e76"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/179",
+      "lite:sha256": "387fe6480efb170382dd064b297d449ad28ac5783d4aa58769e18eed48ed0846"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/180",
+      "lite:sha256": "9a45a5fbcfbdc0bb8cc3bba6ca3bfb1237d2cbe5e67527473c08175276a411ca"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/181",
+      "lite:sha256": "8e1008ae0fd99aaec7d02da41a473d63d3a40aa197b5b9eaee8740ac23bd2bcf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/182",
+      "lite:sha256": "58a8da0dd78c5a8c0e93bfdfd396bc12c0d0973ce048ceb845518d4bdc29f683"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/183",
+      "lite:sha256": "c222590c3b4655ba022a7e5825ae077f8650cbf0ea42a2fca5bc459f75552ff0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/184",
+      "lite:sha256": "f017abf97945e44c6280b3420a1c35eaed1671c3c3b0b2181a79e3699ba78a50"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/185",
+      "lite:sha256": "a41c99d2e3a4ace2cf635a07befb17c4bb7910fda6715934ddbbc2db46d95530"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/186",
+      "lite:sha256": "49ce30933ebdfb6ca905427cc6434fe58252871c3a17b738acc9fca310a40ebe"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/187",
+      "lite:sha256": "4f0027a261a17c0bae1b7eeab95216759f6cfff612284a4ced34e0f0c35f1838"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/188",
+      "lite:sha256": "c6b4fda7d1caf9581ea47c3d5dde7a675ad12218bfea8af793e0ca87f8a36311"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/189",
+      "lite:sha256": "ba35d168a8d68859dc79d40cb7a353e1db7ed140f5e68f7d6b6b2f6b4e52a312"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/190",
+      "lite:sha256": "a3676182130d3d57a4fbb682a50bdc27d84742634ebc309b90854f357d0786de"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/191",
+      "lite:sha256": "f6019004d754e96205e0eace73e33753cc049429a7ec678ec2d1e13c454d6229"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/192",
+      "lite:sha256": "f977ba6429da9f34ae35f1eff0e89fa2bf43732e301bcbadc12bdd48a07f4cde"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/193",
+      "lite:sha256": "f3f80d13bbdfdc96a976dec16ec95b9b510462d56f5db268e6a336a6625a0e71"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/194",
+      "lite:sha256": "f5059e63b77946850aa6c6750fee59a95e715637b8d8ec2b677242c39219c925"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/195",
+      "lite:sha256": "4beb1f7a9a30c5c83fe24ad11a6540d76278ae96d4eaaa777eb7b8015f118d9f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/196",
+      "lite:sha256": "e9b9a9ba07fc48813704f33b27107224227f26cce878c4d0bd89637643cdaf0f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/rudra-samhita/197",
+      "lite:sha256": "2bbd9d8dc694d8ccc9bb24555959d94dcfe921dc0793f2a5bfc547235bdb53dc"
+    }
+  ]
+}

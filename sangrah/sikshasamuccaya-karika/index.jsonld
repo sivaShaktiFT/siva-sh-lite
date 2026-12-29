@@ -1,0 +1,51 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/sikshasamuccaya-karika",
+  "url": "https://www.siva.sh/sikshasamuccaya-karika",
+  "lite:kind": "hymn",
+  "name": "Śikṣāsamuccayakārikā",
+  "alternativeHeadline": "शिक्षासमुच्चयकारिका",
+  "lite:totalVerses": 27,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sikshasamuccaya-karika/1",
+      "url": "https://www.siva.sh/sikshasamuccaya-karika/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "यदा मम परेषां च भयं दुःखं च न प्रियं । तदात्मनः को विशेषो यत्तं रक्षामि नेतरं ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Since I and my fellow-men abhor pain and fear alike, what distinction can I rightly make for self, that I should preserve it and not another?"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sikshasamuccaya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sikshasamuccaya-karika/2",
+      "url": "https://www.siva.sh/sikshasamuccaya-karika/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "दुःखान्तं कर्तुकामेन सुखान्तं गन्तुमिच्छता । श्रद्धामूलं दृढीकृत्य बोधौ कार्या मतिर्दृढा ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "when one desires to make an end of pain and to go to the end of joy, one must make firm the root of faith, and fix the spirit firmly on enlightenment."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sikshasamuccaya-karika"
+      }
+    }
+  ]
+}

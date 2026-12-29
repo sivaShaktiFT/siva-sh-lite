@@ -1,0 +1,71 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-1/172",
+  "url": "https://www.siva.sh/rig-veda/mandal-1/172",
+  "lite:kind": "chapter",
+  "position": 172,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-1"
+  },
+  "lite:totalVerses": 3,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-1/172/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-1/172/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "चि॒त्रो वो॑ऽस्तु॒ याम॑श्चि॒त्र ऊ॒ती सु॑दानवः । मरु॑तो॒ अहि॑भानवः ॥ चित्रो वोऽस्तु यामश्चित्र ऊती सुदानवः । मरुतो अहिभानवः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Maruts, of inseparable splendour, may your coming be marvellous, liberal benefactors, for our protection."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-1/172"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-1/172/2",
+      "url": "https://www.siva.sh/rig-veda/mandal-1/172/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "आ॒रे सा व॑: सुदानवो॒ मरु॑त ऋञ्ज॒ती शरु॑: । आ॒रे अश्मा॒ यमस्य॑थ ॥ आरे सा वः सुदानवो मरुत ऋञ्जती शरुः । आरे अश्मा यमस्यथ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Maruts, liberal benefactors, may your bright destructive (shaft) be far from us; may the stone which you hurl be far from us."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-1/172"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-1/172/3",
+      "url": "https://www.siva.sh/rig-veda/mandal-1/172/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "तृ॒ण॒स्क॒न्दस्य॒ नु विश॒: परि॑ वृङ्क्त सुदानवः । ऊ॒र्ध्वान्न॑: कर्त जी॒वसे॑ ॥ तृणस्कन्दस्य नु विशः परि वृङ्क्त सुदानवः । ऊर्ध्वान्नः कर्त जीवसे ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Maruts, liberal benefactors, protect my people, (although I be) as insignificant as grass; lift us up, that we may live."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-1/172"
+      }
+    }
+  ]
+}

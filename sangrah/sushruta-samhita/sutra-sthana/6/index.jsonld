@@ -1,0 +1,668 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6",
+  "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6",
+  "lite:kind": "chapter",
+  "position": 6,
+  "name": "Different seasons of the year",
+  "alternativeHeadline": "ऋतुचर्याध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 38,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/1",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथात ऋतुचर्यमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "अथ - Now  अत - Therefore  ऋतुचर्यमध्यायं - The chapter on seasonal regimen  व्याख्यास्यामः - We will explain  So, the verse translates to: \"Now, we will explain the chapter on seasonal regimen.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/2",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "यथा - As  उवाच - Spoke  भगवान् - The divine one (referring to Dhanvantari)  धन्वन्तरिः - Dhanvantari (a sage or deity in Ayurveda)  So, the verse translates to: \"As spoken by the divine Dhanvantari.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/3",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "कालो हि नाम (भगवान्  ) स्वयम्भुरनादिमध्यनिधनः | अत्र रसव्यापत्सम्पत्ती जीवितमरणे च मनुष्याणामायत्ते  | स सूक्ष्मामपि कलां  न लीयत इति कालः, सङ्कलयति कालयति वा भूतानीति कालः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Time, indeed, is the eternal, self-existent, and unchanging entity. It governs the essence, pervasiveness, and attainment in the lives and deaths of humans. Time does not dissolve even the subtlest aspect; it collects and ages all beings.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/4",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": " तस्य संवत्सरात्मनो [१] भगवानादित्यो गतिविशेषेणाक्षिनिमेषकाष्ठाकलामुहूर्ताहोरात्रपक्षमासर्त्वयनसंवत्सरयुगप्रविभागं करोति ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The divine Sun, who embodies the essence of the year, delineates time into specific divisions such as moments, seconds, minutes, hours, days, fortnights, months, seasons, years, and yugas (ages).\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/5",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "तत्र लघ्वक्षरोच्चारणमात्रोऽक्षिनिमेषः, पञ्चदशाऽक्षिनिमेषाः काष्ठा, त्रिंशत्काष्ठाः कला, विंशतिकलो मुहूर्तः कलादशभागश्च, त्रिंशन्मुहूर्तमहोरात्रं, पञ्चदशाहोरात्राणि पक्षः, स च द्विविधः- शुक्लः कृष्णश्च, तौ मासः ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"In this system of time division:  One 'Laghva' (the smallest unit) is the pronunciation of a single syllable or a unit of time (such as a blink of an eye). Fifteen 'Laghvas' make one 'Kashtha' (a unit of time). Thirty 'Kashthas' make one 'Kala' (another time unit). Twenty 'Kalas' make one 'Muhūrta' (a division of the day). A 'Muhūrta' is further divided into ten 'Kalās'. Thirty 'Muhūrtas' constitute one 'Ahorātra' (a full day and night). Fifteen 'Ahorātras' make one 'Pakṣa' (a fortnight or lunar month), which is divided into two parts: the 'Shukla Pakṣa' (waxing moon) and the 'Krishna Pakṣa' (waning moon). Two 'Pakṣas' make one 'Māsa' (a month)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/6",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "तत्र माघादयो द्वादश मासाः, द्विमासिकमृतुं कृत्वा षडृतवो भवन्ति; ते शिशिरवसन्तग्रीष्मवर्षाशरद्धेमन्ताः | तेषां तपस्तपस्यौ शिशिरः, मधुमाधवौ वसन्तः, शुचिशुक्रौ ग्रीष्मः, नभोनभस्यौ वर्षाः, इषोर्जौ शरत्, सहःसहस्यौ हेमन्त इति ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the system of time measurement, there are twelve months, including Māgha (Maghā). Considering two months as one season, this results in six distinct seasons (ṛtus). These seasons are:  Shishira (Winter), which is characterized by cold and austerity. Vasanta (Spring), known for its sweetness and renewal. Grīṣma (Summer), associated with warmth. Varṣa (Rainy season), marked by rainfall. Śarada (Autumn), representing the transition from rain to dry weather. Hemanta (Pre-winter), which leads into the cold of winter. Each season is defined by its specific qualities and effects on the environment and human activity."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/7",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "त एते शीतोष्णवर्षलक्षणाश्चन्द्रादित्ययोः  कालविभागकरत्वादयने द्वे भवतो दक्षिणमुत्तरं च | तयोर्दक्षिणं वर्षाशरद्धेमन्ताः; तेषु भगवानाप्यायते सोमः, अम्ललवणमधुराश्च रसा बलवन्तो भवन्ति, उत्तरोत्तरं च सर्वप्राणिनां बलमभिवर्धते | उत्तरं च शिशिरवसन्तग्रीष्माः, तेषु भगवानाप्यायतेऽर्कः, तिक्तकषायकटुकाश्च रसा बलवन्तो भवन्ति, उत्तरोत्तरं च सर्वप्राणिनां बलमुपहीयते ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The seasons are divided based on the influence of the Sun and Moon, which create distinct periods. There are two main divisions of the year: the southern and the northern. The southern part includes the rainy, autumn, and winter seasons, while the northern part consists of the winter, spring, and summer seasons.  In the southern period, the Moon is believed to be in its beneficial phase, and the tastes associated with this time—sour, saline, and sweet—are considered strong and beneficial. This period also enhances the strength of all living beings.  In the northern period, the Sun is in its beneficial phase, and the tastes associated with this time—bitter, astringent, and pungent—are strong and beneficial. This period also provides strength to all living beings.  Thus, the Sun and Moon influence the distribution of seasons, affecting the quality and strength of tastes and overall vitality."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/8",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "भवति चात्र- शीतांशुः क्लेदयत्युर्वीं विवस्वान् शोषयत्यपि | तावुभावपि संश्रित्य वायुः पालयति प्रजाः ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"The Moon, known as Shītāṃśu, moistens the earth and creates a cooling effect.\" \"The Sun, known as Vivāsvān, causes the earth to dry out by its heat.\" \"Both of these celestial bodies, working together, influence the earth and maintain the wellbeing of living beings by their combined effects.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/9",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "अथ खल्वयने द्वे युगपत् संवत्सरो भवति | ते तु पञ्च युगमिति सञ्ज्ञां लभन्ते | स एष निमेषादिर्युगपर्यन्तः कालश्चक्रवत् परिवर्तमानः कालचक्रमित्युच्यत इत्येके  ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"In the system of time, there are two epochs, and together they form a single year.\" \"These two epochs are referred to as 'Yugas,' and collectively, they are termed as 'Five Yugas.'\" \"The concept of time is cyclic and perpetually rotating, often described as a 'Wheel of Time,' according to some interpretations.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/10",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "इह तु वर्षाशरद्धेमन्तवसन्तग्रीष्मप्रावृषः षडृतवो भवन्ति, दोषोपचयप्रकोपोपशमनिमित्तं; ते तु भाद्रपदाद्येन द्विमासिकेन व्याख्याताः; तद्यथा- भाद्रपदाश्वयुजौ वर्षाः, कार्तिकमार्गशीर्षौ शरत्, पौषमाघौ हेमन्तः, फाल्गुनचैत्रौ वसन्तः, वैशाखज्येष्ठौ ग्रीष्मः; आषाढश्रावणौ प्रावृडिति ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "\"Here, there are six seasons: Vasanta (Spring), Greeshma (Summer), Varsha (Monsoon), Sharad (Autumn), Hemanta (Pre-Winter), and Shishira (Winter).\" \"These six seasons are described as being related to the balancing of doshas (bodily humors), their aggravation, and their pacification.\" \"They are divided into two-month periods, starting from Bhadrapada and Ashwin for Varsha (Monsoon), Kartika and Margashirsha for Sharad (Autumn), Pausha and Magha for Hemanta (Pre-Winter), Phalguna and Chaitra for Vasanta (Spring), and Vaishakha and Jyeshtha for Greeshma (Summer).\" \"The Ashadha and Shravan months correspond to the Prāvṛṣa (Monsoon) season.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/11",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "तत्र, वर्षास्वोषधयस्तरुण्योऽल्पवीर्या आपश्चाप्रशान्ताः क्षितिमलप्रायाः, ता उपयुज्यमाना नभसि मेघावतते जलप्रक्लिन्नायां भूमौ क्लिन्नदेहानां प्राणिनां शीतवातविष्टम्भिताग्नीनां  विदह्यन्ते, विदाहात् पित्तसञ्चयमापादयन्ति; स सञ्चयः शरदि प्रविरलमेघे वियत्युपशुष्यति पङ्केऽर्ककिरणप्रविलायितः पैत्तिकान् व्याधीञ्जनयति | ता एवौषधयः कालपरिणामात् परिणतवीर्या बलवत्यो हेमन्ते भवन्त्यापश्च प्रशान्ताः स्निग्धा अत्यर्थं गुर्व्याश्च, ता उपयुज्यमाना मन्दकिरणत्वाद्भानोः सतुषारपवनोपस्तम्भितदेहानां देहिनामविदग्धाः स्नेहाच्छैत्याद्गौरवादुपलेपाच्च श्लेष्मसञ्चयमापादयन्ति; स सञ्चयो वसन्तेऽर्करश्मिप्रविलायित ईषत्स्तब्धदेहानां देहिनां श्लैष्मिकान् व्याधीञ्जनयति | ता एवौषधयो निदाघे निःसारा रूक्षा अतिमात्रं लघ्व्यो भवन्त्यापश्च, ता उपयुज्यमानाः सूर्यप्रतापोपशोषितदेहानां देहिनां रौक्ष्याल्लघुत्वाच्च वायोः सञ्चयमापादयन्ति; स सञ्चयः प्रावृषि चात्यर्थं जलोपक्लिन्नायां भूमौ क्लिन्नदेहानां देहिनां शीतवातवर्षेरितो वातिकान् व्याधीञ्जनयति | एवमेष दोषाणां सञ्चयप्रकोपहेतुरुक्तः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "During the rainy season (Varsha), the herbs are of low potency and the waters are calm. The earth is full of moisture, and animals with wet bodies and obstructed digestion are affected by the cold winds. These conditions cause an increase in pitta dosha, which can lead to disorders caused by pitta, such as digestive issues.  In the autumn (Sharad) season, the rain has receded, the atmosphere becomes dry, and the heat from the sun causes a further increase in pitta dosha, leading to disorders related to excess pitta, such as skin diseases.  During the pre-winter (Hemanta), the herbs become potent and strong, and the waters become calm and thick. These herbs are beneficial for treating conditions caused by excess kapha dosha. The body, which was previously wet and cold, becomes dry and warm, and kapha dosha accumulates.  In the spring (Vasanta), the sun’s rays cause a partial melting of kapha, leading to its accumulation. This season, the body experiences mild warmth and an increase in kapha dosha, causing disorders related to kapha such as colds and respiratory issues.  During the summer (Greeshma), the herbs become dry and extremely light. The intense heat from the sun dries out the body and causes an increase in vata dosha, leading to conditions related to vata dosha such as dryness and joint pain.  In the monsoon (Prāvṛṣa), the body, which has been dried out by the summer, becomes moist again. Excessive moisture in the environment leads to an increase in vata dosha, causing conditions related to vata dosha such as arthritis and other wind-related ailments.  The text explains how each season affects the doshas and the body's condition, contributing to various health disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/12",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "तत्र वर्षाहेमन्तग्रीष्मेषु सञ्चितानां दोषाणां शरद्वसन्तप्रावृट्सु च प्रकुपितानां निर्हरणं कर्तव्यम् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "During the rainy season (Varsha), autumn (Hemanta), and summer (Greeshma), accumulated doshas should be eliminated.  In autumn (Sharad), spring (Vasanta), and monsoon (Prāvṛṣa) seasons, where these doshas become aggravated, measures should be taken to reduce and manage them."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/13",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "तत्र पैत्तिकानां व्याधीनामुपशमो हेमन्ते, श्लैष्मिकाणां निदाघे, वातिकानां शरदि  , स्वभावत एव; त एते सञ्चयप्रकोपोपशमा व्याख्याताः  ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the Hemanta (autumn) season, there is a natural alleviation of Paittika (pitta-related) diseases.  In the Nidagha (summer) season, there is a natural alleviation of Shlaihsmika (kapha-related) conditions.  In the Sharadi (autumn) season, there is a natural alleviation of Vata (vata-related) disorders.  These alleviations are explained as being inherent to the seasonal changes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/14",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": " तत्र, पूर्वाह्णे वसन्तस्य लिङ्गं, मध्याह्ने ग्रीष्मस्य, अपराह्णे प्रावृषः  , प्रदोषे वार्षिकं, शारदमर्धरात्रे, प्रत्युषसि हैमन्तमुपलक्षयेत्; एवमहोरात्रमपि वर्षमिव शीतोष्णवर्षलक्षणं दोषोपचयप्रकोपोपशमैर्जानीयात् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the Vasant (spring) season, the morning time is indicative of this season.  In the Greeshma (summer) season, the noon time represents it.  In the Pravarsha (monsoon) season, the afternoon is characteristic of this period.  In the Varsha (rainy) season, the evening signifies it.  In the Sharad (autumn) season, it is identified during the midnight.  In the Hemanta (pre-winter) season, it is recognized at dawn.  Similarly, just as the characteristics of the seasons (hot, cold, rainy) influence the body's humors and their balance, the cycle of day and night should be understood in terms of their effect on these doshas and their management."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/15",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": " तत्र, अव्यापन्नेषु ऋतुष्वव्यापन्ना ओषधयो भवन्त्यापश्च; ता उपयुज्यमानाः प्राणायुर्बलवीर्यौजस्कर्यो भवन्ति ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In those seasons, medicinal plants that are not affected by the season's characteristics will be beneficial.  When these medicinal plants are used, they promote longevity, vitality, strength, and vigor."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/16",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": " तेषां पुनर्व्यापदोऽदृष्टकारिताः, शीतोष्णवातवर्षाणि खलु  विपरीतान्योषधीर्व्यापादयन्त्यपश्च ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among these, plants that are not affected by seasonal changes but are affected by cold, heat, wind, and rain will cause problems.  Thus, medicinal plants that are opposed to the qualities of the season will bring about ailments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/17",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "तासामुपयोगाद्विविधरोगप्रादुर्भावो मरको वा भवेदिति ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Depending on their use, these plants can cause two types of diseases: disease manifestations or toxic effects."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/18",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "तत्र, अव्यापन्नानामोषधीनामपां चोपयोगः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For plants that are not effective, the use of water is beneficial."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/19",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "कदाचिदव्यापन्नेष्वपि ऋतुषु कृत्याभिशापरक्षःक्रोधाधर्मैरुपध्वस्यन्ते जनपदाः, विषौषधिपुष्पगन्धेन वा वायुनोपनीतेनाक्रम्यते यो देशस्तत्र दोषप्रकृत्यविशेषेण कासश्वासवमथुप्रतिश्यायशिरोरुग्ज्वरैरुपतप्यन्ते, ग्रहनक्षत्रचरितैर्वा, गृहदारशयनासनयानवाहनमणिरत्नोपकरणगर्हितलक्षणनिमित्तप्रादुर्भावैर्वा ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sometimes, even in regions where the medicinal plants are not effective, due to factors like curses from rituals, wrath, or non-compliance with ethical practices, the land can suffer from specific ailments. If poisonous herbs, fragrant flowers, or the influence of atmospheric conditions affect the area, it may lead to diseases such as cough, asthma, fever, or other ailments. Additionally, the effects can be exacerbated by celestial influences, or defects related to household or personal items like residences, vehicles, and valuables."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/20",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "तत्र, स्थानपरित्यागशान्तिकर्मप्रायश्चित्तमङ्गलजपहोमोपहारेज्याञ्जलिनमस्कारतपोनियम- दयादानदीक्षाभ्युपगमदेवताब्राह्मणगुरुपरैर्भवितव्यम्, एवं साधु भवति ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In such cases, one should adopt measures like abandoning the affected area, performing rituals for peace and atonement, engaging in auspicious recitations, homa (fire sacrifices), and offerings. Additionally, performing worship, giving alms, following spiritual practices, and seeking guidance from deities, Brahmins, and spiritual teachers are also advised. This approach is considered proper and beneficial."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/21",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "अत ऊर्ध्वमव्यापन्नानामृतूनां लक्षणान्युपदेक्ष्यामः ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, I will describe the characteristics of seasons that are free from any afflictions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/22",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": " वायुर्वात्युत्तरः शीतो रजोधूमाकुला दिशः | छन्नस्तुषारैः सविता हिमानद्धा जलाशयाः ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The wind is cold and northern, the directions are filled with dust and smoke, the sun is covered with frost, and the water sources are covered with ice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/23",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "दर्पिता ध्वाङ्क्षखङ्गाह्वमहिषोरभ्रकुञ्जराः | रोध्रप्रियङ्गुपुन्नागाः पुष्पिता हिमसाह्वये ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The haughty elephants, buffaloes, and wild elephants, are adorned with snow; the plants of rodhra, priyangu, and punnaaga, are blooming in the cold season."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/24",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": " शिशिरे शीतमधिकं वातवृष्ट्याकुला दिशः | शेषं हेमन्तवत् सर्वं विज्ञेयं लक्षणं बुधैः ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the winter, the directions are overwhelmed with cold and wind-driven rain. The remaining features are to be understood as indicative of the winter season by the wise."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/25",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "सिद्धविद्याधरवधूचरणालक्तकाङ्किते | मलये चन्दनलतापरिष्वङ्गाधिवासिते ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the mountain ranges adorned with the marks of the feet of accomplished beings and celestial nymphs, and in the sandalwood forests of the Malaya mountains where the fragrance of entwined sandalwood trees prevails."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/26",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "वाति कामिजनानन्दजननोऽनङ्गदीपनः | दम्पत्योर्मानभिदुरो वसन्ते दक्षिणोऽनिलः ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The southern wind of spring, which delights lovers and kindles passion like the god of love (Ananga), is known for its gentle nature and is cherished by couples."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/27",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "दिशो वसन्ते विमलाः काननैरुपशोभिताः | किंशुकाम्भोजबकुलचूताशोकादिपुष्पितैः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In spring, the directions are clear and adorned with forests. They are decorated with blooming flowers such as the crimson Kinshuka, Ambhuj, Bakula, Chuta, and Ashoka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/28",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "कोकिलाषट्पदगणैरुपगीता मनोहराः | दक्षिणानिलसंवीताः सुमुखाः पल्लवोज्ज्वलाः ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In spring, the directions are delightful, praised by the singing of cooing cuckoos. They are bright and beautiful, touched by the gentle southern breeze, and adorned with vibrant new leaves."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/29",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "ग्रीष्मे तीक्ष्णांशुरादित्यो मारुतो नैरृतोऽसुखः  | भूस्तप्ता सरितस्तन्व्यो दिशः प्रज्वलिता इव ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In summer, the sun is scorching, the wind is fierce, and the directions seem to be burning with intense heat. The earth is parched, and rivers and streams appear to be dried up."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/30",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "भ्रान्तचक्राह्वयुगलाः पयःपानाकुला मृगाः | ध्वस्तवीरुत्तृणलता विपर्णाङ्कितपादपाः ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In summer, animals confused by the rotating wheels (of the seasons) are agitated in their search for water. They drink from the little available sources, and the grass and trees are withered and barren."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/31",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "प्रावृष्यम्बरमानद्धं पश्चिमानिलकर्षितैः  | अम्बुदैर्विद्युदुद्द्योतप्रस्रुतैस्तुमुलस्वनैः ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the rainy season, the sky is covered with clouds, and the western winds are carried away. The clouds, illuminated by lightning, create a tumultuous sound."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/32",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "कोमलश्यामशष्पाढ्या शक्रगोपोज्ज्वला मही | कदम्बनीपकुटजसर्जकेतकभूषिता ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the rainy season, the earth, covered with tender, dark green grass, shines brightly. It is adorned with Kadamba, Nipa, and Kukkutja flowers, and is decorated with the beauty of Sarge (a type of plant)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/33",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "तत्र  वर्षासु नद्योऽम्भश्छन्नोखाततटद्रुमाः | वाप्यः प्रोत्फुल्लकुमुदनीलोत्पलविराजिताः ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the rainy season, rivers are filled with water, and the banks and trees are covered with lush growth. The ponds are adorned with blooming water lilies and blue lotuses."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/34",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "भूरव्यक्तस्थलश्वभ्रा बहुशस्योपशोभिता | नातिगर्जत्स्रवन्मेघनिरुद्धार्कग्रहं  नभः ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The earth, covered with a multitude of crops, is beautifully adorned. The sky, though filled with clouds and rain, does not roar excessively and is restrained from the harsh rays of the sun and celestial bodies."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/35",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "बभ्रुरुष्णः शरद्यर्कः श्वेताभ्रविमलं नभः | तथा सरांस्यम्बुरुहैर्भान्ति हंसांसघट्टितैः ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In autumn, the sun is bright and the sky is clear, adorned with white clouds. Similarly, the lakes are adorned with blooming lotuses and swans, creating a picturesque scene."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/36",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "पङ्कशुष्कद्रुमाकीर्णा निम्नोन्नतसमेषु भूः | बाणसप्ताह्वबन्धूककाशासनविराजिता ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The land, covered with dry mud and scattered with trees, is characterized by varying elevations. It is adorned with clusters of various flowers, including those resembling the famous Bāṇasaptā, and appears splendid in its floral beauty."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/37",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "स्वगुणैरतियुक्तेषु विपरीतेषु वा पुनः | विषमेष्वपि वा दोषाः कुप्यन्त्यृतुषु देहिनाम् ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In seasons with excessive or insufficient qualities, or in adverse conditions, the doshas (imbalances) may arise or worsen in individuals."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/38",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "हरेद्वसन्ते श्लेष्माणं पित्तं शरदि निर्हरेत् | वर्षासु शमयेद्वायुं  प्राग्विकारसमुच्छ्रयात् ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In spring, the dosha of mucus (shleshma) should be reduced, in autumn, the dosha of bile (pitta) should be mitigated, and in the rainy season, the dosha of wind (vayu) should be pacified to prevent or address excessive accumulation of these imbalances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/6"
+      }
+    }
+  ]
+}

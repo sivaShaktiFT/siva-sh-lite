@@ -1,0 +1,52 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/gherand-samhita",
+  "url": "https://www.siva.sh/gherand-samhita",
+  "lite:kind": "book",
+  "name": "Gherand Samhita",
+  "alternativeHeadline": "घेरण्ड संहिता",
+  "lite:totalChapters": 7,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/gherand-samhita/1",
+      "lite:sha256": "d0d9b831cff37cb7891b88163cf191191135bd05a03fb5a34d26e6e7509d75a6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/gherand-samhita/2",
+      "lite:sha256": "b3eb956a64b8cc0388344e6be817896a78c38b305f950ba27127332146e69283"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/gherand-samhita/3",
+      "lite:sha256": "2208686542e3e0d3ab73418f482e4f8b8d19b118f3c31e7e9ed540d92323e3f1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/gherand-samhita/4",
+      "lite:sha256": "b32ef31dd41dbf1500538f8f82d191b0d94df47315d755360d7f0be3dd582429"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/gherand-samhita/5",
+      "lite:sha256": "f63c52b9b76a16afca3fbac55cdc7c8acffc6bc9792640df40a964d521992b49"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/gherand-samhita/6",
+      "lite:sha256": "4577f63867b0bfedd01686490349fbff1ef8689df8bc62b37116e8e31df061ca"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/gherand-samhita/7",
+      "lite:sha256": "19b4db0b90a35a2530c5bcdbde1a2b2fe0c90b3206defc6e85b76d4f8c179072"
+    }
+  ]
+}

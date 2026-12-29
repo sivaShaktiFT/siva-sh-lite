@@ -1,0 +1,71 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-10/189",
+  "url": "https://www.siva.sh/rig-veda/mandal-10/189",
+  "lite:kind": "chapter",
+  "position": 189,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-10"
+  },
+  "lite:totalVerses": 3,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-10/189/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-10/189/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "आयं गौः पृश्नि॑रक्रमी॒दस॑दन्मा॒तरं॑ पु॒रः । पि॒तरं॑ च प्र॒यन्त्स्व॑: ॥ आयं गौः पृश्निरक्रमीदसदन्मातरं पुरः । पितरं च प्रयन्त्स्वः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This moving many-coloured (Sun) has arrived, he has sat down before his mother (earth) in the east,and advances to his father heaven."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-10/189"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-10/189/2",
+      "url": "https://www.siva.sh/rig-veda/mandal-10/189/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "अ॒न्तश्च॑रति रोच॒नास्य प्रा॒णाद॑पान॒ती । व्य॑ख्यन्महि॒षो दिव॑म् ॥ अन्तश्चरति रोचनास्य प्राणादपानती । व्यख्यन्महिषो दिवम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "His radiance penetrates internally, drawing (the air) down (through the lungs) after having sent it up,the mighty one be holds the sky."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-10/189"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-10/189/3",
+      "url": "https://www.siva.sh/rig-veda/mandal-10/189/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "त्रिं॒शद्धाम॒ वि रा॑जति॒ वाक्प॑तं॒गाय॑ धीयते । प्रति॒ वस्तो॒रह॒ द्युभि॑: ॥ त्रिंशद्धाम वि राजति वाक्पतंगाय धीयते । प्रति वस्तोरह द्युभिः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The thirty stations of the day and night shine with (the sun's) rays, the gvoice (of praise) is addressed to the Sun."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-10/189"
+      }
+    }
+  ]
+}

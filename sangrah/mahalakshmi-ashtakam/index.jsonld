@@ -1,0 +1,204 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/mahalakshmi-ashtakam",
+  "url": "https://www.siva.sh/mahalakshmi-ashtakam",
+  "lite:kind": "hymn",
+  "name": "Śrī Mahālakṣmī Aṣṭakam",
+  "alternativeHeadline": "श्री महालक्ष्मी अष्टक",
+  "lite:totalVerses": 11,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahalakshmi-ashtakam/1",
+      "url": "https://www.siva.sh/mahalakshmi-ashtakam/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "नमस्तेऽस्तु महामाये श्रीपीठे सुरपूजिते । शङ्खचक्रगदाहस्ते महालक्ष्मि नमोऽस्तु ते ॥१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Mahāmāyā, abode of fortune, who art worshipped by the Devas, I salute Thee; O Mahālakshmi, wielder of conch, disc and mace, obeisance to Thee."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/mahalakshmi-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahalakshmi-ashtakam/2",
+      "url": "https://www.siva.sh/mahalakshmi-ashtakam/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "नमस्ते गरुडारूढे कोलासुरभयङ्करि । सर्वपापहरे देवि महालक्ष्मि नमोऽस्तु ते ॥२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Mahālakshmī! I salute Thee. Mounted art Thou on the back of Garuḍa. Thou art a terror most formidable to Asura Kola. Thou removeth all sins. O Devī Mahālakshmī! obeisance to Thee."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/mahalakshmi-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahalakshmi-ashtakam/3",
+      "url": "https://www.siva.sh/mahalakshmi-ashtakam/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "सर्वज्ञे सर्ववरदे सर्वदुष्टभयङ्करि । सर्वदुःखहरे देवि महालक्ष्मि नमोऽस्तु ते ॥३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Devi Mahālakshmi, who knowest all, giver of all boons, a terror to all the wicked, remover of all sorrow, obeisance to Thee."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/mahalakshmi-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahalakshmi-ashtakam/4",
+      "url": "https://www.siva.sh/mahalakshmi-ashtakam/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "सिद्धिबुद्धिप्रदे देवि भुक्तिमुक्तिप्रदायिनि । मन्त्रमूर्ते सदा देवि महालक्ष्मि नमोऽस्तु ते ॥४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Devi, giver of intelligence and success and of worldly enjoyment and liberation (as well), Thou hast always the mystic symbols (Mantras) as Thy form, O Mahālakshmi, obeisance to Thee."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/mahalakshmi-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahalakshmi-ashtakam/5",
+      "url": "https://www.siva.sh/mahalakshmi-ashtakam/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "आद्यन्तरहिते देवि आद्यशक्तिमहेश्वरि । योगजे योगसम्भूते महालक्ष्मि नमोऽस्तु ते ॥५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Devi, Maheswari, without a beginning or an end, O Primeval Energy, born of Yoga, O Mahālakshmi, obeisance to Thee."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/mahalakshmi-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahalakshmi-ashtakam/6",
+      "url": "https://www.siva.sh/mahalakshmi-ashtakam/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "स्थूलसूक्ष्ममहारौद्रे महाशक्तिमहोदरे । महापापहरे देवि महालक्ष्मि नमोऽस्तु ते ॥६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thou art both gross and subtle, Thou art terrible and a great power, Great-bellied art Thou. Thou removeth all great sins. O Mahālakshmī! obeisance to Thee."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/mahalakshmi-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahalakshmi-ashtakam/7",
+      "url": "https://www.siva.sh/mahalakshmi-ashtakam/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "पद्मासनस्थिते देवि परब्रह्मस्वरूपिणि । परमेशि जगन्मातर्महालक्ष्मि नमोऽस्तु ते ॥७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Devi, seated on the lotus, who art the Supreme Brahman, the great Lord and mother of the universe, O Mahālakshmi, obeisance to Thee."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/mahalakshmi-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahalakshmi-ashtakam/8",
+      "url": "https://www.siva.sh/mahalakshmi-ashtakam/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "श्वेताम्बरधरे देवि नानालङ्कारभूषिते । जगत्स्थिते जगन्मातर्महालक्ष्मि नमोऽस्तु ते ॥८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Devi robed in white garments and decked with various kinds of ornaments, Thou art the mother of the universe and its support, O Mahālakshmi, obeisance to Thee."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/mahalakshmi-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahalakshmi-ashtakam/9",
+      "url": "https://www.siva.sh/mahalakshmi-ashtakam/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "महालक्ष्म्यष्टकं स्तोत्रं यः पठेद्भक्तिमान्नरः । सर्वसिद्धिमवाप्नोति राज्यं प्राप्नोति सर्वदा ॥९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Sādhaka who ever reads this hymn to Mahālakshmī, Composed of eight verses, Attains a kingdom and all success."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/mahalakshmi-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahalakshmi-ashtakam/10",
+      "url": "https://www.siva.sh/mahalakshmi-ashtakam/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "एककाले पठेन्नित्यं महापापविनाशनम् । द्विकालं यः पठेन्नित्यं धनधान्यसमन्वितः ॥१०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whosoever reads this hymn once a day Is freed from sin. He who reads it twice a day Has ever abundance of paddy and wealth."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/mahalakshmi-ashtakam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahalakshmi-ashtakam/11",
+      "url": "https://www.siva.sh/mahalakshmi-ashtakam/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "त्रिकालं यः पठेन्नित्यं महाशत्रुविनाशनम् । महालक्ष्मीर्भवेन्नित्यं प्रसन्ना वरदा शुभा ॥११॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whosoever reads this hymn thrice a day, All his great enemies perish; Mahālakshmī ever bestows Her grace on him, Grants him all boons, And does him all good."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/mahalakshmi-ashtakam"
+      }
+    }
+  ]
+}

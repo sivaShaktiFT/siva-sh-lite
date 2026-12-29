@@ -1,0 +1,170 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/bhairavastava",
+  "url": "https://www.siva.sh/bhairavastava",
+  "lite:kind": "hymn",
+  "name": "Bhairavastava",
+  "alternativeHeadline": "भैरवस्तव",
+  "lite:totalVerses": 9,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhairavastava/1",
+      "url": "https://www.siva.sh/bhairavastava/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "व्याप्तचराचरभावविशेषं चिन्मयम् एकम् अनन्तम् अनादिम्\nभैरवनाथम् अनाथशरण्यं त्वन्मयचित्ततया हृदि वन्दे",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I worship in my heart lord Bhairava, the refuge for those who have no other lord, who pervades all living and non-living things, who consists in pure consciousness, one, eternal, and beginningless, as the consciousness that is you, (Bhairava)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhairavastava"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhairavastava/2",
+      "url": "https://www.siva.sh/bhairavastava/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "त्वन्मयम् एतद् अशेषम् इदानीं भाति मम त्वदनुग्रहशक्त्या\nत्वं च महेश सदैव ममात्मा स्वात्ममयं मम तेन समस्तम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Oh Mahesh! Due to the grace of you, I am now feeling the entire world as your own form. Oh Mahesh! You are always myself. Hence I am experiencing the entire world itself in my being."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhairavastava"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhairavastava/3",
+      "url": "https://www.siva.sh/bhairavastava/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "स्वात्मनि विश्वगते त्वयि नाथे\nतेन न संसृतिभीतिः कथास्ति ।\nसत्स्वपि दुर्धरदुःखविमोह\nत्रासविधायिषु कर्मगणेषु ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Although there is a collection of Karma, Good and bad deeds which give a lot of harsh, sorrow and attachment but I am not afraid of worldly troubles at all because the whole world is in you, a form of me."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhairavastava"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhairavastava/4",
+      "url": "https://www.siva.sh/bhairavastava/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अन्तक मां प्रति मा दृशम् एनं क्रोधकरालतमां विनिधेहि\nशङ्करसेवनचिन्तनधीरो भीषणभैरवशक्तिमयो ऽस्मि",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O, Ye, God of death! Don't cast your terrifying glance on me. By serving and remembering Lord Shiva, I have verily become the embodiment of the powers of the Bhairava."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhairavastava"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhairavastava/5",
+      "url": "https://www.siva.sh/bhairavastava/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "इत्थम् उपोढभवन्मयसंविद्दीधितिदारितभूरितमिस्रः\nमृत्युयमान्तककर्मपिशाचैर् नाथ नमो ऽस्तु न जातु बिभेमि",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore, since the light of consciousness that is you has arrived and destroyed my great darkness, I am not afraid at all of death, Yama, Antaka, karma, demons, etc. Homage, O lord!"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhairavastava"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhairavastava/6",
+      "url": "https://www.siva.sh/bhairavastava/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "प्रोदितसत्यविबोधमरीचिप्रेक्षितविश्वपदार्थसतत्त्वः\nभावपरामृतनिर्भरपूर्णे त्वय्य् अहम् आत्मनि निर्वृतिम् एमि",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(I) who has seen all the elements along with there reality by arisen true enlightenment, are gone to full satisfaction, in you who is identical to me and who is full of the complete weight of ultimate nector of devotion."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhairavastava"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhairavastava/7",
+      "url": "https://www.siva.sh/bhairavastava/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "मानसगोचरम् एति यदैव क्लेशदशा तनुतापविधात्री\nनाथ तदैव मम त्वदभेदस्तोत्रपरामृतवृष्टिर् उदेति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Lord! When my mind falls a victim to such affliction as cause awful pain to my body, I being one with you, a shower of transcendental nectar in the form of hymns comes into being (which destroys the pangs of pain)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhairavastava"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhairavastava/8",
+      "url": "https://www.siva.sh/bhairavastava/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "शङ्कर सत्यम् इदं व्रतदानस्नानतपो भवतापविदारि\nतावकशास्त्रपरामृतचिन्ता स्यन्दति चेतसि निर्वृतिधाराम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Oh Shankar! What is true that fasting, offerings, bath, austerity etc. destroy the earthly sufferings but the thinking of you and the scriptures related to you are the stream of liberation and a stream of nectar which falls in my mind and gives me an experience of bliss."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhairavastava"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhairavastava/9",
+      "url": "https://www.siva.sh/bhairavastava/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "नृत्यति गायति हृष्यति गाढं संविद् इयं मम भैरवनाथ\nत्वां प्रियम् आप्य सुदर्शनम् एकम् दुर्लभम् अन्यजनैः समयज्ञम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Oh Lord Bhairava! You are not available to common people. You are knower of time. You are beautiful. By getting such a lovely vision of you my conscious being is deeply dancing and singing in the state of ecstasy."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/bhairavastava"
+      }
+    }
+  ]
+}

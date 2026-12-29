@@ -1,0 +1,54 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/arthashastra/yogavrtta",
+  "url": "https://www.siva.sh/arthashastra/yogavrtta",
+  "lite:kind": "book",
+  "position": 5,
+  "name": "The Conduct of Courtiers",
+  "alternativeHeadline": "योगवृत्त",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/arthashastra"
+  },
+  "lite:totalChapters": 6,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/yogavrtta/1",
+      "lite:sha256": "8bab2887794a07f9ffe82d55024ea7abf860f903c60621cfa7d98cde916c62e6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/yogavrtta/2",
+      "lite:sha256": "72071dd42478645f8266f07d070f832bd2d49293afd5a711c65121fa27216459"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/yogavrtta/3",
+      "lite:sha256": "ffe7069a315caddfd1bb37ef85e97ad61b982228bb45980b150ffa8186c21102"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/yogavrtta/4",
+      "lite:sha256": "6e0a6eb55440249de84e33e9438c2c8342b47564c14157db525a378f647d985b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/yogavrtta/5",
+      "lite:sha256": "8b487dc25746c66a4f3e87e4636ec0862fca1319c96168c567782d0c6a1b990f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/yogavrtta/6",
+      "lite:sha256": "4b2fea1e68e85c2ff4835bbe35b53c4819250527dddf4a2b9a02799751216c63"
+    }
+  ]
+}

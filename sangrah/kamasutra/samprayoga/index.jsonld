@@ -1,0 +1,72 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/kamasutra/samprayoga",
+  "url": "https://www.siva.sh/kamasutra/samprayoga",
+  "lite:kind": "book",
+  "position": 2,
+  "name": "Amorous Advances",
+  "alternativeHeadline": "सांप्रयोगिकम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/kamasutra"
+  },
+  "lite:totalChapters": 10,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/samprayoga/1",
+      "lite:sha256": "34a8b3d770658d3acf4b3bfc663f2ca3bcc6df1ca0150ad43da0d705a4ee10b8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/samprayoga/2",
+      "lite:sha256": "b7e170802399cc95b00c9ad5abcacb0212ce7846bdde19777bfadb970d0c09d3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/samprayoga/3",
+      "lite:sha256": "8871eeb0add8920cdb10ab930208cfd95479a6bb80a7309cccf76cc438e16540"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/samprayoga/4",
+      "lite:sha256": "f78e29e0122e56a70f52df425b52adaa135fa1258456b060225af7fb0ddaafd8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/samprayoga/5",
+      "lite:sha256": "1384da3ed890400c570363b594fa2799cb571eecfce9a449bda25d461e84b631"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/samprayoga/6",
+      "lite:sha256": "044a09f2df4fbb403b8a9dc50d25eb82d056d5e650114fa092e0588d7245741f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/samprayoga/7",
+      "lite:sha256": "49a07e3f707e52d08669cd68f11ad5e85c630f7a9a992256f00edcdb447ec8ef"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/samprayoga/8",
+      "lite:sha256": "59b2f7c222c348bb1fb8d4741852a009be4b4a9eb62700f184c94cb71903e22c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/samprayoga/9",
+      "lite:sha256": "2dcd5fa63144bf5fc615d412eb29074f570596d609d25d0b9b497ee58e6ea948"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/samprayoga/10",
+      "lite:sha256": "b079f5ae45169033f9a940a0450130f8bf9cc155f2bf559181479dbd4d1b2b25"
+    }
+  ]
+}

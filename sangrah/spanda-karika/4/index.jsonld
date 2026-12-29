@@ -1,0 +1,54 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/spanda-karika/4",
+  "url": "https://www.siva.sh/spanda-karika/4",
+  "lite:kind": "chapter",
+  "position": 4,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/spanda-karika"
+  },
+  "lite:totalVerses": 2,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/spanda-karika/4/1",
+      "url": "https://www.siva.sh/spanda-karika/4/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अगाधसंशयाम्भोधिसमुत्तरणतारिणीम्\nवन्दे विचित्रार्थपदां चित्रां तां गुरुभारतीम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I offer my homage to that wonderful speech of my teacher, serving as a boat in going across the fathomless ocean of doubts, and full of such words as express many an interesting idea."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/spanda-karika/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/spanda-karika/4/2",
+      "url": "https://www.siva.sh/spanda-karika/4/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "लब्ध्वाप्यलभ्यमेतज्ज्ञानधनं हृद्गुहान्तकृतनिहितेः\nवसुगुप्तवच्छिवाय हि भवति सदा सर्वलोकस्य",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This wealth of knowledge always leads, as it did Vasugupta, to welfare all the people, who have with certainty enshrined this wealth, difficult of obtainment, in the cave of their hearts when obtained."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/spanda-karika/4"
+      }
+    }
+  ]
+}

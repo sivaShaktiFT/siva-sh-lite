@@ -1,0 +1,583 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5",
+  "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5",
+  "lite:kind": "chapter",
+  "position": 5,
+  "name": "Division Of Inheritance. ",
+  "alternativeHeadline": "मुकदमे संबंधी विचार",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/arthashastra/dharmasthiyam"
+  },
+  "lite:totalVerses": 33,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/1",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अनीश्वराः पितृमन्तः स्थित पितृ मातृकाः पुत्राः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "SONS whose fathers and mothers or ancestors are alive cannot be independent (anísvarah). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/2",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "तेषाम् ऊर्ध्वं पितृतो दाय विभागः पितृ द्रव्याणाम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After their time, division of ancestral property among descendants from the same ancestor shall take place, calculating per sterpes (according to fathers). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/3",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "स्वयं आर्जितम् अविभाज्यम्, अन्यत्र पितृ द्रव्याद् उत्थितेभ्यः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Self-acquired property of any of the sons with the exception of that kind of property which is earned by means of parental property is not divisible. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/4",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "पितृ द्रव्याद् अविभक्त उपगतानां पुत्राः पौत्रा वा आ चतुर्थाद् इत्य् अंश भाजः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sons or grandsons till the fourth generation from the first parent shall also have prescribed shares (amsabhájah) in that property which is acquired by means of their undivided ancestral property;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/5",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "तावद् अविच्छिन्नः पिण्डो भवति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "for the line (pindah) as far as the fourth generation is uninterrupted (avichchhinnah)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/6",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "विच्छिन्न पिण्डाः सर्वे समं विभजेरन् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But those whose line or genealogy from the first ancestor is interrupted (vichchhinnapindáh, i.e., those who are subsequent to the fourth generation), shall have equal divisions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/7",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "अपितृ द्रव्या विभक्त पितृ द्रव्या वा सह जीवन्तः पुनर् विभजेरन् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who have been living together shall redivide their property whether they had already divided their ancestral property before or they had received no such property at all. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/8",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "यतश् च उत्तिष्ठेत स द्व्य् अंशं लभेत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of sons, he who brings the ancestral property to a prosperous condition shall also have a share of the profit. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/9",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "द्रव्यम् अपुत्रस्य सोदर्या भ्रातरः सह जीविनो वा हरेयुः कन्याश् च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If a man has no male issue, his own brothers, or persons who have been living with him, (saha jívino vá), shall take possession of his movable property (dravyam); and his daughters, (born of marriages other than the first four), shall have his immovable property (riktham)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/10",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "रिक्थं पुत्रवतः पुत्रा दुहितरो वा धर्मिष्ठेषु विवाहेषु जाताः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " If one has sons, they shall have the property; if one has (only) daughters born of such marriage as is contracted in accordance with the customs of any of the first four kinds of marriage, they shall have the property;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/11",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "तद् अभावे पिता धरमाणः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "if there are neither sons nor such daughters, the dead man's father, if living, shall have it;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/12",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "पित्र् अभावे भ्रातरो भ्रातृ पुत्राश् च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "if he, too, is not alive, the dead man's brothers and the sons of his brothers shall have it;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/13",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "अपितृका बहवो अपि च भ्रातरो भ्रातृ पुत्राश् च पितुर् एकम् अंशं हरेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " if there are many fatherless brothers, all of them shall divide it; and each of the many sons of such brothers shall have one share due to his father (piturekamamsam);"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/14",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "सोदर्याणाम् अनेक पितृकाणां पितृतो दाय विभागः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " if the brothers (sodarya) are the sons of many fathers, they shall divide it calculating from their fathers. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/15",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "पितृ भ्रातृ पुत्राणां पूर्वे विद्यमाने न अपरम् अवलम्बन्ते, ज्येष्ठे च कनिष्ठम् अर्थ ग्राहिणम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among a dead man's father, brother, and brother's sons, the succeeding ones shall depend on the preceding ones if living (for their shares); likewise the youngest or the eldest claiming his own share. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/16",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "जीवद् विभागे पिता न एकं विशेषयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A father, distributing his property while he is alive, shall make no distinction in dividing it among his sons."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/17",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "न च एकम् अकारणान् निर्विभजेत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Nor shall a father deprive without sufficient reason any of the sons of his share."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/18",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "पितुर् असत्य् अर्थे ज्येष्ठाः कनिष्ठान् अनुगृह्णीयुः, अन्यत्र मिथ्या वृत्तेभ्यः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Father being dead, the elder sons shall show favour to the younger ones, if the latter are not of bad character. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/19",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "प्राप्त व्यवहाराणां विभागः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Time of dividing inheritance.) Division of inheritance shall be made when all the inheritors have attained their majority. If it is made before, the minors shall have their shares, free of all debts. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/20",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "अप्राप्त व्यवहाराणां देय विशुद्धं मातृ बन्धुषु ग्राम वृद्धेषु वा स्थापयेयुः आ व्यवहार प्रापणात्, प्रोषितस्य वा ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These shares of the minors shall be placed in the safe custody of the relatives of their mothers, or of aged gentlemen of the village, till they attain their majority. The same rule shall hold good in the case of those who have gone abroad. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/21",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "सम्निविष्ट समम् असम्निविष्टेभ्यो नैवेशनिकं दद्युः, कन्याभ्यश् च प्रादानिकम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Unmarried brothers shall also be paid as much marriage cost as is equal to that incurred in the marriages of married brothers (sannivishtasamamasannivishtebhyonaivesanikam dadyuh). Daughters, too, (unmarried) shall be paid adequate dowry (prádánikam), payable to them on the occasion of their marriages. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/22",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "ऋण रिक्थयोः समो विभागः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Both assets and liabilities shall be equally divided. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/23",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "\"उद पात्राण्य् अपि निष्किंचना विभजेरन्\" इत्य् आचार्याः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "My teacher says that poor people (nishkinchanáh) shall equally distribute among themselves even the mud-vessels (udapátram). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/24",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "छलम् एतद् इति कौटिल्यः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the opinion of Kautilya, it is unnecessary to say so (chhalam);"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/25",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "सतो अर्थस्य विभागो न असतः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "for as a rule, division is to be made of all that is in existence, but of nothing that is not in existence."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/26",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "एतावान् अर्थः सामान्यस् तस्य एतावान् प्रत्य् अंश इत्य् अनुभाष्य ब्रुवन् साक्षिषु विभागं कारयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having declared before witnesses the amount of property common to all (sámánya) as well as the property constituting additional shares (amsa) of the brothers (in priority of their birth), division of inheritance shall be carried on. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/27",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "दुर्विभक्तम् अन्योन्य अपहृतम् अन्तर्हितम् अविज्ञात उत्पन्नं वा पुनर् विभजेरन् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whatever is badly and unequally divided or is involved in deception, concealment or secret acquisition, shall be redivided. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/28",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "अदायादकं राजा हरेत् स्त्री वृत्ति प्रेत कार्य वर्जम्, अन्यत्र श्रोत्रिय द्रव्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Property for which no claimant is found (ádáyádakam) shall go to the king, except the property of a woman, of a dead man for whom no funeral rites have been performed, or of a niggardly man with the exception of that of a Bráhman learned in the Vedas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/29",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "तत् त्रैवेद्येभ्यः प्रयच्छेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That (the property of the learned) shall be made over to those who are well-versed in the three Vedas. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/30",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "पतितः पतिताज् जातः क्लीबश् च अनंशाः, जड उन्मत्त अन्ध कुष्ठिनश् च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Persons fallen from caste, persons born of outcaste men, and eunuchs shall have no share; likewise idiots, lunatics, the blind and lepers."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/31",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "सति भार्य अर्थे तेषाम् अपत्यम् अतद् विधं भागं हरेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the idiots, etc., have wives with property, their issues who are not equally idiots, etc., shall share inheritance. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/32",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "ग्रास आच्छादनम् इतरे पतित वर्जाः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All these persons excepting those that are fallen from caste (patitavarjah) shall be entitled to only food and clothing. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5/33",
+      "url": "https://www.siva.sh/arthashastra/dharmasthiyam/5/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "तेषां च कृत दाराणां लुप्ते प्रजनने सति । सृजेयुर् बान्धवाः पुत्रांस् तेषाम् अंशान् प्रकल्पयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If these persons have been married (before they became fallen, etc.) and if their line is likely to become extinct, their relatives may beget sons for them and give proportional shares of inheritance to those sons. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/dharmasthiyam/5"
+      }
+    }
+  ]
+}

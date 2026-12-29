@@ -1,0 +1,49 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/arthashastra/durgalambhanam",
+  "url": "https://www.siva.sh/arthashastra/durgalambhanam",
+  "lite:kind": "book",
+  "position": 13,
+  "name": "Strategic Means to Capture a Fortress",
+  "alternativeHeadline": "दुर्गलम्भनम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/arthashastra"
+  },
+  "lite:totalChapters": 5,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/durgalambhanam/1",
+      "lite:sha256": "7b4aafa40ac95ff5aaeb344c803d1e218596c412c11e90926c939f80dc356a79"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/durgalambhanam/2",
+      "lite:sha256": "f185ebe5204050ce55d83822eedaefc4cc32debd2f85a3755ffa1c52e227bc48"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/durgalambhanam/3",
+      "lite:sha256": "129307ce9d87ee9daeaa3f4f476a03905f255b2abd52a37574091ccd358e27b4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/durgalambhanam/4",
+      "lite:sha256": "f6f358dd2767339e4e0da1c8b54a91fa21db74d1ae2cbfc5e0f6586586dcaa2c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/durgalambhanam/5",
+      "lite:sha256": "c0b82c7d0928ba711612ae5b023521e442ef98a9198f9deb57e6530a04361467"
+    }
+  ]
+}

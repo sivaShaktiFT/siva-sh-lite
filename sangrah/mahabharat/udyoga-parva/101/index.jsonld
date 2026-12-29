@@ -1,0 +1,462 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101",
+  "url": "https://www.siva.sh/mahabharat/udyoga-parva/101",
+  "lite:kind": "chapter",
+  "position": 101,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/mahabharat/udyoga-parva"
+  },
+  "lite:totalVerses": 26,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/1",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "नारद उवाच । इयं भोगवती नाम पुरी वासुकिपालिता । यादृशी देवराजस्य पुरीवर्यामरावती||५-१०१-१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Nārada said: This city is called Bhogavatī, protected by Vāsuki; it is like Amarāvatī, the foremost city of the king of the gods."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/2",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "एष शेषः स्थितो नागो येनेयं धार्यते सदा । तपसा लोकमुख्येन प्रभावमहता मही॥५-१०१-२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is Śeṣa, the Nāga who stands unwavering; by him this earth is ever upheld—through foremost tapas and great potency."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/3",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "श्वेतोच्चयनिभाकारो नानाविधविभूषणः । सहस्रं धारयन्मूर्ध्नां ज्वालाजिह्वो महाबलः॥५-१०१-३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He appears like a white mountain-peak, adorned with many kinds of ornaments; bearing a thousand heads, with tongues like flames, and of great strength."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/4",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "इह नानाविधाकारा नानाविधविभूषणाः । सुरसायाः सुता नागा निवसन्ति गतव्यथाः ।। ५-१०१-४ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Here dwell the Nāga sons of Surasā, free from sorrow (gatavyathāḥ), of manifold forms and decked with manifold ornaments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/5",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "मणिस्वस्तिकचक्राङ्काः कमण्डलुकलक्षणाः । सहस्रसंख्या बलिनः सर्वे रौद्राः स्वभावतः॥५-१०१-५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Marked with jewel-signs, svastikas, and wheel-emblems, and bearing the distinguishing signs of kamaṇḍalus; numbering in the thousands, strong, and all fierce by disposition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/6",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "सहस्रशिरसः केचित्केचित्पञ्चशताननाः । शतशीर्षास्तथा केचित्केचित्त्रिशिरसोऽपि च ।। ५-१०१-६ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some have a thousand heads, some five hundred faces, some a hundred heads, and others three heads as well."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/7",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "द्विपञ्चशिरसः केचित्केचित्सप्तमुखास्तथा । महाभोगा महाकायाः पर्वताभोगभोगिनः ।। ५-१०१-७ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some have ten heads (dvipañcaśirasaḥ) and some seven faces—mighty-hooded, immense of body, with coils vast as mountain ranges (parvatābhogabhoginaḥ)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/8",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "बहूनीह सहस्राणि प्रयुतान्यर्बुदानि च । नागानामेकवंशानां यथाश्रेष्ठांस्तु मे शृणु॥५-१०१-८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Here are many thousands, tens of thousands, and even crores; hear from me, in proper order, the foremost among the Nāgas of single lineages."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/9",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "वासुकिस्तक्षकश्चैव कर्कोटकधनंजयौ । कालीयो नहुषश्चैव कम्बलाश्वतरावुभौ॥५-१०१-९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vāsuki and Takṣaka; likewise Karkoṭaka and Dhanaṃjaya; Kāliya and Nahuṣa; and the pair Kambala and Aśvatara."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/10",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "बाह्यकुण्डो मणिर्नागस्तथैवापूरणः खगः । वामनश्चैलपत्रश्च कुकुरः कुकुणस्तथा ।। ५-१०१-१० ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bāhyakuṇḍa, Maṇināga, Āpūraṇa, Khaga, Vāmana, Elāpatra, Kukura, and Kukuṇa;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/11",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "आर्यको नन्दकश्चैव तथा कलशपोतकौ । कैलासकः पिञ्जरको नागश्चैरावतस्तथा ।। ५-१०१-११ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Āryaka, Nandaka, the pair Kalaśa and Potaka, Kailāsaka, Piñjaraka, and the Nāga Airāvata;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/12",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "सुमनोमुखो दधिमुखः शङ्खो नन्दोपनन्दकौ । आप्तः कोटनकश्चैव शिखी निष्ठूरिकस्तथा॥५-१०१-१२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sumanomukha, Dadhimukha, Śaṅkha, and the pair Nanda and Upananda; Āpta and Koṭanaka; Śikhī, and also Niṣṭhūrika."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/13",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "तित्तिरिर्हस्तिभद्रश्च कुमुदो माल्यपिण्डकः । द्वौ पद्मौ पुण्डरीकश्च पुष्पो मुद्गरपर्णकः॥५-१०१-१३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Tittiri, Hastibhadra, Kumuda, and Mālyapiṇḍaka; the two Padmas; Puṇḍarīka; Puṣpa; and Mudgaraparṇaka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/14",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "करवीरः पीठरकः संवृत्तो वृत्त एव च । पिण्डारो बिल्वपत्रश्च मूषिकादः शिरीषकः ।। ५-१०१-१४ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Karavīra, Pīṭharaka, Saṃvṛtta and Vṛtta, Piṇḍāra, Bilvapatra, Mūṣikāda, and Śirīṣaka;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/15",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "दिलीपः शङ्खशीर्षश्च ज्योतिष्कोऽथापराजितः । कौरव्यो धृतराष्ट्रश्च कुमारः कुशकस्तथा॥५-१०१-१५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dilīpa, Śaṅkhaśīrṣa, Jyotiṣka, and then Aparājita; Kauravya and Dhṛtarāṣṭra; Kumāra; and also Kuśaka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/16",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "विरजा धारणश्चैव सुबाहुर्मुखरो जयः । बधिरान्धौ विकुण्डश्च विरसः सुरसस्तथा॥५-१०१-१६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Virajā and Dhāraṇa; Subāhu, Mukhara, and Jaya; Badhira and Andha; Vikuṇḍa; Virasa; and also Surasa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/17",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "एते चान्ये च बहवः कश्यपस्यात्मजाः स्मृताः । मातले पश्य यद्यत्र कश्चित्ते रोचते वरः॥५-१०१-१७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“These and many others are remembered as sons of Kaśyapa. O Mātali, observe—if among them there is any bridegroom who appeals to you.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/18",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "कण्व उवाच । मातलिस्त्वेकमव्यग्रः सततं संनिरीक्ष्य वै । पप्रच्छ नारदं तत्र प्रीतिमानिव चाभवत्॥५-१०१-१८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kāṇva said: “Mātali, remaining focused, kept observing continuously; then he questioned Nārada there, appearing as though pleased.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/19",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "स्थितो य एष पुरतः कौरव्यस्यार्यकस्य च । द्युतिमान्दर्शनीयश्च कस्यैष कुलनन्दनः॥५-१०१-१९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Who is this lineage-delighting one who stands in front—connected with the Kauravya Āryaka—radiant and impressive to behold?”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/20",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "कः पिता जननी चास्य कतमस्यैष भोगिनः । वंशस्य कस्यैष महान्केतुभूत इव स्थितः ।। ५-१०१-२० ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Who is his father and who his mother? Of which Nāga is he the scion, and of what lineage does he stand here as the lofty banner (ketubhūtaḥ)?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/21",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "प्रणिधानेन धैर्येण रूपेण वयसा च मे । मनः प्रविष्टो देवर्षे गुणकेश्याः पतिर्वरः ।। ५-१०१-२१ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By his attentiveness (praṇidhānena), steadiness (dhairyeṇa), beauty, and youth, O divine sage, he has entered my heart as the ideal husband for Guṇakeśī!"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/22",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "मातलिं प्रीतिमनसं दृष्ट्वा सुमुखदर्शनात् । निवेदयामास तदा माहात्म्यं जन्म कर्म च॥५-१०१-२२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Seeing Mātali delighted at the sight of fair-visaged Sumukha, he then recounted Sumukha’s greatness—his lineage, his birth, and his deeds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/23",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "ऐरावतकुले जातः सुमुखो नाम नागराट् । आर्यकस्य मतः पौत्रो दौहित्रो वामनस्य च॥५-१०१-२३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Sumukha by name, a king among the Nāgas, was born in the lineage of Airāvata. He is regarded as the grandson of Āryaka, and also as the daughter’s son of Vāmana.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/24",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "एतस्य हि पिता नागश्चिकुरो नाम मातले । नचिराद्वैनतेयेन पञ्चत्वमुपपादितः ।। ५-१०१-२४ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "His father, the Nāga named Cikura, O Mātali, was not long ago brought to his end (pañcatvam upapāditaḥ) by Vainateya (Garuḍa)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/25",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "ततोऽब्रवीत्प्रीतमना मातलिर्नारदं वचः । एष मे रुचितस्तात जामाता भुजगोत्तमः ।। ५-१०१-२५ ।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, gladdened at heart, Mātali spoke these words to Nārada: 'Dear sage, this foremost of serpents pleases me as a son-in-law.'"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101/26",
+      "url": "https://www.siva.sh/mahabharat/udyoga-parva/101/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "क्रियतामत्र यत्नो हि प्रीतिमानस्म्यनेन वै । अस्य नागपतेर्दातुं प्रियां दुहितरं मुने॥५-१०१-२६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Let effort be made here, for I am truly pleased with him, O sage—to give my beloved daughter to this lord of the Nāgas.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/mahabharat/udyoga-parva/101"
+      }
+    }
+  ]
+}

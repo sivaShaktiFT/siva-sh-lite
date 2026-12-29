@@ -1,0 +1,105 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-5/15",
+  "url": "https://www.siva.sh/rig-veda/mandal-5/15",
+  "lite:kind": "chapter",
+  "position": 15,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-5"
+  },
+  "lite:totalVerses": 5,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-5/15/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-5/15/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "प्र वे॒धसे॑ क॒वये॒ वेद्या॑य॒ गिरं॑ भरे य॒शसे॑ पू॒र्व्याय॑ । घृ॒तप्र॑सत्तो॒ असु॑रः सु॒शेवो॑ रा॒यो ध॒र्ता ध॒रुणो॒ वस्वो॑ अ॒ग्निः ॥ प्र वेधसे कवये वेद्याय गिरं भरे यशसे पूर्व्याय । घृतप्रसत्तो असुरः सुशेवो रायो धर्ता धरुणो वस्वो अग्निः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I offer praise to Agni, the creator, the far-seeing, the adorable, the renowned, the first (of the gods); he who is propitiated by oblations, the strong, the giver of happiness, the possessor of riches, the receiver of oblations, the bestower of oblations."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-5/15"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-5/15/2",
+      "url": "https://www.siva.sh/rig-veda/mandal-5/15/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "ऋ॒तेन॑ ऋ॒तं ध॒रुणं॑ धारयन्त य॒ज्ञस्य॑ शा॒के प॑र॒मे व्यो॑मन् । दि॒वो धर्म॑न्ध॒रुणे॑ से॒दुषो॒ नॄञ्जा॒तैरजा॑ताँ अ॒भि ये न॑न॒क्षुः ॥ ऋतेन ऋतं धरुणं धारयन्त यज्ञस्य शाके परमे व्योमन् । दिवो धर्मन्धरुणे सेदुषो नॄञ्जातैरजाताँ अभि ये ननक्षुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "They are detaining by sacrifice the true recipient (of offerings) in the most eminent plural ce of the ceremony, who brings together the leaders (of the rite), the unborn with the born, (or gods and men), as seated at the solemnity which is the stay of heaven."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-5/15"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-5/15/3",
+      "url": "https://www.siva.sh/rig-veda/mandal-5/15/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अ॒ङ्हो॒युव॑स्त॒न्व॑स्तन्वते॒ वि वयो॑ म॒हद्दु॒ष्टरं॑ पू॒र्व्याय॑ । स सं॒वतो॒ नव॑जातस्तुतुर्यात्सि॒ङ्हं न क्रु॒द्धम॒भित॒: परि॑ ष्ठुः ॥ अङ्होयुवस्तन्वस्तन्वते वि वयो महद्दुष्टरं पूर्व्याय । स संवतो नवजातस्तुतुर्यात्सिङ्हं न क्रुद्धमभितः परि ष्ठुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "They who (present) to the chief (of the gods) the great food (of sacrifice), unattainable (by the rākṣasas), enjoy forms exempt from defect; may that new-born Agni scatter assembled (hosts); let them stand from around me as (deer avoid) an angry lion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-5/15"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-5/15/4",
+      "url": "https://www.siva.sh/rig-veda/mandal-5/15/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "मा॒तेव॒ यद्भर॑से पप्रथा॒नो जनं॑जनं॒ धाय॑से॒ चक्ष॑से च । वयो॑वयो जरसे॒ यद्दधा॑न॒: परि॒ त्मना॒ विषु॑रूपो जिगासि ॥ मातेव यद्भरसे पप्रथानो जनंजनं धायसे चक्षसे च । वयोवयो जरसे यद्दधानः परि त्मना विषुरूपो जिगासि ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When, everywhere predominating, you cherish all men like a mother, and (are implored by all) to behold and to support them; and when, being detained, you mature every kind of food, then, multiform (Agni), you comprise (all beings) in yourself."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-5/15"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-5/15/5",
+      "url": "https://www.siva.sh/rig-veda/mandal-5/15/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "वाजो॒ नु ते॒ शव॑सस्पा॒त्वन्त॑मु॒रुं दोघं॑ ध॒रुणं॑ देव रा॒यः । प॒दं न ता॒युर्गुहा॒ दधा॑नो म॒हो रा॒ये चि॒तय॒न्नत्रि॑मस्पः ॥ वाजो नु ते शवसस्पात्वन्तमुरुं दोघं धरुणं देव रायः । पदं न तायुर्गुहा दधानो महो राये चितयन्नत्रिमस्पः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Divine, Agni, may the (sacrificial) food, the vast yielder (of benefits to men), the sustainer of riches, support the utmost of your vigour; and do you considering (the means of acquiring) great riches, like a thief keeping concealed the article (he has stolen), be propitious to Atri."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-5/15"
+      }
+    }
+  ]
+}

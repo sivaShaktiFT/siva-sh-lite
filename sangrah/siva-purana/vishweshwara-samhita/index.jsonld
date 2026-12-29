@@ -1,0 +1,149 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita",
+  "url": "https://www.siva.sh/siva-purana/vishweshwara-samhita",
+  "lite:kind": "book",
+  "position": 1,
+  "name": "Vishweshwara-saṃhitā",
+  "alternativeHeadline": "विश्वेश्वरसंहिता",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/siva-purana"
+  },
+  "lite:totalChapters": 25,
+  "lite:chapterLabel": "अध्यायः",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/1",
+      "lite:sha256": "5f6af57d9c50564bc9d3411c54ca6362de57583129a18ef75960e672563baf98"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/2",
+      "lite:sha256": "c795a0bfdff07308b2b3750513f060f7308defbd142a1315603dc02692c50299"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/3",
+      "lite:sha256": "836d6a885922326b5ca04e8bb9efe03da3214ddc13cdecd20b7998aaa39aa146"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/4",
+      "lite:sha256": "4c24dd7ee48a68016bcc73f1d6e435f98f517424e591480c76da3b3ba0f5a932"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/5",
+      "lite:sha256": "5b2486060580f60f6e21f5ced86a24e8ee82b0880d986bf8b99e6a90dc91bc26"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/6",
+      "lite:sha256": "1e6574a245bc18de64ec28a4cf1a6f7968abd5be425bbc260ca41611e6d3e915"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/7",
+      "lite:sha256": "b8966999ba477125ec82af27450173488c0d3b10662ed7b46bf7aa6595e7166e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/8",
+      "lite:sha256": "f036229d5d832e38fd538b698f2112bb405883f2742257fe05835162c04be7db"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/9",
+      "lite:sha256": "a61ef6bffb659f198ba7f690849c40bfc97a425f70ff7b2656cba5d910bc202d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/10",
+      "lite:sha256": "1b2787a8a05b34ce5bf16288f3d70912a683fdb63fa8878410badf9a581e2414"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/11",
+      "lite:sha256": "1958eff6160fbeffdcc9ceb01017f4aceee530c9c78b93f4e834a41862f5395e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/12",
+      "lite:sha256": "e545e673270f769c7e397a5d2afcdfaec237bee2590d0da6a54cdc39e5aa8473"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/13",
+      "lite:sha256": "1056dff242501d4f1a5bbf824a1e55de2ad12b8229b075fcf816f6c8dfbbb0c9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/14",
+      "lite:sha256": "335b6bdf953b0c919e249f2234210344f5d5598429103b1e2ccc592bd22ca0d6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/15",
+      "lite:sha256": "59fc1d653856af1f82630ff301baa5cf1aaf9dfb057dddac96475c2cdb9925f0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/16",
+      "lite:sha256": "ee8930123c71dd65882680cbf999465c5d91c3e655f9753b54bed53215f1c511"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/17",
+      "lite:sha256": "3fdb298075ae1106321b64670fb6257f3b747e495f9bb0ad0773414475086258"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/18",
+      "lite:sha256": "c08fef1869805b498b83d66279938e3f965b619fa0bdcce105c0580f91a6ddcf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/19",
+      "lite:sha256": "ca1ce68b3d6f69f3b024318e35ab1d836d774401df88915e289c1e6f136a8942"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/20",
+      "lite:sha256": "9587a8133ff3d592fa6e6d7ced0ba7293be3f5f72199ad86ab07051113facfc5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/21",
+      "lite:sha256": "3a6e7bc3be914a15da0a1cb07f1e34b1c21cb0dd8c87c042f8bca404f81f051c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/22",
+      "lite:sha256": "8119d731efd7e449f75bb06c482bf25475b2b1ebb2392e8d92d22eb8ad277188"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/23",
+      "lite:sha256": "12257eda5b8f6b1dc059f73809320283491ce87d073f2d9729c03149fb5ea680"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/24",
+      "lite:sha256": "f0989c5cd763d2af0a0d0aa4427adc33dddddc9cc4e84b864039da18df2bd588"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/vishweshwara-samhita/25",
+      "lite:sha256": "caa41d4e7b8965686449a529f9bee555bf13a2b68e918f5086c6da96ba90c5db"
+    }
+  ]
+}

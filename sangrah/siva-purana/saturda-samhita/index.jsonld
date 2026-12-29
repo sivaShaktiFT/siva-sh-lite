@@ -1,0 +1,233 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/siva-purana/saturda-samhita",
+  "url": "https://www.siva.sh/siva-purana/saturda-samhita",
+  "lite:kind": "book",
+  "position": 3,
+  "name": "Śatarudra-saṃhitā",
+  "alternativeHeadline": "शतरुद्रसंहिता",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/siva-purana"
+  },
+  "lite:totalChapters": 42,
+  "lite:chapterLabel": "अध्यायः",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/1",
+      "lite:sha256": "942b729abc736142cca71f4878e497ea55f00fa8b35be95de6448dd02ca008d0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/2",
+      "lite:sha256": "254bef24221a1288d72fea604a653bd9b011cd6a789618aaba1bd12ba573911c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/3",
+      "lite:sha256": "0c1e5c530d9f9725b729ec61a569a051032e38e51da00126168f566ffb66f155"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/4",
+      "lite:sha256": "edc546aa3f15c8a38100533ab8d332c506396721db2b552c792cff1ebd1cacc2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/5",
+      "lite:sha256": "9e5ea066a832733a632d5fe63e3bd1b6f8c9be0bb495fd9486636cb5a1bdae8d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/6",
+      "lite:sha256": "6f4e1c4d47cc314dba5fc321c3d71f0ef1915188b0d5353c61c3fc379a2953cc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/7",
+      "lite:sha256": "51012daa6ab864005802b4acf6867cf1a97dc514607cf0b6f49eee365ae8c530"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/8",
+      "lite:sha256": "6f545974755293e4e71e9d24eb39b5ab3b6c8386c8af0d2e1b256fb1854de427"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/9",
+      "lite:sha256": "0c11701258bd18410bd85c2f4579ef7b0fd720c24ca858cfafbd5a7ba82fee40"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/10",
+      "lite:sha256": "e50bb03f7a4b72b0926e37e069b20723d60bbda11f4eeb35dee3d0f5172bbcdf"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/11",
+      "lite:sha256": "33080cc200dab72582dc002bdf0591bd6eddfb2a991824b2389cc951701257eb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/12",
+      "lite:sha256": "cb063fd576a18596d72c6780ce859973788fdd83059f46751e1d7715359e1ab1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/13",
+      "lite:sha256": "4632ab7d766a8e9da1c861d5b863870a64e90b0dd57d561052f4fdab7a385529"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/14",
+      "lite:sha256": "090e423f50f4c3a81d45d8374da25cd0860de85b368173e57858c558976021ad"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/15",
+      "lite:sha256": "29da35829cf834a28dd4790c9d72e68243ca5b073deac0714804989a3cfc7977"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/16",
+      "lite:sha256": "d2fe542cdba44e906d20b111dafda1c2cceba92915848cb031fa88a00072c4f8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/17",
+      "lite:sha256": "8703b71d2eb22875d49d1831898c1a5f40de18089110c26eef5a5a11cbfddf66"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/18",
+      "lite:sha256": "94be3e239a66ab6cb0af0835d77a005cf5ec551cc43f9f9f14d668a362fd5e72"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/19",
+      "lite:sha256": "1922af98aa61eb0fce3ac677b9306aeb265cffb5b256d54c1712c40b077fe20e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/20",
+      "lite:sha256": "225243d4587d61bc67a23df97063d2c55c6102014622cb6da400d8289f6fced5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/21",
+      "lite:sha256": "588a7fb60c048ba15d836f354999381296523a64495bf8c2187c88ecc4929755"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/22",
+      "lite:sha256": "54660f126cc415c1e67c766d93eb69cb19362ec6da8c1afebb74d7b63a6d0142"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/23",
+      "lite:sha256": "7ff806097a2009e84630b55daf13696d225443ff292b7046972c9a6602165012"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/24",
+      "lite:sha256": "2ebd65560e0d22fd31e74e253aa6e8d45e5fd072d6853b43d622d6675323926e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/25",
+      "lite:sha256": "a866c6b195d73bcafdf121b0a136cf70fe23ca5250aa3cf4fc507abcdbee8788"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/26",
+      "lite:sha256": "85228f329a80f7082bd7a1248b1d6a5933f55ffc729120f302f5f38cf9fe6eea"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/27",
+      "lite:sha256": "acd7ed1c10963a8346224c445fd585264acd435201d751fde4d12cf3a5f47b3c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/28",
+      "lite:sha256": "702eb251c012332e0ddeb0839c4c6013ea84ac38eccb092cc55bff935f68e4ce"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/29",
+      "lite:sha256": "fd0b44bf7daccb2d8f4ca621c163923cbe00150f9809562a5bc796c48f554248"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/30",
+      "lite:sha256": "edbbb80039b892987f3857140e261a7dba7faf9a364b578513b531b6565735f9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/31",
+      "lite:sha256": "cfd97d0c666c25508a9ccf990351b510ac892984354692031c610e544137fd7d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/32",
+      "lite:sha256": "b120651465cb2a88731f27350ee4be4f74d5c5d95880e88fe1dd82e16d458fa8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/33",
+      "lite:sha256": "377a140570f87759efbb74b167ddbeb18f7ccf47127058ae4bed67d1041e302b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/34",
+      "lite:sha256": "472330367eb19578e98d50a54c702baa9a252dfa52a903272ccce7f6f10d7f94"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/35",
+      "lite:sha256": "ebf77ebad65e02605f73bc2109b5c39aeb12c9917b112001a66960f0d946d6dd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/36",
+      "lite:sha256": "b191a8eb410cb1ed37a525af7365a9a71e1726e6b846c48434e35cc4f907b80c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/37",
+      "lite:sha256": "e8c3da59753d0bbba207b14b588647e31dc976ba56d1dae8389c5573ff5cc377"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/38",
+      "lite:sha256": "1e7f120849b6782038ce912f0e77dd336078373dd68d0d5012b8cda20e67d617"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/39",
+      "lite:sha256": "8aa482fe39996b308f621d23bc4713752b196695b54fd1a4e2973c2863c21f6f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/40",
+      "lite:sha256": "a16f5df3f6a9d81595d8c5a7c6973d7f075e1c0038a9059245d62bf77ea902f6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/41",
+      "lite:sha256": "bfdd789720d8b082f5b7b768c72e2308bc1e39e5aa4f14a75c78f19a0aeb9862"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/siva-purana/saturda-samhita/42",
+      "lite:sha256": "532b2238f4dce93f689a77f9bc344bad4386afc576d3fae5b462ad4d11ac171e"
+    }
+  ]
+}

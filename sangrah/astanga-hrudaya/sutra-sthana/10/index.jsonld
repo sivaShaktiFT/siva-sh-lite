@@ -1,0 +1,770 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10",
+  "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10",
+  "lite:kind": "chapter",
+  "position": 10,
+  "name": "Rasabhediya Adhyaya - Tastes, Their Qualities and Effects",
+  "alternativeHeadline": "रसभेदीयाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana"
+  },
+  "lite:totalVerses": 44,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/1",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "क्ष्माम्भोग्निक्ष्माम्बुतेजः खवाय्वग्न्यनिलगोनिलैः|\nद्वयोल्बणैः क्रमाद्भूतैर्मधुरादिरसोद्भवः||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Tastes – Types and introduction\nOrigin of taste – Rasa utpatti – The tastes are formed due to the combination of two Bhutas (primary elements).\nMadhura (sweet) – Prithvi + Ap (earth + water)\nAmla (sour) – Tejas + Ap (fire + water)\nLavana (salt) – Ap + Tejas (water + fire)\nTikta (bitter) – Akasa + Vayu (ether + air)\nKatu (pungent) – Tejas + Vayu (Fire and air)\nKashaya (astringent) – Prithvi + Vayu (earth + air) "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/2",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "तेषां विद्याद्रसं स्वादु यो वक्त्रमनुलिम्पति|\nआस्वाद्यमानो देहस्य ह्लादनोऽक्षप्रसादनः||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Characteristics of tastes - Rasa Lakshana –\nSwadu / Madhura (sweet): Swadu / Madhura (sweet) is understood by its sticking in the oral cavity, providing a feeling of\ncontentment and pleasure to the body and comfort to the sense organs. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/3",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "प्रियः पिपीलिकादीनाम् अम्लः क्षालयते मुखम्|\nहर्षणो रोमदन्तानामक्षिभ्रुवनिकोचनः||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is liked even by ants Amla (sour): Amla (sour) makes the mouth watery, causes horripilation, tingling of the teeth and leads to\nclosing of the eyes and brows."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/4",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "लवणः स्यन्दयत्यास्यं कपोलगलदाहकृत्| तिक्तो विशदयत्यास्यं रसनं प्रतिहन्ति च||४||\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Lavana (salt): Lavana (salt) causes more moisture in the mouth (increase salivation) and burning sensation in\nthe cheeks and throat. Tikta (bitter): Tikta (bitter) cleanses the mouth and destroys the organs of taste (makes perception of other\ntastes impossible)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/5",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "उद्वेजयति जिह्वाग्रं कुर्वंश्चिमिचिमां कटुः|\nस्रावयत्यक्षिनासास्य कपोलौ दहतीव च||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Katu (pungent): Katu (pungent) stimulates the tip of the tongue, causes irritation, brings out secretions from the\neyes, nose and mouth and causes burning sensation of the cheeks. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/6",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "कषायो जडयेज्जिह्वां कण्ठस्रोतोविबन्धकृत्| रसानामिति रूपाणिकर्माणिमधुरो रसः||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kashaya (astringent): Kashaya (astringent) inactivates the tongue (diminishes capacity of taste perception) and causes\nobstructions of the passage in the throat. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/7",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "आजन्मसात्म्यात्कुरुते धातूनां प्रबलं बलम्|\nबालवृद्धक्षतक्षीणवर्णकेशेन्द्रियौजसाम्||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Action of tastes - Rasa Karma Sweet taste – Madhura Rasa (taste): Sweet taste being accustomed since birth, produces greater strength in the body tissues. It is very\ngood for children, the aged, the wounded, the emaciated, improves skin complexion, hairs,\nstrength of sense organs and Ojas (essence of the tissues, immunity)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/8",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "प्रशस्तो बृंहणः कण्ठ्यः स्तन्यसन्धानकृद्गुरुः|\nआयुष्यो जीवनः स्निग्धः पित्तानिलविषापहः||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sweet taste causes stoutness of the body, good for the throat, increases breast milk, unites\nfractured bones. Sweet taste is not easily digestible, prolongs life, helps life activities;\nIt is unctuous, mitigates Pitta, Vata and Visha (poison)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/9",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "कुरुतेऽप्युपयोगेन स मेदःश्लेष्मजान् गदान्|\nस्थौल्याग्निसादसन्न्यासमेहगण्डार्बुदादिकान्||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By excess use it produces diseases arising from fat and Kapha, obesity, Asthma,\nunconsciousness, diabetes, enlargements of glands of the neck, malignant tumour (cancer) and\nsuch others."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/10",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "अम्लोऽग्निदीप्तिकृत्स्निग्धो हृद्यः पाचनरोचनः|\nउष्णवीर्यो हिमस्पर्शः प्रीणनः क्लेदनो लग़ुः||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sour and Salt tastes – Amla (sour) stimulates the Agni – (digestive activity), is unctuous, good for the heart, digestive,\nappetizer, hot in potency, cold on touch (coolant on external applications, relieves burning\nsensation), Sour taste satiates, causes moistening, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/11",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "करोति कफपितास्रं मूढवातानुलोमनः|\nसोऽत्यभ्यस्तस्तनोः कुर्याच्छैथिल्यं तिमिरं भ्रमम्||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " it is easy for digestion, causes aggravation of\nKapha, Pitta and Asra (blood) and makes the inactive Vata move downwards. Sour taste if used in excess, causes looseness of the body, loss of strength, blindness, giddiness,\nitching (irritation), pallor (whitish yellow discoloration as in anaemia), "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/12",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "कण्डुपाण्डुत्ववीसर्पशोफविस्फोटतृड्ज्वरान्| लवणः स्तम्भसङ्ग़ातबन्धविध्मापनोऽग्निकृत्||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Visarpa – Herpes,\nspreading skin disease, swellings, Visphota (small pox), thirst and fevers.  Salt taste – Lavana rasa : Lavana (salt) relieves rigidity, clears the obstructions of the channels and pores, increases\ndigestive activity, lubricates, causes sweating, penetrates deep into the tissues, improves taste,\nnew growth, abscess etc.)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/13",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "स्नेहनः स्वेदनस्तीक्ष्णो रोचनश्छेदभेदकृत्|\nसोऽतियुक्तोऽस्रपवनं ख़लतिं पलितं वलिम्||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Used in excess, it causes vitiation of Asra (blood) and Vata, causes baldness, graying of hair,\nwrinkles of the skin, thirst, skin diseases, effect of poison, Visarpa – Herpes, spreading skin\ndisease and decrease of strength of the body. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/14",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "तृट्रकूष्ठविषवीसर्पान् जनयेत्क्षपयेद्धलम्| तिक्तः स्वयमरोचिष्णुररुचिं कृमितृड्विषम्||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bitter, Pungent and Astringent tastes - Bitter taste: Tikta by itself is not tasty, but it cures anorexia, worms, thirst, poison, skin diseases,\nloss of consciousness, fever, nausea, burning sensations;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/15",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "कुष्ठमूर्च्छाज्वरोत्क्लेशदाहपित्तकफान् जयेत्|\nक्लेदमेदोवसामज्जशकृन्मूत्रोपशोषणः||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bitter mitigates Pitta and Kapha, dries up moisture, fat, muscle-fat marrow, faeces and urine;\nTikta Rasa is easily digestible, increases intelligence, cold in potency, dry (causes dryness),\ncleanses breast milk, and throat."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/16",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "लघुर्मेध्यो हिमो रूक्षः स्तन्यकण्ठविशोधनः|\nधातुक्षयानिलव्याधीनतियोगात्करोति सः||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Used in excess, it causes depletion of Dhatus (tissues) and diseases of Vata origin."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/17",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "कटुर्गलामयोदर्दकुष्ठालसकशोफजित्|\nव्रणावसादनः स्नेहमेदःक्लेदोपशोषणः||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Actions of pungent taste – Katu Rasa Karma – Pungent cures diseases of throat, allergic rashes, leprosy and other skin diseases, Alasaka (a kind\nof indigestion), swelling (odema); reduces the swelling of the ulcers, dries up the unctuousness\n(greasiness), fat, and moisture (water);"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/18",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "दीपनः पाचनो रुच्यः शोधनोऽन्नस्य शोषणः|\nछिनत्ति बन्धान् स्रोतांसि विवृणोति कफापहः||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pungent taste increases hunger, it is digestive, improves\ntaste, Shodhana (cleansing, eliminates the Dosas), dries up moisture of the food, breaks up hard\nmasses, dilates (expands) the channels and balances Kapha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/19",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "कुरुते सोऽतियोगेन तृष्णां शुक्रबलक्षयम्|\nमूर्च्छामाकुञ्चनं कम्पं कटिपृष्ठादिषु व्यथाम्||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By over use, it causes thirst, depletion of Sukra (reproductive element, sperm) and strength,\nfainting (loss of consciousness) contractures, tremors and pain in the waist, back etc. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/20",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "कषायः पित्तकफहा गुरुरस्रविशोधनः|\nपीडनो रोपणः शीतः क्लेदमेदोविशोषणः||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Actions of astringent taste – Kashaya Rasa Karma – Kashaya (astringent) balances Pitta and Kapha, it is not easily digestible; cleanses the blood,\ncauses squeezing and healing of ulcers (wounds), has cold potency, dries up the moisture and fat,\nhinders the digestion of undigested food."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/21",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "आमसंस्तम्भनो ग्राहि रूक्षोऽति त्वक्प्रसादनः|\nकरोति शीलितः सोऽति विष्टम्भाध्मानहृद्रुजः||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Astringent taste is water absorbent, thereby causing constipation, drynessand cleanses the skin\ntoo much."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/22",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "तृट्कार्श्यपौरुषभ्रंशस्रोतोरोधमलग्रहान्| घृतहेमगुडाक्षोडमोचचोचपरूषकम्||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Used in excess, it causes stasis of food without digestion, flatulence, pain in the heart region,\nthirst, emaciation, loss of virility, obstruction of the channels and constipation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/23",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "अभीरुवीरापनसराजादनबलात्रयम्|\nमेदे चतस्रः पर्णिन्यो जीवन्ती जीवकर्षभौ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Madhura Gana – group of sweet substances: Ghrita (ghee, butter fat), Hema (gold), Guda (molasses),\nAkshoda, Mocha, Chocha, Parushaka,\nAbhiru, Vira, Panasa, Rajadana,\nthe three Bala (Bala, Atibala and Nagabala),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/24",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "मधूकं मधुकं बिम्बी विदारी श्रावणीयुगम्|\nक्षीरशुक्ला तुगाक्षीरी क्षीरिण्यौ काश्मरी सहे||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The two Medas – Meda and Mahameda,\nThe four Parni – Shalaparni, Prishnaparni, Mudgaparni, Mashaparni,\nJivanti – Leptadenia reticulata,\nJivaka – Malaxis acuminata D.Don / Microstylis wallichii Lindl. ,\nRishabhaka,\nMadhuka – Licorice – Glycyrrhiza glabra,\nMadhuka – Madhuka longifolia,\nBimbi – Coccinia grandis / indica,\nVidari – Pueraria tuberosa,\nthe two Sravani – Mundi and Sravani,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/25",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "क्षीरेक्षुगोक्षुरक्षौद्रद्राक्षादिर्मधुरो गणः|अम्लो धात्रीफलाम्लीकामातुलुङ्गाम्लवेतसम्||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Ksheerasukla, Tugaksiri,\nthe two Ksheerini, Gambhari,\nthe two Saha, milk, sugarcane,\nGokshura, Ksaudra, Draksa etc. form the group of sweet substances.\n Amla Gana – group of sour substances: Dhatriphala – Amla,\nAmlika – tamarind,\nMatulunga, Amlavetasa – Garcinia pedunculata Roxb. / Rheum emodi Wall.,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/26",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "दाडिमं रजतं तक्रं चुक्रं पालेवतं दधि|\nआम्रमाम्रातकं भव्यं कपित्थं करमर्दकम्||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dadima – Pomegranate – Punica granatum,\nRajata (Siver), Buttermilk, Chukra, Palevata, Dadhi – Curds, Mango,\nAmrataka,\nBhavya – Dillenia indica,\nKapittha – Feronia limonia / Limonia acidissima, Karamardaka etc. form the sour group."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/27",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "वरं सौवर्चलं कृष्णं बिडं सामुद्रमौद्भिदम्|\nरोमकं पांसुजं शीसं क्षारश्च लवणो गणः||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Lavana Gana – group of salts:- Varam (Saindhava – Rock Salt), Sauvarcala (sochal salt), Krishna (black salt) Bida salt, Samudra\n(table salt), Audbhida, Romaka, Pamshuja, Seesa (lead) and Kshara (Alkalies) form the salt\ngroup."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/28",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "तिक्तः पटोली त्रायन्ती वालकोशीरचन्दनम्|\nभूनिम्बनिम्बकटुकातगरागुरुवत्सकम्||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Tikta Gana – group of bitters :-Patoli,\nTrayanti – Gentiana kurroa,\nValaka,\nUsira – Vetiveria zizanioides,\nChandana – Sandalwood,\nBhunimba – The creat (whole plant) – Andrographis paniculata,\nNimba – Neem – Azadirachta indica,\nKatuka – Picrorhiza kurroa,\nTagara – Indian Valerian (root) – Valeriana wallichi,\nAguru,\nVatsaka – Holarrhena antidysentirica"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/29",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "नक्तमालद्विरजनीमुस्तमूर्वाटरूषकम्|\nपाठापामार्गकांस्यायोगुडूचीधन्वयासकम्||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Naktamala,\nTurmeric and tree turmeric,\nMusta – Nut grass (root) – Cyperus rotundus,\nMurva,\nAtarushaka – Adhatoda vasica,\nPatha – Cyclea peltata,\nApamarga - Prickly Chaff Flower – Achyranthes aspera,\nKamsya (bronze), Ayas (iron),\nGuduchi – Tinospora cordifolia Dhanvayasaka,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/30",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "पञ्चमूलं महद्व्याघ्र्यौ विशालाऽतिविषा वचा| कटुको हिड्गुमरिचकृमिजित्पञ्चकोलकम्||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mahat Pancamula – Bilva, Agnimantha, Shyonaka, Gambhari, Patala\nthe two Vyaghri – Brihati and Kantakari,\nVisala, Ativisha, Vacha etc. form the group of bitters."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/31",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "कुठेराद्या हरितकाः पित्तं मूत्रमरुष्करम्|वर्गः कषायः पथ्याऽक्षं शिरीषः खदिरो मधु||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Katu Gana – group of pungents:- Hingu- Asa foetida\nMaricha – Black pepper,\nKrimijit – Vidanga,\nPanchakola – Chitraka, Pippalmoola, Pippali, Chitraka and ginger,\nleafy vegetables such as Kutheraka and others (mentioned in verse 103 of chapter 6 earlier), Pitta\n(bile of animals), Mutra (urines), Arushkara etc. form the pungent group. Kashaya Varga (Gana) – group of astringents: Group of astringents consists of\nPathya – Chebuic Myrobalan (fruit rind) – Terminalia chebula,\nAksha – Terminalia bellirica,\nShireesa,\nKhadira – Black catechu (heart wood extract) – Acacia catechu,\nMadhu (honey), Kadamba, Udumbara,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/32",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "कदम्बोदुम्बरं मुक्ताप्रवालाञ्जनगैरिकम्|\nबालं कपित्थं खर्जूरं बिसपद्मोत्पलादि च||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Mukta (Pearls), Pravala (Coral),\nAnjana – Aqueous extract of Berberis aristata (antimony),\nGairika – Purified Red Ochre,\nBala kapittha,\nKharjura – dates,\nBisa – lotus stalk,\nPadma – Nelumbium speciosum,\nUtpala – Nymphaea stellata etc"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/33",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "मधुरं श्लेष्मलं प्रायो जीर्णाच्छालियवादृते|\nमुद्गाद्गोधूमतः क्षौद्रात्सिताया जाङ्गलामिषात्||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "General properties of tastes and exceptions:- Madhura Generally, substances of sweet taste increase Kapha except old Shali (more than one year old\nrice) and Yava – Barley – Hordeum vulgare, Mudga (green gram), Godhuma (wheat), Kshaudra\n(honey), Sita (sugar) and meat of animals of desert – like lands."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/34",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "प्रायोऽम्लं पित्तजननं दाडिमामलकादृते| अपथ्यं लवणं प्रायश्चक्षुषोऽन्यत्र सैन्धवात्||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Amla: Generally substances of sour taste aggravate Pitta, except Dadima – Pomegranate – Punica\ngranatum and Amalaka (Indian gooseberry). Generally salts are bad for the eyes (vision) except Saindhava – Rock Salt."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/35",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "तिक्तं कटु च भूयिष्ठमवृष्यं वातकोपनम्|\nऋतेऽमृतापटोलीभ्यां शुण्ठीकृष्णारसोनतः||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Tikta and Katu: Generally bitters and pungents are non-aphrodisiacs and aggravate (increase) Vata except for\nAmrita (Indian tinospora), Patoli, Shunthi (ginger), Krishna (long pepper) and Rasona – Garlic –\nAlium sativum."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/36",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "कषायं प्रायशः शीतं स्तम्भनं चाभयां विना| रसाः कट्वम्ललवणा वीर्येणोष्णा यथोत्तरम्||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kashaya: Astringents are usually cold (in potency) and obstructive – except Abhaya – Chebulic Myrobalan\n(fruit rind) – Terminalia chebula. Tastes and potency\nHot Potency- Katu (pungent), Amla (sour), Lavana (salt) are of hot potency (Ushna Veerya (potency), each\none, more so in their succeeding order;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/37",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "तिक्तः कषायो मधुरस्तद्वदेव च शीतलाः|\nतिक्तः कटुः कषायश्च रूक्षा बद्धमलास्तथा||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Cold Potency- Similarly Tikta (bitter), Kashaya (astringent) and Madhura (sweet) are cold in potency, each one\nmore in their succeeding order. Ruksha- Tikta (bitter), Katu (pungent) and Kashaya (astringent) are dry and cause constipation (each one\nmore so in their succeeding order)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/38",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "पट्वम्लमधुराः स्निग्धाः सृष्टविण्मूत्रमारुताः|\nपटोः कषायस्तस्माच्च मधुरः परमं गुरुः||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Snigdha- while Patu (salt), Amla (sour), Madhura (sweet) are unctuous and help elimination of faeces,\nurine and flatus, each one more so in their succeeding order. Guru- Patu (salt), Kashaya (astringent) and Madhura (sweet) are heavy to digest, each one more so in\ntheir succeeding order."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/39",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "लघुरम्लः कटुस्तस्मात्तस्मादपि च तिक्तकः| संयोगाः सप्तपञ्चाशत्कल्पना तु त्रिषष्टिधा||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Amla- While Amla (sour), Katu (pungent) and Tikta (bitter) are easy to digest, each one more so in their\nsucceeding orde. Rasa Samyoga Samkhya – number of combination of tastes:- The combination of tastes will be fifty seven, but their actual counting will be sixty three, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/40",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "रसानां यौगिकत्वेन यथास्थूलं विभज्यते| एकैकहीनास्तान् पञ्चदश यान्ति रसा द्विके||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "on the\nbasis of their usage (in daily routine of selection of drugs, planning of therapies etc.) Eliminating 1 rasa at each combination , the number of combination of 2 rasas each will be\n15\nIn the combination of 3 rasas each , it will be\n10 with svadu, 6 with amla, 3 with lavana, 1 with tikta\ntotal 20"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/41",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "त्रिके स्वादुर्दशाम्लः षट् त्रीन् पटुस्तिक्त एककम्|\nचतुष्केषु दश स्वादुश्चतुरोऽम्लः पटुः सकृत्||४१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the combination of 4 rasas\nit will be 10 with svadu, 4 with amla, 1 with lavana\ntotal 15"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/42",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "पञ्चकेष्वेकमेवाम्लो मधुरः पञ्च सेवते|\nद्रव्यमेकं षडास्वादमसंयुक्ताश्च षड्रसाः||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the combination of 5 rasas\nit will be 1 with amla, 5 with svadu\ntotal 6\nIn the combination of all the 6 rasas\nit will be one\nEach rasa individually will be 6\nThus forming 63 combinations in total"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/43",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "षट् पञ्चकाः, षट् च पृथग्रसाः स्यु-\nश्चतुर्द्विकौ पञ्चदशप्रकारौ|\nभेदास्त्रिका विंशतिरेकमेव\nद्रव्यं षडास्वादमिति त्रिषष्टिः||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "TO SUM UP\nThe combination of 5 rasas it is 6\n1 of six rasa individually\n It is 15 of twos\n It is 15 of fours\n 20 of threes\n 1 of all tastes together\n Total = 63\nEach taste separately = 6\n1. Madhura\n2. Amla\n3. Lavana\n4. Katu\n5. Tikta\n6. Kashaya\nCombination of 2 tastes = 15\n1. Madhura + amla\n2. Madhura + tikta\n3. Madhura + lavana\n4. Madhura + kashaya\n5. Madhura + katu\n6. Amla + lavana\n7. Amla+ tikta\n8. Amla + katu\n9. Amla +kashaya\n10. Lavana + tikta\n11. Lavana + katu\n12. Lavana +kashaya\n13. Tikta + katu\n14. Tikta+ kashaya\n15. Katu + kashaya\nCombination of 3 tastes =20\n1. Madhura + amla + lavana\n2. Madhura+ amla + tikta\n3. Madhura+ amla + katu\n4. Madhura + amla + kashaya\n5. Madhura+ lavana + tikta\n6. Madhura + lavana + katu\n7. Madhura+ lavana + kashaya\n8. Madhura + tikta + katu\n9. Madhura+ tikta + kashaya\n10. Madhura + katu + kashaya\n11. Amla+ lavana + tikta\n12. Amla+ lavana + katu\n13. Amla+ lavana +kashaya\n 14. Amla+ tikta + katu\n15. Amla+ tikta + kashaya\n16. Amla+ katu + kashaya\n17. Lavana+ tikta + katu\n18. Lavana+ tikta + kashaya\n19. Lavana+ katu + kashaya\n20. Tikta+ katu + kashaya\nCombination of 4 tastes = 15\n1. Madhura + amla + lavana + tikta\n2. Madhura+ amla + lavana +katu\n3. Madhura+ amla + lavana +kashaya\n4. Madhura + amla + tikta+ katu\n5. Madhura+ amla + tikta+ kashaya\n6. Madhura+ amla + katu + kashaya\n7. Madhura+ lavana + tikta + katu\n8. Madhura+ lavana + tikta + kashaya\n9. Madhura+ lavana+ katu + kashaya\n10. Madhura + tikta + katu + kashaya\n11. Amla+ lavana + tikta+katu\n12. Amla+ lavana + tikta + kashaya\n13. Amla+ lavana + katu + kashaya\n14 Amla+ tikta + katu + kashaya\n15. Lavana + tikta + katu + kashaya\nCombination of 5 tastes\n1. Madhura + amla + lavana + tikta+ katu\n2. Madhura + amla + lavana + tikta+kashaya\n3. Madhura + amla + lavana +katu + kashaya\n4. Madhura + lavana + tikta+ katu + kashaya\n5. Madhura + amla + tikta+ katu + kashaya\n6. Amla + lavana + tikta + katu + kashaya\nCombination of 6 tastes =1\n1. Madhura + Amla + lavana + tikta + katu + kashaya"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/44",
+      "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "ते रसानुरसतो रसभेदा-\nस्तारतम्यपरिकल्पनाय च|\nसम्भवन्ति गणनां समतीता\nदोषभेषजवशादुपयोज्याः||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These Rasa (primary tastes) and Anurasas (secondary tastes) in their proportional (more,\nmoderate and less) combinations become innumerable. These are to be selected and used after\nconsidering the conditions of the Dosas and drugs (and therapies)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/10"
+      }
+    }
+  ]
+}

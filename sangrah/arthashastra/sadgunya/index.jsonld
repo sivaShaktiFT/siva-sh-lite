@@ -1,0 +1,114 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/arthashastra/sadgunya",
+  "url": "https://www.siva.sh/arthashastra/sadgunya",
+  "lite:kind": "book",
+  "position": 7,
+  "name": "The End of the Six-fold Policy",
+  "alternativeHeadline": "षाड्गुण्य",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/arthashastra"
+  },
+  "lite:totalChapters": 18,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/1",
+      "lite:sha256": "daaa55db4993b443557c458833d77bfdd4d839ad85a6385e7bfea82562992601"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/2",
+      "lite:sha256": "56d36870d925fe5646c0ee9a8c27ae7277f0d9ec7f222ca60a74f58cc306d3b0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/3",
+      "lite:sha256": "cda3d5055ddc56b02efcdc5911243a758e369f3946737a986f31c91ae9ca8e7f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/4",
+      "lite:sha256": "24f5e45c34327f9497b45fb75e1ba67741968161a9edb55a6a6a30c29b46f338"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/5",
+      "lite:sha256": "7fb8e56cfe438fe9a42284d3ef0f675727b01477eca14f893f46fb8b2771f24f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/6",
+      "lite:sha256": "b822dc9ee63a048f7a798f4081ca20734f77754442a7575a07d916aaced40ef9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/7",
+      "lite:sha256": "8b12028a0cc44c80f36584e2afdeb7012b04e83839b6bac06c3001d10510eced"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/8",
+      "lite:sha256": "bbf644a97a84a9f5fe85d5b3a66455e36d354cae7a4eeb26d1695a92a6ded9fb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/9",
+      "lite:sha256": "1f76d5320411e612e921785081a2cdd558ccf43d49460a320439da03862b0286"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/10",
+      "lite:sha256": "645b49a34ca40398b7c5898260672a9974fa70b1b1633e98db6e3103907da51f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/11",
+      "lite:sha256": "aeecd1fcd6f2cb54b5715189ab7ee3e6db04a2d491325794e49674fd0d9738d7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/12",
+      "lite:sha256": "14ac90a535a78c1858b1e61d65a3f189bf35b3fc56424476202130a55ecda132"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/13",
+      "lite:sha256": "eb419d91e709e93da62fd4570e1cd90cc8134845e47ef822d5cd87b68b7d86f7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/14",
+      "lite:sha256": "1df6823add1dab7a9bfdb7694ca52f74bc73734f189565fc0f2899fe244a3481"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/15",
+      "lite:sha256": "0f5cb032902cc3c0abdb4d441f0f61e539ccc5961056dd6c60d146368997f271"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/16",
+      "lite:sha256": "d1de4137ba75b84bf0313e734de123627216061af2d5e856d11a623b523cd39f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/17",
+      "lite:sha256": "15e34703c70098ed9416b5e37324cb3e488e406a72b36e1af3c1dedb8de8569c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya/18",
+      "lite:sha256": "e9e4bbe8b1fc222fccc9498b017a0cc95e4bc43722376d00be602d396b201b63"
+    }
+  ]
+}

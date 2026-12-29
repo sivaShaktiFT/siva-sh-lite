@@ -1,0 +1,71 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-10/185",
+  "url": "https://www.siva.sh/rig-veda/mandal-10/185",
+  "lite:kind": "chapter",
+  "position": 185,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-10"
+  },
+  "lite:totalVerses": 3,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-10/185/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-10/185/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "महि॑ त्री॒णामवो॑ऽस्तु द्यु॒क्षं मि॒त्रस्या॑र्य॒म्णः । दु॒रा॒धर्षं॒ वरु॑णस्य ॥ महि त्रीणामवोऽस्तु द्युक्षं मित्रस्यार्यम्णः । दुराधर्षं वरुणस्य ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "May the great, brilliant, unassailable protection of the three (deities), Mitra, Aryaman, and Varuṇa, be(granted to me)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-10/185"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-10/185/2",
+      "url": "https://www.siva.sh/rig-veda/mandal-10/185/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "न॒हि तेषा॑म॒मा च॒न नाध्व॑सु वार॒णेषु॑ । ईशे॑ रि॒पुर॒घशं॑सः ॥ नहि तेषाममा चन नाध्वसु वारणेषु । ईशे रिपुरघशंसः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Let not their malignant enemy have power over dwellings, or roads, or enclosures."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-10/185"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-10/185/3",
+      "url": "https://www.siva.sh/rig-veda/mandal-10/185/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "यस्मै॑ पु॒त्रासो॒ अदि॑ते॒: प्र जी॒वसे॒ मर्त्या॑य । ज्योति॒र्यच्छ॒न्त्यज॑स्रम् ॥ यस्मै पुत्रासो अदितेः प्र जीवसे मर्त्याय । ज्योतिर्यच्छन्त्यजस्रम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Nor the enemy of) the mortal upon whom the sons of Aditi bestow the eternal light (of life) that he may live."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-10/185"
+      }
+    }
+  ]
+}

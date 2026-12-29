@@ -1,0 +1,1258 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/sankhya-karika",
+  "url": "https://www.siva.sh/sankhya-karika",
+  "lite:kind": "hymn",
+  "name": "Sāṅkhyakārikā",
+  "alternativeHeadline": "साङ्ख्यकारिका",
+  "lite:totalVerses": 73,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/1",
+      "url": "https://www.siva.sh/sankhya-karika/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "दुःखत्रयाभिघाताज्जिज्ञासा तदभिघातके हेतौ ।\nदृष्टे सापार्था चेन्नैकान्तात्यन्ततोऽभावात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From torment by three-fold misery (arises) the inquiry into the means of terminating it; if it be said that it is fruitless, (the means) being known by perception, no (we reply), since (in them) there is not certainty or finality."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/2",
+      "url": "https://www.siva.sh/sankhya-karika/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "दृष्टवदानुश्रविकः स ह्यविशुद्धिक्षयातिशययुक्तः ।\nतद्विपरीतः श्रेयान् व्यक्ताव्यक्तज्ञविज्ञानात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Scriptural (means of terminating misery) is (also) like the perceptible; for it is linked with impurity, destruction and surpassability; different therefrom and superior (thereto) is that (means derived) from the discriminative knowledge of the evolved, the unevolved and the knower."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/3",
+      "url": "https://www.siva.sh/sankhya-karika/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "मूलप्रकृतिरविकृतिर्महदाद्याः प्रकृतिविकृतयः सप्त ।\nषोडशकस्तु विकारो न प्रकृतिर्न विकृतिः पुरुषः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Primal Nature is not an evolute; the seven, beginning with the Great One (the intellect) are both evolvents and evolutes; the sixteen (the five organs of sense, the five of action, the mind and the five gross elements) are only evolutes; the spirit is neither evolvent nor evolute."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/4",
+      "url": "https://www.siva.sh/sankhya-karika/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "दृष्टमनुमानमाप्तवचनं च सर्वप्रमाणसिद्धत्वात् ।\nत्रिविधं प्रमाणमिष्टं प्रमेयसिद्धिः प्रमाणाद्धि ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Three varieties are recognised of the means of correct knowledge—perception, inference, and valid testimony, all means of correct knowledge being comprehended (in these); for, the establishment of what is to be known depends on the means of correct knowledge."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/5",
+      "url": "https://www.siva.sh/sankhya-karika/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "प्रतिविषयाध्यवसायो दृष्टं त्रिविधमनुमानमाख्यातम् ।\nतल्लिङ्गलिङ्गिपूर्वकमाप्तश्रुतिराप्तवचनं तु ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Perception is the ascertainment of objects (in sense-contact); inference, which follows on (the knowledge of) the characteristic mark (liṅga, the middle term) and that which bears the mark (the major and minor terms), is said to be of three kinds; as for valid testimony, it is incontrovertible (knowledge derived from) verbal statement."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/6",
+      "url": "https://www.siva.sh/sankhya-karika/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "सामान्यतस्तु दृष्टादतीन्द्रियाणां प्रतीतिरनुमानात् ।\nतस्मादपि चासिद्धं परोक्षमाप्तागमात्सिद्धम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Knowledge of objects beyond the senses comes from inference based on analogy; what (knowledge) is obscure and not attainable even thereby is gained by valid testimony."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/7",
+      "url": "https://www.siva.sh/sankhya-karika/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "अतिदूरात्सामीप्यादिन्द्रियघातान्मनोऽनवस्थानात् ।\nसौक्ष्म्याद्व्यवधानादभिभवात्समानाभिहाराच्च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(Non-perception may be) because of extreme distance, (extreme) proximity, injury to the organs, non-steadiness of the mind, subtlety, veiling, suppression, and blending with what is similar."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/8",
+      "url": "https://www.siva.sh/sankhya-karika/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "सौक्ष्म्यात्तदनुपलब्धिः नाभावात्कार्यतस्तदुपलब्धेः ।\nमहदादि तच्च कार्यं प्रकृतिसरूपं विरूपं च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The non-perception of that (Primal Nature) is due to its subtlety, not to its non-existence, since it is cognised from its effects; the Great One (i.e., the intellect) and the rest are its effects, (which are) both like and unlike (their cause)—Nature."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/9",
+      "url": "https://www.siva.sh/sankhya-karika/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "असदकरणादुपादानग्रहणात्सर्वसम्भवाभावात् ।\nशक्तस्य शक्यकरणात् कारणभावाच्च सत्कार्यम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The effect exists (even prior to the operation of the cause) since what is non-existent cannot be brought into existence by the operation of a cause, since there is recourse to the (appropriate) material cause, since there is not production of all (by all), since the potent (cause) effects (only) that of which it is capable, and since (the effect) is non-different from the cause."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/10",
+      "url": "https://www.siva.sh/sankhya-karika/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "हेतुमदनित्यमव्यापि सक्रियमनेकमाश्रितं लिङ्गम् ।\nसावयवं परतन्त्रं व्यक्तं विपरीतमव्यक्तम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The evolved is caused, non-eternal, non-pervasive, mobile, manifold, dependent, mergent, conjunct and heteronomous; the unevolved is the reverse (of all these)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/11",
+      "url": "https://www.siva.sh/sankhya-karika/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "त्रिगुणमविवेकि विषयः सामान्यमचेतनं प्रसवधर्मि ।\nव्यक्तं तथा प्रधानं तद्विपरीतस्तथा च पुमान् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The evolved is (composed) of the three constituents, non-discriminated, objective, general, non-intelligent and productive; so is the unevolved; the Spirit, though similar, is (yet) the reverse of these."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/12",
+      "url": "https://www.siva.sh/sankhya-karika/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "प्रीत्यप्रीतिविषादात्मकाः प्रकाशप्रवृत्तिनियमार्थाः ।\nअन्योन्याभिभवाश्रयजननमिथुनवृत्तयश्च गुणाः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The constituents are of the nature of pleasure, pain and indifference; they serve to illumine, to actuate and to restrain; each of these functions through suppression, co-operation, transformation and intimate intercourse with and by the rest."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/13",
+      "url": "https://www.siva.sh/sankhya-karika/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "सत्त्वं लघु प्रकाशकमिष्टम्, उपष्टम्भकं चलं च रजः ।\nगुरु वरणकमेव तमः, प्रदीपवच्चार्थतो वृत्तिः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sattva (alone) is considered to be buoyant and illuminating, Rajas (alone) to be stimulating and mobile; Tamas alone is heavy and enveloping; their functioning for the goal (of the Spirit) is like (the action of) a lamp."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/14",
+      "url": "https://www.siva.sh/sankhya-karika/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "अविवेक्यादिः सिद्धस्त्रैगुण्यात्तद्विपर्ययाभावात् ।\nकारणगुणात्मकत्वात् कार्यस्याव्यक्तमपि सिद्धम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The qualities of non-discriminatedness and the rest result (for the constituents Sattva etc.,) from their being of the triple nature (of pleasure, pain and indifference), also from the non-existence (of this triple nature), in the absence (of the qualities of non-discrimination etc., that is to say, in Spirit). The unevolved too results from the effect being of the same nature as the cause."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/15",
+      "url": "https://www.siva.sh/sankhya-karika/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "भेदानां परिमाणात्, समन्वयात्, शक्तितः प्रवृत्तेश्च ।\nकारणकार्यविभागादविभागाद्वैश्वरूप्यस्य ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Since specific objects are finite; since there is homogeneousness; since effects exist through energy; since there is a parting (or issue) of effects from cause, and a reunion of the universe,—"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/16",
+      "url": "https://www.siva.sh/sankhya-karika/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "कारणमस्त्यव्यक्तम्; प्रवर्तते त्रिगुणतः समुदयाच्च ।\nपरिणामतः सलिलवत्, प्रतिप्रतिगुणाश्रयविशेषात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There is a general cause, which is undiscrete. It operates by means of the three qualities, and by mixture, by modification, as water; for different objects are diversified by influence of the several qualities respectively."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/17",
+      "url": "https://www.siva.sh/sankhya-karika/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "सङ्घातपरार्थत्वात्, त्रिगुणादिविपर्ययादधिष्ठानात् ।\nपुरुषोऽस्ति भोक्तृभावात्कैवल्यार्थं प्रवृत्तेश्च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Spirit exists (as distinct from matter), since collocations serve a purpose of some (being) other than themselves, since this other must be the reverse of (what is composed of) the three constituents and so on, since there must be control (of the collocations), since there must be an enjoyer, and since there is activity for the purpose of release (from three-fold misery)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/18",
+      "url": "https://www.siva.sh/sankhya-karika/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "जननमरणकरणानां प्रतिनियमादयुगपत्प्रवृत्तेश्च ।\nपुरुषबहुत्वं सिद्धं त्रैगुण्यविपर्ययाच्चैव ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The plurality of Spirits certainly follows from the distributive (nature of the) incidence of birth and death and of (the endowment of) the instruments (of cognition and action), from (bodies) engaging in action, not all at the same time, and also from differences in (the proportion of) the three constituents (in different entities, like sages, ordinary mortals and beast)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/19",
+      "url": "https://www.siva.sh/sankhya-karika/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "तस्माच्च विपर्यासात्सिद्धं साक्षित्वमस्य पुरुषस्य ।\nकैवल्यं माध्यस्थ्यं द्रष्टृत्वमकर्तृभावश्च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "And from the contrast with that (which is composed of the three constituents etc.) there follows for the Spirit, the character of being a witness, freedom (from misery), neutrality, percipience and non-agency."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/20",
+      "url": "https://www.siva.sh/sankhya-karika/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "तस्मात्तत्संयोगादचेतनं चेतनावदिव लिङ्गम् ।\nगुणकर्तृत्वेऽपि तथा कर्तेव भवत्युदासीनः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hence, from their association, the non-intelligent liṅga (comprising the intellect, individuation etc.) becomes intelligent, as it were; and so too, though agency is of the constituents, the indifferent one (the Spirit) becomes agent, as it were."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/21",
+      "url": "https://www.siva.sh/sankhya-karika/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "पुरुषस्य दर्शनार्थं कैवल्यार्थं तथा प्रधानस्य ।\nपङ्ग्वन्धवदुभयोरपि संयोगस्तत्कृतः सर्गः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The association of the two, which is like that of a lame man and a blind one, is for the (dual) purpose of Primal Nature being contemplated by the Spirit, and the release of the Spirit (from three-fold misery); from this (association) creation proceeds."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/22",
+      "url": "https://www.siva.sh/sankhya-karika/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "प्रकृतेर्महांस्ततोऽहङ्कारस्तस्माद्गणश्च षोडशकः ।\nतस्मादपि षोडशकात्पञ्चभ्यः पञ्च भूतानि ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From Primal Nature proceeds the Great One (intellect), thence individuation, thence the aggregate of the sixteen and from five out of these sixteen, the five gross elements."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/23",
+      "url": "https://www.siva.sh/sankhya-karika/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "अध्यवसायो बुद्धिर्धर्मो ज्ञानं विराग ऐश्वर्यम् ।\nसात्त्विकमेतद्रूपं तामसमस्माद्विपर्यस्तम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Intellect is determinative. Virtue, wisdom, non-attachment, and the possession of lordly powers constitute its sāttvika form (i.e., its form when the constituent Sattva, goodness, predominates); the reverse of these are of its tāmasa form (i.e., of its nature, when Tamas, darkness, preponderates)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/24",
+      "url": "https://www.siva.sh/sankhya-karika/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "अभिमानोऽहङ्कारः, तस्माद्द्विविधः प्रवर्तते सर्गः ।\nएकादशकश्च गणस्तन्मात्रः पञ्चकश्चैव ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Individuation is conceit (in the ego). Therefrom, creation proceeds in two ways, as the eleven-fold aggregate, and as the five-fold subtle elements."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/25",
+      "url": "https://www.siva.sh/sankhya-karika/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "सात्त्विक एकादशकः प्रवर्तते वैकृतादहङ्कारात् ।\nभूतादेस्तन्मात्रः, स तामसः, तैजसादुभयम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From that form of individuation (which is known as) Vaikṛta proceeds the eleven-fold aggregate (of indriyas) characterised by Sattva; the subtle elements (proceed) from (that form known as) Bhūtādi; it is of the nature of Tamas (darkness); both (proceed) from (that form of individuation known as) Taijasa."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/26",
+      "url": "https://www.siva.sh/sankhya-karika/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "बुद्धीन्द्रियाणि चक्षुः श्रोत्रघ्राणरसनत्वगाख्यानि ।\nवाक्पाणिपादपायूपस्थान् कर्मेन्द्रियाण्याहुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Eye, ear, nose, tongue and skin are called organs of cognition; voice, hands, feet, and the organs of excretion and generation are said to be the organs of action."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/27",
+      "url": "https://www.siva.sh/sankhya-karika/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "उभयात्मकमत्र मनः सङ्कल्पकमिन्द्रियं च साधर्म्यात् ।\nगुणपरिणामविशेषान्नानात्वं बाह्यभेदाश्च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among these, the mind is of the nature of both (organs, cognitive and active); it is explicative; it is also an indriya because of community of nature (with other indriyas); from specific modifications of the constituents proceed diversity, (as do) differences of external form."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/28",
+      "url": "https://www.siva.sh/sankhya-karika/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "शब्दादिषु पञ्चानामालोचनमात्रमिष्यते वृत्तिः ।\nवचनादानविहरणोत्सर्गानन्दाश्च पञ्चानाम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bare awareness, in respect of sound etc., is acknowledged to be the function of the five (organs of cognition), while of the five (organs of action, the functions are) speech, grasping, motion, excretion and sexual enjoyment."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/29",
+      "url": "https://www.siva.sh/sankhya-karika/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "स्वालक्षण्यं वृत्तिस्त्रयस्य सैषा भवत्यसामान्या ।\nसामान्यकरणवृत्तिः प्राणाद्या वायवः पञ्च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "What is definitive (of each) of the three, is the function (of each); this is not common (to all); the (circulation of the) five vital airs, i.e., prāṇa and the rest, is the common function of the (internal) organs."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/30",
+      "url": "https://www.siva.sh/sankhya-karika/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "युगपच्चतुष्टयस्य तु वृत्तिः क्रमशश्च तस्य निर्दिष्टा ।\nदृष्टे तथाप्यदृष्टे त्रयस्य तत्पूर्विका वृत्तिः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of what is present to perception, the functioning of the four (the three internal organs and an organ of the outer sense) is said to be either simultaneous or successive; so, too, in the case of what is not present to perception, (where) the functioning of the three (internal organs) is preceded by that (viz., cognition of what is present to perception)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/31",
+      "url": "https://www.siva.sh/sankhya-karika/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "स्वां स्वां प्रतिपद्यन्ते परस्पराकूतहेतुकां वृत्तिम् ।\nपुरुषार्थ एव हेतुर्न केनचित्कार्यते करणम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(The organs, external and internal) discharge their respective functions, prompted by mutual impulsion; the goal of the Spirit is alone the cause; by nothing else is any instrument actuated."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/32",
+      "url": "https://www.siva.sh/sankhya-karika/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "करणं त्रयोदशविधम्, तदाहरणधारणप्रकाशकरम् ।\nकार्यं च तस्य दशधाहार्यं धार्यं प्रकाश्यं च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Instruments are of thirteen varieties; they function by grasping, sustaining and disclosing; their objects (which are of the nature of) what is grasped, sustained or disclosed are ten-fold."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/33",
+      "url": "https://www.siva.sh/sankhya-karika/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "अन्तः करणं त्रिविधम्, दशधा बाह्यं त्रयस्य विषयाख्यम् ।\nसाम्प्रतकालं बाह्यं त्रिकालमाभ्यन्तरं करणम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The internal organ is of three kinds; the external (organs) which make known objects to (those) three, are ten-fold; the external (organ functions) in the present; an internal organ (functions in respect of all) three times."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/34",
+      "url": "https://www.siva.sh/sankhya-karika/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "बुद्धीन्द्रियाणि तेषां पञ्च विशेषाविशेषविषयाणि ।\nवाग्भवति शब्दविषया शेषाणि तु पञ्चविषयाणि ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of these, the five organs of cognition have objects, specific and non-specific (i.e., gross and subtle); speech has sound (alone) for its object; as for the rest (of the organs of action), they have the five for their objects."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/35",
+      "url": "https://www.siva.sh/sankhya-karika/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "सान्तःकरणा बुद्धिः सर्वं विषयमवगाहते यस्मात् ।\nतस्मात् त्रिविधं करणं द्वारि, द्वाराणि शेषाणि ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For the reason that the intellect with the (other) internal organs ascertains (the nature of) all objects (of sense), the internal organs are the principal (ones), while the rest (of the organs) are the entrances (thereto)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/36",
+      "url": "https://www.siva.sh/sankhya-karika/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "एते प्रदीपकल्पाः परस्परविलक्षणा गुणविशेषाः ।\nकृत्स्नं पुरुषस्यार्थं प्रकाश्य बुद्धौ प्रयच्छन्ति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(The external organs, the manas and the ahaṅkāra) these mutually distinct specifications of the (three) constituents, comparable (in their functioning) to a lamp, disclosing the goal of the Spirit in its entirety, present it to the intellect."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/37",
+      "url": "https://www.siva.sh/sankhya-karika/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "सर्वं प्रत्युपभोगं यस्मात्पुरुषस्य साधयति बुद्धिः ।\nसैव च विशिनष्टि पुनः प्रधानपुरुषान्तरं सूक्ष्मम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(The material worked up by the other organs is presented to the intellect) for the reason that the intellect brings about the enjoyment of the Spirit in respect of all (things) and it is that (intellect) itself, which, further, reveals the subtle difference between Primal Nature and Spirit."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/38",
+      "url": "https://www.siva.sh/sankhya-karika/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "तन्मात्राण्यविशेषाः, तेभ्यो भूतानि पञ्च पञ्चभ्यः ।\nएते स्मृता विशेषाः, शान्ता घोराश्च मूढाश्च ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The subtle elements are non-specific; from those five (proceed) the five gross elements; these are known as specific, (being variously) tranquil, terrific and delusive."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/39",
+      "url": "https://www.siva.sh/sankhya-karika/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "सूक्ष्मा मातापितृजाः सहप्रभूतैस्त्रिधा विशेषाः स्युः ।\nसूक्ष्मास्तेषां नियताः, मातापितृजा निवर्तन्ते ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The specific is three-fold, as subtle (bodies), as (gross bodies) born of parents, and as the great elements. Of these, the subtle (bodies) are constant, (while bodies) born of parents perish."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/40",
+      "url": "https://www.siva.sh/sankhya-karika/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "पूर्वोत्पन्नमसक्तं नियतं महदादिसूक्ष्मपर्यन्तम् ।\nसंसरति निरुपभोगं भावैरधिवासितं लिङ्गम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The subtle body, formed primevally, unimpeded, constant, composed of intellect and the rest down to the subtle elements, incapable of enjoyment, migrates, (because of) being endowed with dispositions."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/41",
+      "url": "https://www.siva.sh/sankhya-karika/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "चित्रं यथाश्रयमृते स्थाण्वादिभ्यो विना यथा छाया ।\nतद्वद्विना विशेषैर्न तिष्ठति निराश्रयं लिङ्गम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Just as a picture does not exist without a subtrate, or a shadow without a post or the like, so too the cognitive apparatus (intellect, etc.,) does not subsist supportless, without what is specific (i.e., a subtle body)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/42",
+      "url": "https://www.siva.sh/sankhya-karika/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "पुरुषार्थहेतुकमिदं निमित्तनैमित्तिकप्रसङ्गेन ।\nप्रकृतेर्विभुत्वयोगान्नटवद्व्यवतिष्ठते लिङ्गम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The subtle body prompted by the goal of the Spirit performs (its part) like a player, through (its) connection with means and (their) results, being united to the might of Primal Nature."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/43",
+      "url": "https://www.siva.sh/sankhya-karika/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "सांसिद्धिकाश्च भावाः प्राकृतिका वैकृताश्च धर्माद्याः ।\nदृष्टाः करणाश्रयिणः कार्याश्रयिणश्च कललाद्याः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Virtue and the rest, both as primary connate dispositions, and as acquired ones, are seen to be dependent on the instruments (i.e., intellect, etc.); (while) the embryo and the rest are dependent on the effected (i.e., the body)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/44",
+      "url": "https://www.siva.sh/sankhya-karika/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "धर्मेण गमनमूर्ध्वं, गमनमधस्ताद्भवत्यधर्मेण ।\nज्ञानेन चापवर्गो विपर्ययादिष्यते बन्धः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Through virtue (comes about) departure upwards, and through vice departure down below; through wisdom is release (acquired), and bondage through ignorance."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/45",
+      "url": "https://www.siva.sh/sankhya-karika/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "वैराग्यात् प्रकृतिलयः, संसारो भवति राजसाद्रागात् ।\nऐश्वर्यादविघातः, विपर्ययात्तद्विपर्यासः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From non-attachment (results) merger in Primal Nature, migration from passionate attachment; from power (comes about) non-obstruction, and the opposite thereof, from the contrary."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/46",
+      "url": "https://www.siva.sh/sankhya-karika/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "एष प्रत्ययसर्गो विपर्ययाशक्तितुष्टिसिद्ध्याख्यः ।\nगुणवैषम्यविमर्दात्, तस्य च भेदास्तु पञ्चाशत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This (aggregate of sixteen—eight causes and eight effects, mentioned in the last two verses) is a creation of the intellect, and is distinguished as Ignorance, Infirmity, Complacency, and Attainment. (Their) varieties due to the suppression of one or more of the constituents, because of their relative inequalities (in strength), are fifty in number."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/47",
+      "url": "https://www.siva.sh/sankhya-karika/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "पञ्च विपर्ययभेदा भवन्त्यशक्तिश्च करणवैकल्यात् ।\nअष्टाविंशतिभेदा तुष्टिर्नवधाष्टधा सिद्धिः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Five are the varieties of Ignorance; the varieties of Infirmity due to organic defect are twenty-eight; Complacency is nine-fold, (and) Attainment eight-fold."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/48",
+      "url": "https://www.siva.sh/sankhya-karika/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "भेदस्तमसोऽष्टविधः, मोहस्य च, दशविधो महामोहः ।\nतामिस्रोऽष्टादशधा, तथा भवत्यन्धतामिस्रः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The varieties of obscurity are eight-fold, as also of delusion; those of extreme delusion are of ten kinds; gloom is eighteen-fold, (and) so is utter darkness."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/49",
+      "url": "https://www.siva.sh/sankhya-karika/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "एकादशेन्द्रियवधाः सह बुद्धिवधैरशक्तिरुद्दिष्टा ।\nसप्तदश वधा बुद्धेर्विपर्ययात्तुष्टिसिद्धीनाम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Injuries to the eleven organs along with the injuries to the intellect are declared to constitute Infirmity; the injuries to the intellect are seventeen resulting from the failure of (the nine-fold) Complacency and (the eight-fold) Attainment."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/50",
+      "url": "https://www.siva.sh/sankhya-karika/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "आध्यात्मिकाश्चतस्रः प्रकृत्युपादानकालभाग्याख्याः ।\nबाह्या विषयोपरमात् पञ्च, नव तुष्टयोऽभिमताः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The four concerning self—termed Nature, Means, Time and Luck,—and the five external (ones) due to turning away from the objects of sense—(these) are considered to be the nine (forms of) Complacency."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/51",
+      "url": "https://www.siva.sh/sankhya-karika/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "ऊहः शब्दोऽध्ययनं दुःखविघातास्त्रयः सुहृत्प्राप्तिः ।\nदानं च सिद्धयोऽष्टौ, सिद्धेः पूर्वोऽङ्कुशस्त्रिविधः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The eight attainments are the (proper) use of reasoning, oral instruction (from a teacher), study, the three-fold suppression of (the three kinds of) misery, the intercourse of friends, and purity; those (mentioned) before (viz., Ignorance, Infirmity and Complacency) are the three-fold curb on Attainment."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/52",
+      "url": "https://www.siva.sh/sankhya-karika/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "न विना भावैर्लिङ्गं न विना लिङ्गेन भावनिर्वृत्तिः ।\nलिङ्गाख्यो भावाख्यः तस्माद्द्विविधः प्रवर्तते सर्गः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Without dispositions (there would be) no subtle elements, without the subtle elements (there would be) no development of dispositions. Hence, creation proceeds in two ways—elemental and intellectual."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/53",
+      "url": "https://www.siva.sh/sankhya-karika/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "अष्टविकल्पो दैवस्तैर्यग्योनश्च पञ्चधा भवति ।\nमानुषकश्चैकविधः समासतो भौतिकः सर्गः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The divine (order) is of eight kinds; the sub-human creation is five-fold; the human order is of one variety; such, in brief, is the elemental creation."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/54",
+      "url": "https://www.siva.sh/sankhya-karika/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "ऊर्ध्वं सत्त्वविशालस्तमोविशालश्च मूलतः सर्गः ।\nमध्ये रजोविशालो ब्रह्मादिस्तम्बपर्यन्तः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the worlds above, there is predominance of Sattva (goodness); in (the sphere of) the lower order of creation, Tamas (darkness) predominates; in the middle, Rajas (passion) predominates; (this is so) from Brahmā down to a blade of grass."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/55",
+      "url": "https://www.siva.sh/sankhya-karika/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "तत्र जरामरणकृतं दुःखं प्राप्नोति चेतनः पुरुषः ।\nलिङ्गस्याविनिवृत्तेस्तस्माद्दुःखं स्वभावेन ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The intelligent being, the dweller in the (subtle) body, attains there the misery consequent on decay and death, until his deliverance from the (subtle) body; hence misery is of the nature of things."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/56",
+      "url": "https://www.siva.sh/sankhya-karika/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "इत्येष प्रकृतिकृतो महदादिविशेषभूतपर्यन्तः ।\nप्रतिपुरुषविमोक्षार्थं स्वार्थ इव परार्थ आरम्भः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This creation, from intellect down to the gross elements is brought about by Primal Nature, to the end of the release of each Spirit; (this is done) for another’s benefit, as if it were for her own (benefit)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/57",
+      "url": "https://www.siva.sh/sankhya-karika/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "वत्सविवृद्धिनिमित्तं क्षीरस्य यथा प्रवृत्तिरज्ञस्य ।\nपुरुषविमोक्षनिमित्तं तथा प्रवृत्तिः प्रधानस्य ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As non-intelligent milk functions for the nourishment of the calf, even so does Primal Nature function for the liberation of the Spirit."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/58",
+      "url": "https://www.siva.sh/sankhya-karika/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "औत्सुक्यनिवृत्त्यर्थं यथा क्रियासु प्रवर्तते लोकः ।\nपुरुषस्य विमोक्षार्थं प्रवर्तते तद्वदव्यक्तम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Just as (in) the world (one) undertakes action in order to be rid of desire (by satisfying it), even so does the unevolved function for the release of the Spirit."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/59",
+      "url": "https://www.siva.sh/sankhya-karika/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "रङ्गस्य दर्शयित्वा निवर्तते नर्तकी यथा नृत्यात् ।\nपुरुषस्य तथात्मानं प्रकाश्य विनिवर्तते प्रकृतिः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As a dancer desists from dancing, having exhibited herself to the audience, so does Primal Nature desist, having exhibited herself to the Spirit."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/60",
+      "url": "https://www.siva.sh/sankhya-karika/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "नानाविधैरुपायैरुपकारिण्यनुपकारिणः पुंसः ।\nगुणवत्यगुणस्य सतस्तस्यार्थमपार्थकं चरति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "She, who, being endowed with the constituents (Sattva etc.), helps in manifold ways the Spirit, that, being without the constituents, does not requite her, functions for the latter, without any benefit (to herself)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/61",
+      "url": "https://www.siva.sh/sankhya-karika/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "प्रकृतेः सुकुमारतरं न किञ्चिदस्तीति मे मतिर्भवति ।\nया दृष्टास्मीति पुनर्न दर्शनमुपैति पुरुषस्य ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is my belief that there is not any other being more bashful than Primal Nature, who because (of the realisation) “I have been seen” never again comes into the view of the Spirit."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/62",
+      "url": "https://www.siva.sh/sankhya-karika/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "तस्मान्न बध्यतेऽद्धा न मुच्यते नापि संसरति कश्चित् ।\nसंसरति बध्यते मुच्यते च नानाश्रया प्रकृतिः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of a certainty, therefore, not any (Spirit) is bound or liberated, nor (does any) migrate; it is Primal Nature, abiding in manifold forms, that is bound, is liberated and migrates."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/63",
+      "url": "https://www.siva.sh/sankhya-karika/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "रूपैः सप्तभिरेव तु बध्नात्यात्मानमात्मना प्रकृतिः ।\nसैव च पुरुषार्थं प्रति विमोचयत्येकरूपेण ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Primal Nature binds herself by herself through the seven forms (i.e., dispositions); she herself through one form (i.e., disposition) releases herself for the benefit of the Spirit."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/64",
+      "url": "https://www.siva.sh/sankhya-karika/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "एवं तत्त्वाभ्यासान्नास्मि न मे नाहमित्यपरिशेषम् ।\nअविपर्ययाद्विशुद्धं केवलमुत्पद्यते ज्ञानम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, from the repeated study of the truth, there results that wisdom “I do not exist, naught is mine, I am not” which leaves no residue (to be known), is pure, being free from Ignorance, and is absolute."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/65",
+      "url": "https://www.siva.sh/sankhya-karika/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "तेन निवृत्तप्रसवामर्थवशात् सप्तरूपविनिवृत्ताम् ।\nप्रकृतिं पश्यति पुरुषः प्रेक्षकवदवस्थितः स्वच्छः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thereby does the pure Spirit, resting like a spectator, perceive Primal Nature which has ceased to be productive, and, because of the power of discriminative knowledge, has turned back from the seven forms (dispositions)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/66",
+      "url": "https://www.siva.sh/sankhya-karika/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "दृष्टा मयेत्युपेक्षक एकः, दृष्टाहमित्युपरमत्यन्या ।\nसति संयोगेऽपि तयोः प्रयोजनं नास्ति सर्गस्य ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“She has been seen by me,” (says) one (and is) indifferent; “I have been seen,” (says) the other (and desists (from evolution); though there be conjunction of these, there is no prompting to (further) creation."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/67",
+      "url": "https://www.siva.sh/sankhya-karika/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "सम्यग्ज्ञानाधिगमाद् धर्मादीनामकारणप्राप्तौ ।\nतिष्ठति संस्कारवशात्, चक्रभ्रमिवद् धृतशरीरः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Virtue and the rest having ceased to function as causes, because of the attainment of perfect wisdom, (the Spirit) remains invested with the body, because of the force of past impressions, like the whirl of the (potter’s) wheel (which persists for a while by virtue of the momentum imparted by a prior impulse)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/68",
+      "url": "https://www.siva.sh/sankhya-karika/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "प्राप्ते शरीरभेदे चरितार्थत्वात् प्रधानविनिवृत्तौ ।\nऐकान्तिकमात्यन्तिकमुभयं कैवल्यमाप्नोति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Primal Nature, her object accomplished, ceasing to be active, (the Spirit) on obtaining separation from the body, attains release (which is) both certain and final."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/69",
+      "url": "https://www.siva.sh/sankhya-karika/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "पुरुषार्थज्ञानमिदं गुह्यं परमर्षिणा समाख्यातम् ।\nस्थित्युत्पत्तिप्रलयाश्चिन्त्यन्ते यत्र भूतानाम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This abstruse doctrine (which is) accessory to the attainment of the goal of the Spirit, (and) wherein are considered the existence, origin, and dissolution of beings, has been fully expounded by the Great Sage (Kapila)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/70",
+      "url": "https://www.siva.sh/sankhya-karika/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "एतत् पवित्रमग्र्यं मुनिरासुरयेऽनुकम्पया प्रददौ ।\nआसुरिरपि पञ्चशिखाय, तेन च बहुधा कृतं तन्त्रम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This supreme purifying (knowledge), the sage first handed on, in compassion, to Āsuri; Āsuri (passed it on) to Pañcaśikha; by him the doctrine was elaborated."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/71",
+      "url": "https://www.siva.sh/sankhya-karika/71",
+      "position": 71,
+      "inLanguage": "sa",
+      "text": "शिष्यपरम्परयागतमीश्वरकृष्णेन चैतदार्याभिः ।\nसंक्षिप्तमार्यमतिना सम्यग्विज्ञाय सिद्धान्तम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This which was handed down through a succession of pupils has been compendiously set down in Āryā metre, (after) fully comprehending the final doctrine, by Īśvara Kṛṣṇa, whose intellect had approximated to the truth."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/72",
+      "url": "https://www.siva.sh/sankhya-karika/72",
+      "position": 72,
+      "inLanguage": "sa",
+      "text": "सप्तत्यां किल येऽर्थास्तेऽर्थाः कृत्स्नस्य षष्टितन्त्रस्य ।\nआख्यायिकाविरहिताः परवादविवर्जिताश्चापि ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The subjects of the seventy verses are, verily, those of the entire science of sixty topics, exclusive of illustrative tales and omitting also the discussion of rival views."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sankhya-karika/73",
+      "url": "https://www.siva.sh/sankhya-karika/73",
+      "position": 73,
+      "inLanguage": "sa",
+      "text": "तस्मात्समासदृष्टं शास्त्रमिदं नार्थतश्च परिहीणम् ।\nतन्त्रस्य च बृहन्मूर्तेर्दर्पणसंक्रान्तमिव बिम्बम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hence this briefly expounded śāstra is not defective in respect of content, and is, as it were, an image, reflected in a mirror, of the huge proportions of the (Ṣaṣṭi-) tantra."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/sankhya-karika"
+      }
+    }
+  ]
+}

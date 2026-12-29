@@ -1,0 +1,872 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2",
+  "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2",
+  "lite:kind": "chapter",
+  "position": 2,
+  "name": "Raktapitta Chikitsitam Adhyaya (Treatment of bleeding diseases)",
+  "alternativeHeadline": "रक्तपित्तचिकित्सिताध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana"
+  },
+  "lite:totalVerses": 50,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/1",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ऊर्ध्वगं बलिनोऽवेगमेकदोषानुगं नवम् ।\nरक्तपित्तं सुखे काले साधयेन्निरुपद्रवम् ॥ १ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Raktapitta which is of upward direction (bleeding from the upper parts of the body such as nose, mouth, ears), seen in a strong person, with nil or mild bouts (of bleeding), produced by only one Dosha, of recent onset, appearing at a favorable time and having no complications (secondary affections) should be treated."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/2",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "अधोगं यापयेद्रक्तं यच्च दोषद्वयानुगम् ।\nशान्तं शान्तं पुनः कुप्यन्मार्गान्मार्गान्तरं च यत् ॥ २ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Raktha which bleeds in downward direction (bleeding from the urethra, rectum, and Vagina), that produced by two Doshas, recurring often after subsiding, and changing from one channel (site) to other, frequently, should be controlled."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/3",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अतिप्रवृत्तं मन्दाग्नेस्त्रिदोषं द्विपथं त्यजेत् । ज्ञात्वा निदानमयनं मलावनुबलौ बलम् ॥ ३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That which bleeds heavily, found in a person who has poor digestion strength, produced by all the three Doshas and that manifesting in both upward and downward directions should be rejected. Having clearly determined the cause, direction, the mala (chief causative Dosha), anubala (secondary Doshas), the strength of the patient and the disease,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/4",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "देशकालाद्यवस्थां च रक्तपित्ते प्रयोजयेत् ।\nलङ्घनं बृंहणं वाऽऽदौ शोधनं शमनं तथा ॥ ४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "habitat of the patient, afflicted organs in the body, duration of the disease, season etc. based on the stage of Rakta Pitta, treatment of raktapitta should be commenced either with Langhana (lightening therapies) and Brimhana (stoutening therapies) or Sodhana (purification therapies) and samana (Palliative therapies)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/5",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "सन्तर्पणोत्थं बलिनो बहुदोषस्य साधयेत् ।\nऊर्ध्वभागं विरेकेण वमनेन त्वधोगतम् ॥ ५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Raktapitta which is produced by Santarpana (over nourishment), in a strong person, caused by many Doshas should be treated by Vireka (purgation therapy) if it is of upward direction and by Vamana (emesis therapy) if it is of downward direction"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/6",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "शमनैर्बृंहणैश्चान्यल्लङ्घ्यबृंह्यानवेक्ष्य च । ऊर्ध्वं प्रवृत्ते शमनौ रसौ तिक्तकषायकौ ॥ ६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or by Samana (Palliative) and Bramhana (stoutening, nourishing therapies), after finding out whether the patient is fit for langhana and brimhana therapies.. When it is of upward direction, administration of palliative therapies with herbs having samana (mitigating the Dosha) with bitter and astringent tastes,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/7",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "उपवासश्च निःशुण्ठीषडङ्गोदकपायिनः ।\nअधोगे रक्तपित्ते तु बृंहणो मधुरो रसः ॥ ७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "fasting and drinking sadangodaka, devoid of Zingiber officinale should be adhered to; in case of downward direction, it should be treated with the use of sweet tasting herbs which are nourishing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/8",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "ऊर्ध्वगे तर्पणं योज्यं प्राक्च पेया त्वधोगते । अश्नतो बलिनोऽशुद्धं न धार्यं तद्धि रोगकृत् ॥ ८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Use of Tarpana and Peya in Raktapitta\n:\nIn case of upward direction, tarpana should be given first (as food) and in case of downward direction, peya should be given first. If the patient is eating well and if she is strong, the impure blood (that is flowing out) should not be stopped; "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/9",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "धारयेदन्यथा शीघ्रमग्निवच्छीघ्रकारि तत् । त्रिवृच्छ्यामाकषायेण कल्केन च सशर्करम् ॥ ९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "if done so, it is going to produce disease. If otherwise, (patient not eating well and is weak) it (bleeding) should be stopped soon, as it is going kill the patient, quickly, just like the fire. A Lehya (confection) should be prepared as per produce with the decoction and paste of trivrt (Operculina turpethum) and syama (variety of Operculina turpethum) mixed with sugar."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/10",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "साधयेद्विधिवल्लेहं लिह्यात्पाणितलं ततः ।\nत्रिवृता त्रिफला श्यामा पिप्पली शर्करा मधु ॥ १० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It should be licked one panitala (karsa) per dose. A modaka (large sized tablet) prepared from Operculina turpethum fruits of Terminalia chebula, Terminalia bellirica and Emblica officinalis variety of Operculina turpethum Piper longum along with sugar and honey cures Raktapitta caused by all the Doshas of the upward direction, dropsy and fever."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/11",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "मोदकः सन्निपातोर्ध्वरक्तशोफज्वरापहः ।\nत्रिवृत् समसिता तद्वत्पिप्पलीपादसंयुता ॥ ११ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly the bolus prepared with equal quantities of trivirt (Operculina turpethum) and sita (sugar) and one fourth part of the Pippali (Piper longum)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/12",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "वमनं फलसंयुक्तं तर्पणं ससितामधु ।\nससितं वा जलं क्षौद्रयुक्तं वा मधुकोदकम् ॥ १२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vamana – emesis therapy done with powder of Randia dumetorum, added with sugar and honey should be used. It also acts as Tarpana – provides calming nourishment. Followed by drinking either sugar water, honey water, or water boiled with Glycyrrhiza glabra,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/13",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "क्षीरं वा रसमिक्षोर्वा शुद्धस्यानन्तरो विधिः ।\nयथास्वं मन्थपेयादिः प्रयोज्यो रक्षता बलम् ॥ १३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "milk or sugarcane juice. After purification therapies, the regimen of these therapies, such as drinking peya etc. (liquid foods) should be adhered to, protecting the strength of the patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/14",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "मन्थो ज्वरोक्तो द्राक्षादिः पित्तघ्नैर्वा फलैः कृतः । मधुखर्जूरमृद्वीकापरूषकसिताम्भसा ॥ १४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Draksadi Mantha mentioned in the treatment of fever (vide, chapter 1/55-58) or that prepared from fruits which mitigate pitta (should be used). Mantha (fruit squash) or Pancasara (sweet syrup) prepared with prepared from honey, Phoenix dactylifera, Vitis vinifera, Grewia asiatica, sugar and water,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/15",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "मन्थो वा पञ्चसारेण सघृतैर्लाजसक्तुभिः ।\nदाडिमामलकाम्लो वा मन्दाग्न्यम्लाभिलाषिणाम् ॥ १५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "added with Ghrta (ghee) and Lajasaktu (flour of fried paddy) may be used; for those who have poor digestion and desire sour taste, mantha prepared from Punica granatum, and Emblica officinalis which is sour (is"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/16",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "कमलोत्पलकिञ्जल्कपृश्निपर्णीप्रियङ्गुकाः ।\nउशीरं शबरं लोध्रं शृङ्गवेरं कुचन्दनम् ॥ १६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Filaments of Nelumbo nucifera, Nymphaea stellata, Uraria picta, Callicarpa macrophylla, Ushira (Vetiveria zizanioides), Variety of Santalum album, Symplocos racemosa, Zingiber officinale, Pterocarpus santalinus,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/17",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "ह्रीवेरं धातकीपुष्पं बिल्वमध्यं दुरालभा ।\nअर्धार्धैर्विहिताः पेया वक्ष्यन्ते पादयौगिकाः ॥ १७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pavonia odorata, flowers of Woodfordia fruticosa, fruit pulp of Aegle marmelos, Fagonia cretica. Herbal drink prepared from herbs in these half verses and next quarter-verses should be made use of (in adhogaraktapitta - downward bleeding)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/18",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "भूनिम्बसेव्यजलदा मसूराः पृश्निपर्ण्यपि ।\nविदारिगन्धा मुद्गाश्च बला सर्पिर्हरेणुकाः ॥ १८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Andrographis paniculata, Vetiveria zizanioides, Cyperus rotundus, Lens culinaris and Uraria picta, Pueraria tuberosa, Vigna radiata, Sida cordifolia, ghee, Pisum sativum."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/19",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "जाङ्गलानि च मांसानि शीतवीर्याणि साधयेत् ।\nपृथक् पृथग्जले तेषां यवागूः कल्पयेद्रसे ॥ १९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Meat of animals of desert-like region which are cold in potency should be processed separately in water with herbs mentioned above and from juice (meat soup), Yavagu (gruel) should be prepared."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/20",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "शीताः सशर्कराक्षौद्रास्तद्वन्मांसरसानपि ।\nईषदम्लाननम्लान् वा घृतभृष्टान् सशर्करान् ॥ २० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It should be cooled and added with sugar and honey (and used) or meat juice (soup) with slight sour taste or not having sour taste, fried in ghee and added with sugar (may be used)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/21",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "शूकशिम्बीभवं धान्यं रक्ते शाकं च शस्यते ।\nअन्नस्वरूपविज्ञाने यदुक्तं लघुशीतलम् ॥ २१ ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Grains with spike, legumes (pulses) and vegetables which are easily digestible and cold (in potency) mentioned in annasvarupaVijnana (chapter of sutrasthana) are best suited for Raktapitta (bleeding disease)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/22",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "पूर्वोक्तमम्बु पानीयं पञ्चमूलेन वा शृतम् ।\nलघुना शृतशीतं वा मध्वम्भो वा फलाम्बु वा ॥ २२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "drink mentioned earlier (sadangapaniya without sunthi), water processed with pancamula (five greater roots), water boiled and cooled and made light, or honey water or syrup of fruits (any one of these) should be used for drinking."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/23",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "शशः सवास्तुकः शस्तो विबन्धे तित्तिरिः पुनः ।\nउदुम्बरस्य निर्यूहे साधितो मारुतेऽधिके ॥ २३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Rabbit meat along with Vastuka (saka) – Chenopodium ambrosioides is beneficial when there is constipation, meat of black partridge boiled with decoction of Ficus racemosa is beneficial when there is predominance of vata. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/24",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "प्लक्षस्य बर्हिणस्तद्वन्न्यग्रोधस्य च कुक्कुटः । यत् किञ्चिद्रक्तपित्तस्य निदानं तच्च वर्जयेत् ॥ २४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " And similarly the meat of peacock boiled in the decoction of Ficus lacor and the poultry meat, boiled in the decoction of Ficus benghalensis.\nAvoidance of causes of Raktapitta\n\n:\nAny causative factor related to – Raktapitta (bleeding disease) should be avoided."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/25",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "वासारसेन फलिनीमृल्लोध्राञ्जनमाक्षिकम् ।\nपित्तासृक् शमयेत्पीतं निर्यासो वाटरूषकात् ॥ २५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Fresh juice of Adhatoda vasica mixed with powder of Callicarpa macrophylla, special type of mud found in Saurashtra, Symplocos racemosa, Berberis aristata, and honey alleviates bleeding diseases (Raktapitta); or fresh juice of atarusaka (Adhatoda vasica)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/26",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "शर्करामधुसंयुक्तः केवलो वा शृतोऽपि वा ।\nवृषः सद्यो जयत्यस्रं स ह्यस्य परमौषधम् ॥ २६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "either mixed with sugar and honey or alone or decoction of Adhatoda vasica cures Raktapitta immediately. Adhatoda vasica is it’s (of Raktapitta) best medicine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/27",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "पटोलमालतीनिम्बचन्दनद्वयपद्मकम् ।\nलोध्रो वृषस्तण्डुलीयः कृष्णा मृन्मदयन्तिका ॥ २७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The following decoctions of herbs added with honey and sugar cure bleeding disease:\na. Trichosanthes dioica, Aganosma heynei, Azadirachta indica, Santalum album & Pterocarpus santalinus and Prunus cerasoides.\nb. Symplocos racemosa, Adhatoda vasica, Amaranthus viridis, black mud and Lawsonia inermis."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/28",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "शतावरी गोपकन्या काकोल्यौ मधुयष्टिका ।\nरक्तपित्तहराः क्वाथास्त्रयः समधुशर्कराः ॥ २८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "c. Shatavari (Asparagus racemosus), Gopakanya (Hemidesmus indicus), Lilium polyphyllum & Fritillaria roylei and Glycyrrhiza glabra. (These constitute the three decoctions mixed with honey and sugar to cure Raktapitta)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/29",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "पलाशवल्कक्वाथो वा सुशीतः शर्करान्वितः ।\nलिह्याद्वा मधुसर्पिर्भ्यां गवाश्वशकृतो रसम् ॥ २९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Decoction of bark of Butea monosperma cooled and added with sugar should be consumed dung water of either cow or horse may be administered along with honey and ghee."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/30",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "सक्षौद्रं ग्रथिते रक्ते लिह्यात् पारावताच्छकृत् । अतिनिःस्रुतरक्तश्च क्षौद्रेण रुधिरं पिबेत् ॥ ३० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the blood (coming-out) is found clotted, the excreta of pigeon may be licked, mixing with honey. If there is excessive bleeding, then blood of animals of desert like regions should be administered mixed with honey"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/31",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "जाङ्गलं भक्षयेद्वाजमामं पित्तयुतं यकृत् । चन्दनोशीरजलदलाजमुद्गकणायवैः ॥ ३१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or the uncooked liver along with the bile of a goat may be eaten.\nAnya kalpa: Other recipes for raktapitta: Powder of Santalum album, Vetiveria zizanioides, Cyperus rotundus, puffed / parched rice, Vigna radiata, Piper longum and Hordeum vulgare"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/32",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "बलाजले पर्युषितैः कषायो रक्तपित्तहा ।  प्रसादश्चन्दनाम्भोजसेव्यमृद्भृष्टलोष्टजः ॥ ३२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "soaked in the decoction of bala (Sida cordifolia) (kept overnight) decoction is prepared cures bleeding disease. Essence (supernatant fluid of a solution) of chandana (Santalum album), ambhoja (Nelumbium speciosum), sevya (Vetiveria zizaniodes), earthen or clay lump made red after cooking in fire,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/33",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "सुशीतः ससिताक्षौद्रः शोणितातिप्रवृत्तिजित् । आपोथ्य वा नवे कुम्भे प्लावयेदिक्षुगण्डिकाः ॥ ३३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "cooled and mixed with sugar and honey controls profuse bleeding. Pieces of Saccharum officinarum are crushed a little and put into water kept in a new pot,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/34",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "स्थितं तद्गुप्तमाकाशे रात्रिं प्रातः स्रुतं जलम् ।\nमधुमद्विकचाम्भोजकृतोत्तंसं च तद्गुणम् ॥ ३४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "that pot containing crushed sugarcane is kept protected from insects, flies etc., in the open air for a night. Next morning, it is filtered, liquid is collected, mixed with honey, made fragrant with the well bloomed flower of Nelumbo nucifera and consumed; it acts likewise (stops heavy bleeding)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/35",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "ये च पित्तज्वरे चोक्ताः कषायास्तांश्च योजयेत् ।\nकषायैर्विविधैरेभिर्दीप्तेऽग्नौ विजिते कफे ॥ ३५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those decoctions described in the treatment of Pittajvara – may also be used (in this disease). With the help of different decoctions, when the digestive power is increased and kapha is controlled / diminished"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/36",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "रक्तपित्तं न चेच्छाम्येत्तत्र वातोल्बणे पयः ।\nयुञ्ज्याच्छागं शृतं तद्वद्गव्यं पञ्चगुणेऽम्भसि ॥ ३६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "but Vata is increased and bleeding is not mitigated, then goat milk should be boiled with five times of water (and reduced to its original quantity) should be consumed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/37",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "पञ्चमूलेन लघुना शृतं वा ससितामधु ।\nजीवकर्षभकद्राक्षाबलागोक्षुरनागरैः ॥ ३७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly, cow milk boiled with the herbs of laghu panccamula (roots of Desmodium gangeticum, Uraria picta, Tribulus terrestris, Solanum indicum and Solanum xanthocarpum) and mixed with Sugar and honey or milk boiled with Jivaka (Microstylis wallichii), (Rishabhaka) Malaxis acuminata, Vitis vinifera, Sida cordifolia, Tribulus terrestris and Zingiber officinale"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/38",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "पृथक् पृथक् शृतं क्षीरं सघृतं सितयाऽथवा ।\nगोकण्टकाभीरुशृतं पर्णिनीभिस्तथा पयः ॥ ३८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "each one boiled with ghee or sugar may be consumed. Milk boiled with Pedalium murex / Tribulus terrestris, and of Asparagus racemosus boiled with four Parnis (Desmodium gangeticum, Uraria picta, Vigna trilobata and Teramnus labialis),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/39",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "हन्त्याशु रक्तं सरुजं विशेषान् मूत्रमार्गगम् ।\nविण्मार्गगे विशेषेण हितं मोचरसेन तु ॥ ३९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "quickly relives the bleeding associated with Pain, especially bleeding through urinary passage. Milk boiled with mocarasa (Salmalia malabarica) is especially beneficial in bleeding from the rectum;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/40",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "वटप्ररोहैर्शुङ्गैर्वा शुण्ठ्युदीच्योत्पलैरपि ।\nरक्तातीसारदुर्नामचिकितषां चात्र कल्पयेत् ॥ ४० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or milk boiled with shoots and tender leaves of Vata (Ficus benghalensis) or that boiled with sunthi (Zingiber officinale), Pavonia odorata and Nymphaea stellate. The treatment prescribed for severe bleeding diarrhea may also be adopted in these diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/41",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "पीत्वा कषायान् पयसा भुञ्जीत पयसैव च ।\nकषाययोगैरेभिर्वा विपक्वं पाययेद्घृतम् ॥ ४१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After drinking decoction mixed with milk, the patient should eat his food with milk only. He should drink ghee cooked with the herbs mentioned for preparing decoctions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/42",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "समूलमस्तकं क्षुण्णं वृषमष्टगुणेऽम्भसि ।\nपक्त्वाष्टांशावशेषेण घृतं तेन विपाचयेत् ॥ ४२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Adhatoda vasica Plant with its roots and head (leaves) pounded is boiled in eight parts of water and decoction reduced to one-eight-part, medicated ghee is prepared from it using its own flowers as paste."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/43",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "तत्पुष्पगर्भं तच्छीतं सक्षौद्रं पित्तशोणितम् ।\nपित्तगुल्मज्वरश्वासकासहृद्रोगकामलाः ॥ ४३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After cooling, it is consumed mixed with honey. This cures bleeding disease, abdominal tumor caused by Pitta, fever, dyspnoea, cough, heart disease, jaundice,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/44",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "तिमिरभ्रमवीसर्पस्वरसादांश्च नाशयेत् ।\nपलाशवृन्तस्वरसे तद्गर्भं च घृतं पचेत् ॥ ४४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "blindness, giddiness, visarpa (herpes) and Svarasada (feeble voice). Herbal ghee is cooled with the fresh juice of Stalks of Palasa (Butea monosperma) and paste of the same,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/45",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "सक्षौद्रं तच्च रक्तघ्नं तथैव त्रायमाणया ।\nरक्ते सपिच्छे सकफे ग्रथिते कण्ठमार्गगे ॥ ४५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "consumed with honey it cures bleeding disease; similarly so it that prepared from trayamana (Gentiana kurroo). In case of bleeding from the throat, the blood being sticky, mixed with Kapha or solidified."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/46",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "लिह्यान्माक्षिकसर्पिर्भ्यां क्षारमुत्पलनालजम् ।\nपृथक् पृथक् तथाऽम्भोजरेणुश्यामामधूकजम् ॥ ४६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then the Ksara (alkali) prepared from the stalks of Nymphaea stellata, filaments of Nelumbo nucifera Callicarpa macrophylla or flowers of Madhuka longifolia each separately should be licked mixed with honey and ghee."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/47",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "गुदागमे विशेषेण शोणिते बस्तिरिष्यते ।\nघ्राणगे रुधिरे शुद्धे नावनं चानुषेचयेत् ॥ ४७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the bleeding is from the rectum, enema therapy is especially suitable. In case of fresh bleeding from the nose then the Nasal drops"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/48",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "कषाययोगान् पूर्वोक्तान् क्षीरेक्ष्वादिरसाप्लुतान् ।\nक्षीरादीन् ससितांस्तोयं केवलं वा जलं हितं ॥ ४८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "with the herbs mentioned for decoctions earlier, prepared either with milk or juice of Saccharum officinarum etc. may be put into the nose. Or milk etc. mixed with sugar or cold water alone or cold water is beneficial; "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/49",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "रसो दाडिमपुष्पाणामाम्रास्थ्नः शाद्वलस्य वा । कल्पयेच्छीतवर्गं च प्रदेहाभ्यञ्जनादिषु ॥ ४९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "so also the juice of flowers of Dadima (Punica granatum), seed kernel of Mangifera indica or juice of Cynodon dactylon. The herbs belonging to cold potency should be made use for application over the body, oil massage, bath etc."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/50",
+      "url": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "यच्च पित्तज्वरे प्रोक्तं बहिरन्तश्च भेषजम् ।\nरक्तपित्ते हितं तच्च क्षतक्षीणे हितं च यत् ॥ ५० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The external and internal medicines described in the treatment of Pittajvara (fever of pitta origin) are beneficial in bleeding diseases also; similarly also those prescribed in Ksataksina (consumption due to injury to chest)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/astanga-hrudaya/chikitsa-sthana/2"
+      }
+    }
+  ]
+}

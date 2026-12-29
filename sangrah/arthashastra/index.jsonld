@@ -1,0 +1,93 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "BookSeries",
+  "@id": "https://www.siva.sh/arthashastra",
+  "url": "https://www.siva.sh/arthashastra",
+  "lite:kind": "epic",
+  "name": "Arthashastra",
+  "alternativeHeadline": "अर्थशास्त्रम्",
+  "lite:totalBooks": 15,
+  "lite:totalChapters": 150,
+  "hasPart": [
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/arthashastra/vinayadhikarika",
+      "lite:sha256": "e739cd14e705d54dc99fa4ff67f3aee7096103fb8da56bfbcdc13784222e9e60"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/arthashastra/adhyaksa-pracara",
+      "lite:sha256": "db8a2debe065f7d7c73f0803820d6141ffcc39556f9dfa6a819171184ac3e3d3"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/arthashastra/dharmasthiyam",
+      "lite:sha256": "ff760531d49a1c070f19c05fe29ae34079af7a4d37ffeb78a34c0afe74cb04a3"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/arthashastra/kantakazodhana",
+      "lite:sha256": "a3e5266fce0ca6ab0c18edfac56650462bc3a1febae6ba4c82c8ddf0f009bd69"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/arthashastra/yogavrtta",
+      "lite:sha256": "d111d977b97282e4a46f923be9d876fa938e3d6c507447988a2c6ff0d87b42d2"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/arthashastra/mandalayoni",
+      "lite:sha256": "398302af4436a08615de23811efd3b67f68906f36f492b3f4a41d9509e8d5c46"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/arthashastra/sadgunya",
+      "lite:sha256": "0bb061538c4c725006bfdd80314372037a822a84bbf86a8f861babe371fb0c7a"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana",
+      "lite:sha256": "8b35e73c992752c246cd79a68ac08b08b2e5bb036ec13d159884293db1023c61"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/arthashastra/abhisatyakarma",
+      "lite:sha256": "f4b68a0c4289e9f71f06a379b50bffee0a50607e3c4dccec08a80264851d1493"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/arthashastra/samgramika",
+      "lite:sha256": "d5ca7d96c3af1532142e875c8266bc51f1e220099cc000532114cc27326a6e15"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta",
+      "lite:sha256": "57f75c28c04bc03587a8dd3eda54ad38a9ddba250100ae863e44da7faa26f664"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/arthashastra/abaliyasa",
+      "lite:sha256": "44ca991aecd9fe58e158aa4ee886a80f5574417303b417da8f9416cbcd63164b"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/arthashastra/durgalambhanam",
+      "lite:sha256": "62258d83ca12e594fcf1ea7ed2125c14644636665b79c5cf8f68847b7eaf964f"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/arthashastra/aupanisadika",
+      "lite:sha256": "daf3f35cd4d40269831035a03a299911ae89cb30144c030a9d90c0f74bcf43ab"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.siva.sh/arthashastra/tamtrayuktih",
+      "lite:sha256": "2108ed41aca0411578a41ba38e6e1faf74c53ad9cf4defd4de68e33cb499beda"
+    }
+  ]
+}

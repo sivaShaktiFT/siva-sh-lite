@@ -1,0 +1,37 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/rig-veda/mandal-1/99",
+  "url": "https://www.siva.sh/rig-veda/mandal-1/99",
+  "lite:kind": "chapter",
+  "position": 99,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/rig-veda/mandal-1"
+  },
+  "lite:totalVerses": 1,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/rig-veda/mandal-1/99/1",
+      "url": "https://www.siva.sh/rig-veda/mandal-1/99/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "जा॒तवे॑दसे सुनवाम॒ सोम॑मरातीय॒तो नि द॑हाति॒ वेद॑: । स न॑: पर्ष॒दति॑ दु॒र्गाणि॒ विश्वा॑ ना॒वेव॒ सिन्धुं॑ दुरि॒तात्य॒ग्निः ॥ जातवेदसे सुनवाम सोममरातीयतो नि दहाति वेदः । स नः पर्षदति दुर्गाणि विश्वा नावेव सिन्धुं दुरितात्यग्निः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "We offer oblations of Soma to Jātavedas, may he consume the wealth of those who feel enmity against us; may he transport us over all difficulties; may Agni convey us, as in a boat over a river, across all wickedness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/rig-veda/mandal-1/99"
+      }
+    }
+  ]
+}

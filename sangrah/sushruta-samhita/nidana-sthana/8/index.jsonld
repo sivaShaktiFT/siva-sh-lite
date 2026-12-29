@@ -1,0 +1,260 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8",
+  "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8",
+  "lite:kind": "chapter",
+  "position": 8,
+  "name": "Diagnosis of foetal obstruction",
+  "alternativeHeadline": "मूढगर्भनिदानम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana"
+  },
+  "lite:totalVerses": 14,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/1",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो मूढगर्भनिदानं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the Nidana of Mudhagarbha (false presentations and difficult labour)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/2",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/3",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "ग्राम्यधर्मयानवाहनाध्वगमनप्रस्खलनप्रपतनप्रपीडनधावनाभिघातविषमशयनासनोपवासवेगाभिघातातिरूक्ष- कटुतिक्तभोजनशोकातिक्षारसेवनातिसारवमनविरेचनप्रेङ्खोलनाजीर्णगर्भशातनप्रभृतिभिर्विशेषैर्बन्धनान्मुच्यते गर्भः, फलमिव वृन्तबन्धनादभिघातविशेषैः; स विमुक्तबन्धनो गर्भाशयमतिक्रम्य यकृत्प्लीहान्त्रविवरैरवस्रंसमानः कोष्ठसङ्क्षोभमापादयति, तस्या जठरसङ्क्षोभाद्वायुरपानो मूढः पार्श्वबस्तिशीर्षोदरयोनिशूलानाहमूत्रसङ्गानामन्यतममापद्य गर्भं च्यावयति [१] तरुणं शोणितस्रावेण; तमेव कदाचिद्विवृद्धमसम्यगागतमपत्यपथमनुप्राप्तमनिरस्यमानं विगुणापानसम्मोहितं गर्भं मूढगर्भमित्याचक्षते ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Causes of Mudha-garbha:—  The fetus is expelled due to various factors such as disturbances caused by traditional vehicles, stumbling, falling, pressure on the womb, excessive walking, fasting, and repression of natural bodily urges. Additionally, partaking of extremely bitter, pungent, or dry foods, excessive intake of greens and alkaline substances, dysentery, use of emetics or purgatives, swinging, indigestion, and certain medications can lead to the expulsion of the fetus. Such causes cause a dislodgement of the fetus from its attachment to the uterine wall due to a kind of contraction, similar to how a blow can detach a fruit from its stem.  The dislodged fetus excites peristalsis in the uterus and induces constant spasmodic contractions in the intestinal cavities, causing pain in the liver, spleen, etc. The obstructed Apana Vayu produces various symptoms, including spasmodic pain in the sides or pelvic cavity, leading to fetal destruction, especially if immature and accompanied by bleeding. If the fetus develops in an inverted posture at the vaginal canal, it becomes impacted and cannot be expelled, hence termed Mudha-garbhah."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/4",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "ततः कीलः  प्रतिखुरो बीजकः परिघ इति | तत्र, ऊर्ध्वबाहुशिरःपादो यो योनिमुखं निरुणद्धि कील इव स कीलः; निःसृतहस्तपादशिराः कायसङ्गी प्रतिखुरः; यो निर्गच्छत्येकशिरोभुजः स बीजकः; यस्तु परिघ इव योनिमुखमावृत्य तिष्ठति स परिघः; इति चतुर्विधो भवतीत्येके भाषन्ते | तत्तु न सम्यक्; कस्मात्? स यदा विगुणानिलप्रपीडितोऽपत्यपथमनेकधा प्रपद्यते तदा सङ्ख्या हीयते ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Classification and Symptoms:— Mudha-garbha may be classified into four types: Kilah, Pratikhurah, Vijakah, and Parighah. The Kilah is when the fetus presents with its arms, head, and feet turned upward, firmly obstructed at the vaginal entrance, resembling a stake. The Pratikhurah is when the fetus emerges with its hands and feet, while its body is impacted at the entrance. The Vijakah is when a single arm and the head of the fetus emerge, with the rest of its body still obstructed. The Parighah is when the fetus remains in a horizontal position, obstructing the passage like a bolt.  However, this classification is not comprehensive. Why? Because when the Apana Vayu is deranged and the fetus presents in various abnormal positions at the vaginal canal, the variety of presentations increases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/5",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "तत्र, कश्चिद्द्वाभ्यां सक्थिभ्यां योनिमुखं प्रतिपद्यते; कश्चिदाभुग्नैकसक्थिरेकेन; कश्चिदाभुग्नसक्थिशरीरः स्फिग्देशेन तिर्यगागतः; कश्चिदुरःपार्श्वपृष्ठानामन्यतमेन योनिद्वारं पिधायावतिष्ठते; अन्तःपार्श्वापवृत्तशिराः कश्चिदेकेन बाहुना; कश्चिदाभुग्नशिरा बाहुद्वयेन; कश्चिदाभुग्नमध्यो हस्तपादशिरोभिः; कश्चिदेकेन सक्थ्ना योनिमुखं प्रतिपद्यतेऽपरेण पायुम्; इत्यष्टविधा मूढगर्भगतिरुद्दिष्टा समासेन ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the context of Mudha-garbha, there are eight types of presentations described. One type presents with two thighs at the vaginal entrance, another with a single thigh in an abnormal position. There can be cases where the fetus is impacted with its body oriented horizontally, obstructing the vaginal opening. Some may present with the arm covering the vaginal entrance, while others may have both arms obstructing it. There are also instances where one arm and the head emerge while the rest of the body remains impacted. The variety in presentations demonstrates the complexity of Mudha-garbha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/6",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": " तत्र द्वावन्त्यावसाध्यौ मूढगर्भौ, शेषानपि विपरीतेन्द्रियार्थाक्षेपकयोनिभ्रंशसंवरणमक्कल्लश्वासकासभ्रमनिपीडितान्  परिहरेत् ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Among these, there are two types of Mudha-garbha that are considered incurable. The remaining types may be addressed by managing the symptoms caused by reverse sensory experiences, obstruction of the birth canal, and disturbances such as excessive coughing, breathlessness, and disorientation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/7",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "भवन्ति  चात्र- कालस्य परिणामेन मुक्तं वृन्ताद्यथा फलम् | प्रपद्यते स्वभावेन नान्यथा पतितुं ध्रुवम् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to the influence of time, a fetus is expelled from its attachment to the womb, just as a fruit naturally falls from its stem; it is bound to fall and cannot remain otherwise."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/8",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "एवं कालप्रकर्षेण मुक्तो नाडीनिबन्धनात् | गर्भाशयस्थो यो गर्भो जननाय प्रपद्यते ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, influenced by the timing and freed from the binding of the cord, the fetus situated in the womb is ready for delivery."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/9",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": " कृमिवाताभिघातैस्तु तदेवोपद्रुतं फलम् | पतत्यकालेऽपि यथा तथा स्याद्गर्भविच्युतिः ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When attacked by worm-like air disturbances, the fetus may also fall prematurely, just as it would during a natural mishap."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/10",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "आचतुर्थात्ततो मासात् प्रस्रवेद्गर्भविच्युतिः | ततः स्थिरशरीरस्य पातः पञ्चमषष्ठयोः ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From the fourth month onwards, there may be a miscarriage. Following this, the fall of a stable body occurs in the fifth or sixth month."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/11",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "प्रविध्यति शिरो या तु शीताङ्गी निरपत्रपा | नीलोद्धतसिरा हन्ति सा गर्भं स च तां तथा ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The one with cold limbs, shameless, whose veins are dark and prominent, pierces the head. She kills the fetus, and he kills her in return."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/12",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "गर्भास्पन्दनमावीनां प्रणाशः श्यावपाण्डुता | भवत्युच्छ्वासपूतित्वं शूलं  चान्तर्मृते शिशौ ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The fetus becomes motionless due to the cessation of the vital forces, resulting in a bluish or pale complexion. This leads to the expulsion of foul air and pain, especially in the absence of the child."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/13",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "मानसागन्तुभिर्मातुरुपतापैः प्रपीडितः | गर्भो व्यापद्यते कुक्षौ व्याधिभिश्च प्रपीडितः ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The fetus, oppressed by the mental disturbances of the mother and the heat, suffers within the womb, afflicted by various ailments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/14",
+      "url": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "बस्तमारविपन्नायाः कुक्षिः प्रस्पन्दते यदि | तत्क्षणाज्जन्मकाले तं पाटयित्वोद्धरेद्भिषक् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the abdomen of a woman in labor becomes slack, the physician should immediately grasp and extract the fetus at the time of birth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/nidana-sthana/8"
+      }
+    }
+  ]
+}

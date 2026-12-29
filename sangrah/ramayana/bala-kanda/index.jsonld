@@ -1,0 +1,410 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/ramayana/bala-kanda",
+  "url": "https://www.siva.sh/ramayana/bala-kanda",
+  "lite:kind": "book",
+  "position": 1,
+  "name": "Bala Kanda",
+  "alternativeHeadline": "बालकाण्ड",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/ramayana"
+  },
+  "lite:totalChapters": 77,
+  "lite:totalVerses": 2270,
+  "lite:chapterLabel": "सर्ग",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/1",
+      "lite:sha256": "09e6e1ed63f7a89e379282ddf4510aec8ff46fa0fbd41dcc1582a7d2dd0c0bb4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/2",
+      "lite:sha256": "ee21f043d95d96f9b34a651852570900eabfa0e4bb61f5b926ce8e3b499a9586"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/3",
+      "lite:sha256": "fe96124aedd33a60dd9186f5675869d8403360a734494341cc6fe3791c766a47"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/4",
+      "lite:sha256": "a6edb3a28e46ea00eed8ab5c0c7448faaf471616d1e95a3fb4f103665b22fe67"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/5",
+      "lite:sha256": "120b8ceab8b4a1502122342154428276766084a57cbe3993bd2f1f2e6eb43ec0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/6",
+      "lite:sha256": "19ff74a94a3b28418fa1af161d7b48f7dc48f64bbcd35671f98ebbc0ed83d305"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/7",
+      "lite:sha256": "9912555c6906b2b075d34a6df96866af70544e9b397ffa1967d0775eb64d058b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/8",
+      "lite:sha256": "c7988b4ee563f1623a54d593ef80fe3844ee11c9f441ccd0b68ac0dd37f8d91b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/9",
+      "lite:sha256": "1778556f77aaef4075d2fff82a96f9761c3d77b875232e8a7bbe7da4f5b6c14d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/10",
+      "lite:sha256": "79f927f89becb276f29ca5bd603126c248735eeb3abd1c070e7c00158d41423a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/11",
+      "lite:sha256": "8c5646d8eda920ba0dfc4728217ac6a210a2305463a6e0a4aa83c7c272ade79e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/12",
+      "lite:sha256": "ebd076c57787846b26e4bc74b44d936127b5956ffea9646d5ab1a8a64e0bd926"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/13",
+      "lite:sha256": "64fcf80f8fda9501b5e0483aea625381a6c410151aca222eb60fc1e709bf5cd5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/14",
+      "lite:sha256": "258a0d9152a896d39a67b821548843ee590b6e07e92b67d5e59036548967f92e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/15",
+      "lite:sha256": "f5ebe2afaec9be02e9964d78dfedbff797b5a113842f2b853ab8318cd3c865e8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/16",
+      "lite:sha256": "93bf6d48f49928b555bcfcb75bc4117fbe09755bc11248968f919337323b1844"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/17",
+      "lite:sha256": "ee30483c6b2b41841db2c6e0e3f1d9e11d07cdfba921307292929f5bd0239ccb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/18",
+      "lite:sha256": "0c4bfe94d4f0b4d77e539064172f365930108f5a2be5d13c31438c0036d4b22b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/19",
+      "lite:sha256": "3faf07db43b735da5a7ea09fe2f513092afe0253b0493006d14983fe50041cb4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/20",
+      "lite:sha256": "c98bfe8a98a4f7905ef0402cfa6f3c1b9d2b3a9e631d2375ad1994bf48fcd6cd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/21",
+      "lite:sha256": "2871b47f2e643a8d0d45ae4495e1e40399b875a05cc4bad187d0df6baeea4396"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/22",
+      "lite:sha256": "0bef605bb1ca170175c177501cb7cfce04d7dee5ec5bbd5779504760b7b41fed"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/23",
+      "lite:sha256": "dbd02458e274c631ab5f34bfd2a7c7905c82c043bf6f1e20903d27ef2ede5cce"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/24",
+      "lite:sha256": "3ac8a27add80c5331f99c25fb5d3bd01fd09742b5ac0c9e44a3528fd974b9cd4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/25",
+      "lite:sha256": "a9774855d81a97c599748d0142727de49a0de8c8750f103b61aaa06f935aa7f6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/26",
+      "lite:sha256": "07975432f6fc39f53503358573228be26cadcc8b48de831c6604910d0b48e707"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/27",
+      "lite:sha256": "c328b100169c559addf5fcb7a8adbe72f81591e22cd2108c9298a06ccae37f72"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/28",
+      "lite:sha256": "fb0a82abf3eca1bd44456791e8fa448dbddbe916c7c1bf57297b907dc6ff45cd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/29",
+      "lite:sha256": "4dfc3a8840f4645fd522d140aa0b224d420920c3536280ecbbb7ae01e39e82ea"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/30",
+      "lite:sha256": "80b12d7edfc03503f9274e3cff65eb4590a87c77bb4c835ebe48b8b7327a1fa4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/31",
+      "lite:sha256": "40214c2abcbea5b1bf29816ee8e7048884ffc1d22270ec5418bd92c99ceb0601"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/32",
+      "lite:sha256": "1b077e899b986f49282354b19c1e30879f2325b68f329b948dbbcd8cfaa20a37"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/33",
+      "lite:sha256": "893b458a8d4ebdedf8eca725d9a09255b8c5b9bd5c49eb983314cd0d762017ac"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/34",
+      "lite:sha256": "886e0db4e2a25bf5d3960a6b57d2409217c5e7d78cc09fb525d2399d12f85f11"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/35",
+      "lite:sha256": "d1fcb6f29ed64b7ef4eed72a7bc6401ca096f2d0e8b8caf52ff0de4b780f168d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/36",
+      "lite:sha256": "b230f87d50b08c6e0bf729c8740ea2bcc3e001464befbcce5ebeb56e1777fc00"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/37",
+      "lite:sha256": "e3ea731fd76ab0f6d34220aa7f71432c32ba1d6f4cd5466ef3cbb76bf94d6d94"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/38",
+      "lite:sha256": "ac6fbaf31140360a39de2e7ab04c950f9219f4bd7b2c742c02f2b674068a045a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/39",
+      "lite:sha256": "1138a7d9eefe83a8915caea0b280f9ad0042b419abea9f91df5e75955e55f4fc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/40",
+      "lite:sha256": "d200f56197b8b5d7740d8b8d04708bfebcf8b6db8866891af00dea4a69dd5931"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/41",
+      "lite:sha256": "6b0ba67b92d849934ea90637a9dcd12dd02392644c217a5a3d38b47af278b069"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/42",
+      "lite:sha256": "b5e476f4d5531148643898217a435c0b4ad2eaa7a9c9fc4e9b45bd9c6d725698"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/43",
+      "lite:sha256": "05e838a0cf5f8659912f94a9a6903f78c6c43f1328442a0fd2b8bcd54679bb5a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/44",
+      "lite:sha256": "3445324a62751119339760cbf5dc35dd29ff1a4015b1768f8c5c09808779b954"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/45",
+      "lite:sha256": "02087682b0b2169a86a708b07d7aea7b28a93a73102f2b6e0b305cc184ccbe0a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/46",
+      "lite:sha256": "5360de74591d1d95ae1a82f05d91b85c0187cf9d99fc77b8f7d0e0a83655223f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/47",
+      "lite:sha256": "8cf406fbf9fb266be0978666447532879f297eefff02b57bd4824fb180e4b207"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/48",
+      "lite:sha256": "bed2ad73490ab24b7a6fbcd192b911981b990d2ca071f9041c11dc22d622eed4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/49",
+      "lite:sha256": "e318e69a343b7e54d0dbb17447a3d9d57e33d954f54e37e4dcb66927d7051707"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/50",
+      "lite:sha256": "7a5bf438119ae8c2b72de14071a11b8458734d1fd0d6dc51873b04b16f835b13"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/51",
+      "lite:sha256": "4dd5d3f193f3d33f7fef870974937e519105c6678186a560e1895d7ee5406be6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/52",
+      "lite:sha256": "4e4500fb2d1d9fe4172cdf705bfd384790aa5b2f1d305b1b2dcf53bbc3a7cc1a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/53",
+      "lite:sha256": "229152a949e86fb21b62783f0fb468a49fe897254baccd6368e10dbeea7085f0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/54",
+      "lite:sha256": "35680f624d290475fc41a633e003cc465f4de11e965f5f6e93d6255d656af4ae"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/55",
+      "lite:sha256": "6558d4c05e68d6e93310efcf1174314733dc53ed30fbd6bab4832dd0528bd5b9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/56",
+      "lite:sha256": "5606e61681e1ba6ec5a7d26eaed9a13268d679bf0cb82177eb6afbb081a353d3"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/57",
+      "lite:sha256": "f8fe4f83a20c44c907d2ce849553c0e9b324faa10e0b443d2ea18e071a975dc1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/58",
+      "lite:sha256": "d9ae0e1995a9c38c2b0fc8cb351328e763b5f1551c3c30a81ee6dd4e401a2f57"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/59",
+      "lite:sha256": "313de79570f480c3d1736ba240081959ca8ef14da2added8cc53cdcd3cb4df44"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/60",
+      "lite:sha256": "cb0b9e69f3f3d73b7a45d90a1dd3f54335f64c5ce03767c5986bf1ce8235cd6e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/61",
+      "lite:sha256": "eef827d90b5b5723c94a7915dc42a872e6b0150febe692d0be6ecbf0ff306584"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/62",
+      "lite:sha256": "8ce5d2f74ca858cc310ea61cdddf2e2ebd9d9e6b16c922e566ad0c244f106922"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/63",
+      "lite:sha256": "59a4254521148bb69a2a907c75a54a0da1f44eec047a1b9b17805a4b5deb8da6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/64",
+      "lite:sha256": "c212f810543f2657146d0e010cdac19cebc59157b28c40adf390abce83fd4de5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/65",
+      "lite:sha256": "22a3d2489b7e16e8cb4ef270885e65294842425412d3613733e59e0dcf82be87"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/66",
+      "lite:sha256": "d55f8119bdcd777907322165c1f35262a450e86c72331988e01b3e4cb7653936"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/67",
+      "lite:sha256": "208b849d8f088c14fc54e56697a86c09144803badb3460e0c8c905a9239d3018"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/68",
+      "lite:sha256": "89ac622ed1ae20ad77e6a56c447f801937450c9e9898e27050fc5cbedc43f8b1"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/69",
+      "lite:sha256": "c7513831c6306db18f21d3292fcd4d08c76705abf431e6eb76f1f2b16c22509c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/70",
+      "lite:sha256": "3b001b458c1969218ee9f6836ce807b78ee0a28be4b7151b831b8bb5a83c3aa5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/71",
+      "lite:sha256": "155d89a16c7a87722f2b0e314e3dfcb7bb19048fb1468ade641f87755c7ac397"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/72",
+      "lite:sha256": "1141fc1883b32d18d463180e843d25ca9135ed08e614cff8bcfb478a00e290f5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/73",
+      "lite:sha256": "90287ddd5d0ee5d14633fa3e10550138ce63faf936d044338486e545e22909ca"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/74",
+      "lite:sha256": "14bf222a6712eb3500bc1b56fd92f3078e899eeac5c160dc9d152e5a756bb77e"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/75",
+      "lite:sha256": "0bfb44bf1505791359206ce05906434b38ffa2597a030a6881b6348651c67f89"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/76",
+      "lite:sha256": "834d7f085c8e531399720b529ed5e11ec86f680b3655cd6108a67374d4eec581"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/ramayana/bala-kanda/77",
+      "lite:sha256": "d9e10f21e34ae78fc2f642e482148b9ef421c570cd0d065af9976cdcab9903c8"
+    }
+  ]
+}

@@ -1,0 +1,753 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/bhagavad-gita/3",
+  "url": "https://www.siva.sh/bhagavad-gita/3",
+  "lite:kind": "chapter",
+  "position": 3,
+  "name": "The Yoga of Action",
+  "alternativeHeadline": "   कर्मयोगः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/bhagavad-gita"
+  },
+  "lite:totalVerses": 43,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/1",
+      "url": "https://www.siva.sh/bhagavad-gita/3/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": " अर्जुन उवाच ।  ज्यायसी चेत्कर्मणस्ते मता बुद्धिर्जनार्दन । तत्किं कर्मणि घोरे मां नियोजयसि केशव ॥ ३-१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Arjuna said: O Janardana, if knowledge is held to be superior to action by You, then why do You engage me in action that is terrible, O Kesava?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/2",
+      "url": "https://www.siva.sh/bhagavad-gita/3/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "व्यामिश्रेणेव वाक्येन बुद्धिं मोहयसीव मे । तदेकं वद निश्चित्य येन श्रेयोऽहमाप्नुयाम् ॥ ३-२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "You confuse my mind with statements that seem to contradict each other; tell me for certain that one way by which I could reach the highest good."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/3",
+      "url": "https://www.siva.sh/bhagavad-gita/3/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "श्रीभगवानुवाच ।  लोकेऽस्मिन् द्विविधा निष्ठा पुरा प्रोक्ता मयानघ । ज्ञानयोगेन साङ्ख्यानां कर्मयोगेन योगिनाम् ॥ ३-३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shri Bhagwan said: O unblemished one, two kinds of steadfastness in this world were spoken of by Me in the days of yore-through the Yoga of Knowledge for the men of realization; through the Yoga of Action for the yogis."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/4",
+      "url": "https://www.siva.sh/bhagavad-gita/3/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "न कर्मणामनारम्भान्नैष्कर्म्यं पुरुषोऽश्नुते । न च संन्यसनादेव सिद्धिं समधिगच्छति ॥ ३-४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person does not attain freedom from action by abstaining from action; nor does he attain fulfilment merely through renunciation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/5",
+      "url": "https://www.siva.sh/bhagavad-gita/3/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "न हि कश्चित्क्षणमपि जातु तिष्ठत्यकर्मकृत् । कार्यते ह्यवशः कर्म सर्वः प्रकृतिजैर्गुणैः ॥ ३-५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "No man can, even for a moment, rest without doing work; for everyone is caused to act, in spite of himself, by the Gunas born of Nature."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/6",
+      "url": "https://www.siva.sh/bhagavad-gita/3/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "कर्मेन्द्रियाणि संयम्य य आस्ते मनसा स्मरन् । इन्द्रियार्थान्विमूढात्मा मिथ्याचारः स उच्यते ॥ ३-६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who, restraining the organs of action, sits thinking of the sense-objects in mind, he of deluded understanding is called a hypocrite."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/7",
+      "url": "https://www.siva.sh/bhagavad-gita/3/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन । कर्मेन्द्रियैः कर्मयोगमसक्तः स विशिष्यते ॥ ३-७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But, O Arjuna, one who engages in Karma-yoga with the organs of action, controlling the senses with the mind and becoming unattached-that one excels."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/8",
+      "url": "https://www.siva.sh/bhagavad-gita/3/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः । शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः ॥ ३-८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "You perform the obligatory duties, for action is superior to inaction. And, through inaction, even the maintenance of your body will not be possible."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/9",
+      "url": "https://www.siva.sh/bhagavad-gita/3/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "यज्ञार्थात्कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः । तदर्थं कर्म कौन्तेय मुक्तसङ्गः समाचर ॥ ३-९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The world is bound by actions other than those performed for the sake of sacrifice; do thou, therefore, O son of Kunti (Arjuna), perform action for that sake (for sacrifice alone, for duties), free from attachment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/10",
+      "url": "https://www.siva.sh/bhagavad-gita/3/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "सहयज्ञाः प्रजाः सृष्ट्वा पुरोवाच प्रजापतिः । अनेन प्रसविष्यध्वमेष वोऽस्त्विष्टकामधुक् ॥ ३-१० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " In the days of yore, having created the beings together with the sacrifices, Prajapati (The Creator) said: 'By this you multiply. Let this be your yielder of coveted objects of desire.'"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/11",
+      "url": "https://www.siva.sh/bhagavad-gita/3/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "देवान्भावयतानेन ते देवा भावयन्तु वः । परस्परं भावयन्तः श्रेयः परमवाप्स्यथ ॥ ३-११ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'You nourish the gods with this. Let those gods nourish you. Nourishing one another, you shall attain the supreme Good.'"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/12",
+      "url": "https://www.siva.sh/bhagavad-gita/3/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "इष्टान्भोगान्हि वो देवा दास्यन्ते यज्ञभाविताः । तैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः ॥ ३-१२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "'Being nourished by sacrifices, the gods will indeed give you the coveted enjoyments even without asking. He is certainly a theif who enjoys what have been given by them without offering (these) to them.'"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/13",
+      "url": "https://www.siva.sh/bhagavad-gita/3/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "यज्ञशिष्टाशिनः सन्तो मुच्यन्ते सर्वकिल्बिषैः । भुञ्जते ते त्वघं पापा ये पचन्त्यात्मकारणात् ॥ ३-१३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The righteous persons, who eat the remnants (objects enjoined) of the actions to be performed necessarily, are freed from all sins. But those who cook, intending their own selves, are sinners and eat sin."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/14",
+      "url": "https://www.siva.sh/bhagavad-gita/3/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "अन्नाद्भवन्ति भूतानि पर्जन्यादन्नसम्भवः । यज्ञाद्भवति पर्जन्यो यज्ञः कर्मसमुद्भवः ॥ ३-१४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "All creatures are the product of food, food is the product of rain, rain comes by sacrifice, and sacrifice is the noblest form of action (yagya)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/15",
+      "url": "https://www.siva.sh/bhagavad-gita/3/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "कर्म ब्रह्मोद्भवं विद्धि ब्रह्माक्षरसमुद्भवम् । तस्मात्सर्वगतं ब्रह्म नित्यं यज्ञे प्रतिष्ठितम् ॥ ३-१५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Know that action has the veda as its origin; the Vedas has the Immutable as its source. Hence, the all-pervading paramatma is for ever established on sacrifice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/16",
+      "url": "https://www.siva.sh/bhagavad-gita/3/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "एवं प्रवर्तितं चक्रं नानुवर्तयतीह यः । अघायुरिन्द्रियारामो मोघं पार्थ स जीवति ॥ ३-१६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus he who does not help the revolving wheel of sacrifice, but instead leads a sinful life, rejoicing in the gratification of his senses, O Arjuna, he breathes in vain."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/17",
+      "url": "https://www.siva.sh/bhagavad-gita/3/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "यस्त्वात्मरतिरेव स्यादात्मतृप्तश्च मानवः । आत्मन्येव च सन्तुष्टस्तस्य कार्यं न विद्यते ॥ ३-१७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On the other hand, the soul who meditates on the Self is content to serve the Self and rests satisfied within the Self; there remains nothing more for him to accomplish."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/18",
+      "url": "https://www.siva.sh/bhagavad-gita/3/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "नैव तस्य कृतेनार्थो नाकृतेनेह कश्चन । न चास्य सर्वभूतेषु कश्चिदर्थव्यपाश्रयः ॥ ३-१८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For him there is no concern here at all with performing action; nor any (concern) with nonperformance. Moreover, for him there is no dependence on any object to serve any purpose."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/19",
+      "url": "https://www.siva.sh/bhagavad-gita/3/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "तस्मादसक्तः सततं कार्यं कर्म समाचर । असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः ॥ ३-१९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore, remaining unattached, always perform the obligatory duty, for, by performing (one's) duty without attachment, a person attains to Shri Parmatma ."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/20",
+      "url": "https://www.siva.sh/bhagavad-gita/3/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "कर्मणैव हि संसिद्धिमास्थिता जनकादयः । लोकसङ्ग्रहमेवापि सम्पश्यन्कर्तुमर्हसि ॥ ३-२० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For Raja Janaka and others strove to attain Liberation through action itself. You ought to perform (your duties) keeping also in view the prevention of mankind from going astray."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/21",
+      "url": "https://www.siva.sh/bhagavad-gita/3/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः । स यत्प्रमाणं कुरुते लोकस्तदनुवर्तते ॥ ३-२१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Whatever a great man does, other men also do. Whichever standard he sets, the world follows it."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/22",
+      "url": "https://www.siva.sh/bhagavad-gita/3/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किञ्चन । नानवाप्तमवाप्तव्यं वर्त एव च कर्मणि ॥ ३-२२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For me, Arjuna, there is nothing in all the three worlds which ought to be done, nor is there anything unaquired that ought to be aquired. Yet I go on working."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/23",
+      "url": "https://www.siva.sh/bhagavad-gita/3/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "यदि ह्यहं न वर्तेयं जातु कर्मण्यतन्द्रितः । मम वर्त्मानुवर्तन्ते मनुष्याः पार्थ सर्वशः ॥ ३-२३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For, should I not ever engage Myself in action, unwearied, men would in every way follow My path, O Arjuna."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/24",
+      "url": "https://www.siva.sh/bhagavad-gita/3/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "उत्सीदेयुरिमे लोका न कुर्यां कर्म चेदहम् । सङ्करस्य च कर्ता स्यामुपहन्यामिमाः प्रजाः ॥ ३-२४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These worlds will be ruined if I do not perform action. And I shall become the agent of intermingling (of castes), and shall be destroying these beings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/25",
+      "url": "https://www.siva.sh/bhagavad-gita/3/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "सक्ताः कर्मण्यविद्वांसो यथा कुर्वन्ति भारत । कुर्याद्विद्वांस्तथासक्तश्चिकीर्षुर्लोकसङ्ग्रहम् ॥ ३-२५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As the ignorant men act from attachment to action, O Bharata (Arjuna), so should the wise act without attachment, wishing the welfare of the world."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/26",
+      "url": "https://www.siva.sh/bhagavad-gita/3/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "न बुद्धिभेदं जनयेदज्ञानां कर्मसङ्गिनाम् । जोषयेत्सर्वकर्माणि विद्वान्युक्तः समाचरन् ॥ ३-२६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Let no wise man unsettle the mind of ignorant people who are attached to action; he should engage them in all actions, himself fulfilling them with devotion."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/27",
+      "url": "https://www.siva.sh/bhagavad-gita/3/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः । अहङ्कारविमूढात्मा कर्ताहमिति मन्यते ॥ ३-२७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Actions are being performed in every way by the Gunas of Prakrti. He whose nature is deluded by egoism, thinks, 'I am the doer.'"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/28",
+      "url": "https://www.siva.sh/bhagavad-gita/3/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "तत्त्ववित्तु महाबाहो गुणकर्मविभागयोः । गुणा गुणेषु वर्तन्त इति मत्वा न सज्जते ॥ ३-२८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But he who knows the truth about the division of the Gunas and works, O mighty-armed one, through his knowledge that 'Gunas operate on their products,' is not attached."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/29",
+      "url": "https://www.siva.sh/bhagavad-gita/3/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "प्रकृतेर्गुणसम्मूढाः सज्जन्ते गुणकर्मसु । तानकृत्स्नविदो मन्दान्कृत्स्नविन्न विचालयेत् ॥ ३-२९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who are deluded by the Gunas of Prakrti are attached to the works of the Gunas. But he who knows the whole truth should not unsettle the ignorant who do not know the whole truth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/30",
+      "url": "https://www.siva.sh/bhagavad-gita/3/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा । निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः ॥ ३-३० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Renouncing all actions in Me, thoughts concentrated on the Absolute, free from hope and egoism, and from (mental) fever, begin to fight."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/31",
+      "url": "https://www.siva.sh/bhagavad-gita/3/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "ये मे मतमिदं नित्यमनुतिष्ठन्ति मानवाः । श्रद्धावन्तोऽनसूयन्तो मुच्यन्ते तेऽपि कर्मभिः ॥ ३-३१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those men who, full of faith, ever practise this teaching of Mine and those who receive it without cavil - even they are released from Karma."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/32",
+      "url": "https://www.siva.sh/bhagavad-gita/3/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "ये त्वेतदभ्यसूयन्तो नानुतिष्ठन्ति मे मतम् । सर्वज्ञानविमूढांस्तान्विद्धि नष्टानचेतसः ॥ ३-३२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But those who calumniate it, and those who do not practise this teaching of Mine - know them to be absolutely senseless and devoid of all knowledge, and therefore lost."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/33",
+      "url": "https://www.siva.sh/bhagavad-gita/3/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "सदृशं चेष्टते स्वस्याः प्रकृतेर्ज्ञानवानपि । प्रकृतिं यान्ति भूतानि निग्रहः किं करिष्यति ॥ ३-३३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Even the man of knowledge acts according to his nature; all beings follow their nature. What will repression do?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/34",
+      "url": "https://www.siva.sh/bhagavad-gita/3/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ व्यवस्थितौ । तयोर्न वशमागच्छेत्तौ ह्यस्य परिपन्थिनौ ॥ ३-३४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Each sense has fixed attachment to, and aversion for, its corresponding object. But no one should come under their sway; for they are his foes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/35",
+      "url": "https://www.siva.sh/bhagavad-gita/3/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् । स्वधर्मे निधनं श्रेयः परधर्मो भयावहः ॥ ३-३५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Better is one's own duty, [though] it lacks in merit, than the duty of another well-performed. Better is death in one's own duty; the duty of another is fraught with fear."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/36",
+      "url": "https://www.siva.sh/bhagavad-gita/3/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "अर्जुन उवाच ।  अथ केन प्रयुक्तोऽयं पापं चरति पूरुषः । अनिच्छन्नपि वार्ष्णेय बलादिव नियोजितः ॥ ३-३६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Arjuna said: But impelled by what does man commit sin, though against his wishes, O Varshneya (Krishna), constrained as it were, by force?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/37",
+      "url": "https://www.siva.sh/bhagavad-gita/3/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "श्रीभगवानुवाच ।  काम एष क्रोध एष रजोगुणसमुद्भवः । महाशनो महापाप्मा विद्ध्येनमिह वैरिणम् ॥ ३-३७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shri Bhagvan said: It is desire, it is wrath, born of the Guna of Rajas; it is a great devourer, an impeller to sin. Know this to be the foe here."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/38",
+      "url": "https://www.siva.sh/bhagavad-gita/3/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "धूमेनाव्रियते वह्निर्यथादर्शो मलेन च । यथोल्बेनावृतो गर्भस्तथा तेनेदमावृतम् ॥ ३-३८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As a fire is enveloped by smoke, as a mirror is covered by dust, and as an embryo is encased in the membrane, so is this (knowledge) enveloped by it (desire)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/39",
+      "url": "https://www.siva.sh/bhagavad-gita/3/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "आवृतं ज्ञानमेतेन ज्ञानिनो नित्यवैरिणा । कामरूपेण कौन्तेय दुष्पूरेणानलेन च ॥ ३-३९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " O son of Kunti, Knowledge is covered by this constant enemy of the wise in the form of desire, which is an insatiable fire."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/40",
+      "url": "https://www.siva.sh/bhagavad-gita/3/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": " इन्द्रियाणि मनो बुद्धिरस्याधिष्ठानमुच्यते । एतैर्विमोहयत्येष ज्ञानमावृत्य देहिनम् ॥ ३-४०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " The senses, mind, and the intellect are said to be its abode. This one diversely deludes the embodied being by veiling Knowledge with the help of these."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/41",
+      "url": "https://www.siva.sh/bhagavad-gita/3/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "तस्मात्त्वमिन्द्रियाण्यादौ नियम्य भरतर्षभ । पाप्मानं प्रजहि ह्येनं ज्ञानविज्ञाननाशनम् ॥ ३-४१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Therefore, O Arjuna, first control thy senses and then slay desire, for it is full of sin, and is the destroyer of knowledge and of wisdom."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/42",
+      "url": "https://www.siva.sh/bhagavad-gita/3/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "इन्द्रियाणि पराण्याहुरिन्द्रियेभ्यः परं मनः । मनसस्तु परा बुद्धिर्यो बुद्धेः परतस्तु सः ॥ ३-४२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The senses are superior (to the body); superior to the senses is the mind; superior to the mind is the intellect; one who is superior even to the intellect is He (the Self)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/3/43",
+      "url": "https://www.siva.sh/bhagavad-gita/3/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": " एवं बुद्धेः परं बुद्ध्वा संस्तभ्यात्मानमात्मना । जहि शत्रुं महाबाहो कामरूपं दुरासदम् ॥ ३-४३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, knowing that which is higher than the intellect and fixing the mind with the help of the intellect in Karma Yoga, O Arjuna, slay this enemy which wears the form of desire, and which is difficult to overcome."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/3"
+      }
+    }
+  ]
+}

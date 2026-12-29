@@ -1,0 +1,29 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/arthashastra/samghavrtta",
+  "url": "https://www.siva.sh/arthashastra/samghavrtta",
+  "lite:kind": "book",
+  "position": 11,
+  "name": "The Conduct of Corporations",
+  "alternativeHeadline": "संघवृत्त",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/arthashastra"
+  },
+  "lite:totalChapters": 1,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1",
+      "lite:sha256": "45fd4e7ffeed8d85640b7afc5ea0f7bf9c048612e3cc4303124140615441b06c"
+    }
+  ]
+}

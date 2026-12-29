@@ -1,0 +1,226 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5",
+  "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5",
+  "lite:kind": "chapter",
+  "position": 5,
+  "name": "Vatsaka Kalpa Adhyaya (Pharmaceutical preparations of Vatsaka) ",
+  "alternativeHeadline": "वत्सककल्पः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana"
+  },
+  "lite:totalVerses": 12,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/1",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो वत्सककल्पं व्याख्यास्यामः||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter \"Vatsaka kalpa\"(Pharmaceutical preparations of Vatsaka). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/2",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इति ह स्माह भगवानात्रेयः||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Atreya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/3",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अथ वत्सकनामानि भेदं स्त्रीपुंसयोस्तथा| कल्पं चास्य प्रवक्ष्यामि विस्तरेण यथातथम्||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Types and synonyms of vatsaka] Now I shall say in detail about the synonyms, difference between male and female plants and pharmaceutical preparation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/4",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "वत्सकः कुटजः शक्रो वृक्षको गिरिमल्लिका| बीजानीन्द्रयवास्तस्य तथोच्यन्ते कलिङ्गकाः||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vatsaka, kutaja, shakra, vrikshaka and girimallika are synonymous. Its seeds are known as indrayava with synonyms as kalingaka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/5",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "बृहत्फलः श्वेतपुष्पः स्निग्धपत्रः पुमान् भवेत्| श्यामा चारुणपुष्पा स्त्री फलवृन्तैस्तथाऽणुभिः ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The male plant has big fruits, white flowers and smooth leaves while the female one is blackish, with reddish flowers and smaller fruits and their stalk."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/6",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "रक्तपित्तकफघ्नस्तु सुकुमारेष्वनत्ययः| हृद्रोगज्वरवातासृग्वीसर्पादिषु शस्यते||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vatsaka destroys raktapitta and kapha, is free from harmful effects and as such useful for the delicate persons. It is indicated in cardiac disorders, fever, vatarakta, erysipelas etc."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/7",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "काले फलानि सङ्गृह्या तयोः शुष्काणि निक्षिपेत् | तेषामन्तर्नखं मुष्टिं जर्जरीकृत्य भावयेत् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Various preparations] The fruit (seeds) of both types when mature and dry should be collected in proper time. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/8",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "मधुकस्य कषायेण कोविदारादिभिस्तथा| निशि स्थितं विमृद्यैतल्लवणक्षौद्रसंयुतम्||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "They should be crushed in quantity as borne in closed fist (40 gm) and impregnated with the decoction of madhuka and kovidaradi drugs and kept there in for the whole night.  In the next morning it should be pressed and added with salt and honey. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/9",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "पिबेत्तद्वमनं श्रेष्ठं पित्तश्लेष्मनिबर्हणम्| अष्टाहं पयसाऽऽर्केण तेषां चूर्णानि भावयेत्||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This excellent emetic should be taken to eliminate pitta and kapha. The powder of these seeds should be impregnated with latex of arka for eight days and then should be taken in quantity of 10 mg with decoction of jivaka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/10",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "जीवकस्य कषायेण ततः पाणितलं पिबेत्| फलजीमूतकेक्ष्वाकुजीवन्तीनां पृथक् तथा||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Likewise this may be taken with the decoction of madanaphala, jimutaka, ikshavaku and jivanti separately. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/11",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "सर्षपाणां मधूकानां लवणस्याथवाऽम्बुना कृशरेणाथवा युक्तं विदध्याद्वमनं भिषक्||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The powder may be taken with water of mustard, madhuka or salt. Or the physician may administer it as emetic mixed with krishara."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/12",
+      "url": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "तत्र श्लोकः-  कषायैर्नव चूर्णैश्च पञ्चोक्ताः सलिलैस्त्रयः| एकश्च कृशरायां स्याद्योगास्तेऽष्टादश स्मृताः ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Summary] Now the summing up verse –  Nine preparations with decoction, five with powder, three with waters and one with krishara – thus total eighteen formulations have been said. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/kalpa-sthana/5"
+      }
+    }
+  ]
+}

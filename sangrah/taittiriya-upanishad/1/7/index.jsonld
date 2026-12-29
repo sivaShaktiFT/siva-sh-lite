@@ -1,0 +1,73 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/taittiriya-upanishad/1/7",
+  "url": "https://www.siva.sh/taittiriya-upanishad/1/7",
+  "lite:kind": "section",
+  "position": 7,
+  "name": "Anuvāka 7 · Contemplation of Brahman in the Visible",
+  "alternativeHeadline": "अनुवाक ७",
+  "isPartOf": {
+    "@type": "Chapter",
+    "@id": "https://www.siva.sh/taittiriya-upanishad/1"
+  },
+  "lite:totalVerses": 3,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/7/1",
+      "url": "https://www.siva.sh/taittiriya-upanishad/1/7/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "पृथिव्यन्तरिक्षं द्यौर्दिशोऽवान्तरदिशः । अग्निर्वायुरादित्यश्चन्द्रमा नक्षत्राणि । आप ओषधयो वनस्पतय आकाश आत्मा । इत्यधिभूतम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Earth, the mid-region, heaven, (the main) quarters and the intermediate quarters; Agni (Fire), Vayu (Air), Aditya (Sun), Chandramas (Moon) and Nakshatras (the Stars); waters, plants, trees, the bright space (akasa), and Atman (the Self): thus far among the external beings."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/1/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/7/2",
+      "url": "https://www.siva.sh/taittiriya-upanishad/1/7/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "अथाध्यात्मम् । प्राणो व्यानोऽपान उदानः समानः । चक्षुः श्रोत्रं मनो वाक् त्वक् । चर्म मांसं स्नावाऽस्थि मज्जा",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, as to the self. Prana, vyana, apana, udana, samana; the eye, the ear, manas, speech, touch; skin, flesh, muscle (snava), bone, marrow."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/1/7"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/7/3",
+      "url": "https://www.siva.sh/taittiriya-upanishad/1/7/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "एतदधि विधाय ऋषिरवोचत् । पाङ्क्तं वा इदं सर्वम् । पाङ्क्तेनैव पाङ्क्तं स्पृणोतीति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This having ordained, the Rishi spake thus: Pankta, verily, is this all; by pankta, indeed, does one the pankta strengthen."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/1/7"
+      }
+    }
+  ]
+}

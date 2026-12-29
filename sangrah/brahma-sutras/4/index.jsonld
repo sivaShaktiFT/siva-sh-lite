@@ -1,0 +1,44 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/brahma-sutras/4",
+  "url": "https://www.siva.sh/brahma-sutras/4",
+  "lite:kind": "chapter",
+  "position": 4,
+  "name": "Chapter 4 - Phala",
+  "alternativeHeadline": "अध्याय ४ -  फल: ",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/brahma-sutras"
+  },
+  "lite:totalSections": 4,
+  "lite:totalVerses": 78,
+  "lite:chapterType": "sectioned",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/brahma-sutras/4/1",
+      "lite:sha256": "8159658fada07e6d66a712041a62484d4d505de073775ed0c0f4f7a5424cfb27"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/brahma-sutras/4/2",
+      "lite:sha256": "1921a30b1f4b68bc739f1766ce086169139d927989ab4132a716da1cb8de04a6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/brahma-sutras/4/3",
+      "lite:sha256": "9a62ead7e33bab8623fe2200657e5a67801b355dc4da5f127be0f8d4506ec873"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/brahma-sutras/4/4",
+      "lite:sha256": "a90a07fd0ea58b815ee5891199ab59519ed6166bdc608dccb8cc121a273b219f"
+    }
+  ]
+}

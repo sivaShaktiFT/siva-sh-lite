@@ -1,0 +1,583 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4",
+  "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4",
+  "lite:kind": "chapter",
+  "position": 4,
+  "name": "The medical treatment of nervous disorders",
+  "alternativeHeadline": "वातव्याधिचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 33,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/1",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो वातव्याधिचिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the medical treatment of nervous disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/2",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/3",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "आमाशयगते वाते च्छर्दयित्वा यथाक्रमम् | देयः षड्धरणो योगः सप्तरात्रं सुखाम्बुना ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the aggravated Vata is lodged in the stomach, after inducing vomiting, the Shad-Dharana Yoga should be administered with tepid water for seven days."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/4",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "चित्रकेन्द्रयवे पाठा कटुकाऽतिविषाऽभया | वातव्याधिप्रशमनो योगः षड्धरणः स्मृतः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A compound of Citraka, Indra-yava, Patha, Katuka, Ativisha, and Abhaya, known as Shad-Dharana Yoga, is remembered as a remedy for subduing Vata disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/5",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "पक्वाशयगते चापि देयं स्नेहविरेचनम् | बस्तयः शोधनीयाश्च प्राशाश्च लवणोत्तराः ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When Vata is lodged in the intestines, oily purgatives should be administered, followed by cleansing enemas. A diet rich in salt should be given thereafter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/6",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "कार्यो बस्तिगते चापि विधिर्बस्तिविशोधनः |  श्रोत्रादिषु प्रकुपिते कार्यश्चानिलहा क्रमः ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "For Vata lodged in the bladder, the method of bladder cleansing should be properly applied.  When aggravated Vata affects the ears and other organs, a course of treatment that alleviates Vata should be followed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/7",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "स्नेहाभ्यङ्गोपनाहाश्च मर्दनालेपनानि च | त्वङ्मांसासृक्सिराप्राप्ते कुर्यात् चासृग्विमोक्षणम् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Application of oil, massage, poultices, kneading, and plasters should be done.  For Vata affecting the skin, flesh, blood, or veins, bloodletting should be performed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/8",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "स्नेहोपनाहाग्निकर्मबन्धनोन्मर्दनानि च | स्नायुसन्ध्यस्थिसम्प्राप्ते कुर्याद्वायावतन्द्रितः ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Oil application, poultices, cauterization, bandaging, and kneading should be done.  For Vata lodged in the ligaments, joints, and bones, these treatments should be applied with careful attention."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/9",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": " निरुद्धेऽस्थनि वा वायौ पाणिमन्थेन दारिते  | नाडीं दत्त्वाऽस्थनि भिषक् चूषयेत्पवनं बली ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If Vata is confined in the bone or its root, the physician should provide a channel and allow a strong practitioner to suck out the Vata through the channel."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/10",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "शुक्रप्राप्तेऽनिले कार्यं शुक्रदोषचिकित्सितम् |  अवगाहकुटीकर्षूप्रस्तराभ्यङ्गबस्तिभिः ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If Vata is present in the semen, measures for seminal disorders should be employed.  Submergence baths, closed chamber therapies, and oil massages along with enemas should be used to alleviate the Vata."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/11",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "जयेत् सर्वाङ्गजं वातं सिरामोक्षैश्च बुद्धिमान् | एकाङ्गगं च मतिमाञ्छृङ्गैश्चावस्थितं जयेत् ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A wise person can conquer Vata located throughout the body through bloodletting.  If Vata is situated in a single limb, it should be subdued by means of ligatures."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/12",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "बलासपित्तरक्तैस्तु संसृष्टमविरोधिभिः |  सुप्तिवाते त्वसृङ्मोक्षं कुर्यात्तु बहुशो भिषक् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If Vata becomes intertwined with Pitta and blood, making it unmanageable,   the physician should perform bloodletting for the case of Supta Vata (complete numbness)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/13",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "दिह्याच्च लवणागारधूमैस्तैलसमन्वितैः |  पञ्चमूलीशृतं क्षीरं फलाम्लो रस एव च ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should apply ointments mixed with oil infused with the fumes of salt and iron.  Additionally, milk boiled with the five roots, sour fruit juice, and meat soup should be included in the treatment."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/14",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "सुस्निग्धो धान्ययूषो वा हितो वातविकारिणाम् |  काकोल्यादिः सवातघ्नः सर्वाम्लद्रव्यसंयुतः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A well-prepared dish of nourishing grains is beneficial for Vata disorders.  The use of Kakolya and similar substances is known to subdue Vata and is combined with all sour ingredients."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/15",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "सानूपौदकमांसस्तु सर्वस्नेहसमन्वितः | सुखोष्णः स्पष्टलवणः साल्वणः परिकीर्तितः ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The meat cooked with water should be well-infused with various oils.  It is known to be pleasantly warm, distinctly salty, and considered 'salvan.'"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/16",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "तेनोपनाहं कुर्वीत सर्वदा वातरोगिणाम् |  कुञ्च्यमानं रुजार्तं वा गात्रं स्तब्धमथापि वा ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should always apply poultices for all patients suffering from Vata disorders.  This method should be employed even if a limb is painful or stiff."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/17",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "गाढं पट्टैर्निबध्नीयात् क्षौमकार्पासिकौर्णिकैः | बिडालनकुलोन्द्राणां चर्मगोण्यां मृगस्य वा ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It should be firmly bound with thick cloths made of linen, cotton, or silk.  This may also be done using the skin of a cat, mongoose, or deer."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/18",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "प्रवेशयेद्वा स्वभ्यक्तं साल्वणेनोपनाहितम् |  स्कन्धवक्षस्त्रिकप्राप्तं वायुं मन्यागतं तथा ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If the Vata is naturally aggravated, it should be drawn in using saline substances.  The Vata located in the shoulders, chest, and sacrum should also be treated similarly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/19",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "वमनं हन्ति नस्यं च कुशलेन प्रयोजितम् |  शिरोगतं शिरोबस्तिर्हन्ति वाऽसृग्विमोक्षणम् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Properly administered emesis and nasal treatment eliminate the condition.  Vata located in the head can be eradicated through Shirovasti and blood-letting."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/20",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "स्नेहं मात्रासहस्रं तु धारयेत्तत्र योगतः |  सर्वाङ्गगतमेकाङ्गस्थितं वाऽपि समीरणम् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One should use an amount of oil equal to a thousand measures according to the prescribed method.  This can remedy Vata that is spread throughout the body or localized in a single limb."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/21",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "रुणद्धि केवलो बस्तिर्वायुवेगमिवाचलः |  स्नेहस्वेदस्तथाऽभ्यङ्गो बस्तिः स्नेहविरेचनम् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "An enema alone can stabilize the movement of Vata.  Along with oil, fomentation, and massage, the enema is used for oily purgation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/22",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "शिरोबस्तिः शिरःस्नेहो धूमः स्नैहिक एव च | सुखोष्णः स्नेहगण्डूषो नस्यं स्नैहिकमेव च ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shirovasti, the oiliness of the head, smoke, and treatments are all imbued with oily qualities.  Pleasant, warm, oily gargles and nasal treatments are also oily in nature."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/23",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "रसाः क्षीराणि मांसानि स्नेहाः स्नेहान्वितं च यत् | भोजनानि फलाम्लानि स्निग्धानि लवणानि च ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Liquids, milk, meats, and anything infused with oil,  all foods, sour fruits, oily, and salty in nature."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/24",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "सुखोष्णाश्च परीषेकास्तथा संवाहनानि च | कुङ्कुमागुरुपत्राणि कुष्ठैलातगराणि च ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pleasant, warm baths and transport are also   enriched with saffron, agar leaves, medicinal herbs, and cardamom."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/25",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "कौशेयौर्णिकरौमाणि कार्पासानि गुरूणि च | निवातातपयुक्तानि तथा गर्भगृहाणि च ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Silk, wool, and cotton fabrics,   protected from wind and sun, are to be kept in a safe place."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/26",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "मृद्वी शय्याऽग्निसन्तापो ब्रह्मचर्यं तथैव च | समासेनैवमादीनि योज्यान्यनिलरोगिषु ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Soft bedding, warmth from fire, and celibacy,   these should be collectively advised for patients with Vata disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/27",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "त्रिवृद्दन्तीसुवर्णक्षीरीसप्तलाशङ्खिनीत्रिफलाविडङ्गानामक्षसमाः भागाः , बिल्वमात्रः कल्कस्तिल्वकमूलकम्पिल्लकयोः, त्रिफलारसदधिपात्रे द्वे द्वे, घृतपात्रमेकं, तदैकध्यं संसृज्य विपचेत्; तिल्वकसर्पिरेतत् स्नेहविरेचनमुपदिशन्ति वातरोगिषु | तिल्वकविधिरेवाशोकरम्यकयोर्द्रष्टव्यः ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Equal parts of Trivrit, Danti, Suvarna Kshiri, Satala, Shankhini, Triphala, Vidanga, and Akshata,   along with a sufficient amount of Bilva paste, Tilvaka, Mulaka, and Kampillaka, should be combined with the juice of Triphala and curds in two vessels. One vessel should contain ghee, and all should be cooked together;   Tilvaka Sarpir is advised for Vata disorders as a soothing and purgative treatment.  The procedure for Tilvaka should be observed for Ashokar and Remyaka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/28",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": " तिलपरिपीडनोपकरणकाष्ठान्याहृत्यानल्पकालं तैलपरिपीतान्यणूनि खण्डशः कल्पयित्वाऽवक्षुद्य महति कटाहे पानीयेनाभिप्लाव्य क्वाथयेत्, ततः स्नेहमम्बुपृष्ठाद्यदुदेति तत् सरकपाण्योरन्यतरेणादाय वातघ्नौषधप्रतीवापं स्नेहपाककल्पेन विपचेत्, एतदणुतैलमुपदिशन्ति वातरोगिषु; अणुभ्यस्तैलद्रव्येभ्यो निष्पाद्यत इत्यणुतैलम् ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Using a device for pressing sesame, prepare small pieces soaked in oil for a short time. Then, in a large pot, soak them in water and boil. After that, take the oil that rises behind the nourishing properties and either from Sarakpani or another source, prepare it with the method of cooking to pacify the Vata dosha.   In this manner, this Anu oil is recommended for Vata disorders; it refers to the subtle oil."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/29",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "अथ महापञ्चमूलकाष्ठैर्बहुभिरवदह्यावनिप्रदेशमसितमुषितमेकरात्रमुपशान्तेऽग्नावपोह्य भस्म निवृत्तां भूमिं विदारिगन्धादिसिद्धेन तैलघटशतेन तुल्यपयसाऽभिषिच्यैकरात्रमवस्थाप्य ततो यावती मृत्तिका स्निग्धा स्यात्तामादायोष्णोदकेन महति कटाहेऽभ्यासिञ्चेत्, तत्र यत्तैलमुत्तिष्ठेत्तत् पाणिभ्यां पर्यादाय स्वनुगुप्तं निदध्यात्; ततस्तैलं वातहरौषधक्वाथमांसरसक्षीराम्लभागसहस्रेण सहस्रपाकं विपचेद्यावता कालेन शक्नुयात् पक्तुं, प्रतिवापश्चात्र हैमवता दक्षिणापथगाश्च गन्धा वातघ्नानि च, तस्मिन् सिध्यति शङ्खानाध्मापयेद्दुन्दुभीनाघातयेच्छत्रं धारयेद्बालव्यजनैश्च वीजयेद्ब्राह्मणसहस्रं भोजयेत्, तत् साधु सिद्धमवतार्य सौवर्णे राजते मृन्मये वा पात्रे स्वनुगुप्तं निदध्यात्, तदेतत् सहस्रपाकमप्रतिवारवीर्यं राजार्हं तैलम्; एवं भागशतविपक्वं शतपाकम् ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, using the Mahapanchamula wood, multiple times, in the black earth region of Avadahyavani, place it in the fire for a night to calm it, then burn it to ash. After that, anoint the ground with oil equal to that of hundreds of oil pots containing Vidarigandha and similar preparations. Keep it established for one night, and then, until the clay becomes oily, take it and sprinkle it in hot water in a large vessel.   As the oil rises, encircle it with hands and secure it. Then, cook that oil with Vata pacifying herbs, decoction, meat, essence, milk, and sour portions in thousands, using the method of cooking a thousand times until it is done. In the response, place silver South-path vessels, and with it, accomplish the Vata pacifying achievements.   There, produce the sound of conch, beat the drum, hold the umbrella, and distribute blankets for the young ones. Feed a thousand Brahmins. It becomes well accomplished, shining in gold upon descent. Safeguard it in an earthen vessel. This is the oil of a thousand preparations, with invincible potency suitable for kings; thus, this portion is a hundred times cooked and perfected."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/30",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "गन्धर्वहस्तमुष्ककनक्तमालाटरूषकपूतीकारग्वधचित्रकादीनां पत्राण्यार्द्राणि लवणेन सहोदूखलेऽवक्षुद्य स्नेहघटे प्रक्षिप्यावलिप्य गोशकृद्भिर्दाहयेत्; एतत्पत्रलवणमुपदिशन्ति वातरोगेषु ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The leaves of Gandharvahasta, Musk, Kanakta, Malatarushaka, Pootikara, Gwadachitraka, and others should be soaked in salty water. After that, place them in an oil vessel and heat them with the application of gosha krita (cow urine). This leaf salt is recommended for use in Vata disorders."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/31",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "एवं स्नुहीकाण्डवार्ताकुशिग्रुलवणानि सङ्क्षुद्य घटं पूरयित्वा सर्पिस्तैलवसामज्जभिः प्रक्षिप्यावलिप्य गोशकृद्भिर्दाहयेत्; एतत् स्नेहलवणमुपदिशन्ति वातरोगेषु | (इति काण्डलवणम्) ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Similarly, the stems of snuhi, vartaka, shigru, and salt are ground and placed in a pot. They are mixed with ghee, oil, fat, and marrow, coated, and then heated with cow dung. This salt, infused with oil, is advised for treating Vata disorders. (This refers to the salt derived from the stems.)"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/32",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": " गण्डीरपलाशकुटजबिल्वार्कस्नुह्यपामार्गपाटलापारिभद्रकनादेयीकृष्णगन्धानीपनिम्बनिर्दहन्यटरूषकनक्तमालक- पूतिकबृहतीकण्टकारिकाभल्लातकेङ्गुदीवैजयन्तीकदलीबाष्पद्वयेक्षुरकेन्द्रवारुणीश्वेतमोक्षकाशोका इत्येवं वर्गं समूलपत्रशाखमार्द्रमाहृत्य लवणेन सह संसृज्य पूर्ववद्दग्ध्वा क्षारकल्पेन परिस्राव्य विपचेत्, प्रतिवापश्चात्र हिङ्ग्वादिभिः पिप्पल्यादिभिर्वा | इत्येतत् कल्याणकलवणं वातरोगगुल्मप्लीहाग्निषङ्गाजीर्णार्शोऽरोचकार्तानां कासादिभिः कृमिभिरुपद्रुतानां चोपदिशन्ति पानभोजनेष्वपीति ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The following herbs are taken: Gandira, Palasha, Kutaja, Bilva, Ark, Snuhi, Apamarga, Patala, Paribhadra, Kanadee, Krishna Gandha, Nimba, Nirdahanya, Tarusaka, Nakta Mala, Pootika, Brihati, Kantakari, Bhallataka, Kengudi, Vijayanti, Kadali, Bhashpa, Dvaya, Kshurakendra, Varuni, Shveta Moksha, and Kashoka. The tender roots and branches of these are collected, mixed with salt, and burned as before. The resulting ashes are then strained, and can be combined with Hingvaadi and Pippali for better effects. This is known as Kalyana Kalavana and is prescribed for ailments such as Vata disorders, gulma, spleen issues, Agniṣanga, digestive troubles, and other conditions aggravated by parasites during meals and drinking."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/33",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "भवति चात्र- विष्यन्दनादुष्णभावाद्दोषाणां च विपाचनात् | संस्कारपाचनाच्चेदं वातरोगेषु शस्यते ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to the qualities of heat from the fresh herbs, the diseases caused by the imbalance of doshas, and the transformations from cooking, this is beneficial for ailments related to vata."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/4"
+      }
+    }
+  ]
+}

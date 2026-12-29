@@ -1,0 +1,84 @@
+{
+  "name": "@siva-sh/sarvagya",
+  "version": "3.0.0",
+  "description": "Offline Sanskrit analysis, transliteration, inflection, metre and dictionary tools for Node.js",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sivaShaktiFT/siva-sh-lite.git",
+    "directory": "sarvagya/typescript"
+  },
+  "homepage": "https://github.com/sivaShaktiFT/siva-sh-lite/tree/main/sarvagya",
+  "license": "SEE LICENSE IN LICENSE",
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "data/*.json",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./analysis": {
+      "types": "./dist/capabilities/analysis/index.d.ts",
+      "import": "./dist/capabilities/analysis/index.js"
+    },
+    "./transliteration": {
+      "types": "./dist/capabilities/transliteration/index.d.ts",
+      "import": "./dist/capabilities/transliteration/index.js"
+    },
+    "./dictionary": {
+      "types": "./dist/capabilities/dictionary/index.d.ts",
+      "import": "./dist/capabilities/dictionary/index.js"
+    },
+    "./sandhi": {
+      "types": "./dist/capabilities/sandhi/index.d.ts",
+      "import": "./dist/capabilities/sandhi/index.js"
+    },
+    "./morphology": {
+      "types": "./dist/capabilities/morphology/index.d.ts",
+      "import": "./dist/capabilities/morphology/index.js"
+    },
+    "./grammar": {
+      "types": "./dist/capabilities/grammar/index.d.ts",
+      "import": "./dist/capabilities/grammar/index.js"
+    },
+    "./syntax": {
+      "types": "./dist/capabilities/syntax/index.d.ts",
+      "import": "./dist/capabilities/syntax/index.js"
+    },
+    "./search": {
+      "types": "./dist/capabilities/search/index.d.ts",
+      "import": "./dist/capabilities/search/index.js"
+    },
+    "./semantics": {
+      "types": "./dist/capabilities/semantics/index.d.ts",
+      "import": "./dist/capabilities/semantics/index.js"
+    },
+    "./metre": {
+      "types": "./dist/capabilities/metre/index.d.ts",
+      "import": "./dist/capabilities/metre/index.js"
+    },
+    "./poetics": {
+      "types": "./dist/capabilities/poetics/index.d.ts",
+      "import": "./dist/capabilities/poetics/index.js"
+    },
+    "./text": {
+      "types": "./dist/capabilities/text/index.d.ts",
+      "import": "./dist/capabilities/text/index.js"
+    }
+  },
+  "bin": {
+    "sarvagya": "dist/cli.js"
+  }
+}

@@ -1,0 +1,544 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/aditya-hrudayam",
+  "url": "https://www.siva.sh/aditya-hrudayam",
+  "lite:kind": "hymn",
+  "name": "Aditya Hrudayam",
+  "alternativeHeadline": "आदित्य हृदयम्",
+  "lite:totalVerses": 31,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/1",
+      "url": "https://www.siva.sh/aditya-hrudayam/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ततो युद्धपरिश्रान्तं समरे चिन्तया स्थितम्। रावणं चाग्रतो दृष्ट्वा युद्धाय समुपस्थितम्॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When Rama was exhausted in battle field standing with greater sorrow and deep thought to fight against Ravana who was duly prepared for the battle, Agastya observed that."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/2",
+      "url": "https://www.siva.sh/aditya-hrudayam/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "दैवतैश्च समागम्य द्रष्टुमभ्यागतो रणम्। उपागम्याब्रवीद्राममगस्त्यो भगवान् ऋषिः॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Agastya who was with other Gods approaches Rama and says as follows…."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/3",
+      "url": "https://www.siva.sh/aditya-hrudayam/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "राम राम महाबाहो शृणु गुह्यं सनातनम्। येन सर्वानरीन् वत्स समरे विजयिष्यसि॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sage Agastya approached Rama and spoke as follows: dear Rama there is a solution for your worry which is a perennial secret, by reciting it you would be victorious in this war."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/4",
+      "url": "https://www.siva.sh/aditya-hrudayam/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "आदित्यहृदयं पुण्यं सर्वशत्रुविनाशनम्। जयावहं जपेन्नित्यम् अक्षय्यं परमं शिवम्॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This is the holy hymn Aditya Hrudayam which destroys all enemies and brings you victory and permanent happiness by chanting it always."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/5",
+      "url": "https://www.siva.sh/aditya-hrudayam/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "सर्वमङ्गलमाङ्गल्यं सर्वपापप्रणाशनम्। चिन्ताशोकप्रशमनम् आयुर्वर्धनमुत्तमम्॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This supreme prayer of Sun God always gives happiness, destroys all sins, worries and increase the longevity of life."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/6",
+      "url": "https://www.siva.sh/aditya-hrudayam/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "रश्मिमंतं समुद्यन्तं देवासुरनमस्कृतम्। पूजयस्व विवस्वन्तं भास्करं भुवनेश्वरम्॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Worship the Sun God, the ruler of the worlds and lord of the universe, who is worshipped by devas and asuras and who is worshipped by every one of the universe."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/7",
+      "url": "https://www.siva.sh/aditya-hrudayam/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "सर्वदेवात्मको ह्येष तेजस्वी रश्मिभावनः। एष देवासुरगणाँल्लोकान् पाति गभस्तिभिः॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He has within him all the devas and He is the brightest among the bright, He is self-luminous and sustains all worlds of Devas and Asuras with his rays."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/8",
+      "url": "https://www.siva.sh/aditya-hrudayam/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "एष ब्रह्मा च विष्णुश्च शिवः स्कन्दः प्रजापतिः। महेन्द्रो धनदः कालो यमः सोमो ह्यपां पतिः॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He is pervading in all viz., Brahma (the creator), Visnu (the Sustainer), Shiva (the destroyer), Skanda (the son of Siva), Prajapati (progenitor of human race), the mighty Indra (lord of senses), Kubera (the God of prosperity), Kala (eternal time), Yama (the Lord of death), Soma (the moon god that nourishes), and Varuna (God of rain)."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/9",
+      "url": "https://www.siva.sh/aditya-hrudayam/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "पितरो वसवः साध्या ह्यश्विनौ मरुतो मनुः। वायुर्वह्निः प्रजाप्राण ऋतुकर्ता प्रभाकरः॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " He is the manes (ancestors); He is the eight Vasus viz., Anala, Anila, Soma, Ahas, Dhara, Dhruva, Pratyoosha and Prabhasa. He is the God Sadhya, Ashwini devatas (Gods of health). He is the maruths who are responsible for breeze, He is the wind God, He is the fire God, and he is the Manu, Vayu (the wind God), Agni (the fire God), Prana (the Life breath of all beings), the maker of six seasons and the giver of light."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/10",
+      "url": "https://www.siva.sh/aditya-hrudayam/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "आदित्यः सविता सूर्यः खगः पूषा गभस्तिमान्। सुवर्णसदृशो भानुर्हिरण्यरेता दिवाकरः॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He is the son of Adithi, Savitha (bright), Soorya (supreme light), Khaga (bird, travels on the sky,), feeds the world by rain, gabhastiman (possessed of rays) Golden colored (beautiful, wise), always shining, he is the creator, day starts with him."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/11",
+      "url": "https://www.siva.sh/aditya-hrudayam/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "हरिदश्वः सहस्रार्चिः सप्तसप्तिर्मरीचिमान्। तिमिरोन्मथनः शम्भुस्त्वष्टा मार्ताण्ड अंशुमान्॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He has green horses (green is a symbol of victory). He has thousands of rays (infinite), he is dispeller of darkness. He has seven horses (symbol of seven lokas). He removes sufferings and gives a pleasant life. He pervades all with immeasurable amount of rays."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/12",
+      "url": "https://www.siva.sh/aditya-hrudayam/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "हिरण्यगर्भः शिशिरस्तपनो भास्करो रविः। अग्निगर्भोऽदितेः पुत्रः शङ्खः शिशिरनाशनः॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He is golden source (knowledge, prosperity). He who cools down world from his rain (minds of devotees). He who bestows heat. He is the illuminator (source of light). He who is praised by everyone. He who has fire within himself. He who is the son of Adhithi and Kashyapa. He who merges at night and become cool, destroyer of the cold, snow and fog."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/13",
+      "url": "https://www.siva.sh/aditya-hrudayam/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "व्योमनाथस्तमोभेदी ऋग्यजुःसामपारगः। घनवृष्टिरपां मित्रो विन्ध्यवीथीप्लवङ्गमः॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He is the lord of the space and ruler of the sky, dispeller of darkness, master of the three Vedas viz., Rig, Yajur and Sama vedas, he is the reason for heavy rain, and friend of the water God (Varuna), He swiftly courses in the direction South of Vindhya-mountains and sports in the Brahma Nadi (in daxinayana he travels swiftly like monkey."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/14",
+      "url": "https://www.siva.sh/aditya-hrudayam/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "आतपी मण्डली मृत्युः पिङ्गलः सर्वतापनः। कविर्विश्वो महातेजाः रक्तः सर्वभवोद्भवः॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He is a producer of heat, his form is circular, he is the death of foes, he is yellow colored, he gives heat to all things, he is greater brilliance, shining with great radience and expert in knowledge, pervades in whole universe, is dear to everyone, sustaining the universe and all actions."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/15",
+      "url": "https://www.siva.sh/aditya-hrudayam/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "नक्षत्रग्रहताराणामधिपो विश्वभावनः। तेजसामपि तेजस्वी द्वादशात्मन् नमोऽस्तु ते॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Salutations to him who is the Lord of stars, planets and zodiac, and the origin of everything in the universe. Salutations to Aditya who appears in twelve forms viz., Indra, Dhata, Bhaga, Pooshana, Mitra, Aryama, Archi, Vivaswan, Twastru, Savitha, Varuna and Vishnu (in the shape of twelve months of the year."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/16",
+      "url": "https://www.siva.sh/aditya-hrudayam/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "नमः पूर्वाय गिरये पश्चिमायाद्रये नमः। ज्योतिर्गणानां पतये दिनाधिपतये नमः॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Salutations to the Lord who rises from the mounts of east and sets on mounts of west, Salutations to the Lord of the stellar bodies and to the Lord of daylight."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/17",
+      "url": "https://www.siva.sh/aditya-hrudayam/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "जयाय जयभद्राय हर्यश्वाय नमो नमः। नमो नमः सहस्रांशो आदित्याय नमो नमः॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Pray him who has green horses and the bestower of victory, auspiciousness and prosperity. He has thousand rays and who has power to attract all towards him."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/18",
+      "url": "https://www.siva.sh/aditya-hrudayam/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "नम उग्राय वीराय सारङ्गाय नमो नमः। नमः पद्मप्रबोधाय मार्ताण्डाय नमो नमः॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Salutations to him who is terrible and fierce one to the sinners, to him who is the hero (controlled senses); one who travels fast, Salutations to the one whose appearance makes the lotus blossom. Salutations to the son of Mrukanda Maharshi."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/19",
+      "url": "https://www.siva.sh/aditya-hrudayam/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "ब्रह्मेशानाच्युतेशाय सूर्यायादित्यवर्चसे। भास्वते सर्वभक्षाय रौद्राय वपुषे नमः॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Salutation to Him who is the inspiration to Trimurtis (Brahma, Vishnu, Mahesha) and inspiration to all creatures, salutation to who is fierce like Rudra at the end of the creation."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/20",
+      "url": "https://www.siva.sh/aditya-hrudayam/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "तमोघ्नाय हिमघ्नाय शत्रुघ्नायामितात्मने। कृतघ्नघ्नाय देवाय ज्योतिषां पतये नमः॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Salutations to the dispeller of the darkness (ignorance) and cold (snow), who is fearful to bad people, Salutations also to the annihilator of the ungrateful and to the Lord of all the stellar bodies, who is the first amongst all the lights of the Universe."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/21",
+      "url": "https://www.siva.sh/aditya-hrudayam/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "तप्तचामीकराभाय वह्नये विश्वकर्मणे। नमस्तमोऽभिनिघ्नाय रुचये लोकसाक्षिणे॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Salutations to Him, Who is the color of molten gold and the form of fire, one who burns all, dispeller of darkness, adorable from all and Salutations to Vishvakarma the architect of the universe, the cause of all activity and creation in the world, yet beyond the world."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/22",
+      "url": "https://www.siva.sh/aditya-hrudayam/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "नाशयत्येष वै भूतं तदेव सृजति प्रभुः। पायत्येष तपत्येष वर्षत्येष गभस्तिभिः॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Salutation to the Sun God who is able to destroyer all with his rays and then create them again, he can be the producer of rain and also a showered of wisdom as well."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/23",
+      "url": "https://www.siva.sh/aditya-hrudayam/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "एष सुप्तेषु जागर्ति भूतेषु परिनिष्ठितः। एष एवाग्निहोत्रं च फलं चैवाग्निहोत्रिणाम्॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The lord Sun God is always awake and abides in the heart of all beings and awake them, he is only the sacrifice and fruit of the sacrifice performed by Yajna."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/24",
+      "url": "https://www.siva.sh/aditya-hrudayam/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "वेदाश्च क्रतवश्चैव क्रतूनां फलमेव च। यानि कृत्यानि लोकेषु सर्व एष रविः प्रभुः॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Behind the all Vedas, Yagas and fruits of all yagas and results of all actions of the world is Sun God only, he is the omnipresent."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/25",
+      "url": "https://www.siva.sh/aditya-hrudayam/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "फलश्रुतिः एनमापत्सु कृच्छ्रेषु कान्तारेषु भयेषु च। कीर्तयन् पुरुषः कश्चिन्नावसीदति राघव॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Oh Raghava, one who chant this prayer in any critical situation viz., physical, mental and spiritual, for sure he will over come of it and always he is blessed."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/26",
+      "url": "https://www.siva.sh/aditya-hrudayam/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "पूजयस्वैनमेकाग्रो देवदेवं जगत्पतिम्। एतत् त्रिगुणितं जप्त्वा युद्धेषु विजयिष्यसि॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Do worship Adity by chanting this prayer with even minded. If you chant three times for sure you will be the conquer of this battle."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/27",
+      "url": "https://www.siva.sh/aditya-hrudayam/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "अस्मिन् क्षणे महाबाहो रावणं त्वं वधिष्यसि। एवमुक्त्वा तदागस्त्यो जगाम च यथागतम्॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Agastya Maharshi says to Rama that “you would kill Ravana within a moment,” and left that battlefield, Agastya had come to Rama to teach this holy hymn of Son God. With the grace of Gods he encourages Rama with his meditation power."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/28",
+      "url": "https://www.siva.sh/aditya-hrudayam/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "एतच्छ्रुत्वा महातेजा नष्टशोकोऽभवत्तदा। धारयामास सुप्रीतो राघवः प्रयतात्मवान्॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hearing the holy words of Agasthya with even minded Rama became rejuvenated and came out of momentary fearful situation; his clouds of worry got dispelled, with enthusiastically started chanting the prayer of Son God."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/29",
+      "url": "https://www.siva.sh/aditya-hrudayam/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "आदित्यं प्रेक्ष्य जप्त्वा तु परं हर्षमवाप्तवान्। त्रिराचम्य शुचिर्भूत्वा धनुरादाय वीर्यवान्॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Himself being purified concentrated on Sun God; Rama recited the prayer thrice with achamana (sipping water) then thrilled and lifted his holy bow."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/30",
+      "url": "https://www.siva.sh/aditya-hrudayam/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "रावणं प्रेक्ष्य हृष्टात्मा युद्धाय समुपागमत्। सर्वयत्नेन महता वधे तस्य धृतोऽभवत्॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Rama facing Ravana with the greater spirit who was coming to fight with his all effort determined to kill Ravana."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/aditya-hrudayam/31",
+      "url": "https://www.siva.sh/aditya-hrudayam/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "अथ रविरवदन्निरीक्ष्य रामं मुदितमनाः परमं प्रहृष्यमाणः। निशिचरपतिसंक्षयं विदित्वा सुरगणमध्यगतो वचस्त्वरेति॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then Aditya surrounded with all Gods appears and blesses Rama with great mental and physical strength and ordered to kill Ravana."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/aditya-hrudayam"
+      }
+    }
+  ]
+}

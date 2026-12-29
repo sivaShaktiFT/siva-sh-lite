@@ -1,0 +1,464 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33",
+  "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33",
+  "lite:kind": "chapter",
+  "position": 33,
+  "name": "Fatal Signs of Diseases",
+  "alternativeHeadline": "अवारणीयाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 26,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/1",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातोऽवारणीयमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, we shall discourse on the Chapter, which treats of incurable diseases (Avaraniya-adhyaya)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/2",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/3",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "उपद्रवैस्तु ये जुष्टा व्याधयो यान्त्यवार्यताम् | रसायनाद्विना वत्स! तान् शृण्वेकमना मम ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Diseases that are afflicted with distressing symptoms and complications quickly become incurable if not treated with rejuvenating and restorative medicines, O child. Listen attentively to this."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/4",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "वातव्याधिः प्रमेहश्च कुष्ठमर्शो भगन्दरम् | अश्मरी मूढगर्भश्च तथैवोदरमष्टमम् ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The following eight diseases are inherently very hard to cure: paralysis (Vata-vyadhi), morbid discharges (Prameha), leprosy (Kushtha), piles (Arsha), fistula in ano (Bhagandara), stone in the bladder (Ashmari), false presentations (Mudha-garbha), and the eight types of abdominal dropsy (Udara)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/5",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "अष्टावेते प्रकृत्यैव दुश्चिकित्स्या महागदाः | प्राणमांसक्षयः शोषस्तृष्णा च्छर्दिर्ज्वरस्तथा ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These eight diseases, by their very nature, are extremely difficult to treat and are considered major ailments. They are characterized by the wasting away of vital forces and flesh, emaciation, thirst, vomiting, and fever."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/6",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "अतीसारश्च मूर्च्छा च हिक्का श्वासस्तथैव च | एतैरुपद्रवैर्जुष्टान् सर्वानेव विवर्जयेत् ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Diarrhea, fainting, hiccups, and dyspnea—one should avoid all diseases afflicted by these distressing symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/7",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": " शूनं सुप्तत्वचं भग्नं कम्पाध्माननिपीडितम् | नरं रुजार्तमन्तश्च वातव्याधिर्विनाशयेत् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person suffering from paralysis (Vata-vyadhi), who experiences emptiness, numbness, brokenness, tremors, and pain, and who is afflicted internally with suffering and distress, will ultimately be destroyed by this condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/8",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "यथोक्तोपद्रवाविष्टमतिप्रस्रुतमेव  वा | पिडकापीडितं गाढं प्रमेहो हन्ति मानवम् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person afflicted by Prameha (morbid discharges) who is suffering from the described distressing symptoms and severe complications is ultimately destroyed by the disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/9",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "प्रभिन्नप्रस्रुताङ्गं च रक्तनेत्रं हतस्वरम् | पञ्चकर्मगुणातीतं कुष्ठं हन्तीह कुष्ठिनम् ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Leprosy (Kushtha) that causes the limbs to be ruptured and discharging, with bloodshot eyes and loss of voice, and which is beyond the efficacy of the five-fold therapies (Panchakarma), destroys the leprosy patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/10",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "तृष्णारोचकशूलार्तमतिप्रस्रुतशोणितम् | शोफातीसारसंयुक्तमर्शोव्याधिर्विनाशयेत् ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Piles (Arsha) that is accompanied by excessive thirst, nausea, pain, profuse bleeding, swelling, diarrhea, and other distressing symptoms ultimately destroys the patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/11",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "वातमूत्रपुरीषाणि क्रिमयः शुक्रमेव च | भगन्दरात् प्रस्रवन्ति यस्य तं परिवर्जयेत् ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A patient suffering from fistula in ano (Bhagandara) from which there is discharge of air, urine, feces, worms, and semen should be avoided."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/12",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": " प्रशूननाभिवृषणं रुद्धमूत्रं रुगन्वितम् | अश्मरी क्षपयत्याशु सिकता शर्करान्विता ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A patient with stone in the bladder (Ashmari) who experiences suppressed urine, pain, and is treated with sugar and honey should be avoided, as the condition rapidly deteriorates."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/13",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": " गर्भकोषपरासङ्गो मक्कल्लो योनिसंवृतिः | हन्यात् स्त्रियं मूढगर्भे यथोक्ताश्चाप्युपद्रवाः ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A woman with false presentation (Mudha-garbha) who has a constricted uterus, develops childbirth pain known as Makkalla, and has complications as described, is likely to be destroyed by the condition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/14",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": " पार्श्वभङ्गान्नविद्वेषशोफातीसारपीडितम् | विरिक्तं पूर्यमाणं च वर्जयेदुदरार्दितम् ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the case of abdominal dropsy (Udara), one should avoid the patient who is suffering from side pain, has no aversion to food, is afflicted by swelling, diarrhea, and is filled with different types of fluids."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/15",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "यस्ताम्यति विसञ्ज्ञश्च शेते निपतितोऽपि वा | शीतार्दितोऽन्तरुष्णश्च ज्वरेण म्रियते नरः ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person who, due to fever, becomes unconscious, lies down as if fallen, and suffers from internal cold and heat, is likely to die from the fever."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/16",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "यो हृष्टरोमा रक्ताक्षो हृदि सङ्घातशूलवान् | नित्यं वक्त्रेण चोच्छ्वस्यात्तं ज्वरो हन्ति मानवम् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person who is cheerful, has red eyes, experiences chest pain, and continually suffers from feverish breath through the mouth, is likely to be killed by the fever."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/17",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "हिक्काश्वासपिपासार्तं मूढं विभ्रान्तलोचनम् | सन्ततोच्छ्वासिनं क्षीणं नरं क्षपयति ज्वरः ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person who is afflicted by hiccups, dyspnea, thirst, is confused, has wandering eyes, and is continuously breathing heavily, and who is emaciated, will be destroyed by the fever."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/18",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "आविलाक्षं प्रताम्यन्तं निद्रायुक्तमतीव च | क्षीणशोणितमांसं च नरं नाशयति ज्वरः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person with fever who has dim or cloudy eyes, is sweating, is deeply asleep, and whose blood and flesh are depleted, will be destroyed by the fever."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/19",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "श्वासशूलपिपासार्तं क्षीणं ज्वरनिपीडितम् | विशेषेण नरं वृद्धमतीसारो विनाशयेत् ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person suffering from breathlessness, pain, thirst, and emaciation due to fever, especially one who is elderly and suffering from diarrhea, will be destroyed by the fever."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/20",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "शुक्लाक्षमन्नद्वेष्टारमूर्ध्वश्वासनिपीडितम् | कृच्छ्रेण बहु मेहन्तं यक्ष्मा हन्तीह मानवम् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person suffering from phthisis (Yakshma) who has white eyes, has no aversion to food, is troubled by upward breathlessness, and experiences difficulty in urination and excessive urine, will be destroyed by the disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/21",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": " श्वासशूलपिपासान्नविद्वेषग्रन्थिमूढताः | भवन्ति दुर्बलत्वं च गुल्मिनो मृत्युमेष्यतः ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person suffering from abdominal gland (Gulma) who experiences breathlessness, pain, thirst, has no aversion to food, has a glandular swelling, and shows signs of weakness, is likely to face death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/22",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "आध्मातं बद्धनिष्यन्दं छर्दिहिक्कातृडन्वितम् | रुजाश्वाससमाविष्टं विद्रधिर्नाशयेन्नरम् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person suffering from an abscess (Vidradhi) who is bloated, has an obstruction of secretions, is afflicted by vomiting, hiccups, and fainting, and is troubled by pain and breathlessness, will be destroyed by the abscess."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/23",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": " पाण्डुदन्तनखो यश्च पाण्डुनेत्रश्च मानवः | पाण्डुसङ्घातदर्शी च पाण्डुरोगी विनश्यति ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person with pale teeth, nails, and eyes, who shows signs of jaundice (pandu), will be destroyed by the disease of jaundice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/24",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "लोहितं छर्दयेद्यस्तु बहुशो लोहितेक्षणः | रक्तानां च दिशां द्रष्टा रक्तपित्ती विनश्यति ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person who frequently vomits blood and has reddish eyes, and who sees blood in various places, will be destroyed by hemorrhagic fever (Raktapitta)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/25",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": " अवाङ्मुखस्तून्मुखो वा क्षीणमांसबलो नरः | जागरिष्णुरसन्देहमुन्मादेन विनश्यति ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person who is either facing downward or upward, is emaciated and weak, is restless, and has no doubt or confusion, will be destroyed by madness."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/26",
+      "url": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": " बहुशोऽपस्मरन्तं तु प्रक्षीणं चलितभ्रुवम् | नेत्राभ्यां च विकुर्वाणमपस्मारो विनाशयेत् ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A person who frequently suffers from epilepsy, has diminished and moving eyebrows, and exhibits abnormal eye movements, will be destroyed by epilepsy (Apasmara)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/sutra-sthana/33"
+      }
+    }
+  ]
+}

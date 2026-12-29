@@ -1,0 +1,396 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43",
+  "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43",
+  "lite:kind": "chapter",
+  "position": 43,
+  "name": "Symptoms and Treatment of Heart-disease (Hridroga)",
+  "alternativeHeadline": "हृद्रोगप्रतिषेधाध्यायः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra"
+  },
+  "lite:totalVerses": 22,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/1",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो हृद्रोगप्रतिषेधं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the chapter which deals with the (symptoms and) medical treatment of the disease of the heart."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/2",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/3",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "वेगाघातोष्णरूक्षान्नैरतिमात्रोपसेवितैः | विरुद्धाध्यशनाजीर्णैरसात्म्यैश्चापि(ति) भोजनैः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Consuming excessively hot, dry, and stimulating foods, as well as incompatible, poorly digested, or unwholesome foods, the bodily Rasa (lymph chyle) becomes contaminated, leading to the development of heart disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/4",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "दूषयित्वा रसं दोषा विगुणा हृदयं गताः | कुर्वन्ति हृदये बाधां हृद्रोगं तं प्रचक्षते ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The doshas, having contaminated the Rasa (lymph chyle), enter the heart and cause disturbance, resulting in obstruction in the heart. This condition is known as Hridroga (heart disease)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/5",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "चतुर्विधः स दोषैः स्यात् कृमिभिश्च पृथक् पृथक् | लक्षणं तस्य वक्ष्यामि चिकित्सितमनन्तरम् ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The disease (Hridroga) can occur due to four types of doshas, each of which is distinct, as well as due to the presence of worms. I will now describe its characteristics and the treatment that follows."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/6",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "आयम्यते मारुतजे हृदयं तुद्यते  तथा | निर्मथ्यते दीर्यते च स्फोट्यते पाट्यतेऽपि च ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the Vataja type of heart disease, the heart becomes stretched, struck, churned, distended, and even ruptured or cracked due to the influence of the deranged Vayu (wind element). These are the characteristic symptoms."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/7",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": " तृष्णोषादाहचोषाः स्युः पैत्तिके हृदयक्लमः | धूमायनं मूर्च्छा च स्वेदः शोषो मुखस्य च ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the Pittaja type of heart disease, the patient experiences symptoms such as thirst, burning sensation, and dryness. There is a feeling of fatigue in the heart, along with symptoms like vomiting, dizziness, sweating, and dryness of the mouth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/8",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": " गौरवं कफसंस्रावोऽरुचिः स्तम्भोऽग्निमार्दवम् | माधुर्यमपि चाऽऽस्यस्य बलासावतते हृदि ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the Kaphaja type of heart disease, the patient experiences symptoms such as heaviness, accumulation of mucus, loss of appetite, stiffness, weak digestion, and a sweet taste in the mouth. There is also a feeling of fullness or congestion in the heart."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/9",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "उत्क्लेशः ष्ठीवनं तोदः शूलो हृल्लासकस्तमः | अरुचिः श्यावनेत्रत्वं शोषश्च कृमिजे भवेत् ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the Krimija (worm-induced) type of heart disease, the patient experiences symptoms such as restlessness, difficulty in breathing, constriction, piercing pain, a feeling of heaviness in the heart, loss of appetite, yellowing of the eyes, and emaciation. Additionally, there is a drying or wasting condition in the body."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/10",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "भ्रमक्लमौ सादशोषौ ज्ञेयास्तेषामुपद्रवाः |  कृमिजे कृमिजातीनां श्लैष्मिकाणां च ये मताः ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The symptoms of Krimija (worm-induced) heart disease, such as vertigo, exhaustion, and dryness, are associated with the presence of worms. These symptoms are particularly noted in cases where the worms are of a Shleshmika (mucus-producing) type."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/11",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": " वातोपसृष्टे हृदये वामयेत् स्निग्धमातुरम् | द्विपञ्चमूलक्वाथेन सस्नेहलवणेन तु ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When Vata (air element) afflicts the heart, the patient should be treated with a snigdha (unctuous) remedy. A decoction made from the roots of two or five plants, combined with oily salt, should be administered to the patient."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/12",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "पिप्पल्येलावचाहिङ्गुयवभस्मानि सैन्धवम् | सौवर्चलमथो शुण्ठीमजमोदां च चूर्णितम् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A powdered mixture consisting of Pippali (long pepper), Ela (cardamom), Hingu (asafoetida), Yava-bhasma (barley ash), Saindhava (rock salt), Sauvarchala (salt from the ocean), Shunthi (dried ginger), and Ajamoda (Ajowan) should be prepared. This mixture should be administered for the treatment of heart diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/13",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "फलधान्याम्लकौलत्थदधिमद्यासवादिभिः | पाययेत विशुद्धं च स्नेहेनान्यतमेन वा ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should be given a purified drink made from fruit, grains, sour substances, Kulattha (horsegram), curd, and similar taste-inducing items. This should be taken along with any one of the medicinal oils or fats, depending on the case."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/14",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "भोजयेज्जीर्णशाल्यन्नं जाङ्गलैः सघृतै रसैः | वातघ्नसिद्धं तैलं च दद्याद्बस्तिं प्रमाणतः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should be fed well-cooked Shali rice mixed with meat from animals of the Jangala region, along with clarified butter and medicinal sauces. He should then be given a Vasti (enema) in appropriate quantity, using oil that has been properly prepared with Vata-subduing herbs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/15",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": " श्रीपर्णीमधुकक्षौद्रसितोत्पलजलैर्वमेत् | पित्तोपसृष्टे हृदये सेवेत मधुरैः शृतम् ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of Pitta-dominant heart disease, the patient should be treated with a decoction made from Shri-parni, Madhuka, and Kachora, along with the juice of Utpala (blue lotus), which should be taken in the form of a sweetened drink."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/16",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "घृतं कषायांश्चोद्दिष्टान् पित्तज्वरविनाशनान् |  तृप्तस्य च रसैर्मुख्यैर्मधुरैः  सघृतैर्भिषक् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should administer clarified butter and decoctions that have been prescribed, which are known to eliminate Pitta-fever. These should be given along with sweet and clarified preparations to satisfy the patient’s appetite, enhancing the healing process."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/17",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "सक्षौद्रं वितरेद्बस्तौ तैलं मधुकसाधितम् |  वचानिम्बकषायाभ्यां वान्तं हृदि कफात्मके ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician should administer an enema containing clarified butter mixed with honey, along with a decoction of Vacha and Nimba, to induce vomiting. This treatment is particularly effective when the disease is associated with Kaphaja disturbances in the heart."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/18",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "चूर्णं तु पाययेतोक्तं वातजे भोजयेच्च तम् | फलादिमथ मुस्तादिं त्रिफलां वा पिबेन्नरः ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should drink the prescribed powder for the Vataja type of heart disease. Additionally, they should consume a diet including fruits, Mustadi (Mustaka), or Tri-phala for beneficial effects."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/19",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "श्यामात्रिवृत्कल्कयुतं घृतं वाऽपि विरेचनम् | बलातैलैर्विदध्याच्च बस्तिं बस्तिविशारदः ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician skilled in administering enemas should apply ghee mixed with the paste of Shyama, Trivrut, or use a purgative, and also administer a medicated enema using potent oils."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/20",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "कृमिहृद्रोगिणं स्निग्धं भोजयेत् पिशितौदनम् | दध्ना च पललोपेतं त्र्यहं, पश्चाद्विरेचयेत् ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient suffering from heart disease caused by worms should be fed with oily food like meat soup and buttermilk mixed with rice. After three days, the patient should undergo purgation."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/21",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "सुगन्धिभिः सलवणैर्योगैः साजाजिशर्करैः | विडङ्गगाढं धान्याम्लं पाययेताप्यनन्तरम् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should drink a decoction made with aromatic substances, salt, jaggery, and Vidanga, mixed with sour rice, immediately after the previous treatments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/22",
+      "url": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "हृदयस्थाः पतन्त्येवमधस्तात् क्रिमयो नृणाम् | यवान्नं वितरेच्चास्य सविडङ्गमतः परम् ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Worms that are located in the heart of humans fall downward in this manner. After this, the patient should be given a diet consisting of Vidanga."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/uttara-tantra/43"
+      }
+    }
+  ]
+}

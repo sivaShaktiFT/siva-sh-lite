@@ -1,0 +1,294 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10",
+  "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10",
+  "lite:kind": "chapter",
+  "position": 10,
+  "name": "The medical treatment of major cutaneous affections",
+  "alternativeHeadline": "महाकुष्ठचिकित्सितम्",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana"
+  },
+  "lite:totalVerses": 16,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/1",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथातो महाकुष्ठचिकित्सितं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall discourse on the medical treatment of major cutaneous affections (Maha-Kushtha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/2",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यथोवाच भगवान् धन्वन्तरिः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "As said by Lord Dhanvantari."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/3",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": " कुष्ठेषु मेहेषु कफामयेषु सर्वाङ्गशोफेषु च दारुणेषु | कृशत्वमिच्छत्सु च मेदुरेषु योगानिमानग्र्यमतिर्विदध्यात् ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases of Kushtha, Meha, diseases caused by aggravated Kapha, severe general edema, and for those obese individuals desiring leanness, an intelligent physician should prescribe the following excellent medicinal compounds."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/4",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": " क्षुण्णान् यवान्निष्पूतान् रात्रौ गोमूत्रपर्युषितान् महति किलिञ्जे शोषयेत्, एवं सप्तरात्रं भावयेच्छोषयेच्च, ततस्तान् कपालभृष्टान् शक्तून् कारयित्वा, प्रातः प्रातरेव कुष्ठिनं प्रमेहिणं वा सालसारादिकषायेण कण्टकिवृक्षकषायेण वा पाययेद्भल्लातकप्रपुन्नाडावल्गुजार्कचित्रकविडङ्गमुस्तचूर्णचतुर्भागयुक्तान्; एवमेव सालसारादिकषायपरिपीतानामारग्वधादिकषायपरिपीतानां वा गवाश्वाशकृद्भूतानां वा यवानां शक्तून् कारयित्वा भल्लातकादीनां चूर्णान्यावाप्य खदिराशननिम्बराजवृक्षरोहीतकगुडूचीनामन्यतमस्य कषायेण शर्करामधुमधुरेण द्राक्षायुक्तेन दाडिमामलकवेतसाम्लेन सैन्धवलवणान्वितेन पाययेत्; एष सर्वमन्थकल्पः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Take crushed, husked barley grains soaked overnight in cow’s urine, dry them thoroughly in a large container. Repeat this process for seven nights, and then roast the dried barley in a clay pot to make flour. Every morning, mix this flour with a decoction of Salsarādi or Kantakivriksha, and administer it to a person suffering from Kushtha or Prameha, along with one-fourth part of powdered Bhallataka, Prapunnada, Valguja, Arka, Chitraka, Vidanga, and Musta. Similarly, barley flour prepared in the same manner, consumed with decoctions of Salsarādi or Aragvadha, or soaked in the urine of cows, horses, or donkeys, should be administered along with the powders of Bhallataka, etc. It should be taken with a decoction of Khadira, Ashana, Neem, Rajavriksha, or Guduchi, sweetened with sugar, honey, and grapes, along with sour agents like pomegranate, amalaki, or vetasa, and mixed with Saindhava salt. This is the preparation for a medicinal beverage (Mantha)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/5",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "यावकांश्च भक्ष्यान् धानोलुम्बककुल्माषापूपपूर्णकोशोत्कारिकाशष्कुलिकाकुणावीप्रभृतीन् सेवेत; यवविधानेन गोधूमवेणुयवानुपयुञ्जीत ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The patient should consume food preparations made from barley, such as Dhāna (boiled barley), Olumbaka (barley porridge), Kulmāsha (fermented barley paste), Pupa (barley cake), Purnaka (stuffed barley ball), Utkarika (barley dumplings), Shashkulikā (barley flatbread), and Kunāvī (barley pudding). Wheat and Venuyava (wild barley) can also be used following the same method as for barley."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/6",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "अरिष्टानतो वक्ष्यामः- पूतीकचव्यचित्रकसुरदारुसारिवादन्तीत्रिवृत्त्रिकटुकानां प्रत्येकं षट्पलिका भागा बदरकुडवस्त्रिफलाकुडव इत्येतेषां चूर्णानि, ततः पिप्पलीमधुघृतैरन्तःप्रलिप्ते घृतभाजने प्राक्कृतसंस्कारे सप्तोदककुडवानयोरजोऽर्धकुडवमर्धतुलां च गुडस्याभिहितानि चूर्णान्यावाप्य स्वनुगुप्तं कृत्वा यवपल्ले सप्तरात्रं वासयेत्, ततो यथाबलमुपयुञ्जीत, एषोऽरिष्टः कुष्ठमेहमेदःपाण्डुरोगश्वयथूनपहन्ति | एवं शालसारादौ न्यग्रोधादावारग्वधादौ चारिष्टान् कुर्वीत ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, I shall explain the preparation of Arishta. Take six pala (approximately 288 grams) each of Pūtikā (Stereospermum suaveolens), Chavya (Piper chaba), Chitraka (Plumbago zeylanica), Suradāru (Cedrus deodara), Sārivā (Hemidesmus indicus), Dantī (Baliospermum montanum), Trivrit (Operculina turpethum), and Trikatuka (three pungent spices: ginger, long pepper, and black pepper). Add one kudava (approximately 192 grams) of Badara (jujube) and one kudava of Triphala. Prepare a fine powder of all these ingredients. Then, coat the inside of a ghee-coated vessel with a mixture of Pippali (long pepper), honey, and ghee. Add seven kudava of water, half a kudava of fine powder, half a tulā (about 5 kilograms) of jaggery, and the prepared powders. Cover the vessel and keep it protected in a warm place for seven days. After that, consume it according to the individual's strength. This Arishta alleviates conditions like leprosy, diabetes, obesity, anemia, and swelling.  Similarly, one can prepare Arishta with Shālasaara, Nyagrodha, Āragvadha, and other similar ingredients."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/7",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "आसवानतो वक्ष्यामः- पलाशभस्मपरिस्रुतस्योष्णोदकस्य शीतीभूतस्य त्रयो भागा द्वौ फाणितस्यैकध्यमरिष्टकल्पेन विदध्यात्, एवं तिलादीनां क्षारेषु; शालसारादौ न्यग्रोधादावारग्वधादौ मूत्रेषु चासवान् विदध्यात् ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, I shall explain the preparation of Āsava. Take three parts of cold water, filtered through Palāsha ash, and mix it with two parts of Phāṇita (jaggery syrup). Prepare it in the same manner as Arishta. Similarly, prepare it with the alkalis of sesame and other ingredients. Likewise, Āsava can be prepared using Shālasaara, Nyagrodha, Āragvadha, and various types of urine."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/8",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "अथ सुरा वक्ष्यामः- शिंशपाखदीरयोः सारमादायोत्पाट्य चोत्तमारणीब्राह्मीकोशवतीस्तत्सर्वमेकतः कषायकल्पेन विपाच्योदकमाददीत मण्डोदकार्थं, किण्वपिष्टमभिषुणुयाच्च यथोक्तम् | एवं सुराः शालसारादौ न्यग्रोधादावारग्वधादौ च विदध्यात् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, I shall explain the preparation of Sura (alcoholic beverage). Take the essence of Shimsapa and Khadira trees, along with roots of Uttamārani, Brahmi, and Koshavati plants. Boil them all together using the decoction method and extract water for mixing with Mandodaka (fermented rice water). Then, ferment it with Kinva (yeast) dough as prescribed. Similarly, Sura can be prepared using Shālasaara, Nyagrodha, and Āragvadha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/9",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "अतोऽवलेहान् वक्ष्यामः- खदिरासननिम्बराजवृक्षशालसारक्वाथे तत्सारपिण्डाञ्छ्लक्ष्णपिष्टान् प्रक्षिप्य विपचेत्, ततो नातिद्रवं नातिसान्द्रमवतार्य तस्य पाणितलं पूर्णमप्रातराशो मधुमिश्रं लिह्यात्; एवं शालसारादौ न्यग्रोधादावारग्वधादौ च लेहान् कारयेत् ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, I shall explain the preparation of Avaleha (herbal jam). Take the decoction of Khadira, Asana, Nimba, Rajavriksha, and Shālasaara, and add finely ground powders of their essences into it. Cook until it is neither too liquid nor too thick. After preparing it, take a handful portion, mix it with honey, and consume it before breakfast. Similarly, Avaleha can be prepared using Shālasaara, Nyagrodha, and Āragvadha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/10",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "अतश्चूर्णक्रियां वक्ष्यामः- शालसारादीनां सारचूर्णप्रस्थमाहृत्यारग्वधादिकषायपरिपीतमनेकशः शालसारादिकषायेणैव पाययेत्; एवं न्यग्रोधादीनां फलेषु, पुष्पेष्वारग्वधादीनां चूर्णक्रियां कारयेत् ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, I shall explain the preparation of Churna (herbal powder). Collect a prastha (about 768 grams) of finely ground powders from the essences of Shālasaara and similar herbs. After soaking it several times in the decoction of Āragvadha, administer it with the same Shālasaara decoction. Similarly, prepare herbal powders from the fruits of Nyagrodha and the flowers of Āragvadha and related herbs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/11",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "अत ऊर्ध्वमयस्कृतीर्वक्ष्यामः- तीक्ष्णलोहपत्राणि तनूनि लवणवर्गप्रदिग्धानि गोमयाग्निप्रतप्तानि त्रिफलाशालसारादिकषायेण निर्वापयेत् षोडशवारान्, ततः खदिराङ्गारतप्तान्युपशान्ततापानि सूक्ष्मचूर्णानि कारयेद्धनतान्तवपरिस्रावितानि  , ततो यथाबलं मात्रां सर्पिर्मधुभ्यां संसृज्योपयुञ्जीत, जीर्णे यथाव्याध्यनम्लमलवणमाहारं कुर्वीत, एवं तुलामुपयुज्य कुष्ठमेहमेदःश्वयथुपाण्डुरोगोन्मादापस्मारानपहत्य वर्षशतं जीवति, तुलायां तुलायां वर्षशतमुत्कर्षः, एतेन सर्वलौहेष्वयस्कृतयो व्याख्याताः ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we will describe the iron preparations. Thin sheets of sharp iron are treated with salt preparations, heated with cow dung fire, and cooled in the decoction of triphala and shala, repeated sixteen times. Afterward, the cooled sheets are heated with acacia charcoal, ground into a fine powder, and filtered through a fine cloth. The dosage should be taken according to one’s strength, mixed with ghee and honey. After digestion, one should consume food that is neither sour nor salty and is appropriate for the disease. Using up to one tola, this preparation can eradicate leprosy, diabetes, obesity, edema, anemia, insanity, and epilepsy, allowing one to live for one hundred years. For each additional tola consumed, one can gain an extra hundred years of life. This explains all the iron preparations."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/12",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "त्रिवृच्छयामाग्निमन्थसप्तलाकेवुकशङ्खिनीतिल्वकत्रिफलापलाशशिंशपानां स्वरसमादाय पालाश्यां द्रोण्यामभ्यासिच्य खदिराङ्गारतप्तमयःपिण्डं त्रिसप्तकृत्वो निर्वाप्य तमादाय पुनरासिच्य स्थाल्यां गोमयाग्निना विपचेत्, ततश्चतुर्थभागावशिष्टमवतार्य परिस्राव्य भूयोऽग्नितप्तान्ययःपत्राणि प्रक्षिपेत्, सिध्यति चास्मिन् पिप्पल्यादिचूर्णभागं द्वौ मधुनस्तावद्धृतस्येति दद्यात्, ततः प्रशान्तमायसे पात्रे स्वनुगुप्तं निदध्यात्, ततो यथायोगं शुक्तिं प्रकुञ्चं वोपयुञ्जीत, जीर्णे यथाव्याध्याहारमुपसेवेत | एषौषधायस्कृतिरसाध्यं कुष्ठं प्रमेहं वा साधयति, स्थूलमपकर्षति, शोफमुपहन्ति, सन्नमग्निमुद्धरति, विशेषेण चोपदिश्यते राजयक्ष्मिणां, वर्षशतायुश्चानया पुरुषो भवति | शालसारादिक्वाथमासिच्य पालाश्यां द्रोण्यामयोघनांस्तप्तान्निर्वाप्य कृतसंस्कारे कलशेऽभ्यासिच्य पिप्पल्यादिचूर्णभागं क्षौद्रं गुडमिति च दत्त्वा स्वनुगुप्तं निदध्यात्, एतां महौषधायस्कृतिं मासमर्धमासं वा स्थितां यथाबलमुपयुञ्जीत | एवं न्यग्रोधादावारेवतादिषु च विदध्यात् ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, take the juice of the following herbs: Trivrit, Chaya, Agnimantha, Saptala, Kevuka, Shankhini, Tilva, Triphala, Palasha, and Shirish. Mix them in a vessel made of Palasha wood. Heat a ball made of Khadira and iron, which has been treated with fire, and dip it into the mixture three times. After that, take the mixture out and heat it again over cow dung fire. Next, strain out the remaining portion, add the leaves of heated iron, and mix in two parts of Pippali powder along with honey. Then, place it in a well-maintained iron vessel, and use it as needed. In case of chronic conditions, the patient should take food appropriate for their illness.  This preparation treats incurable conditions like leprosy and diabetes, reduces bulkiness, alleviates edema, and revives the fire of digestion. Specifically, it is advised for royal consumption, and with this preparation, a person can live for a hundred years.  After preparing the decoction of Shala and Sara, heat the Palasha wood in an iron pot, filter it, and mix in the prescribed amounts of Pippali powder, honey, and jaggery. Keep it in a well-maintained iron vessel and use it as needed for half a month or a month, depending on the strength of the patient.  Similarly, this method should also be applied to Nyagrodha and other herbs."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/13",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "अतः खदिरविधानमुपदेक्ष्यामः- प्रशस्तदेशजातमनुपहतं मध्यमवयसं  खदिरं परितः खानयित्वा तस्य मध्यमं मूलं छित्त्वाऽयोमयं कुम्भं तस्मिन्नन्तरे निदध्याद्यथा रसग्रहणसमर्थो भवति, ततस्तं गोमयमृदाऽवलिप्तमवकीर्येन्धनैर्गोमयमिश्रैरादीपयेद्यथाऽस्य दह्यमानस्य रसः स्रवत्यधस्तात्, तद्यदा जानीयात् पूर्णं भाजनमिति, अथैनमुद्धृत्य परिस्राव्य रसमन्यस्मिन् पात्रे निधायानुगुप्तं निदध्यात्, ततो यथायोगं मात्रामामलकरसमधुसर्पिर्भिः संसृज्योपयुञ्जीत, जीर्णे भल्लातकविधानवदाहारः परिहारश्च, प्रस्थे चोपयुक्ते शतं वर्षाणामायुषोऽभिवृद्धिर्भवति | खदिरसारतुलामुदकद्रोणे विपाच्य षोडशांशावशिष्टमवतार्यानुगुप्तं निदध्यात्, तमामलकरसमधुसर्पिर्भिः संसृज्योपयुञ्जीत | एष एव सर्ववृक्षसारेषु कल्पः | खदिरसारचूर्णतुलां खदिरसारक्वाथमात्रां वा प्रातः प्रातरुपसेवेत, खदिरसारक्वाथसिद्धमाविकं वा सर्पिः ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, we will describe the preparation of Khadira. Take a medium-sized Khadira tree that is well-grown and free from disease. Cut the middle root and place it in an iron pot. Then, surround it with cow dung and mud, and ignite it with fuel mixed with cow dung until the sap flows out from the bottom. When it is known that the pot is full, take it out and strain the liquid into another container. Maintain it properly, and then mix it with the appropriate amount of Amalaki, honey, and ghee. When digested, one should consume food similar to that of Bhallataka preparation. This ensures an increase of one hundred years in lifespan.  After boiling Khadira sap in a water decoction, strain out sixteen parts and maintain it properly, then use it mixed with Amalaki, honey, and ghee.  This preparation is applicable to all types of tree saps.  In the morning, one should consume either a measure of Khadira sap powder or the decoction of Khadira sap mixed with clarified butter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/14",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "अमृतवल्लीस्वरसं क्वाथं वा प्रातः प्रातरुपसेवेत, तत्सिद्धं वा सर्पिः, अपराह्णे ससर्पिष्कमोदनमामलकयूषेण भुञ्जीत; एवं मासमुपयुज्य सर्वकुष्ठैर्विमुच्यत इति ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the morning, one should consume the decoction of Amritavalli or its juice, or the clarified butter prepared from it. In the afternoon, one should take the food prepared with clarified butter and Amalaki juice. By using this for a month, one is freed from all types of leprosy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/15",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "कृष्णतिलभल्लातकतैलामलकरससर्पिषां द्रोणं शालसारादिकषायस्य च, त्रिफलात्रिकटुकपरूषफलमज्जविडङ्गफलसारचित्रार्कावल्गुजहरिद्राद्वयत्रिवृद्दन्तीद्रवन्तीन्द्रयवयष्टीमधुकातिविषारसाञ्जनप्रियङ्गूणां पालिका भागास्तानैकध्यं स्नेहपाकविधानेन पचेत्, तत् साधुसिद्धमवतार्य परिस्राव्यानुगुप्तं निदध्यात्, तत उपसंस्कृतशरीरः प्रातः प्रातरुत्थाय पाणिशुक्तिमात्रं क्षौद्रेण प्रतिसंसृज्योपयुञ्जीत, जीर्णे मुद्गामलकयूषेणालवणेन सर्पिष्मन्तं खदिरोदकसिद्धं मृद्वोदनमश्नीयात् खदिरोदकसेवी, इत्येवं द्रोणमुपयुज्य सर्वकुष्ठैर्विमुक्तः शुद्धतनुः स्मृतिमान् वर्षशतायुररोगो भवति ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A mixture of black sesame, Bhallataka oil, clarified butter, and the juice of Amalaki, along with decoctions of Shalasaradi and various other ingredients, should be prepared. The ingredients include Triphala, Trikatu, the pulp of bitter fruits, Vidanga fruit, the juice of Chitraka, Haridra, and herbs like Danti, Dravanti, and Vayashthi, mixed together in equal parts. This should be cooked as per the method for preparing a medicinal oil. Once properly prepared, it should be strained and stored.  The individual, after awakening in the morning, should take a small amount mixed with honey. If suffering from ailments, one should consume a mixture of mudga and Amalaki juice with salt and clarified butter. The one who consumes the decoction of Khadira becomes free from all types of leprosy, attains purity, sharp intellect, longevity of a hundred years, and remains free from disease."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/16",
+      "url": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "भवति चात्र- सुरामन्थासवारिष्टांल्लेहांश्चूर्णान्ययस्कृतीः | सहस्रशोऽपि कुर्वीत बीजेनानेन बुद्धिमान् ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, one should prepare:  1. Sura, 2. Mantha, 3. Avarishta, and 4. Lelah, as well as various powders made from medicinal plants.  By doing this, one can create a thousand preparations and be wise in their application."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/sushruta-samhita/chikitsa-sthana/10"
+      }
+    }
+  ]
+}

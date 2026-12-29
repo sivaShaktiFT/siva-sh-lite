@@ -1,0 +1,273 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9",
+  "url": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9",
+  "lite:kind": "book",
+  "position": 9,
+  "name": "skandham-9",
+  "alternativeHeadline": "स्कन्धः९",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/srimad-devi-bhagavatam"
+  },
+  "lite:totalChapters": 50,
+  "lite:chapterLabel": "अध्यायः",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/1",
+      "lite:sha256": "04a5045df9b68ea96836fc1173b70fe4385f05afac95ef6daf207e4af42a8199"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/2",
+      "lite:sha256": "e6cbf764b5de6b2a79384515e2263b2ae1a180fc73d07e318d4d9b0f9543d62c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/3",
+      "lite:sha256": "202cab6facd32282886c3d0185c25aec3ce725b3cc96651e7900e3bef3dec587"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/4",
+      "lite:sha256": "81cc9f431666f624711f88ce62bcea607a78793df051d5206e7d9b42f83b2a14"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/5",
+      "lite:sha256": "ffc1b31b2ad6c7decd845ae37663150c62da7ab07991012d24dd9739423f881c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/6",
+      "lite:sha256": "9dfe0fd64e3e49aa837a845a75697f2e23c410c812979a6fd93224e24ca09b06"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/7",
+      "lite:sha256": "1b8424a29bacad3b4fffda3db1a50e19b8850ccaeb00f13f8afdbf9ebd9e1498"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/8",
+      "lite:sha256": "cad429c0ee077504bbd7dfe2b0153312428c37e751c012dec701ca26cc634545"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/9",
+      "lite:sha256": "29cda79eca4b3ae78ad40dcb1c2f876fe86d436c21c18e134863b2bc00022b2c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/10",
+      "lite:sha256": "d2ecd818559bfa2e8d43c3f82d1ebfa1aa1acb6a04b9e5f287901d5bbb017277"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/11",
+      "lite:sha256": "6a314b4500734cbfd497f11c5a5241b0d3d5d85ef2f34b472fbf4ddd0da9cf32"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/12",
+      "lite:sha256": "d7ae37ae583f7cc61b6c6718a90b8f03cffa8b20fac929bdd9a21a5a7686d30b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/13",
+      "lite:sha256": "4c3192f62f4f4dbc859b68c164e136a0a33cd2b6998569db18e9eb200106bb45"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/14",
+      "lite:sha256": "1fd9051b524f79fd040c1f0f84028f308c8dbc5e03edde6d91badef43cb0eefb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/15",
+      "lite:sha256": "e6ba9882cdfaa1b9577728ddd949dfaf6ce83ae30455a5f8c9ac989101995a32"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/16",
+      "lite:sha256": "a10c58d57329f312619ee04e1edb0e17344f8e3c401c3b193f5bb7a379c137d8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/17",
+      "lite:sha256": "803119bf9130376e8e469f7743c89e2ca1306afa38ccd02248a003cd87f006e9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/18",
+      "lite:sha256": "58aec4b519f4eb5be7a8f161a387c77fb85b5c64f99f8391f42b610b0c4fafb5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/19",
+      "lite:sha256": "f929c24a2aaabd665909ad91c69f80ab102e56b20867fc2be12530e2e9d72bf5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/20",
+      "lite:sha256": "35044e970bef2765cf08a74e361ce5be9e3b2c0b2134da3e60fbde8535c7b166"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/21",
+      "lite:sha256": "17980d21c31eba3a6248866bfd7a6d736bc089150f7b5c02d8129dcd8ac6bbda"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/22",
+      "lite:sha256": "95d16a2c94d279b7122a62e267b2c766526d0343f9a5d11f86a2e0d904084519"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/23",
+      "lite:sha256": "4f7fa522da913fd9464e98a747512c40c9ac31ad1c841b26050648e5304d2eb6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/24",
+      "lite:sha256": "bdd45a834390c2bc398f889d507ed99ae31d04653607a8d94d25a356fedcdc86"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/25",
+      "lite:sha256": "3f23bce5cfa86759590561f8dacac2b238b6dcd6e6cad05890bd388c50498d2a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/26",
+      "lite:sha256": "28e3459b4a7eee5497d25d91e503ea166e8e69d600baa524bedfe5c559b894b0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/27",
+      "lite:sha256": "b9c23dc627b3d1e1526ff3aed4ecaf2d3a46193b1f5a08140eb77449470ea9eb"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/28",
+      "lite:sha256": "878c757fdf5d3ceb05d4c2be6e71e8045920a35dea20765b321be16635b035c8"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/29",
+      "lite:sha256": "370e46a61682757cfcdf1c739ae68d2a91995fe123f9e3b9de43ecdfdfbd6ce6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/30",
+      "lite:sha256": "eca0ae25cb394cae7ac0b7b3e9a9608569f1cf868bf6e386b724788dd54111fc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/31",
+      "lite:sha256": "ec4410b7be624e937ec0c747a19cf1229fecf7bd4cfa0721011da0abceba04ff"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/32",
+      "lite:sha256": "faffb301b989aeca544f818dcc7833e38f6e88ddef7ecab03ab983f9c7f64dde"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/33",
+      "lite:sha256": "5c40f0489253b20156091faf9085cb24d2abe822ea6a2230124451a1c9c52fe2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/34",
+      "lite:sha256": "0023649335b79239a1fa6d9038a4404f80089c11f7bb63195aa90e0067ede985"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/35",
+      "lite:sha256": "5ae82c9f06a5007013e245f19118e6ab1a72aa015e302c8e20658399f7b6f421"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/36",
+      "lite:sha256": "2747f0a398392f5f24fc0a5b7caac250f9de41fe56f8a95ba4bd3c18eaec05fd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/37",
+      "lite:sha256": "3bef74108c0cb7f988fcace819830e20b524bd90ccce6c97a287f23c1e1d0ab4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/38",
+      "lite:sha256": "9d90ae6192344a46f20b87a7d56d86a87ae03866b8e94ecfd9b2dc5959bf9e92"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/39",
+      "lite:sha256": "192a60e65cd0a5dcb9c06b3d7ca069da9cb29c5c9d15f28372129ea0de55d803"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/40",
+      "lite:sha256": "e1fd2fa8c3555271a6b51d9928dbd8433e06bc5ef07b4398e3b290e895fb5df9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/41",
+      "lite:sha256": "dad883dc3ffd22954336977c3bd2bd4c321d15efaaa4d50f79945836c59de67c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/42",
+      "lite:sha256": "a571e06fd9a8fae1357da8cb3a7f289d72f607661309d80ab660cb5ac1342550"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/43",
+      "lite:sha256": "b7a45d7a40cbc33aeece4fcf0cc3c13ffd88598bb861b30df62f3f66141fe43a"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/44",
+      "lite:sha256": "7b24cce9e4ff8424327069f4a5a8291917e48dd354d0d3ad503913506bb94db7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/45",
+      "lite:sha256": "97ef1011749ea0bad4fcb72ecbee4687af46cd24a5efb1b59a24e4a2a4d73020"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/46",
+      "lite:sha256": "faa17695a92d2da4d82dd7840e192effb706ff988ef282b22a7408ef652be3dd"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/47",
+      "lite:sha256": "4ed9292d52e54e5d4b04138883e1bb524629c67afc8fbc58a57f13d91e564ec9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/48",
+      "lite:sha256": "998e6b25b89b4e7c8c1d2d7ae3ef145b97168acf16887ac78befc143d9cda3de"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/49",
+      "lite:sha256": "79fa2205897f4034711914d24e52cc4e269d88e177bc0685afc8da2f25e46d18"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-devi-bhagavatam/skandham-9/50",
+      "lite:sha256": "8833966fca3215a4b71b1ff1c94065c44489e8e5a1ada0ccb91a1b296cc6fe58"
+    }
+  ]
+}

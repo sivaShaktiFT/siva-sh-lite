@@ -1,0 +1,136 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/shiv-shadakshar-stotra",
+  "url": "https://www.siva.sh/shiv-shadakshar-stotra",
+  "lite:kind": "hymn",
+  "name": "Śivaṣaḍakṣara Stotram",
+  "alternativeHeadline": "शिव षडाक्षर स्तोत्रम्",
+  "lite:totalVerses": 7,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiv-shadakshar-stotra/1",
+      "url": "https://www.siva.sh/shiv-shadakshar-stotra/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ॐ कारं बिंदुसंयुक्तं नित्यं ध्यायंति योगिन:। कामदं मोक्षदं चैव ॐ काराय नमो नमः ।।१।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Salutations and salutations to letter “om”, Which is meditated as a letter Om with a dot, Daily by great sages, And leads them to fulfillment of desires, And the attainment of salvation."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shiv-shadakshar-stotra"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiv-shadakshar-stotra/2",
+      "url": "https://www.siva.sh/shiv-shadakshar-stotra/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "नमंति ऋषयो देवा नमन्त्यप्सरसां गणा:। नरा नमंति देवेशं नकाराय नमो नमः ।।२।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The mortals and the sages, the gods and the bands of Apsaras bow to the Supreme Lord, who embodied as Nakara, we salute again."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shiv-shadakshar-stotra"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiv-shadakshar-stotra/3",
+      "url": "https://www.siva.sh/shiv-shadakshar-stotra/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "महादेवं महात्मानं महाध्यान परायणम् । महापापहरं देवं मकाराय नमो नमः ।।३।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Salutations and salutations to letter “ma”, Which is saluted as the greatest god, Which is saluted by great souls, Which is greatly meditated and read, And which is the stealer of all sins."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shiv-shadakshar-stotra"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiv-shadakshar-stotra/4",
+      "url": "https://www.siva.sh/shiv-shadakshar-stotra/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "शिवं शांतं जगन्नाथं लोकानुग्रहकारकम् । शिवमेकपदं नित्यं शिकाराय नमो नमः ।।४।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "To the all-auspicious and all-powerful Lord of the universe, embodied as the letter Si, who bestows peace and prosperity upon the world and who is One and Eternal, may our salutations always be."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shiv-shadakshar-stotra"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiv-shadakshar-stotra/5",
+      "url": "https://www.siva.sh/shiv-shadakshar-stotra/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "वाहनं वृषभो यस्य वासुकिः कंठभूषणम् । वामे शक्तिधरं देवं वकाराय नमो नमः ।।५।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Salutations and salutations to letter “va”, Which the God who holds in his left Goddess Shakthi, And who rides on a bull, And wears on his neck the snake Vasuki."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shiv-shadakshar-stotra"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiv-shadakshar-stotra/6",
+      "url": "https://www.siva.sh/shiv-shadakshar-stotra/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "यत्र यत्र स्थितो देव: सर्वव्यापी महेश्वर: । यो गुरु: सर्वदेवानां यकाराय नमो नमः ।।६।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Salutations and salutations to letter “ya”, Which is the teacher of all the devas, Who exists wherever gods exist, And who is the great God spread everywhere"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shiv-shadakshar-stotra"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shiv-shadakshar-stotra/7",
+      "url": "https://www.siva.sh/shiv-shadakshar-stotra/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "षडक्षरमिदं स्तोत्रं य: पठेच्छिवसंनिधौ । शिवलोकमवाप्नोति शिवेन सह मोदते ।।७।।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If one reads this prayer of six letters, In front of God shiva, He would reach the world of Shiva, And be always happy with him."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shiv-shadakshar-stotra"
+      }
+    }
+  ]
+}

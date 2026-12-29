@@ -1,0 +1,279 @@
+footer {
+  position: relative;
+  isolation: isolate;
+  text-align: center;
+  margin-top: 16px;
+  padding: 72px 0 16px;
+  font-size: 14px;
+}
+footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 16px;
+  background: url("/_lite/temple.svg") center bottom / contain no-repeat;
+  opacity: 0.14;
+}
+.dark footer::before {
+  opacity: 0.22;
+}
+footer .copyright {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  text-wrap: balance;
+}
+footer nav {
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  font-weight: 600;
+}
+footer p {
+  color: var(--sub);
+  font-size: 13px;
+  margin-top: 20px;
+}
+footer .socials {
+  max-width: 324px;
+  margin: 12px auto 0;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 0;
+}
+.socials a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+}
+.socials a:is(:hover, :focus-visible) {
+  background: var(--hover);
+  color: var(--hot);
+}
+footer .license {
+  margin-top: 10px;
+}
+.license a {
+  color: var(--ink);
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: color-mix(in srgb, var(--bg) 40%, transparent);
+  backdrop-filter: blur(64px);
+}
+header > div,
+header nav[aria-label="Primary"],
+.head-tools,
+footer nav,
+.logo,
+.head-tools a,
+.head-tools button {
+  display: flex;
+  align-items: center;
+}
+header > div {
+  height: var(--header-height);
+  padding: 0 136px;
+  gap: 24px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+.logo,
+.head-tools > *,
+header nav a {
+  border-radius: 6px;
+}
+.logo {
+  white-space: nowrap;
+  gap: 6px;
+  padding: 8px 12px;
+}
+.logo [data-slot="badge"] {
+  flex: none;
+  padding: 0 4px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font:
+    700 9px / 12px OverpassMono,
+    monospace;
+}
+.logo > svg {
+  transform: rotate(180deg);
+}
+.logo:has(+ :popover-open) > svg {
+  transform: none;
+}
+.logo:has(+ :popover-open),
+.logo:hover,
+.head-tools > :hover,
+header nav a:hover {
+  background: var(--hover);
+  color: var(--ink);
+}
+nav[aria-label="Primary"] {
+  gap: 8px;
+  white-space: nowrap;
+  color: var(--sub);
+}
+nav[aria-label="Primary"] a {
+  position: relative;
+  padding: 10px 8px;
+}
+nav[aria-label="Primary"] [aria-current] {
+  color: var(--ink);
+  font-weight: 600;
+}
+nav[aria-label="Primary"] [aria-current]::after {
+  content: "";
+  position: absolute;
+  inset: auto 8px 0;
+  border-radius: 3px;
+  height: 3px;
+  background: var(--red);
+}
+nav a[target] .brand-arrow {
+  margin-left: 4px;
+}
+#siva-menu {
+  inset: 42px auto auto 136px;
+  margin: 0;
+  padding: 12px;
+  width: min(502px, 100% - 24px);
+  max-height: calc(100dvh - 52px);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--ink);
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  backdrop-filter: blur(24px);
+  box-shadow: var(--shadow);
+}
+#siva-menu:popover-open {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+#siva-menu a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  font-weight: 600;
+}
+#siva-menu small {
+  display: block;
+  color: var(--sub);
+  font-size: 12px;
+  line-height: 16px;
+  margin-top: 4px;
+  font-weight: 500;
+}
+[data-slot="route-icon"] {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex: none;
+  color: var(--sub);
+  background: var(--soft);
+  border-radius: 6px;
+}
+[aria-current] [data-slot="route-icon"] {
+  outline: 2px solid var(--red);
+}
+.head-tools {
+  margin-left: auto;
+}
+.head-tools > * {
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+}
+.head-tools .phone-link {
+  display: none;
+}
+footer nav a:hover {
+  text-decoration: underline;
+}
+@media (min-width: 1536px) {
+  header > div {
+    max-width: 1600px;
+    padding: 0 264px;
+    margin: auto;
+  }
+  #siva-menu {
+    left: max(264px, 50% - 536px);
+  }
+}
+@media (max-width: 1279px) {
+  header > div {
+    padding: 0 40px;
+  }
+  #siva-menu {
+    left: 40px;
+  }
+}
+@media (max-width: 1215px) {
+  #siva-menu {
+    width: min(320px, 100% - 24px);
+    padding: 8px;
+  }
+  #siva-menu:popover-open {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+  }
+  #siva-menu a {
+    padding: 8px;
+    gap: 8px;
+  }
+  #siva-menu small {
+    display: none;
+  }
+  nav[aria-label="Primary"] {
+    gap: 0;
+  }
+}
+@media (max-width: 767px) {
+  header > div {
+    padding: 0 12px;
+    gap: 4px;
+  }
+  #siva-menu {
+    left: 12px;
+  }
+  header nav[aria-label="Primary"] {
+    display: none;
+  }
+  .head-tools .phone-link {
+    display: flex;
+  }
+  footer {
+    padding-top: 42px;
+  }
+  footer nav {
+    gap: 10px 18px;
+    max-width: 260px;
+    margin: auto;
+  }
+}
+@media (max-width: 359px) {
+  #siva-menu a {
+    padding-inline: 4px;
+    gap: 6px;
+    font-size: 13px;
+  }
+  [data-slot="route-icon"] {
+    width: 32px;
+    height: 32px;
+  }
+}

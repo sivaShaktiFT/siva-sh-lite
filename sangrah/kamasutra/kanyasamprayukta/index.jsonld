@@ -1,0 +1,47 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/kamasutra/kanyasamprayukta",
+  "url": "https://www.siva.sh/kamasutra/kanyasamprayukta",
+  "lite:kind": "book",
+  "position": 3,
+  "name": "Acquiring a Wife",
+  "alternativeHeadline": "कन्यासम्प्रयुक्तकम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/kamasutra"
+  },
+  "lite:totalChapters": 5,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/kanyasamprayukta/1",
+      "lite:sha256": "fa63e360f6ee0b9cfcbe7c37be951ad0796fdacebafde0835ecd5023e81538c9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/kanyasamprayukta/2",
+      "lite:sha256": "006778274a0402a0076857997fc55486a4d19a782d7a512a4604e1a6f05daae0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/kanyasamprayukta/3",
+      "lite:sha256": "dd2e4806adce5a83429a5becc2e5306d26de882e2de07b6d21a020c53faea2e4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/kanyasamprayukta/4",
+      "lite:sha256": "6cf821d9795defc233f51927f8db43cd210f201add52dfc72c6acb176618ec7f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/kamasutra/kanyasamprayukta/5",
+      "lite:sha256": "1b9ba68f511ca3445ac4037dba861f47098d3f4fda057778c37b6a58b054b838"
+    }
+  ]
+}

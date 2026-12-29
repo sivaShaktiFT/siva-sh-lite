@@ -1,0 +1,72 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana",
+  "url": "https://www.siva.sh/sushruta-samhita/sharira-sthana",
+  "lite:kind": "book",
+  "position": 3,
+  "name": "Sharira Sthana",
+  "alternativeHeadline": "शारीरस्थानम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/sushruta-samhita"
+  },
+  "lite:totalChapters": 10,
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/1",
+      "lite:sha256": "ae314d62ef10e7f9a53ca51868346c0421495eef3a7301d778113c8803ae9926"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/2",
+      "lite:sha256": "241edafdce11d4250feab9a8bfc3363dd25250e2bf55b3c35139de9f32d0954d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/3",
+      "lite:sha256": "0a5cb21ee7b560841ce5c8ca6b11f782f860ca307e890b7c29f971f4b23bd3c5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/4",
+      "lite:sha256": "f0dfb7c0637ee434f5d4d80052584c4625235f02e7d39e3b06e96074a128bc69"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/5",
+      "lite:sha256": "698b3d4a30f2147d56a91dff7214998f757192424d0289e3a5d85b180d7efe04"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/6",
+      "lite:sha256": "2289f43db17b46f9e402240b12eb30dad7f56920a27e847772b5ec73928085af"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/7",
+      "lite:sha256": "6b50c3baa87ac71754a69b69a63d6487bdc34f21bce5ab1ff6cf1683ad8c5038"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/8",
+      "lite:sha256": "dea9445689e97ce176bf77c5041628cca9022a81e292f481d1a31d17443538a0"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/9",
+      "lite:sha256": "c36c22836b8d1dbec073f71d331c3141838dab7f18ed3cc8c34ec063ff6c7e42"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/sushruta-samhita/sharira-sthana/10",
+      "lite:sha256": "b965837179acf85a3d07690989d5f0da6c3bfd3eaeaa661e222d5404d14820bd"
+    }
+  ]
+}

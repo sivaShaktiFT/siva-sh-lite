@@ -1,0 +1,821 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/bhagavad-gita/1",
+  "url": "https://www.siva.sh/bhagavad-gita/1",
+  "lite:kind": "chapter",
+  "position": 1,
+  "name": "The Yoga of Arjuna's Dilemma",
+  "alternativeHeadline": "अर्जुनविषादयोगः",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/bhagavad-gita"
+  },
+  "lite:totalVerses": 47,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/1",
+      "url": "https://www.siva.sh/bhagavad-gita/1/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "धृतराष्ट्र उवाच । धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः । मामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय ॥ १-१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Dhritarastra said: O Sanjaya, what did my sons and the sons of Pandu actually do when, eager for battle, they gathered together on the holy field of Kurukshetra?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/2",
+      "url": "https://www.siva.sh/bhagavad-gita/1/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "  सञ्जय उवाच । दृष्ट्वा तु पाण्डवानीकं व्यूढं दुर्योधनस्तदा । आचार्यमुपसङ्गम्य राजा वचनमब्रवीत् ॥ १-२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sanjaya said: Having seen the army of the Pandavas drawn up in battle array, King Duryodhana then approached his teacher (Drona) and spoke these words:"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/3",
+      "url": "https://www.siva.sh/bhagavad-gita/1/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "पश्यैतां पाण्डुपुत्राणामाचार्य महतीं चमूम् । व्यूढां द्रुपदपुत्रेण तव शिष्येण धीमता ॥ १-३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Behold, O Teacher, this mighty army of the sons of Pandu, arrayed by the son of Drupada, thy wise disciple!"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/4",
+      "url": "https://www.siva.sh/bhagavad-gita/1/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अत्र शूरा महेष्वासा भीमार्जुनसमा युधि । युयुधानो विराटश्च द्रुपदश्च महारथः ॥ १-४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Here are heroes, mighty archers, equal in battle to Bhima and Arjuna, Yuyudhana, Virata and Drupada, of the great car (mighty warriors),"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/5",
+      "url": "https://www.siva.sh/bhagavad-gita/1/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "धृष्टकेतुश्चेकितानः काशिराजश्च वीर्यवान् । पुरुजित्कुन्तिभोजश्च शैब्यश्च नरपुङ्गवः ॥ १-५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“Drishtaketu, Chekitana and the valiant king of Kashi, Purujit, and Kuntibhoja and Saibya, the best of men,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/6",
+      "url": "https://www.siva.sh/bhagavad-gita/1/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "युधामन्युश्च विक्रान्त उत्तमौजाश्च वीर्यवान् । सौभद्रो द्रौपदेयाश्च सर्व एव महारथाः ॥ १-६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are the mighty Yudhamanyu, the very powerful Uttamauja, the son of Subhadra and the sons of Draupadi. All these warriors are great chariot fighters."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/7",
+      "url": "https://www.siva.sh/bhagavad-gita/1/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "अस्माकं तु विशिष्टा ये तान्निबोध द्विजोत्तम । नायका मम सैन्यस्य संज्ञार्थं तान्ब्रवीमि ते ॥ १-७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O best of the brahmanas, for your information, let me tell you about the captains who are especially qualified to lead my military force."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/8",
+      "url": "https://www.siva.sh/bhagavad-gita/1/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "भवान्भीष्मश्च कर्णश्च कृपश्च समितिञ्जयः । अश्वत्थामा विकर्णश्च सौमदत्तिस्तथैव च ॥ १-८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are personalities like yourself, Bhisma, Karna, battle winner Kripacharya, Asvatthama, Vikarna and the son of Somadatta called Bhurisrava, who are always victorious in battle."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/9",
+      "url": "https://www.siva.sh/bhagavad-gita/1/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "अन्ये च बहवः शूरा मदर्थे त्यक्तजीविताः । नानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः ॥ १-९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are many other heroes who are prepared to lay down their lives for my sake. All of them are well equipped with different kinds of weapons, and all are experienced in military science."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/10",
+      "url": "https://www.siva.sh/bhagavad-gita/1/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "अपर्याप्तं तदस्माकं बलं भीष्माभिरक्षितम् । पर्याप्तं त्विदमेतेषां बलं भीमाभिरक्षितम् ॥ १-१०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Our strength is immeasurable, and we are perfectly protected by Grandfather Bhisma, whereas the strength of the Pandavas, carefully protected by Bhima, is limited."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/11",
+      "url": "https://www.siva.sh/bhagavad-gita/1/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "अयनेषु च सर्वेषु यथाभागमवस्थिताः । भीष्ममेवाभिरक्षन्तु भवन्तः सर्व एव हि ॥ १-११॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now all of you must give full support to Grandfather Bhisma, standing at your respective strategic points in the phalanx of the army."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/12",
+      "url": "https://www.siva.sh/bhagavad-gita/1/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "तस्य सञ्जनयन्हर्षं कुरुवृद्धः पितामहः । सिंहनादं विनद्योच्चैः शङ्खं दध्मौ प्रतापवान् ॥ १-१२॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then Bhisma, the great valiant grandsire of the Kuru dynasty, the grandfather of the fighters, blew his conchshell very loudly like the sound of a lion, giving Duryodhana joy."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/13",
+      "url": "https://www.siva.sh/bhagavad-gita/1/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "ततः शङ्खाश्च भेर्यश्च पणवानकगोमुखाः । सहसैवाभ्यहन्यन्त स शब्दस्तुमुलोऽभवत् ॥ १-१३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "After that, the conchshells, bugles, trumpets, drums and horns were all suddenly sounded, and the combined sound was tumultuous."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/14",
+      "url": "https://www.siva.sh/bhagavad-gita/1/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "ततः श्वेतैर्हयैर्युक्ते महति स्यन्दने स्थितौ । माधवः पाण्डवश्चैव दिव्यौ शङ्खौ प्रदध्मतुः ॥ १-१४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On the other side, both Lord Krsna and Arjuna, stationed on a great chariot drawn by white horses, sounded their transcendental conchshells."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/15",
+      "url": "https://www.siva.sh/bhagavad-gita/1/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "पाञ्चजन्यं हृषीकेशो देवदत्तं धनञ्जयः । पौण्ड्रं दध्मौ महाशङ्खं भीमकर्मा वृकोदरः ॥ १-१५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then, Lord Krsna blew His conchshell, called Pancajanya; Arjuna blew his, the Devadatta; and Bhima, the voracious eater and performer of Herculean tasks, blew his terrific conchshell called Paundram."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/16",
+      "url": "https://www.siva.sh/bhagavad-gita/1/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "अनन्तविजयं राजा कुन्तीपुत्रो युधिष्ठिरः । नकुलः सहदेवश्च सुघोषमणिपुष्पकौ ॥ १-१६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "King Yudhisthira, the son of Kunti, blew his conchshell, the Anantavijaya, and Nakula and Sahadeva blew the Sughosa and Manipuspaka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/17",
+      "url": "https://www.siva.sh/bhagavad-gita/1/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "काश्यश्च परमेष्वासः शिखण्डी च महारथः । धृष्टद्युम्नो विराटश्च सात्यकिश्चापराजितः ॥ १-१७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That great archer the King of Kashi, the great fighter Sikhandi, Dhrstadyumna, Virata and the unconquerable Satyaki,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/18",
+      "url": "https://www.siva.sh/bhagavad-gita/1/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "द्रुपदो द्रौपदेयाश्च सर्वशः पृथिवीपते । सौभद्रश्च महाबाहुः शङ्खान्दध्मुः पृथक्पृथक् ॥ १-१८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Drupada, the sons of Draupadi, and the others, O King, such as the son of Subhadra, greatly armed, all blew their respective conchshells."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/19",
+      "url": "https://www.siva.sh/bhagavad-gita/1/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत् । नभश्च पृथिवीं चैव तुमुलोऽभ्यनुनादयन् ॥ १-१९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The blowing of these different conchshells became uproarious, and thus, vibrating both in the sky and on the earth, it shattered the hearts of the sons of Dhrtarastra."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/20",
+      "url": "https://www.siva.sh/bhagavad-gita/1/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "अथ व्यवस्थितान्दृष्ट्वा धार्तराष्ट्रान् कपिध्वजः । प्रवृत्ते शस्त्रसम्पाते धनुरुद्यम्य पाण्डवः ॥ १-२० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O King, at that time Arjuna, the son of Pandu, who was seated in his chariot, his flag blessed by shri Hanuman, took up his bow and prepared to shoot his arrows, looking at the sons of Dhrtarastra. O King, Arjuna then spoke to Hrsikesa [Krsna] these words:"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/21",
+      "url": "https://www.siva.sh/bhagavad-gita/1/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "हृषीकेशं तदा वाक्यमिदमाह महीपते ।          अर्जुन उवाच ।  सेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत ॥ १-२१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Arjuna said: O infallible one, please draw my chariot between the two armies "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/22",
+      "url": "https://www.siva.sh/bhagavad-gita/1/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "यावदेतान्निरीक्षेऽहं योद्धुकामानवस्थितान् । कैर्मया सह योद्धव्यमस्मिन् रणसमुद्यमे ॥ १-२२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "so that I may see who is present here, who is desirous of fighting, and with whom I must contend in this great battle attempt."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/23",
+      "url": "https://www.siva.sh/bhagavad-gita/1/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": " योत्स्यमानानवेक्षेऽहं य एतेऽत्र समागताः । धार्तराष्ट्रस्य दुर्बुद्धेर्युद्धे प्रियचिकीर्षवः ॥ १-२३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Let me see those who have come here to fight, wishing to please the evil-minded son of Dhrtarastra."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/24",
+      "url": "https://www.siva.sh/bhagavad-gita/1/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "   सञ्जय उवाच ।  एवमुक्तो हृषीकेशो गुडाकेशेन भारत । सेनयोरुभयोर्मध्ये स्थापयित्वा रथोत्तमम् ॥ १-२४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sanjaya said: O descendant of Bharata, being thus addressed by Arjuna, Lord Krsna drew up the fine chariot in the midst of the armies of both parties."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/25",
+      "url": "https://www.siva.sh/bhagavad-gita/1/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम् । उवाच पार्थ पश्यैतान्समवेतान्कुरूनिति ॥ १-२५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In the presence of Bhisma, Drona and all other chieftains of the world, Hrsikesa, the Lord, said, Just behold, Partha, all the Kurus who are assembled here."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/26",
+      "url": "https://www.siva.sh/bhagavad-gita/1/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "तत्रापश्यत्स्थितान्पार्थः पितॄनथ पितामहान् । आचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा ॥ १-२६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There Arjuna could see, within the midst of the armies of both parties, his fathers, grandfathers, teachers, maternal uncles, brothers, sons, grandsons, friends, and also his father-in-law and well-wishers - all present there."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/27",
+      "url": "https://www.siva.sh/bhagavad-gita/1/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": " श्वशुरान्सुहृदश्चैव सेनयोरुभयोरपि । तान्समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान् ॥ १-२७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the son of Kunti, Arjuna, saw all these different grades of friends and relatives, he became overwhelmed with compassion and spoke thus:"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/28",
+      "url": "https://www.siva.sh/bhagavad-gita/1/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "कृपया परयाविष्टो विषीदन्निदमब्रवीत् ।          अर्जुन उवाच ।  दृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम् ॥ १-२८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Arjuna said: My dear Krsna, seeing my friends and relatives present before me in such a fighting spirit"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/29",
+      "url": "https://www.siva.sh/bhagavad-gita/1/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "सीदन्ति मम गात्राणि मुखं च परिशुष्यति । वेपथुश्च शरीरे मे रोमहर्षश्च जायते ॥ १-२९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " I feel the limbs of my body quivering and my mouth drying up."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/30",
+      "url": "https://www.siva.sh/bhagavad-gita/1/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "गाण्डीवं स्रंसते हस्तात्त्वक्चैव परिदह्यते । न च शक्नोम्यवस्थातुं भ्रमतीव च मे मनः ॥ १-३० ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " The (bow) Gandiva slips from my hand, and also my skin burns all over; I am unable even to stand and my mind is reeling, as it were."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/31",
+      "url": "https://www.siva.sh/bhagavad-gita/1/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "निमित्तानि च पश्यामि विपरीतानि केशव । न च श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे ॥ १-३१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " And I see adverse omens, O Kesava. I do not see any good in killing my kinsmen in battle."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/32",
+      "url": "https://www.siva.sh/bhagavad-gita/1/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "न काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च । किं नो राज्येन गोविन्द किं भोगैर्जीवितेन वा ॥ १-३२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " I desire not victory, O Krsna, nor kingdom, nor pleasures. Of what avail is dominion to us, O Govinda, or pleasures, or even life?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/33",
+      "url": "https://www.siva.sh/bhagavad-gita/1/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "येषामर्थे काङ्क्षितं नो राज्यं भोगाः सुखानि च । त इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च ॥ १-३३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those for whose sake we desire kingdom, enjoyments and pleasures, stand here in battle, having renounced life and wealth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/34",
+      "url": "https://www.siva.sh/bhagavad-gita/1/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "आचार्याः पितरः पुत्रास्तथैव च पितामहाः । मातुलाः श्वशुराः पौत्राः श्यालाः सम्बन्धिनस्तथा ॥ १-३४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Teachers, fathers, sons and also grandfathers, uncles, fathers-in-law and grandsons, brothers-in-law and other relatives."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/35",
+      "url": "https://www.siva.sh/bhagavad-gita/1/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "एतान्न हन्तुमिच्छामि घ्नतोऽपि मधुसूदन । अपि त्रैलोक्यराज्यस्य हेतोः किं नु महीकृते ॥ १-३५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " O Madhusudana, even if I am killed, I do not want to kill these even for the sake of a kingdom extending over the three worlds; what to speak of doing so for the earth!"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/36",
+      "url": "https://www.siva.sh/bhagavad-gita/1/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "निहत्य धार्तराष्ट्रान्नः का प्रीतिः स्याज्जनार्दन । पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः ॥ १-३६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Janardana, what happiness shall we derive by killing the sons of Dhrtarastra? Sin alone will accrue to us by killing these felons."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/37",
+      "url": "https://www.siva.sh/bhagavad-gita/1/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "तस्मान्नार्हा वयं हन्तुं धार्तराष्ट्रान्स्वबान्धवान् । स्वजनं हि कथं हत्वा सुखिनः स्याम माधव ॥ १-३७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Therefore, O Madhava, it is not proper for us to kill the sons of Dhrtarastra who are our own relatives. How can we be happy by killing our relatives?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/38",
+      "url": "https://www.siva.sh/bhagavad-gita/1/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "यद्यप्येते न पश्यन्ति लोभोपहतचेतसः । कुलक्षयकृतं दोषं मित्रद्रोहे च पातकम् ॥ १-३८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Though these people, whose minds are overpowered by greed, see no evil in the destruction of a clan and no sin in treachery to friends,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/39",
+      "url": "https://www.siva.sh/bhagavad-gita/1/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "कथं न ज्ञेयमस्माभिः पापादस्मान्निवर्तितुम् । कुलक्षयकृतं दोषं प्रपश्यद्भिर्जनार्दन ॥ १-३९ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Why should not we who clearly see evil in the destruction of families, learn to turn away from this sin, O Janardana (Krishna)?"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/40",
+      "url": "https://www.siva.sh/bhagavad-gita/1/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "कुलक्षये प्रणश्यन्ति कुलधर्माः सनातनाः । धर्मे नष्टे कुलं कृत्स्नमधर्मोऽभिभवत्युत ॥ १-४०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "With the ruin of a clan, perish its ancient traditions, and when traditions perish, lawlessness overtakes the whole clan."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/41",
+      "url": "https://www.siva.sh/bhagavad-gita/1/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "अधर्माभिभवात्कृष्ण प्रदुष्यन्ति कुलस्त्रियः । स्त्रीषु दुष्टासु वार्ष्णेय जायते वर्णसङ्करः ॥ १-४१ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By the prevalence of impiety, O Krsna, the women of the family become corrupt; and , women being corrupted, O Varshenya (descendant of Vrishni), there arises intermingling of castes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/42",
+      "url": "https://www.siva.sh/bhagavad-gita/1/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "सङ्करो नरकायैव कुलघ्नानां कुलस्य च । पतन्ति पितरो ह्येषां लुप्तपिण्डोदकक्रियाः ॥ १-४२ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The intermixture leads the family-ruiners and the family to nothing but the hell; for, their ancestors (their individual souls) fall down [in hell], being deprived of the rites of offering rice-balls and water [\"shradh and tarpan'' intended to them]."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/43",
+      "url": "https://www.siva.sh/bhagavad-gita/1/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "दोषैरेतैः कुलघ्नानां वर्णसङ्करकारकैः । उत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः ॥ १-४३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Due to these misdeeds of the ruiners of the family, which cause intermingling of castes, the traditional rites and duties of the castes and families become destroyed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/44",
+      "url": "https://www.siva.sh/bhagavad-gita/1/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "उत्सन्नकुलधर्माणां मनुष्याणां जनार्दन ।नरकेऽनियतं वासो भवतीत्यनुशुश्रुम ॥ १-४४ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Janardana, we have heard that living in hell for an unknown periods becomes inevitable for those persons whose family duties get destroyed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/45",
+      "url": "https://www.siva.sh/bhagavad-gita/1/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "अहो बत महत्पापं कर्तुं व्यवसिता वयम् । यद्राज्यसुखलोभेन हन्तुं स्वजनमुद्यताः ॥ १-४५ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Alas! We have resolved to commit a great sin in that we are ready to slay our kith and kin out of desire for sovereignty and enjoyments."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/46",
+      "url": "https://www.siva.sh/bhagavad-gita/1/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "यदि मामप्रतीकारमशस्त्रं शस्त्रपाणयः । धार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत् ॥ १-४६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If, in this battle, the sons of Dhrtarastra armed with weapons kill me who am non-resistant and unarmed, that will be more beneficial to me."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/bhagavad-gita/1/47",
+      "url": "https://www.siva.sh/bhagavad-gita/1/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "      सञ्जय उवाच ।  एवमुक्त्वार्जुनः सङ्ख्ये रथोपस्थ उपाविशत् । विसृज्य सशरं चापं शोकसंविग्नमानसः ॥ १-४७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sanjaya narrated: Having said so, Arjuna, with a mind afflicted with sorrow, sat down on the chariot in the midst of the battle, casting aside the bow along with the arrows."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/bhagavad-gita/1"
+      }
+    }
+  ]
+}

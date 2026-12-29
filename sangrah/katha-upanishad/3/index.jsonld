@@ -1,0 +1,309 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/katha-upanishad/3",
+  "url": "https://www.siva.sh/katha-upanishad/3",
+  "lite:kind": "chapter",
+  "position": 3,
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/katha-upanishad"
+  },
+  "lite:totalVerses": 17,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/1",
+      "url": "https://www.siva.sh/katha-upanishad/3/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "ऋतं पिबन्तौ सुकृतस्य लोके गुहां प्रविष्टौ परमे परार्धे\nछायातपौ ब्रह्मविदो वदन्ति पञ्चाग्नयो ये च त्रिणाचिकेताः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are two that drink of righteousness (ṛta) in the world of good deeds;\nBoth are entered into the secret place [of the heart], and in the highest upper sphere.\nBrahma-knowers speak of them as “light” and “shade,”\nAnd so do householders who maintain the five sacrificial fires, and those too who perform the triple Naciketas-fire."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/2",
+      "url": "https://www.siva.sh/katha-upanishad/3/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "यः सेतुर् ईजानानाम् अक्षरं ब्रह्म यत् परम्\nअभयं तितीर्षतां पारं नाचिकेतं शकेमहि",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This which is the bridge for those who sacrifice,\nAnd which is the highest imperishable Brahma\nFor those who seek to cross over to the fearless farther shore—\nThe Naciketas-fire may we master!"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/3",
+      "url": "https://www.siva.sh/katha-upanishad/3/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "आत्मानं रथिनं विद्धि शरीरं रथम् एव तु\nबुद्धिं तु सारथिं विद्धि मनः प्रग्रहम् एव च",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Know the soul (the embodied soul) as the rider, the body as the car, know intellect as the charioteer and mind again as the reins."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/4",
+      "url": "https://www.siva.sh/katha-upanishad/3/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "इन्द्रियाणि हयान् आहुर् विषयांस्तेषु गोचरान्\nआत्मेन्द्रियमनोयुक्तं भोक्तेत्य् आहुर् मनीषिणः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "They say, the senses are the horses, and their objects are the roads. The enjoyer is (the soul) endowed with body, sense, and mind; thus say the wise."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/5",
+      "url": "https://www.siva.sh/katha-upanishad/3/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "यस् त्व् अविज्ञानवान् भवत्य् अयुक्तेन मनसा सदा\nतस्येन्द्रियाण्य् अवश्यानि दुष्टाश्वा इव सारथेः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He who has not understanding (a-vijñāna),\nWhose mind is not constantly held firm—\nHis senses are uncontrolled,\nLike the vicious horses of a chariot-driver."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/6",
+      "url": "https://www.siva.sh/katha-upanishad/3/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "यस् तु विज्ञानवान् भवति युक्तेन मनसा सदा\nतस्येन्द्रियाणि वश्यानि सदश्वा इव सारथेः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But whosoever is wise with the mind always applied, has the senses subdued like good horses of the charioteer."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/7",
+      "url": "https://www.siva.sh/katha-upanishad/3/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "यस् त्व् अविज्ञानवान् भवत्य् अमनस्कः सदाशुचिः\nन स तत् पदम् आप्नोति संसारं चाधिगच्छति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He, however, who has not understanding,\nWho is unmindful and ever impure,\nReaches not the goal,\nBut goes on to transmigration (saṁsāra)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/8",
+      "url": "https://www.siva.sh/katha-upanishad/3/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "यस् तु विज्ञानवान् भवति समनस्कः सदा शुचिः\nस तु तत् पदम् आप्नोति यस्माद् भूयो न जायते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But whosoever is wise, mindful, always pure, gains the goal from whence he is not born again."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/9",
+      "url": "https://www.siva.sh/katha-upanishad/3/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "विज्ञानसारथिर् यस् तु मनःप्रग्रहवान् नरः\nसो ऽध्वनः पारम् आप्नोति तद् विष्णोः परमं पदम्",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "But the man, whose charioteer is wise, (and) the reins of whose mind are well applied, obtains the goal of the road, the highest place of Vishṇu."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/10",
+      "url": "https://www.siva.sh/katha-upanishad/3/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "इन्द्रियेभ्यः परा ह्य् अर्था अर्थेभ्यश् च परं मनः\nमनसस् तु परा बुद्धिर् बुद्धेर् आत्मा महान् परः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Higher indeed than the senses are their objects, higher than their objects is the mind, intellect higher than the mind, higher than intellect the great soul."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/11",
+      "url": "https://www.siva.sh/katha-upanishad/3/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "महतः परम् अव्यक्तम् अव्यक्तात् पुरुषः परः\nपुरुषान् न परं किंचित् सा काष्ठा सा परा गतिः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Higher than the Great is the Unmanifest (avyakta).\nHigher than the Unmanifest is the Person.\nHigher than the Person there is nothing at all.\nThat is the goal. That is the highest course."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/12",
+      "url": "https://www.siva.sh/katha-upanishad/3/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "एष सर्वेषु भूतेषु गूढो ऽत्मा न प्रकाशते\nदृश्यते त्व् अग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्मदर्शिभिः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Though He is hidden in all things,\nThat Soul (Ātman, Self) shines not forth.\nBut he is seen by subtle seers\nWith superior, subtle intellect."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/13",
+      "url": "https://www.siva.sh/katha-upanishad/3/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "यच्छेद् वाङ्मनसी प्राज्ञस् तद् यच्छेज् ज्ञान आत्मनि\nज्ञानम् आत्मनि महति नियच्छेत् तद् यच्छेच्छान्त आत्मनि",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "An intelligent man should suppress his speech and his mind.\nThe latter he should suppress in the Understanding-Self (jñāna ātman).\nThe understanding he should suppress in the Great Self [= buddhi, intellect].\nThat he should suppress in the Tranquil Self (śānta ātman)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/14",
+      "url": "https://www.siva.sh/katha-upanishad/3/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "उत्तिष्ठत जाग्रत प्राप्य वरान् निबोधत\nक्षुरस्य धारा निशिता दुरत्यया दुर्गं पथस् तत् कवयो वदन्ति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Arise ye! Awake ye!\nObtain your boons and understand them!\nA sharpened edge of a razor, hard to traverse,\nA difficult path is this—poets (kavi) declare!"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/15",
+      "url": "https://www.siva.sh/katha-upanishad/3/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "अशब्दम् अस्पर्शम् अरूपम् अव्ययं तथारसं नित्यम् अगन्धवच्च यत्\nअनाद्य् अनन्तं महतः परं ध्रुवं निचाय्य तन् मृत्युमुखात् प्रमुच्यते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whoever has understood (the nature of Brahma) which is without sound, without touch, without form, which does not waste, which is without taste, which is eternal, without smell, without beginning and without end, higher than the great one (intellect), which is firmly based,—escapes from the mouth of death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/16",
+      "url": "https://www.siva.sh/katha-upanishad/3/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "नाचिकेतम् उपाख्यानं मृत्युप्रोक्तं सनातनम्\nउक्त्वा श्रुत्वा च मेधावी ब्रह्मलोके महीयते",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Naciketas tale,\nDeath’s immemorial teaching—\nBy declaring and hearing this, a wise man\nIs magnified in the Brahma-world."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/katha-upanishad/3/17",
+      "url": "https://www.siva.sh/katha-upanishad/3/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "य इमं परमं गुह्यं श्रावयेद् ब्रह्मसंसदि\nप्रयतः श्राद्धकाले वा तद् आनन्त्याय कल्पते\nतद् आनन्त्याय कल्पत इति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whoever pure (in mind) explains this (work) of deep import, which (otherwise) should be concealed, in the assembly of the Brahmas or at the time of the Sráddha, obtains thereby infinite fruit, obtains thereby infinite fruit."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/katha-upanishad/3"
+      }
+    }
+  ]
+}

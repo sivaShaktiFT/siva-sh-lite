@@ -1,0 +1,65 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/caraka-samhita/sharira-sthana",
+  "url": "https://www.siva.sh/caraka-samhita/sharira-sthana",
+  "lite:kind": "book",
+  "position": 4,
+  "name": "Section on human being and genesis (Sharira Sthana)",
+  "alternativeHeadline": "शारीरस्थानम्",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/caraka-samhita"
+  },
+  "lite:totalChapters": 8,
+  "lite:totalVerses": 425,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sharira-sthana/1",
+      "lite:sha256": "09594e71c4f49824ca6c1287df47f8b5c00dc30f07a19f6075145df8ae850115"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sharira-sthana/2",
+      "lite:sha256": "509782013c78255a553334e3d55e69317d79949cd84bec05cf8f9d1834238549"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sharira-sthana/3",
+      "lite:sha256": "f90d28933e85b26ab08c3272d3d908ac97e3fe5abe946d507522657fdc24c0d6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sharira-sthana/4",
+      "lite:sha256": "92143f4d8ec10e7d430e6ea12fc297a5937609241f33265a5dd6784eea25363f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sharira-sthana/5",
+      "lite:sha256": "b7c199d45c1bfe35fde7548c4c0f6a08e52e5b4a17f6aef2c12bb4dda63c82c2"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sharira-sthana/6",
+      "lite:sha256": "4d048e01203f6852a4b4ff812ac15e889e60cb5810346f668cee5de23f211bde"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sharira-sthana/7",
+      "lite:sha256": "37a8de20f1653c3a4588aaf1bf360a30bab61a0a7451fa09c38673a8a4f4bc3c"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/caraka-samhita/sharira-sthana/8",
+      "lite:sha256": "80e1311be838fb01abd4ad70a50e45958acb8f11ac2918603ae67c372534d61a"
+    }
+  ]
+}

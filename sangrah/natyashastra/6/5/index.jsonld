@@ -1,0 +1,55 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/natyashastra/6/5",
+  "url": "https://www.siva.sh/natyashastra/6/5",
+  "lite:kind": "section",
+  "position": 5,
+  "name": "The Heroic Sentiment",
+  "alternativeHeadline": "वीररसप्रकरणम्",
+  "isPartOf": {
+    "@type": "Chapter",
+    "@id": "https://www.siva.sh/natyashastra/6"
+  },
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/6/5/1",
+      "url": "https://www.siva.sh/natyashastra/6/5/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथ वीरो नामोत्तमप्रकृतिरुत्साहात्मकः । स चासंमोहाध्यवसायन- विनयबलपराक्रमशक्तिप्रतापप्रभावादिभिर्विभावैरुत्पद्यते । तस्य स्थैर्यधैर्यशौर्यत्यागवैशारद्यादिभिरनुभावैरभिनयः प्रयोक्तव्यः । भावाश्चास्य धृतिमतिगर्वावेगौग्र्यामर्षस्मृतिरोमाञ्चादयः ।  अत्रार्ये रसविचारमुखे - उत्साहाध्यवसायादविषादित्वादविस्मयामोहात् । विविधादर्थविशेषाद्वीररसो नाम सम्भवति ॥ १॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Heroic (vīra) Sentiment pertains to the superior nature and is characterized by energy. It arises from Determinants such as confidence, determination, humility, strength, valor, power, prestige, and influence. On the stage, this sentiment is represented by Consequents such as stability, courage, heroism, sacrifice, and sharpness. The complementary Psychological States include determination, pride, energy, fierceness, wrath, memory, horripilation, and others.  In the Āryā, it is explained that the Heroic Sentiment arises from confidence, determination, the absence of sorrow or surprise, and special conditions like enthusiasm. It manifests from a variety of specific conditions and situations."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/6/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/natyashastra/6/5/2",
+      "url": "https://www.siva.sh/natyashastra/6/5/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "स्थितिधैर्यवीर्यगर्वैरुत्साहपराक्रमप्रभावैश्च । वाक्यैश्चाक्षेपकृतैर्वीररसः सम्यगभिनेयः ॥ २॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The Heroic sentiment (vīra rasa) is to be properly represented on stage through actions such as firmness, courage, strength, pride, enthusiasm, valor, and influence. It is expressed through words that challenge, provoke, and assert."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/natyashastra/6/5"
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/patanjali-yoga-sutra",
+  "url": "https://www.siva.sh/patanjali-yoga-sutra",
+  "lite:kind": "book",
+  "name": "Patanjali Yog Sutra",
+  "alternativeHeadline": "पतंजलि योग सूत्र",
+  "lite:totalChapters": 4,
+  "lite:totalVerses": 195,
+  "lite:chapterLabel": "पाद",
+  "lite:verseLabel": "सूत्र",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/patanjali-yoga-sutra/1",
+      "lite:sha256": "2c8d17c3812d26b5b0fa86530a93977f598afbe8044a40fef0804d3394e0b059"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/patanjali-yoga-sutra/2",
+      "lite:sha256": "73e58d762b39e66ffba73c7364bc876a8e571660204d454954c82806f082297f"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/patanjali-yoga-sutra/3",
+      "lite:sha256": "cef565a4dd59acbeaba42536105d861e1e8d6be038cfd38bc945eadfcaf0f224"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/patanjali-yoga-sutra/4",
+      "lite:sha256": "92b88f07fff4bfc4e45594fadfdfe9be692f2991237e0571f0c3bb5a6da73a7c"
+    }
+  ]
+}

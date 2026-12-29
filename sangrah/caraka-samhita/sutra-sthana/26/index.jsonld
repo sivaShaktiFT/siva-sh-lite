@@ -1,0 +1,1943 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26",
+  "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26",
+  "lite:kind": "chapter",
+  "position": 26,
+  "name": "Atreyabhadrakapyiya Adhyaya (Pharmacological principles of wholesome and unwholesome diet)",
+  "alternativeHeadline": "आत्रेयभद्रकाप्यीयोऽध्यायः ",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana"
+  },
+  "lite:totalVerses": 113,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/1",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "अथात आत्रेयभद्रकाप्यीयमध्यायं व्याख्यास्यामः ||१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now we shall expound the chapter \"Atreyabhadrakapyiya\" (Pharmacological principles of wholesome and unwholesome diet). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/2",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "इति ह स्माह भगवानात्रेयः ||२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus said Lord Atreya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/3",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "आत्रेयो भद्रकाप्यश्च शाकुन्तेयस्तथैव च| पूर्णाक्षश्चैव मौद्गल्यो हिरण्याक्षश्च कौशिकः ||३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Conference on rasa and diet: Participants in the conference]  Once Atreya, Bhadrakapya (descendant of Shakunta), Purnakshasha (descendant of Mudgala), Hiranyaksha (the descendant of Kushika), "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/4",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "यः कुमारशिरा नाम भरद्वाजः स चानघः| श्रीमान् वार्योविदश्चैव राजा मतिमतां वरः ||४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kumarashira, Bharadwaja, the pious one, Varyovida, the king and the excellent among the wise, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/5",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "निमिश्च राजा वैदेहो बडिशश्च महामतिः| काङ्कायनश्च बाह्लीको बाह्लीकभिषजां वरः ||५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Nimi, the king of Videha; Badisha, the great scholar; Kankayana Bahlika, the excellent among the physicians of Bahlika –"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/6",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "एते श्रुतवयोवृद्धा जितात्मानो महर्षयः| वने चैत्ररथे रम्ये समीयुर्विजिहीर्षवः ||६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " these great sages, advanced in scholarship, age and self-control- went to the beautiful forest of Chaitraratha on a pleasure trip. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/7",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "तेषां तत्रोपविष्टानामियमर्थवती कथा| बभूवार्थविदां सम्यग्रसाहारविनिश्चये ||७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "While sitting there, they engaged in a historic dialogue on the correlation between rasa and diet. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/8",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "एक एव रस इत्युवाच भद्रकाप्यः, यं पञ्चानामिन्द्रियार्थानामन्यतमं जिह्वावैषयिकं भावमाचक्षते कुशलाः, स पुनरुदकादनन्य इति| द्वौ रसाविति शाकुन्तेयो ब्राह्मणः, छेदनीय उपशमनीयश्चेति| त्रयो रसा इति पूर्णाक्षो मौद्गल्यः, छेदनीयोपशमनीयसाधारणा इति| चत्वारो रसा इति हिरण्याक्षः कौशिकः, स्वादुर्हितश्च स्वादुरहितश्चास्वादुर्हितश्चास्वादुरहितश्चेति| पञ्च रसा इति कुमारशिरा भरद्वाजः, भौमौदकाग्नेयवायव्यान्तरिक्षाः| षड्रसा इति वार्योविदो राजर्षिः, गुरुलघुशीतोष्णस्निग्धरूक्षाः| सप्त रसा इति निमिर्वैदेहः, मधुराम्ललवणकटुतिक्तकषायक्षाराः| अष्टौ रसा इति बडिशोधामार्गवः,मधुराम्ललवणकटुतिक्तकषायक्षाराव्यक्ताः| अपरिसङ्ख्येया रसा इति काङ्कायनो बाह्लीकभिषक्, आश्रयगुणकर्मसंस्वादविशेषाणामपरिसङ्ख्येयत्वात् ||८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Discussion on rasa] “There is only one rasa”, said Bhadrakapya, “which is one of the five sense objects, being the object of gustatory organ, and not different from water\". “Two rasas”, said the brahmana descendant of Shakunta, “and these are eliminating and pacifying”. \"Three rasas”, said Purnakaksha, the descendant of Mudgala, “such as eliminating, pacifying and general (having both properties)\". \"Four rasas” said Hiranyaksha, the descendant of Kushika, “such as palatable wholesome, palatable unwholesome, impalatable wholesome and impalatable unwholesome.\" “Five rasas”, said Kumarashira Bharadwaja, “such as derived from the five basic elements- prithvi, jala, agni, vayu and akasha. “Six rasas”, said Vayorvida, the king sage, “such as heavy, light, cold, hot, unctuous and rough”. “Seven rasas”, said Nimi, (the king) of Videha, “such as sweet, sour, saline, pungent, bitter, astringent and alkaline”. \"Eight rasas\", said Badisha, belonging to the clan of Dhamargava, “such as sweet, sour, saline, pungent bitter, astringent, alkaline and unmanifested\". “Rasas are innumerable”, said Kankayana, the physician of Bahlika, “because factors like substratum (substance), property, action and taste are innumerable\"."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/9",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "षडेव रसा इत्युवाच भगवानात्रेयः पुनर्वसुः, मधुराम्ललवणकटुतिक्तकषायाः| तेषां षण्णां रसानां योनिरुदकं, छेदनोपशमने द्वे कर्मणी, तयोर्मिश्रीभावात् साधारणत्वं, स्वाद्वस्वादुता भक्तिः, हिताहितौ प्रभावौ, पञ्चमहाभूतविकारास्त्वाश्रयाः प्रकृतिविकृतिविचारदेशकालवशाः, तेष्वाश्रयेषु द्रव्यसञ्ज्ञकेषु गुणा गुरुलघुशीतोष्णस्निग्धरूक्षाद्याः; क्षरणात् क्षारः,नासौ रसः द्रव्यं तदनेकरससमुत्पन्नमनेकरसं कटुकलवणभूयिष्ठमनेकेन्द्रियार्थसमन्वितं करणाभिनिर्वृत्तम्; अव्यक्तीभावस्तु खलु रसानां प्रकृतौ भवत्यनुरसेऽनुरससमन्विते वा द्रव्ये; अपरिसङ्ख्येयत्वं पुनस्तेषामाश्रयादीनां भावानां विशेषापरिसङ्ख्येयत्वान्न युक्तम्, एकैकोऽपि ह्येषामाश्रयादीनां भावानां विशेषानाश्रयते विशेषापरिसङ्ख्येयत्वात्, न च तस्मादन्यत्वमुपपद्यते; परस्परसंसृष्टभूयिष्ठत्वान्न चैषामभिनिर्वृत्तेर्गुणप्रकृतीनामपरिसङ्ख्येयत्वं भवति; तस्मान्न संसृष्टानां रसानां कर्मोपदिशन्ति बुद्धिमन्तः| तच्चैव कारणमपेक्षमाणाः षण्णां रसानां परस्परेणासंसृष्टानां लक्षणपृथक्त्वमुपदेक्ष्यामः ||९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Conclusion by Lord Atreya] (After this) Lord Punarvasu Atreya said, \"Rasas are only six: madhura (sweet), amla (sour), lavana (saline), katu (pungent), tikta (bitter) and kashaya (astringent). Their primordial source is water. Elimination and pacification the two actions, in moderate both being mixed up. Palatability or otherwise are subjective likings. Wholesome and unwholesome are effects. The products of five mahabhuta (prithvi, jala, agni, vayu and akasha) are actually the substratum of rasas dependent on the natural composition, products, preparation, place and time. Heavy, light, cold, hot, unctuous, rough, etc. are the properties residing in those substrata known as dravya (substance or drug). Kshara is called such because of ksharana (having been poured out or having corrosive action). It is not a rasa, but a dravya (substance) having been derived from many rasas and having the amalgamations of many rasas - predominantly katu (pungent) and lavana (saline) - and produced by a particular method of preparation. Unmanifestedness is there in primordial source of rasa, anurasa (secondary rasa) and in the substance having anurasa. Countlessness of rasas because of countlessness of factors like substratum etc. is not a convincing hypothesis because even a single rasa is attached to innumerable factors like substratum etc. and yet it does not forego its identity. Even in cases of combinations of rasas, there is no innumerableness of its primordial source, natural properties and actions. That is why the intelligent ones do not describe the action of the combined rasas. Based on this fact, (I) will describe the characters of uncombined six rasas separately.”"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/10",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "अग्रे तु तावद्द्रव्यभेदमभिप्रेत्य किञ्चिदभिधास्यामः| सर्वं द्रव्यं पाञ्चभौतिकमस्मिन्नर्थे; तच्चेतनावदचेतनं च, तस्य गुणाः शब्दादयो गुर्वादयश्च द्रवान्ताः, कर्म पञ्चविधमुक्तं वमनादि ||१०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Panchamahabhuta: The Five Elements, their properties and actions]  “First of all, I will tell something about the drugs. In this context, a drug constitutes of five bhutas: prithvi, apa, tejas, vayu and akasha. It is (of two types) sentient and insentient. Its properties are shabda etc. and those from guru to drava, and its action are said to be five-fold-vamana etc”."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/11",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "तत्रद्रव्याणिगुरुखरकठिनमन्दस्थिरविशदसान्द्रस्थूलगन्धगुणबहुलानि पार्थिवानि, तान्युपचयसङ्घातगौरवस्थैर्यकराणि;  द्रवस्निग्धशीतमन्दमृदुपिच्छिलरसगुणबहुलान्याप्यानि, तान्युपक्लेदस्नेहबन्धविष्यन्दमार्दवप्रह्लादकराणि;  उष्णतीक्ष्णसूक्ष्मलघुरूक्षविशदरूपगुणबहुलान्याग्नेयानि, तानि दाहपाकप्रभाप्रकाशवर्णकराणि;  लघुशीतरूक्षखरविशदसूक्ष्मस्पर्शगुणबहुलानि वायव्यानि, तानि रौक्ष्यग्लानिविचारवैशद्यलाघवकराणि;  मृदुलघुसूक्ष्मश्लक्ष्णशब्दगुणबहुलान्याकाशात्मकानि, तानि मार्दवसौषिर्यलाघवकराणि ||११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Properties and actions of panchamahabhuta]  Dravyas (drugs) which have properties of guru (heavy), khara (coarse), kathina (hard), manda (slow), sthira (stable), vishada (non-slimy), sandra (solid), sthula (gross) possess the predominant gandha guna of parthiva (i.e., primarily made up of prithvi mahabhuta) exert actions like upachaya (development), sanghata (compactness), gaurava (heaviness) and sthairya (firmness).  Those having properties of drava (liquid), snigdha (unctuous), sheeta (cold), manda (slow), mridu (soft), pichchila (slimy) and the predominant rasa is apya (i.e., constituting primarily of jala mahabhuta) exert actions like upakleda (moistening), sneha (unction), bandha (binding), vishyanda (oozing), mardava (softening) and pralhad (exhilaration).  Dravyas with properties of ushna (hot), tikshna (sharp), sukshma (minute), laghu (light), ruksha (rough), vishada (non-slimy) and predominant rupa is agneya (i.e., constituting primarily of agni (agni mahabhuta)) produce daha (burning/heat), paka (digestion), prabha (luster), prakash (light) and varna (complexion).  Dravyas having properties of laghu (light), sheeta (cold), ruksha (rough), khara (coarse), vishada (non-slimy), sukshma (minute) and the predominant sparsha is vayavya (i.e., primarily made up of vayu mahabhuta). They produce actions of raukshya (roughness), glani (depression), vichara (movement), vaishdya (non-sliminess) and laghava (lightness).  Dravyas having predominance in the properties of mridu (soft), laghu (light), sukshma (minute), shlakshna (smooth)and the predominantly shabda are akashiya (constituted predominantly of akasha mahabhuta). They exert actions of softening, hollowing and making light."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/12",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "अनेनोपदेशेन नानौषधिभूतं जगति किञ्चिद्द्रव्यमुपलभ्यते  तां तां युक्तिमर्थं च तं तमभिप्रेत्य ||१२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Existance of panchamahabhuta in universe]  On this basis, there is no substance in the universe which cannot be used as a medicinal drug, on the condition that they are used with rational method and with a definite objective."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/13",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "न तु केवलं गुणप्रभावादेव द्रव्याणि कार्मुकाणि भवन्ति; द्रव्याणि हि द्रव्यप्रभावाद्गुणप्रभावाद्द्रव्यगुणप्रभावाच्च तस्मिंस्तस्मिन् काले तत्तदधिकरणमासाद्य तां तां च युक्तिमर्थं च तं तमभिप्रेत्य यत् कुर्वन्ति, तत् कर्म; येन कुर्विन्ति, तद्वीर्यं; यत्र कुर्वन्ति, तदधिकरणं; यदा कुर्वन्ति, स कालः; यथा कुर्वन्ति, स उपायः; यत् साधयन्ति, तत् फलम् ||१३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Description of drug action]  The activity of drugs is not due to its properties only, but their own intrinsic composition, properties and both combined together in particular time, on reaching a particular locus, with a particular mechanism and objective are also involved in the mode of action of drug. What they perform is karma (action), by means of which they act is veerya (potency), where they act is adhikarana (locus of action), when they act is kala (time), how they act is upaya (mechanism) and what they achieve is phalam (result). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/14",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "भेदश्चैषां त्रिषष्टिविधविकल्पो द्रव्यदेशकालप्रभावाद्भवति, तमुपदेक्ष्यामः ||१४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Description of the concept of rasa:  Combinations of rasa]  There are sixty-three types of variations of rasas according to substance, place and time, that is mentioned in the following verses. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/15",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "स्वादुरम्लादिभिर्योगं शेषैरम्लादयः पृथक्| यान्ति पञ्चदशैतानि द्रव्याणि द्विरसानि तु ||१५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Combination of two rasas such as sweet with sour etc. and sour with others, lead to creation of fifteen combinations."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/16",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "पृथगम्लादियुक्तस्य योगः शेषैः पृथग्भवेत्| मधुरस्य तथाऽम्लस्य लवणस्य कटोस्तथा ||१६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Likewise, combination of three rasas together result in twenty substances. There are fifteen combinations of four rasas together. They are formed as follows: The group of sweet and sour tastes, combines with any two of remaining tastes beginning with salt in six different ways. They this form the ‘group of fours’ of tastes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/17",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "त्रिरसानि यथासङ्ख्यं द्रव्याण्युक्तानि विंशतिः| वक्ष्यन्ते तु चतुष्केण द्रव्याणि दश पञ्च च ||१७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thereafter, the group of two-sweet and salt combining consecutively with pungent, bitter and astringent, form with the addition of sour, astringent and pungent respectively, three separate ‘group of fours’."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/18",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "स्वाद्वम्लौ सहितौ योगं लवणाद्यैः पृथग्गतौ| योगं शेषैः पृथग्यातश्चतुष्करससङ्ख्यया ||१८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thereafter the group of twos of sweet and pungent combining with residuary group of two of bitter and astringent tastes, forms ‘group of fours’. Thus with the sweet taste as a constant factor, there are ten distinct groups ‘four tastes’."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/19",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": " सहितौ स्वादुलवणौ तद्वत् कट्वादिभिः पृथक्| युक्तौ शेषैः पृथग्योगं यातः स्वादूषणौ तथा ||१९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, dropping the sweet taste, the group of two of sour and salt combining consecutively with pungent, sour and astringent tastes forms with the addition respectively of bitter, astringent and pungent tastes, three separate groups of ‘four tastes’. (1) sour-salt-pungent-bitter (2) sour-salt-bitter-astringent (3) sour-salt-astringent-pungent."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/20",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "कट्वाद्यैरम्ललवणौ संयुक्तौ सहितौ पृथक्| यातः शेषैः पृथग्योगं शेषैरम्लकटू तथा ||२०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now, dropping the salt taste, the group of two of sour and salt combine with the residuary two groups of bitter and astringent to form one fresh group of four tastes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/21",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "युज्यते तु कषायेण सतिक्तौ लवणोषणौ|२१| षट् तु पञ्चरसान्याहुरेकैकस्यापवर्जनात् ||२१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Finally, dropping both sweet and sour tastes, salt and pungent combine with astringent and bitter to form the fifteenth and the last group of four tastes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/22",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "षट् चैवैकरसानि स्युरेकं षड्रसमेव तु|२२| इति त्रिषष्टिर्द्रव्याणां निर्दिष्टा रससङ्ख्यया ||२२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By dropping from the total complex of tastes one taste at a time, there are formed six groups of quinary tastes. Then there are six groups of single tastes and the single group of six tastes."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/23",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "त्रिषष्टिः स्यात्त्वसङ्ख्येया रसानुरसकल्पनात् | रसास्तरतमाभ्यां तां सङ्ख्यामतिपतन्ति हि ||२३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The count of 63 (combinations of rasa) becomes countless when factoring in the anurasas and innumerable variations of rasas."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/24",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "संयोगाः सप्तपञ्चाशत् कल्पना तु त्रिषष्टिधा| रसानां तत्र योग्यत्वात् कल्पिता रसचिन्तकैः ||२४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, the scholars of rasa, have mentioned fifty-seven combinations and sixty-three forms of rasas (after adding six pure forms of rasas in fifty-seven combinations) on the basis of their applicability."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/25",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "क्वचिदेको रसः कल्प्यः संयुक्ताश्च रसाः क्वचित्| दोषौषधादीन् सञ्चिन्त्य भिषजा सिद्धिमिच्छता ||२५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The physician, desirous of success, should administer rasas, in pure forms or in combinations based on dosha, drugs etc. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/26",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "द्रव्याणि द्विरसादीनि संयुक्तांश्च रसान् बुधाः| रसानेकैकशो वाऽपि कल्पयन्ति गदान् प्रति ||२६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In diseases, the wise physicians administer drugs made up of combinations of two or more rasas etc., and also the combined or single rasa separately (as required). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/27",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "यः स्याद्रसविकल्पज्ञः स्याच्च दोषविकल्पवित्| न स मुह्येद्विकाराणां हेतुलिङ्गोपशान्तिषु ||२७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "One, who is conversant with the variations of rasas and dosha, does not confuse in diagnosing the cause and symptoms of the disease and decide the course of treatment of diseases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/28",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "व्यक्तः शुष्कस्य चादौ च रसो द्रव्यस्य लक्ष्यते| विपर्ययेणानुरसो रसो नास्ति हि सप्तमः ||२८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Rasa is that which is perceived at first in dry form (of the substance). The contrary (perceived afterwards and drug in wet form) is known as anurasa (subsidiary taste). There is no seventh rasa (as unmanifested one)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/29",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "परापरत्वे युक्तिश्च सङ्ख्या संयोग एव च| विभागश्च पृथक्त्वं च परिमाणमथापि च ||२९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Guna (properties)] Paratva (excellence), aparatva (non-excellence), yukti (rationale), sankhya (enumeration), samyoga (conjunction), vibhaga (disjunction), prithaktva (separateness), parimana (measurement), "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/30",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "संस्कारोऽभ्यास इत्येते गुणा ज्ञेयाः परादयः| सिद्ध्युपायाश्चिकित्साया लक्षणैस्तान् प्रचक्ष्महे ||३०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " sanskara (processing) and abhyasa (practice): these properties are known as paradi (beginning with para). They are the means of success (in treatment), I am explaining them with definitions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/31",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "देशकालवयोमानपाकवीर्यरसादिषु| परापरत्वे, युक्तिश्च योजना या तु युज्यते ||३१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Paratva and aparatva are used in relation to place, time, age, measure, vipaka, veerya, rasa etc. Yukti is the rational planning (of therapeutic measures). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/32",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "सङ्ख्या स्याद्गणितं, योगः सह संयोग उच्यते| द्रव्याणां द्वन्द्वसर्वैककर्मजोऽनित्य एव च ||३२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Sankhya is mathematics (including statistics). Joining together (of entities) is samyoga. This is of three types according to the active participation of both, all or one partner. It is non-eternal."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/33",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "विभागस्तु विभक्तिः स्याद्वियोगो भागशो ग्रहः| पृथक्त्वं स्यादसंयोगो वैलक्षण्यमनेकता ||३३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Vibhaga is also of three types – vibhakti (excision), viyoga (disjoining) and bhagaso graha (division). Prithaktva is of three types: asamyoga (spatial separateness), vailaksanya (class separateness), and anekata (individual separateness)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/34",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "परिमाणं पुनर्मानं, संस्कारः करणं मतम्| भावाभ्यसनमभ्यासः शीलनं सततक्रिया ||३४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Parimana denotes measures (of all types, including weights). Samskara is processing. Abhyasa is regular use of substance, habituation and practice."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/35",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "इति स्वलक्षणैरुक्ता गुणाः सर्वे परादयः| चिकित्सा यैरविदितैर्न यथावत् प्रवर्तते ||३५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus, all the paradi properties are described with their definitions, which if unknown, do not let the therapy proceed properly."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/36",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "गुणा गुणाश्रया नोक्तास्तस्माद्रसगुणान् भिषक्| विद्याद्द्रव्यगुणान् कर्तुरभिप्रायाः पृथग्विधाः ||३६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Properties are not said to be located within properties (i.e., within themselves). Hence a physician should take the properties of rasas as those of dravyas, taking into account the different intentions of the author."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/37",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "अतश्च प्रकृतं बुद्ध्वा देशकालान्तराणि च| तन्त्रकर्तुरभिप्रायानुपायांश्चार्थमादिशेत् ||३७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hence one should decide the meaning after knowing the context, the factors like place and time, author's intentions and the scriptural methods (like tantrayukti)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/38",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "षड्विभक्तीः प्रवक्ष्यामि रसानामत उत्तरम्| षट् पञ्चभूतप्रभवाः सङ्ख्याताश्च यथा रसाः ||३८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hereafter, I will tell about the six divisions of rasa and also that the rasas have originated from the pancha mahabhuta."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/39",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "सौम्याः खल्वापोऽन्तरिक्षप्रभवाः प्रकृतिशीता लघ्व्यश्चाव्यक्तरसाश्च, तास्त्वन्तरिक्षाद्भ्रश्यमाना भ्रष्टाश्च पञ्चमहाभूतगुणसमन्विता जङ्गमस्थावराणां भूतानां मूर्तीरभिप्रीणयन्ति, तासु मूर्तिषु षडभिमूर्च्छन्ति रसाः ||३९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Origin and basic composition of rasa] Water is predominantly composed of soma (apa), generated in sky, naturally cold, light and having unmanifested rasas. This, while falling from the sky, gets endowed with the properties of five mahabhuta and thus dropped (on the ground) nourishes the physical forms of animals and plants. In this process, six rasas manifest in water."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/40",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "तेषां षण्णां रसानां सोमगुणातिरेकान्मधुरो रसः, पृथिव्यग्निभूयिष्ठत्वादम्लः, सलिलाग्निभूयिष्ठत्वाल्लवणः, वाय्वग्निभूयिष्ठत्वात् कटुकः, वाय्वाकाशातिरिक्तत्वात्तिक्तः, पवनपृथिवीव्यतिरेकात् कषाय इति| एवमेषां रसानां षट्त्वमुपपन्नं न्यूनातिरेकविशेषान्महाभूतानां भूतानामिव स्थावरजङ्गमानां नानावर्णाकृतिविशेषाः; षडृतुकत्वाच्च कालस्योपपन्नो महाभूतानां न्यूनातिरेकविशेषः ||४०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of the six rasas, madhura rasa is produced by the predominance of soma (apa), amla by that of prithvi and agni, lavana by that of apa and agni, katu by that of vayu and agni, tikta by that of vayu and akasha, and kashaya by that of vayu and prithvi. Thus, the six manifestations of rasas take place according to shortage and excess of mahabhutas like various complexions and shapes in plants and animals. The shortage and excess of mahabhuta is possible due to kala (the time factor) having six seasons. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/41",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "तत्राग्निमारुतात्मका रसाः प्रायेणोर्ध्वभाजः, लाघवादुत्प्लवनत्वाच् वायोरूर्ध्वज्वलनत्वाच्च वह्नेः; सलिलपृथिव्यात्मकास्तु प्रायेणाधोभाजः, पृथिव्या गुरुत्वान्निम्नगत्वाच्चोदकस्य; व्यामिश्रात्मकाः पुनरुभयतोभाजः ||४१|| ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Amongst these, the rasas having agni and vayu often move upwards because of vayu’s property of lightness and rushing up and agni’s property of flaming up. Those predominant in apa and prithvi often move downwards due to heaviness of prithvi and downward moving tendency of apa (water). Those having mixed constitutions move both ways."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/42",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "तेषां षण्णां रसानामेकैकस्य यथाद्रव्यं गुणकर्माण्यनुव्याख्यास्यामः ||४२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Now I shall describe the properties and actions of each of the six rasas according to dravyas (which are their substrata). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/43",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "तत्र, मधुरो रसः शरीरसात्म्याद्रसरुधिरमांसमेदोस्थिमज्जौजःशुक्राभिवर्धन आयुष्यः षडिन्द्रियप्रसादनो बलवर्णकरः पित्तविषमारुतघ्नस्तृष्णादाहप्रशमनस्त्वच्यः केश्यः कण्ठ्यो बल्यः प्रीणनो जीवनस्तर्पणो बृंहणः स्थैर्यकरः क्षीणक्षतसन्धानकरो घ्राणमुखकण्ठौष्ठजिह्वाप्रह्लादनो दाहमूर्च्छाप्रशमनः षट्पदपिपीलिकानामिष्टतमः स्निग्धः शीतो गुरुश्च| स एवङ्गुणोऽप्येक एवात्यर्थमुपयुज्यमानः स्थौल्यं मार्दवमालस्यमतिस्वप्नं गौरवमनन्नाभिलाषमग्नेर्दौर्बल्यमास्यकण्ठयोर्मांसाभिवृद्धिं श्वासकासप्रतिश्यायालसकशीतज्वरानाहास्यमाधुर्यवमथुसञ्ज्ञास्वरप्रणाशगलगण्डगण्डमालाश्लीपद- गलशोफबस्तिधमनीगलोपलेपाक्ष्यामयाभिष्यन्दानित्येवम्प्रभृतीन् कफजान् विकारानुपजनयति (१)  अम्लो रसो भक्तं रोचयति, अग्निं दीपयति, देहं बृंहयति ऊर्जयति, मनो बोधयति, इन्द्रियाणि दृढीकरोति, बलं वर्धयति, वातमनुलोमयति, हृदयं तर्पयति, आस्यमास्रावयति, भुक्तमपकर्षयति क्लेदयति जरयति, प्रीणयति, लघुरुष्णः स्निग्धश्च| स एवङ्गुणोऽप्येक एवात्यर्थमुपयुज्यमानो दन्तान् हर्षयति, तर्षयति, सम्मीलयत्यक्षिणी, संवेजयति लोमानि, कफं विलापयति, पित्तमभिवर्धयति, रक्तं दूषयति,मांसं विदहति, कायं शिथिलीकरोति, क्षीणक्षतकृशदुर्बलानां श्वयथुमापादयति, अपि च क्षताभिहतदष्टदग्धभग्नशूनप्रच्युतावमूत्रितपरिसर्पितमर्दितच्छिन्नभिन्नविश्लिष्टोद्विद्धोत्पिष्टादीनि पाचयत्याग्नेयस्वभावात्, परिदहति कण्ठमुरो हृदयं च (२) लवणो रसः पाचनः क्लेदनो दीपनश्च्यावनश्छेदनो भेदनस्तीक्ष्णः सरो विकास्यधःस्रंस्यवकाशकरो वातहरः स्तम्भबन्धसङ्घातविधमनः सर्वरसप्रत्यनीकभूतः, आस्यमास्रावयति, कफं विष्यन्दयति, मार्गान् विशोधयति, सर्वशरीरावयवान् मृदूकरोति, रोचयत्याहारम्, आहारयोगी, नात्यर्थं गुरुः स्निग्ध उष्णश्च| स एवङ्गुणोऽप्येक एवात्यर्थमुपयुज्यमानः पित्तं कोपयति, रक्तं वर्धयति, तर्षयति, मूर्च्छयति , तापयति, दारयति, कुष्णाति मांसानि, प्रगालयति कुष्ठानि, विषं वर्धयति, शोफान् स्फोटयति, दन्तांश्च्यावयति, पुंस्त्वमुपहन्ति, इन्द्रियाण्युपरुणद्भि, वलिपलितखालित्यमापादयति, अपि च लोहितपित्ताम्लपित्तविसर्पवातरक्तविचर्चिकेन्द्रलुप्तप्रभृतीन्विकारानुपजनयति (३)  कटुको रसो वक्त्रं शोधयति, अग्निं दीपयति, भुक्तं शोषयति, घ्राणमास्रावयति, चक्षुर्विरेचयति, स्फुटीकरोतीन्द्रियाणि, अलसकश्वयथूपचयोदर्दाभिष्यन्दस्नेहस्वेदक्लेदमलानुपहन्ति, रोचयत्यशनं, कण्डूर्विनाशयति , व्रणानवसादयति, क्रिमीन् हिनस्ति, मांसं विलिखति, शोणितसङ्घातं भिनत्ति, बन्धांश्छिनत्ति, मार्गान् विवृणोति, श्लेष्माणं शमयति, लघुरुष्णो रूक्षश्च| स एवङ्गुणोऽप्येक एवात्यर्थमुपयुज्यमानो विपाकप्रभावात् पुंस्त्वमुपहन्ति, रसवीर्यप्रभावान्मोहयन्ति, ग्लापयति, सादयति, कर्शयति, मूर्च्छयति, नमयति, तमयति, भ्रमयति, कण्ठं परिदहति, शरीरतापमुपजनयति, बलं क्षिणोति, तृष्णां जनयति; अपि च वाय्वग्निगुणबाहुल्याद्भ्रमदवथुकम्पतोदभेदैश्चरणभुजपार्श्वपृष्ठप्रभृतिषु मारुतजान् विकारानुपजनयति (४) तिक्तो रसः स्वयमरोचिष्णुरप्यरोचकघ्नो विषघ्नः क्रिमिघ्नो मूर्च्छादाहकण्डूकुष्ठतृष्णाप्रशमनस्त्वङ्मांसयोः स्थिरीकरणो ज्वरघ्नो दीपनः पाचनः स्तन्यशोधनो लेखनः क्लेदमेदोवसामज्जलसीकापूयस्वेदमूत्रपुरीषपित्तश्लेष्मोपशोषणो रूक्षः शीतो लघुश्च| स एवङ्गुणोऽप्येक एवात्यर्थमुपयुज्यमानो रौक्ष्यात्खरविषदस्वभावाच्च रसरुधिरमांसमेदोस्थिमज्जशुक्राण्युच्छोषयति, स्रोतसां खरत्वमुपपादयति, बलमादत्ते, कर्शयति, ग्लपयति, मोहयति, भ्रमयति, वदनमुपशोषयति, अपरांश्च वातविकारानुपजनयति (५) कषायो रसः संशमनः सङ्ग्राही सन्धानकरः पीडनो रोपणः शोषणः स्तम्भनः श्लेष्मरक्तपित्तप्रशमनः शरीरक्लेदस्योपयोक्ता रूक्षः शीतोऽलघुश्च| स एवङ्गुणोऽप्येक एवात्यर्थमुपयुज्यमान आस्यं शोषयति, हृदयं पीडयति, उदरमाध्मापयति, वाचं निगृह्णाति, स्रोतांस्यवबध्नाति, श्यावत्वमापादयति, पुंस्त्वमुपहन्ति, विष्टभ्य जरां गच्छति, वातमूत्रपुरीषरेतांस्यवगृह्णाति, कर्शयति, ग्लपयति, तर्षयति, स्तम्भयति, खरविशदरूक्षत्वात् पक्षवधग्रहापतानकार्दितप्रभृतींश्च वातविकारानुपजनयति ||४३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Actions of madhura rasa and effects of its excessive use]  Amongst the six rasas, the madhura rasa, because of its suitability to the body, promotes rasa dhatu, rakta,mamsa, meda dhatu, asthi dhatu, majja dhatu,ojas and shukra. It is also conducive to increasing the lifespan of the person, is pleasing to the six sense organs, promotes strength and lustre, alleviates pitta and vayu, neutralizes poisons, and pacifies thirst and heat. It is beneficial for skin, hair, throat and strength and is nourishing, vitalizing, saturating, bulk-promoting and stabilizing. It promotes healing of wounds of the emaciated. It provides good feeling in nose, mouth, throat, lips and tongue; alleviates fainting, is most liked by the bees and ants, and is unctuous, cold and heavy.  This rasa, though having so many qualities, if used singly and excessively, causes obesity, softness, laziness, excessive sleep, heaviness, loss of desire for food, poor digestion with mildness of appetite, abnormal growth in mouth and throat, dyspnea, cough, coryza, alasaka, fever with shivering, hardness in bowels, sweetness in mouth, vomiting, loss of consciousness and voice, goitre, cervical adenitis, filariasis, pharyngitis, (mucous) coating in bladder, arteries and throat, eye diseases, conjunctivitis etc.[1] [Actions of amla rasa and effects of its excessive use] Amla rasa makes food relishing, stimulates agni, enhances body bulk and energizes it, awakens the mind, firms the sense organs, increases bala (strength), causes vatanulomana (normal movement of vata), nourishes the heart, increases secretions in the mouth, propels, moistens, and digests food, gives satisfaction, and is light, hot and unctuous.  This, though endowed with so many qualities, if used singly and excessively, makes teeth sensitive, causes thirst, causes closure of eyes, raises the body hair, liquifies kapha, aggravates pitta, affects blood morbidity, causes inflammation in muscles and laxity in body, produces swelling in wasted, injured, emaciated and debilitated persons, because of its agneya nature causes suppuration in wounds, injuries, bites, burns, fractures, swellings, dislocations, poisoned spots due to urination and contact of insects, compressed, excised, incised, punctured and crushed etc., and causes burning sensation in throat, chest and the cardiac region.  [2] [Actions of lavana rasa and effects of its excessive use] Lavana rasa is digestive, moistening, appetizing, pouring, expectorant, mass-breaking, irritant, laxative, quickly spreading in body, oozing, space-creating, vata alleviating, diminishes stiffness, viscid, diminishes the perception of other tastes if added in excess, increases secretions in mouth, liquefies kapha, cleanses channels, softens all the body-parts, gives relish to food, is a supplement of food. It is not very heavy, unctuous and hot.  This, though having so many qualities, if used singly and excessively, vitiates pitta, aggravates rakta, causes thirst, fainting, heat, tearing, sloughing, increases leprosy and other skin diseases, aggravates poisons, weakens teeth, aggravates inflammations, impairs potency, hinders sense organs, gives rise to wrinkles, grey hair and baldness, and also produces disorders like internal hemorrhage, acid gastritis, erysipelas, vatarakta, eczema, alopecia etc. [3] [Actions of katu rasa and effects of its excessive use]  Katu rasa cleanses mouth, stimulates digestion, absorbs food, causes secretion from the nose and eyes, makes the sense organs clear, alleviates alasaka, swelling, corpulence, urticarial patches, blocked channels, unction, sweating, moisture and dirt, making food relishing, destroys itching, depresses wounds, kills germs, scrapes muscles, checks the coagulation of blood, cuts the bindings, expands the channels, pacifies kapha, and is light, hot and rough.  This though having so many properties, if used singly and excessively, can damage sexual potency due to the effect of vipaka, cause mental confusion, malaise, depression, emaciation, fainting, bending, feeling of darkness, giddiness, burning in throat, body-heat, loss of strength and thirst due to the effect of rasa and veerya and prabhava, over and above, due to abundance of vayu and agni, it produces vatika disorders in feet, hands, sides, back etc. particularly with symptoms like dizziness, burning pain, tremors, piercing and tearing pains. [4] [Actions of tikta rasa and effects of its excessive use] Tikta rasa, though itself non-relishing, enhances appetite, is anti-poison, anthelmintic, alleviates fainting, burning sensation, itching, skin disorders and thirst, provides firmness to skin and muscles, is antipyretic, appetizer, digestive, galactodepurant (i.e., an agent that cleanses any adverse reaction of milk), lekhana (making thin), absorbs moisture, reduces fat, muscle-fat, marrow, lymph, pus, sweat, urine, feces, pitta and kapha; and is rough, cold and light.  This, though possessing so many qualities, if used singly and excessively, on account of its roughness, coarseness and non-sliminess, dries up rasa dhatu, rakta dhatu, mamsa dhatu,meda dhatu, asthi dhatu, majja dhatu and shukra dhatu, causes coarseness in channels, takes away strength, produces emaciation, malaise, mental confusion, giddiness, dryness of mouth and other vatika disorders. [5]  [Actions of kashaya rasa and effects of its excessive use] Kashya rasa is pacifying, astringent, union-promoting, compressing, healing, absorbing, checking (discharges), pacifies kapha, rakta and pitta, utilizes the body fluid, is rough, cold and slightly light.  This, though possessing so many qualities, if used singly and excessively, dries up mouth, causes heart-ache, it causes distended abdomen, obstructs speech, constricts body channels, darkens complexion, decreases reproductive potency, delays digestion, causes distension of abdomen, checks flatus, urine, feces and semen, produces emaciation, malaise, thirst, stiffness, and because of its coarseness, non-sliminess and roughness, causes vatika disorders like hemiplegia, spasm, convulsions, facial paralysis etc."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/44",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "इत्येवमेते षड्रसाः पृथक्त्वेनैकत्वेन वा मात्रशः सम्यगुपयुज्यमाना उपकाराय भवन्त्यध्यात्मलोकस्य, अपकारकराः पुनरतोऽन्यथा भवन्त्युपयुज्यमानाः; तान् विद्वानुपकारार्थमेव मात्रशः सम्यगुपयोजयेदिति ||४४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "These six rasas, when used in proper quantity, are beneficial for all human beings, otherwise become harmful. Hence the wise should use these properly in proper quantity in order to derive benefit (from them) "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/45",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "भवन्ति चात्र- शीतं वीर्येण यद्द्रव्यं मधुरं रसपाकयोः| तयोरम्लं यदुष्णं च यद्द्रव्यं कटुकं तयोः ||४५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Veerya (potency)] The substance (drug or diet) which is madhura in rasa and vipaka (biotransformation) is sheeta (cold) in veerya (potency). Likewise, the substance, amla (or katu) in rasa and vipaka, is ushna (hot) in veerya."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/46",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "तेषां रसोपदेशेन निर्देश्यो गुणसङ्ग्रहः| वीर्यतोऽविपरीतानां पाकतश्चोपदेक्ष्यते ||४६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In cases where veerya and vipaka are in conformity with rasa, the properties are known by the rasa itself as in cases of milk, ghee, (madhura-sheeta) "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/47",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "यथा पयो यथा सर्पिर्यथा वा चव्यचित्रकौ| एवमादीनि चान्यानि निर्दिशेद्रसतो भिषक् ||४७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and chavya- chitraka (katu-ushna). In such other cases too, the physician should know (the properties) on the basis of rasa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/48",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "मधुरं किञ्चिदुष्णं स्यात् कषायं तिक्तमेव च| यथा महत्पञ्चमूलं यथाऽब्जानूपमामिषम् ||४८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "There are certain exceptions to this: some substances, though madhura, kashya and tikta in rasa, are ushna in veerya such as brihat pancha mula and meat of aquatic and marshy animals."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/49",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "लवणं सैन्धवं नोष्णमम्लमामलकं तथा| अर्कागुरुगुडूचीनां तिक्तानामुष्णमुच्यते ||४९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Rock salt, though being lavana, and amalaka, though being amla in rasa, is not ushna (in veerya). Arka, aguru and guduchi are tikta (in rasa) but ushna (in veerya)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/50",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "किञ्चिदम्लं हि सङ्ग्राहि किञ्चिदम्लं भिनत्ति च| यथा कपित्थं सङ्ग्राहि भेदि चामलकं तथा ||५०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Likewise, there are also variations in actions of rasa. Some substance of amla rasa is astringent (such as kapittha) while other is purgative (such as amalaka). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/51",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "पिप्पली नागरं वृष्यं कटु चावृष्यमुच्यते| कषायः स्तम्भनः शीतः सोऽभयायामतोऽन्यथा ||५१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "pippali and shunthi (through katurasa) are aphrodisiac. Kashaya rasa is stambhana (stopping or stalling) and sheeta (cold) but haritaki (through kashaya) is the exception (it is laxative and hot)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/52",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "तस्माद्रसोपदेशेन न सर्वं द्रव्यामादिशेत्| दृष्टं तुल्यरसेऽप्येवं द्रव्ये द्रव्ये गुणान्तरम् ||५२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Hence only on the basis of rasa, one cannot prescribe all the substances when even in substances of similar rasa, difference in properties is observed in individual cases."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/53",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "रौक्ष्यात् कषायो रूक्षाणामुत्तमो मध्यमः कटुः| तिक्तोऽवरस्तथोष्णानामुष्णत्वाल्लवणः परः ||५३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "From the point of view of six prominent guna, the rasas have been positioned in three degree. Considering rukshatva (dryness), kashaya comes in the highest degree, katu in the medium degree and tikta in the lowest degree. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/54",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "मध्योऽम्लः कटुकश्चान्त्यः स्निग्धानां मधुरः परः| मध्योऽम्लो लवणश्चान्त्यो रसः स्नेहान्निरुच्यते ||५४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Considering ushnatva (hotness), lavana comes on the top, amla in the middle, katuka on the bottom. From the point of view of snigdhatva (unctuousness), madhura is in the highest degree, amla in the middle and lavana in the lowest one."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/55",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "मध्योत्कृष्टावराः शैत्यात् कषायस्वादुतिक्तकाः | स्वादुर्गुरुत्वादधिकः कषायाल्लवणोऽवरः ||५५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Considering sheetatwa (coldness), madhura, kashaya and tikta come in order of superiority. Considering gurutva (heaviness), madhura comes in the highest degree, kashaya comes next, and lavana in the lowest degree. Considering laghutva (lightness), tikta comes on the top,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/56",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "अम्लात् कटुस्ततस्तिक्तो लघुत्वादुत्तमोत्तमः| केचिल्लघूनामवरमिच्छन्ति लवणं रसम् ||५६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "then katu and lastly amla. Some take lavana as the inferior one in the category light rasas. Thus, lavana is placed in the lowest order considering both gaurava (heaviness) and laghutva (lightness). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/57",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/57",
+      "position": 57,
+      "inLanguage": "sa",
+      "text": "गौरवे लाघवे चैव सोऽवरस्तूभयोरपि| परं चातो विपाकानां लक्षणं सम्प्रवक्ष्यते ||५७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Vipaka (metabolites) Hereafter, vipaka will be described. Substances having katu, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/58",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/58",
+      "position": 58,
+      "inLanguage": "sa",
+      "text": "कटुतिक्तकषायाणां विपाकः प्रायशः कटुः| अम्लोऽम्लं पच्यते स्वादुर्मधुरं लवणस्तथा ||५८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " tikta and kashaya rasas have often katu vipaka, amla is transformed into amla, vipaka, and madhura and lavana have madhura vipaka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/59",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/59",
+      "position": 59,
+      "inLanguage": "sa",
+      "text": "मधुरो लवणाम्लौ च स्निग्धभावात्त्रयो रसाः| वातमूत्रपुरीषाणां प्रायो मोक्षे सुखा मताः ||५९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Madhura, lavana and amla: these three rasas, due to snigdhatva (unctuousness), are often conducive to elimination of flatus, urine and faeces."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/60",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/60",
+      "position": 60,
+      "inLanguage": "sa",
+      "text": "कटुतिक्तकषायास्तु रूक्षभावात्त्रयो रसाः| दुःखाय मोक्षे दृश्यन्ते वातविण्मूत्ररेतसाम् ||६०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On the contrary, katu, tikta and kashaya: these three rasas, due to rukshatva (dryness), create hindrances in the elimination of flatus, faeces, urine and semen."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/61",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/61",
+      "position": 61,
+      "inLanguage": "sa",
+      "text": "शुक्रहा बद्धविण्मूत्रो विपाको वातलः कटुः| मधुरः सृष्टविण्मूत्रो विपाकः कफशुक्रलः ||६१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Katu vipaka impairs shukra(semen), obstructs (excretion of) faeces and urine and aggravates vata. Madhura vipaka helps excretion of urine and faeces from the body, increases kapha and semen."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/62",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/62",
+      "position": 62,
+      "inLanguage": "sa",
+      "text": "पित्तकृत् सृष्टविण्मूत्रः पाकोऽम्लः शुक्रनाशनः| तेषां गुरुः स्यान्मधुरः कटुकाम्लावतोऽन्यथा ||६२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Amla vipaka aggravates pitta, helps excretion of faeces and urine and damages semen. Amongst them, madhura vipaka is guru (heavy) and the other two (katu and amla) vipakas are laghu."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/63",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/63",
+      "position": 63,
+      "inLanguage": "sa",
+      "text": "विपाकलक्षणस्याल्पमध्यभूयिष्ठतां प्रति| द्रव्याणां गुणवैशेष्यात्तत्र तत्रोपलक्षयेत् ||६३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "According to variations in guna (properties) there is also variation in degree (lowest, medium and highest) of vipaka."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/64",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/64",
+      "position": 64,
+      "inLanguage": "sa",
+      "text": "मृदुतीक्ष्णगुरुलघुस्निग्धरूक्षोष्णशीतलम्| वीर्यमष्टविधं केचित्, केचिद्द्विविधमास्थिताः ||६४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Some hold that there is eight-fold veerya: mridu (soft), tikshna (sharp), guru (heavy), laghu (light), snigdha (unctuous), ruksha (rough), ushna (hot) and sheeta (cold) while some opine that there are only two veeryas : sheeta (cold) and ushna (hot)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/65",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/65",
+      "position": 65,
+      "inLanguage": "sa",
+      "text": "शीतोष्णमिति, वीर्यं तु क्रियते येन या क्रिया| नावीर्यं कुरुते किञ्चित् सर्वा वीर्यकृता क्रिया ||६५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In fact, veerya (potency) is that which is responsible for each and every action. The substance can exert no action in absence of veerya and as such (it is concluded that) all actions are exerted due to veerya. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/66",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/66",
+      "position": 66,
+      "inLanguage": "sa",
+      "text": "रसो निपाते द्रव्याणां, विपाकः कर्मनिष्ठया| वीर्यं यावदधीवासान्निपाताच्चोपलभ्यते ||६६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Characteristics of rasa, veerya, vipaka] Rasa is perceived by its contact with the body (particularly tongue). Vipaka is perceived by (observing) the final effect (on body) and veerya is comprehended (by the action exerted) during the period from administration till excretion (of the drug). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/67",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/67",
+      "position": 67,
+      "inLanguage": "sa",
+      "text": "रसवीर्यविपाकानां सामान्यं यत्र लक्ष्यते| विशेषः कर्मणां चैव प्रभावस्तस्य स स्मृतः ||६७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Prabhava (specific influential effect)]  In cases, where, inspite of similarity in rasa, veerya and vipaka, there is difference in action, this (difference) is said to be due to prabhava (specific potency). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/68",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/68",
+      "position": 68,
+      "inLanguage": "sa",
+      "text": "कटुकः कटुकः पाके वीर्योष्णश्चित्रको मतः| तद्वद्दन्ती प्रभावात्तु विरेचयति मानवम्  ||६८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "(For instance) just as chitraka is katu in rasa and vipaka and ushna in veerya, similar is danti but the latter is purgative (while the former is not). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/69",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/69",
+      "position": 69,
+      "inLanguage": "sa",
+      "text": "विषं विषघ्नमुक्तं यत् प्रभावस्तत्र कारणम्| ऊर्ध्वानुलोमिकं यच्च तत् प्रभावप्रभावितम् ||६९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Poison acts as antidote to poison, here also the cause is prabhava. Likewise, the action of urdhwabhagahara (emetics) and anulomika (purgatives) is due to prabhava."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/70",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/70",
+      "position": 70,
+      "inLanguage": "sa",
+      "text": "मणीनां धारणीयानां कर्म यद्विविधात्मकम्| तत् प्रभावकृतं तेषां प्रभावोऽचिन्त्य उच्यते ||७०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Various effects of gems worn (on the body) is also due to prabhava, but their prabhava is incomprehenisble. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/71",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/71",
+      "position": 71,
+      "inLanguage": "sa",
+      "text": "सम्यग्विपाकवीर्याणि प्रभावश्चाप्युदाहृतः| किञ्चिद्रसेन कुरुते कर्म वीर्येण चापरम् ||७१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Thus, vipaka, veerya and prabhava are explained well. Some drug acts by (means of) rasa, other by veerya and other by guna, vipaka or prabhava."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/72",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/72",
+      "position": 72,
+      "inLanguage": "sa",
+      "text": "द्रव्यं गुणेन पाकेन प्रभावेण च किञ्चन| रसं विपाकस्तौ वीर्यं प्रभावस्तानपोहति ||७२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In case of equality of strength, vipaka subdues rasa, veerya subdues both, and prabhava all these three. These are the natural relative degree of strength. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/73",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/73",
+      "position": 73,
+      "inLanguage": "sa",
+      "text": "बलसाम्ये रसादीनामिति नैसर्गिकं बलम्| षण्णां रसानां विज्ञानमुपदेक्ष्याम्यतः परम् ||७३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Means of knowing rasa] Hereafter, I will describe the characters of the six rasas. Madhura rasa is known by its actions – "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/74",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/74",
+      "position": 74,
+      "inLanguage": "sa",
+      "text": "स्नेहनप्रीणनाह्लादमार्दवैरुपलभ्यते| मुखस्थो मधुरश्चास्यं व्याप्नुवँल्लिम्पतीव च ||७४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "unction, pleasure, exhilaration and softening. While in mouth, it pervades and as if making a coating there."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/75",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/75",
+      "position": 75,
+      "inLanguage": "sa",
+      "text": "दन्तहर्षान्मुखास्रावात् स्वेदनान्मुखबोधनात्| विदाहाच्चास्यकण्ठस्य प्राश्यैवाम्लं रसं वदेत् ||७५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If, after putting in mouth, the teeth become sensitive, or if there is salivation, sweating, gustatory sensations and burning in mouth and throat, that should be labelled as amla rasa."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/76",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/76",
+      "position": 76,
+      "inLanguage": "sa",
+      "text": "प्रलीयन् क्लेदविष्यन्दमार्दवं कुरुते मुखे| यः शीघ्रं लवणो ज्ञेयः स विदाहान्मुखस्य च ||७६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Lavana rasa is dissolved quickly and produces moistening, watering, softening and burning in mouth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/77",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/77",
+      "position": 77,
+      "inLanguage": "sa",
+      "text": "संवेजयेद्यो रसानां निपाते तुदतीव च| विदहन्मुखनासाक्षि संस्रावी स कटुः स्मृतः ||७७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That which, on contact, irritates and produces piercing pain in tongue and simulate secretions with burning from mouth, nose and eyes is pungent."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/78",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/78",
+      "position": 78,
+      "inLanguage": "sa",
+      "text": "प्रतिहन्ति निपाते यो रसनं स्वदते न च| स तिक्तो मुखवैशद्यशोषप्रह्लादकारकः ||७८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Lavana rasa is dissolved quickly and produces moistening, watering, softening and burning in mouth."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/79",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/79",
+      "position": 79,
+      "inLanguage": "sa",
+      "text": "वैशद्यस्तम्भजाड्यैर्यो रसनं योजयेद्रसः| बध्नातीव च यः कण्ठं कषायः स विकास्यपि ||७९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Kashaya is that which produces non-sliminess, stiffness and insensibility in tongue, as if choking the throat and is also vikasiin nature. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/80",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/80",
+      "position": 80,
+      "inLanguage": "sa",
+      "text": "एवमुक्तवन्तं भगवन्तमात्रेयमग्निवेश उवाच- भगवन्! श्रुतमेतदवितथमर्थसम्पद्युक्तं भगवतो यथावद्द्रव्यगुणकर्माधिकारे वचः, परं त्वाहारविकाराणां वैरोधिकानां लक्षणमनतिसङ्क्षेपेणोपदिश्यमानं शुश्रूषामह इति ||८०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having listened to this description by Lord Atreya, Agnivesha said, “Sir, we heard your factual and significant talk on dravya, guna and karma. Now we want to hear not too brief description of the antagonistic food items”. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/81",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/81",
+      "position": 81,
+      "inLanguage": "sa",
+      "text": "तमुवाच भगवानात्रेयः- देहधातुप्रत्यनीकभूतानि द्रव्याणि देहधातुभिर्विरोधमापद्यन्ते; परस्परगुणविरुद्धानि कानिचित्, कानिचित् संयोगात्, संस्कारादपराणि, देशकालमात्रादिभिश्चापराणि, तथा स्वभावादपराणि ||८१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Concept of viruddha (incompatibility or antagonism) : Viruddha dravya (incompatible substances)]  Lord Atreya addressed to him – the substances which are contrary to deha-dhatu behave with virodha (antagonism) to them. This antagonism may be in terms of properties, combination, processing, place, time, dose etc. or natural composition."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/82",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/82",
+      "position": 82,
+      "inLanguage": "sa",
+      "text": "तत्र यान्याहारमधिकृत्य भूयिष्ठमुपयुज्यन्ते तेषामेकदेशं वैरोधिकमधिकृत्योपदेक्ष्यामः- न मत्स्यान् पयसा सहाभ्यवहरेत्, उभयं ह्येतन्मधुरं मधुरविपाकं महाभिष्यन्दि शीतोष्णत्वाद्विरुद्धवीर्यं विरुद्धवीर्यत्वाच्छोणितप्रदूषणाय महाभिष्यन्दित्वान्मार्गोपरोधाय च ||८२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Examples of incompatible substances]  Amongst them, I will mention the incompatible (vairodhika) food which is mostly used, such as, one should not take fish with milk. Both of them are having madhura (rasa). Madhura vipaka, mahabhishyandi (great obstructor of the channels), because milk is sheeta and fish is ushna which is viruddhavÍrya (antagonistic in terms of veerya), due to conflicting veeryas, it vitiates blood and due to being mahabhishyandi, creates obstruction in channels."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/83",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/83",
+      "position": 83,
+      "inLanguage": "sa",
+      "text": "तन्निशम्यात्रेयवचनमनु भद्रकाप्योऽग्निवेशमुवाच- सर्वानेव मत्स्यान् पयसा सहाभ्यवहरेदन्यत्रैकस्माच्चिलिचिमात्, स पुनः शकली लोहितनयनः सर्वतो लोहितराजी रोहिताकारः प्रायो भूमौ चरति, तं चेत् पयसा सहाभ्यवहरेन्निःसंशयं शोणितजानां विबन्धजानां च व्याधीनामन्यतममथवा मरणं प्राप्नुयादिति ||८३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Having heard the statement of Atreya, Bhadrakapya said to Agnivesha, “one may take all types of fish alongwith milk except only one -chilchima. That scaly, red-eyed, with alround red strips, having shape like that of rohita often moves on land. If one takes it along with milk, he undoubtedly becomes victim of one of the disorders of rakta (blood) or vibandha (constipation) or death”. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/84",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/84",
+      "position": 84,
+      "inLanguage": "sa",
+      "text": "नेति भगवानात्रेयः- सर्वानेव मत्स्यान्न पयसा सहाभ्यवहरेद्विशेषतस्तु चिलिचिमं, स हि महाभिष्यन्दित्वात् स्थूललक्षणतरानेतान् व्याधीनुपजनयत्यामविषमुदीरयति च| ग्राम्यानूपौदकपिशितानि च मधुतिलगुडपयोमाषमूलकबिसैर्विरूढधान्यैर्वा नैकध्यमद्यात्, तन्मूलं हि बाधिर्यान्ध्यवेपथुजाड्यकलमूकतामैण्मिण्यमथवा मरणमाप्नोति| न पौष्करं रोहिणीकं शाकं कपोतान् वा सर्षपतैलभ्रष्टान्मधुपयोभ्यां सहाभ्यवहरेत्, तन्मूलं हि शोणिताभिष्यन्दधमनीप्रवि(ति)चयापस्मारशङ्खकगलगण्डरोहिणीनामन्यतमं प्राप्नोत्यथवा मरणमिति| न मूलकलशुनकृष्णगन्धार्जकसुमुखसुरसादीनि भक्षयित्वा पयः सेव्यं, कुष्ठाबाधभयात्| न जातुकशाकं न निकुचं पक्वं मधुपयोभ्यां सहोपयोज्यम्, एतद्धि मरणायाथवा बलवर्णतेजोवीर्योपरोधायालघुव्याधये षाण्ढ्याय चेति| तदेव निकुचं पक्वं न माषसूपगुडसर्पिर्भिः सहोपयोज्यं वैरोधिकत्वात्| तथाऽऽम्राम्रातकमातुलुङ्गनिकुचकरमर्दमोचदन्तशठबदरकोशाम्रभव्यजाम्बवकपित्थतिन्तिडीक- पारावताक्षोडपनसनालिकेरदाडिमामलकान्येवम्प्रकाराणि चान्यानि द्रव्याणि सर्वं चाम्लं द्रवमद्रवं च पयसा सह विरुद्धम्| तथा कङ्गुवनकमकुष्ठककुलत्थमाषनिष्पावाः पयसा सह विरुद्धाः| पद्मोत्तरिकाशाकं शार्करो मैरेयो मधु च सहोपयुक्तं विरुद्धं वातं चातिकोपयति| हारिद्रकः सर्षपतैलभृष्टो विरुद्धः पित्तं चातिकोपयति| पायसो मन्थानुपानो विरुद्धः श्लेष्माणं चातिकोपयति| उपोदिका तिलकल्कसिद्धा हेतुरतीसारस्य| बलाका वारुण्या सह कुल्माषैरपि विरुद्धा, सैव शूकरवसापरिभृष्टा सद्यो व्यापादयति| मयूरमांसमेरण्डसीसकावसक्तमेरण्डाग्निप्लुष्टमेरण्डतैलयुक्तं सद्यो व्यापादयति| हारिद्रकमांसं हारिद्रसीसकावसक्तं हारिद्राग्निप्लुष्टं सद्यो व्यापादयति; तदेव भस्मपांशुपरिध्वस्तं सक्षौद्रं सद्यो मरणाय| मत्स्यनिस्तालनसिद्धाः पिप्पल्यस्तथा काकमाची मधु च मरणाय| मधु चोष्णमुष्णार्तस्य च मधु मरणाय| मधुसर्पिषी समघृते, मधु वारि चान्तरिक्षं समघृतं, मधु पुष्करबीजं, मधु पीत्वोष्णोदकं, भल्लातकोष्णोदकं, तक्रसिद्धः कम्पिल्लकः, पर्युषिता काकमाची, अङ्गारशूल्यो भासश्चेति विरुद्धानि| इत्येतद्यथाप्रश्नमभिनिर्दिष्टं भवतीति ||८४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "“No”, said Lord Atreya. “One should not take any fish along with milk particularly chilchima because it being a great obstructor of channels produces these disorders with gross symptoms and also excites amavisha. Meat of domestic, marshy and aquatic animals should not be taken mixed with honey, sesamum, jaggery, milk, black gram, radish, lotus stalk or germinated grains because it causes deafness, blindness, tremors, coldness, indistinct voice, dumbness, nasal voice or death. The potherb of pushkara or rohini or (meat of) pigeon fried with mustard oil should not be taken along with honey and milk because it causes obstruction in blood-circulation, atherosclerosis, epilepsy, goitre, rohini or death. After eating radish, garlic, sigru, arjaka, tulshi etc. one should not take milk because of risk of skin diseases. The potherb of jatuka or ripe (fruit of) nikucha should not be taken alongwith honey and milk as it causes death or loss of strength, luster, energy and prowess, impotency, and several severe diseases. The same ripe (fruit of) nikucha should not be taken with soup of blackgram, jaggery and ghee because they are antagonistic to each other. Likewise, amra, amrataka, matulunga, nikucha, karamarda, mocha, dantashatha, badara, koshamra, bhavya, jambu, kapittha, tintidika, parawata, akshoda, panasa, narikela, dadima, amalaka – these fruits and similar other substances, all sour liquids or non-liquids are antagonistic to milk. Kangu, vanaka, makusthaka, kulattha, black gram, and nikucha are antagonistic to milk. The potherb of padmottarika (kusumbha), sharkara and maireya (types of wine) and madhu, all used together are antagonistic, and vitiate vata too much. Haridraka (a bird) fried with mustard oil is antagonistic and vitiates pitta too much. Payasa (rice cooked with milk) taken with after-meal drink of mantha (a drink prepared from roasted grain flour) is antagonistic and vitiates kapha too much. Upodika (a potherb) cooked with sesamum paste causes diarrhea. (Meat of) balaka (crane) along with varuni (a type of wine) or kulmada (grains soaked with water and then fried) is antagonistic. The same fried with lard causes instantaneous death. Meat of peacock attached to the stick of eranda, cooked in the fire with castor wood fuel, and mixed with castor oil causes instantaneous death. Meat of haridraka attached with stick of haridraka, cooked in the fire of haridra causes instantaneous death. The same mixed with ash and dust along with honey also causes instantaneous death. Pippali fried with fish-cooking media and kakamachi mixed with honey causes death. Hot honey taken by a person afflicted with heat leads to death. Likewise, honey and ghee in equal quantity, honey and rainwater in equal quantity, honey and lotus seed, hot water after taking honey, hot water after taking bhallataka, kampillaka cooked with buttermilk, stale kakamachi and bhasa roasted on iron rod-all these are antagonistic. Thus, described according to the question. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/85",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/85",
+      "position": 85,
+      "inLanguage": "sa",
+      "text": "भवन्ति चात्र श्लोकाः-  यत् किञ्चिद्दोषमास्राव्य न निर्हरति कायतः| आहारजातं तत् सर्वमहितायोपपद्यते ||८५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Definition of viruddha (incompatibility)]  The entire (drug or) diet that excites the dosha but does not eliminate it out of the body, is harmful. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/86",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/86",
+      "position": 86,
+      "inLanguage": "sa",
+      "text": "यच्चापि देशकालाग्निमात्रासात्म्यानिलादिभिः| संस्कारतो वीर्यतश्च कोष्ठावस्थाक्रमैरपि ||८६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Types of viruddha (incompatibility)]  That, which is antagonistic with respect to place, time, agni, dose, suitability, dosha, processing, potency, bowels, health condition, order, contra-indication, indication,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/87",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/87",
+      "position": 87,
+      "inLanguage": "sa",
+      "text": "परिहारोपचाराभ्यां पाकात् संयोगतोऽपि च| विरुद्धं तच्च न हितं हृत्सम्पद्विधिभिश्च यत् ||८७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "cooking, combination, palatability, richness (in properties), rules of eating, is considered unwholesome or unfit for human consumption."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/88",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/88",
+      "position": 88,
+      "inLanguage": "sa",
+      "text": "विरुद्धं देशतस्तावद्रूक्षतीक्ष्णादि धन्वनि| आनूपे स्निग्धशीतादि भेषजं यन्निषेव्यते ||८८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If in an arid zone rough and sharp substances, and in marshy region unctuous and cold ones are used, those would be known to be antagonistic in terms of place."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/89",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/89",
+      "position": 89,
+      "inLanguage": "sa",
+      "text": "कालतोऽपि विरुद्धं यच्छीतरूक्षादिसेवनम्| शीते काले, तथोष्णे च कटुकोष्णादिसेवनम् ||८९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Likewise, if one takes rough and cold food in the winter and pungent and hot articles in the summer, it is antagonistic in terms of time. Similar is the antagonism of food and drinks in four types of agni."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/90",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/90",
+      "position": 90,
+      "inLanguage": "sa",
+      "text": "विरुद्धमनले तद्वदन्नपानं चतुर्विधे| मधुसर्पिः समधृतं मात्रया तद्विरुध्यते ||९०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Honey and ghee taken together in equal quantity is antagonistic in terms of dose."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/91",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/91",
+      "position": 91,
+      "inLanguage": "sa",
+      "text": "कटुकोष्णादिसात्म्यस्य स्वादुशीतादिसेवनम्| यत्तत् सात्म्यविरुद्धं तु विरुद्धं त्वनिलादिभिः||९१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The use of sweet and cold substances by a person accustomed to pungent and hot is antagonism in terms of suitability."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/92",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/92",
+      "position": 92,
+      "inLanguage": "sa",
+      "text": "या समानगुणाभ्यासविरुद्धान्नौषधक्रिया| संस्कारतो विरुद्धं तद्यद्भोज्यं विषवद्भवेत् ||९२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Use of diet, drug and behaviour similar to dosha in properties but adverse to the person's practice is antagonistic to dosha."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/93",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/93",
+      "position": 93,
+      "inLanguage": "sa",
+      "text": "एरण्डसीसकासक्तं शिखिमांसं यथैव हि| विरुद्धं वीर्यतो ज्ञेयं वीर्यतः शीतलात्मकम् ||९३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the edible becomes poisonous by particular processing such as in case of peacock's meat attached to castor stick (eranda), it is known to be antagonistic in terms of processing."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/94",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/94",
+      "position": 94,
+      "inLanguage": "sa",
+      "text": "तत् संयोज्योष्णवीर्येण द्रव्येण सह सेव्यते| क्रूरकोष्ठस्य चात्यल्पं मन्दवीर्यमभेदनम् ||९४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Antagonism in terms of potency is that when sheeta veerya and ushna veerya substances are taken in combination."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/95",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/95",
+      "position": 95,
+      "inLanguage": "sa",
+      "text": "मृदकोष्ठस्य गुरु च भेदनीयं तथा बहु| एतत् कोष्ठविरुद्धं तु, विरुद्धं स्यादवस्थया ||९५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Antagonism in bowels is that when too little drug of mild potency with limited effectiveness in breaking hard mass is administered to persons suffering from hard bowels, and on the other hand, heavy, highly potent drug is administered to those suffering from soft bowel. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/96",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/96",
+      "position": 96,
+      "inLanguage": "sa",
+      "text": "श्रमव्यवायव्यायामसक्तस्यानिलकोपनम्| निद्रालसस्यालसस्य भोजनं श्लेष्मकोपनम् ||९६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When vata-vitiating substances are administered to persons indulging in overwork, sexual intercourse and exercise while kapha-vitiating ones to those who oversleep or are lazy, it is an example of antagonism with respect to health conditions."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/97",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/97",
+      "position": 97,
+      "inLanguage": "sa",
+      "text": "यच्चानुत्सृज्य विण्मूत्रं भुङ्क्ते यश्चाबुभुक्षितः| तच्च क्रमविरुद्धं स्याद्यच्चातिक्षुद्वशानुगः ||९७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Antagonism in terms of order is that where one takes food before excreting feces and urine and without appetite or excessive hunger. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/98",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/98",
+      "position": 98,
+      "inLanguage": "sa",
+      "text": "परिहारविरुद्धं तु वराहादीन्निषेव्य यत्| सेवेतोष्णं घृतादींश्च पीत्वा शीतं निषेवते ||९८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "If hot things are taken after intake of pork etc. or cold ones after intake of ghee etc. it is known as antagonism with respect to indication and contra-indication."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/99",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/99",
+      "position": 99,
+      "inLanguage": "sa",
+      "text": "विरुद्धं पाकतश्चापि दुष्टदुर्दारुसाधितम्| अपक्वतण्डुलात्यर्थपक्वदग्धं च यद्भवेत्| संयोगतो विरुद्धं तद्यथाऽम्लं पयसा सह ||९९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Antagonism in terms of cooking consists of cooking using damaged or bad fuel or if the grains are left uncooked, over-cooked or burnt. Sour things taken with milk is antagonism in terms of combination."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/100",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/100",
+      "position": 100,
+      "inLanguage": "sa",
+      "text": "अमनोरुचितं यच्च हृद्विरुद्धं तदुच्यते| सम्पद्विरुद्धं तद्विद्यादसञ्जातरसं तु यत् ||१००||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Antagonism in terms of palatability is taking of unlikeable things. Antagonism in terms of richness (of qualities) is that if there is immature, overmature or damaged rasa in a substance."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/101",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/101",
+      "position": 101,
+      "inLanguage": "sa",
+      "text": "अतिक्रान्तरसं वाऽपि विपन्नरसमेव वा| ज्ञेयं विधिविरुद्धं तु भुज्यते निभृते न यत्| तदेवंविधमन्नं स्याद्विरुद्धमुपयोजितम् ||१०१||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "It is antagonism in terms of rules if the food is not taken in privacy. Food taken in the above way is known as antagonistic. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/102",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/102",
+      "position": 102,
+      "inLanguage": "sa",
+      "text": "षाण्ढ्यान्ध्यवीसर्पदकोदराणां विस्फोटकोन्मादभगन्दराणाम्| मूर्च्छामदाध्मानगलग्रहाणां पाण्ड्वामयस्यामविषस्य चैव ||१०२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Diseases due to incompatibility] Antagonistic (viruddha) food is the cause of impotency, blindness, erysipelas, ascites, pustules, insanity, fistula-in-ano, fainting, narcosis,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/103",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/103",
+      "position": 103,
+      "inLanguage": "sa",
+      "text": "किलासकुष्ठग्रहणीगदानां शोथाम्लपित्तज्वरपीनसानाम् | सन्तानदोषस्य तथैव मृत्योर्विरुद्धमन्नं प्रवदन्ति हेतुम् ||१०३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "narcosis, tympanitis, spasm in the throat, anaemia, ama visha, leucoderma, leprosy, grahaniroga, oedema, acid gastritis, fever, rhinitis, genetic disorders and even death."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/104",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/104",
+      "position": 104,
+      "inLanguage": "sa",
+      "text": "एषां खल्वपरेषां च वैरोधिकनिमित्तानां व्याधीनामिमे भावाः प्रतिकारा भवन्ति| तद्यथा- वमनं विरेचनं च, तद्विरोधिनां च द्रव्याणां संशमनार्थमुपयोगः, तथाविधैश्च द्रव्यैः पूर्वमभिसंस्कारः शरीरस्येति ||१०४||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "[Management of incompatibility] he measures which are used to counteract the above and other disorders caused by antagonistic food articles include emesis, purgation, use of antidotes for pacification and prior conditioning of the body with similar substances."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/105",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/105",
+      "position": 105,
+      "inLanguage": "sa",
+      "text": "भवतश्चात्र- विरुद्धाशनजान् रोगान् प्रतिहन्ति विवेचनम्| वमनं शमनं चैव पूर्वं वा हितसेवनम् ||१०५||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Purgation, emesis, pacification or prior use of wholesome substance alleviates the disorders caused by antagonistic (viruddha) food. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/106",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/106",
+      "position": 106,
+      "inLanguage": "sa",
+      "text": "सात्म्यतोऽल्पतया वाऽपि दीप्ताग्नेस्तरुणस्य च| स्निग्धव्यायामबलिनां विरुद्धं वितथं भवेत् ||१०६||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Antagonism is neutralized by suitability, small quantity, strong digestive power, in young, and in persons having unction, physical exercise, and strength."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/107",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/107",
+      "position": 107,
+      "inLanguage": "sa",
+      "text": "तत्र श्लोकाः-  मतिरासीन्महर्षीणां या या रसविनिश्चये| द्रव्याणि गुणकर्मभ्यां द्रव्यसङ्ख्या रसाश्रया ||१०७||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "In summary, different views of the sages regarding rasa, drugs according to properties and actions, number of drugs according to rasa,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/108",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/108",
+      "position": 108,
+      "inLanguage": "sa",
+      "text": "कारणं रससङ्ख्याया रसानुरसलक्षणम्| परादीनां गुणानां च लक्षणानि पृथक्पृथक् ||१०८||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "argument in the number (six) of in six rasa, definition of rasa and anurasa, and definitions of paradi gunas separately,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/109",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/109",
+      "position": 109,
+      "inLanguage": "sa",
+      "text": "पञ्चात्मकानां षट्त्वं च रसानां येन हेतुना| ऊर्ध्वानुलोमभाजश्च यद्गुणातिशयाद्रसाः ||१०९||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "division of five bhutas in six rasas, preponderance of properties in up-moving and down-moving drugs, variations in combination of rasas, "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/110",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/110",
+      "position": 110,
+      "inLanguage": "sa",
+      "text": "षण्णां रसानां षट्त्वे च सविभक्ता विभक्तयः| उद्देशश्चापवादश्च द्रव्याणां गुणकर्मणि ||११०||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "characters and exceptions in properties and actions of drugs (rasas), three degrees of rasa according to guna etc."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/111",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/111",
+      "position": 111,
+      "inLanguage": "sa",
+      "text": "प्रवरावरमध्यत्वं रसानां गौरवादिषु| पाकप्रभावयोर्लिङ्गं वीर्यसङ्ख्याविनिश्चयः ||१११||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "definition of vipaka and prabhava, decision about the number of veerya,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/112",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/112",
+      "position": 112,
+      "inLanguage": "sa",
+      "text": "षण्णामास्वाद्यमानानां रसानां यत् स्वलक्षणम्| यद्यद्विरुध्यते यस्माद्येन यत्कारि चैव यत् ||११२||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "characters of six rasas, the concept of antagonism (viruddha) as applicable to food and drugs, along with their effects and their treatment – "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/113",
+      "url": "https://www.siva.sh/caraka-samhita/sutra-sthana/26/113",
+      "position": 113,
+      "inLanguage": "sa",
+      "text": "वैरोधिकनिमित्तानां व्याधीनामौषधं च यत्| आत्रेयभद्रकाप्यीये तत् सर्वमवदन्मुनिः ||११३||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "all this has been described by the sage in the chapter of Atreya, Bhadrakapya etc. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/caraka-samhita/sutra-sthana/26"
+      }
+    }
+  ]
+}

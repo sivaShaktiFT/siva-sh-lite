@@ -1,0 +1,289 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/shri-katyayani-stuti",
+  "url": "https://www.siva.sh/shri-katyayani-stuti",
+  "lite:kind": "hymn",
+  "name": "Shri katyayani stuti",
+  "alternativeHeadline": "श्री कात्यायनी स्तुति",
+  "lite:totalVerses": 16,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti/1",
+      "url": "https://www.siva.sh/shri-katyayani-stuti/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "श्रीराम उवाच  -         नमस्ते त्रिजगद्वन्द्ये संग्रामे जयदायिनि ।         प्रसीद विजयं देहि कात्यायनि नमोऽस्तु ते ॥१॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Shri Ramchandra Ji said- O Trilokvandaniya! The one who gives victory in the war! Katyayani! I salute you again and again. May you be pleased with me and grant me victory."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-katyayani-stuti"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti/2",
+      "url": "https://www.siva.sh/shri-katyayani-stuti/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "सर्वशक्तिमये दुष्टरिपुनिग्रहकारिणि ।         दुष्टजृम्भिणि संग्रामे जयं देहि नमोऽस्तु ते ॥ २ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Omnipotent, the one who controls the wicked enemies, the one who destroys the wicked, O Bhagvati! Grant me victory in the battle, I salute you."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-katyayani-stuti"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti/3",
+      "url": "https://www.siva.sh/shri-katyayani-stuti/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": " त्वमेका परमा शक्तिः सर्वभूतेष्ववस्थिता ।         दुष्टं संहर संग्रामे जयं देहि नमोऽस्तु ते ॥ ३ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "You are the supreme power residing in all beings. Please kill the evil demon in the battle and grant me victory. Salutations to you."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-katyayani-stuti"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti/4",
+      "url": "https://www.siva.sh/shri-katyayani-stuti/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "  रणप्रिये रक्तभक्षे मांसभक्षणकारिणि ।         प्रपन्नार्तिहरे युद्धे जयं देहि नमोऽस्तु ते ॥ ४ ॥  ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O warrior-lover! You who removes the pain of those who surrender! And you who consume the blood and flesh of (demons), grant me victory in the war, I salute you."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-katyayani-stuti"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti/5",
+      "url": "https://www.siva.sh/shri-katyayani-stuti/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "     खट्वाङ्गासिकरे मुण्डमालाद्योतितविग्रहे ।         ये त्वां स्मरन्ति दुर्गेषु तेषां दुःखहरा भव॥५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bhagwati with a deity holding a Khatwang and a sword in her hand and adorned with a Mundamala! Remove the sorrow of those who remember you in difficult circumstances."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-katyayani-stuti"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti/6",
+      "url": "https://www.siva.sh/shri-katyayani-stuti/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "त्वत्पादपङ्कजादैन्यं नमस्ते शरणप्रिये ।          विनाशय रणे शत्रून् जयं देहि नमोऽस्तु ते॥ ६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O surrendered one! By the grace of your lotus feet, please destroy poverty (sorrow). Destroy the enemies in the battlefield and give me victory. I salute you, I salute you again."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-katyayani-stuti"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti/7",
+      "url": "https://www.siva.sh/shri-katyayani-stuti/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": " अचिन्त्यविक्रमेऽचिन्त्यरूपसौन्दर्यशालिनि |         अचिन्त्यचरितेऽचिन्त्ये जयं देहि नमोऽस्तु ते ॥ ७ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Your prowess, form, beauty and character are infinite and hence cannot be completely contemplated upon. You yourself are inconceivable. Grant me victory, I salute you."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-katyayani-stuti"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti/8",
+      "url": "https://www.siva.sh/shri-katyayani-stuti/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": " ये त्वां स्मरन्ति दुर्गेषु देवीं दुर्गविनाशिनीम्।          नावसीदन्ति दुर्गेषु जयं देहि नमोऽस्तु ते ॥ ८ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those who remember you, the destroyer of misfortunes, do not feel sad in difficult situations. Please grant me victory, I salute you."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-katyayani-stuti"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti/9",
+      "url": "https://www.siva.sh/shri-katyayani-stuti/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": " महिषासृक् प्रिये संख्ये महिषासुरमर्दिनि ।         शरण्ये गिरिकन्ये मे जयं देहि नमोऽस्तु ते ॥ ९ ॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O daughter of Himalayas, who killed demon Mahishasur in the war and who is interested in drinking the blood of demon Mahishasur, please grant me victory, I salute you."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-katyayani-stuti"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti/10",
+      "url": "https://www.siva.sh/shri-katyayani-stuti/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": " प्रसन्नवदने चण्डि चण्डासुरविमर्दिनि ।          संग्रामे विजयं देहि शत्रूञ्जहि नमोऽस्तु ते ॥ १०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O happy-faced Chandika, the destroyer of Chandasura! Please kill the enemies in the war and grant me a boon, I salute you."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-katyayani-stuti"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti/11",
+      "url": "https://www.siva.sh/shri-katyayani-stuti/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "  रक्ताक्षि रक्तदशने रक्तचर्चितगात्रके ।          रक्तबीजनिहन्त्री त्वं जयं देहि नमोऽस्तु ते ॥ ११ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Bhagwati with blood red eyes, blood stained teeth and body covered with blood! You are the one who will kill Raktabeej, please grant me victory, I salute you."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-katyayani-stuti"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti/12",
+      "url": "https://www.siva.sh/shri-katyayani-stuti/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": " निशुम्भशुम्भसंहन्त्रि विश्वकर्त्रि सुरेश्वरि ।         जहि शत्रून् रणे नित्यं जयं देहि नमोऽस्तु ते ॥ १२॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Sureshwari, the one who killed Nishumbha and Shumbh and created the world, please kill the enemies in the daily battle and grant me victory, I salute you."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-katyayani-stuti"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti/13",
+      "url": "https://www.siva.sh/shri-katyayani-stuti/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "भवान्येतज्जगत्सर्वं त्वं पालयसि सर्वदा।         रक्ष विश्वमिदं मातर्हत्वैतान् दुष्टराक्षसान् ॥ १३ ॥ ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Bhavani! You always take care of this whole universe. Mother! Please protect this world by killing these evil demons."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-katyayani-stuti"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti/14",
+      "url": "https://www.siva.sh/shri-katyayani-stuti/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": " त्वं हि सर्वगता शक्तिर्दुष्टमर्दनकारिणि ।          प्रसीद जगतां मातर्जयं देहि नमोऽस्तु ते ॥ १४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Bhagvati who kills the wicked! You are the form of Shakti present in all, the mother of the world! Be pleased, grant me victory, I salute you."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-katyayani-stuti"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti/15",
+      "url": "https://www.siva.sh/shri-katyayani-stuti/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": " दुर्वृत्तवृन्ददमनि सद्वृत्तपरिपालिनि ।         निपातय रणे शत्रूञ्जयं देहि नमोऽस्तु ते ॥ १५ ॥   ",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Bhagvati who suppresses the wicked and protects the virtuous! Please destroy the enemies in the war and grant me victory, I salute you."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-katyayani-stuti"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/shri-katyayani-stuti/16",
+      "url": "https://www.siva.sh/shri-katyayani-stuti/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": " कात्यायनि जगन्मातः प्रपन्नार्तिहरे शिवे ।          संग्रामे विजयं देहि भयेभ्यः पाहि सर्वदा ॥ १६ ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "O Jaganmata Katyayani who removes the sorrows of those who seek refuge and bestows welfare! Give me victory in the war and always protect me from fear."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/shri-katyayani-stuti"
+      }
+    }
+  ]
+}

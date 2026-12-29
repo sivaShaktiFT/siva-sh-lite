@@ -1,0 +1,35 @@
+import type { AdjectiveDefinition } from "./definition-links.js";
+import type { PrintedParticipleWitness } from "./printed-participles.js";
+import type { Entry, Envelope, ErrorCode, NameWitness, Operation, Request, Success } from "./protocol.js";
+export declare class ResearchError extends Error {
+    readonly code: ErrorCode;
+    constructor(code: ErrorCode, message: string);
+}
+export declare function invalidRequest(): never;
+export declare function invalidJson(): never;
+export declare function tooLarge(): never;
+export declare function validateNameIndexRows(value: unknown): asserts value is readonly NameWitness[];
+export declare const operations: Operation[];
+export declare function oversizedString(value: string): boolean;
+export declare function validatePassage(text: unknown): asserts text is string;
+export declare function validateDictionaryEntries(value: unknown): asserts value is readonly Entry[];
+export declare function validatePrintedParticipleWitnesses(value: unknown): asserts value is readonly PrintedParticipleWitness[];
+export declare const evidenceAlphabet: RegExp;
+export declare function validateAdjectiveDefinitions(value: unknown): asserts value is readonly AdjectiveDefinition[];
+export declare function validateMemberPairs(value: unknown): asserts value is readonly (readonly [string, string])[];
+export declare function validatePrivativeLinks(value: unknown): asserts value is readonly (readonly [string, string])[];
+export declare function indexNameLemmas(value: unknown): ReadonlySet<string>;
+export declare function validateCompoundHeads(value: unknown): asserts value is readonly (readonly [string, string, string])[];
+export declare function validateDivisionCounts(value: unknown): asserts value is readonly (readonly [readonly string[], number])[];
+export declare function validateCompoundCounts(value: unknown): asserts value is readonly (readonly [readonly string[], number, number])[];
+export declare function validateFormCounts(value: unknown): asserts value is readonly (readonly [string, number])[];
+export declare function validateContactCounts(value: unknown): asserts value is readonly (readonly [string, string, number])[];
+export declare function validateHiatusEvidence(value: unknown): asserts value is readonly (readonly [string, string, string, number])[];
+export declare function validateWordReadings(value: unknown): asserts value is readonly (readonly [string, readonly string[], number])[];
+export declare function isEvidenceOnset(value: string): boolean;
+export declare function validateAlignedReadings(value: unknown): asserts value is readonly (readonly [string, string, readonly string[], number])[];
+export declare function entryBytes(entry: Entry): number;
+export declare function checkJsonDomain(raw: string, integerTokens?: boolean | "signed", fieldDepth?: 1 | 2 | 3): number;
+export declare function validate(value: unknown): Request;
+export declare function envelope(action: () => Success): Envelope;
+export declare function validateJson(raw: string): Request;

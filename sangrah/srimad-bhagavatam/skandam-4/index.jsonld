@@ -1,0 +1,180 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4",
+  "url": "https://www.siva.sh/srimad-bhagavatam/skandam-4",
+  "lite:kind": "book",
+  "position": 4,
+  "name": "Skandam 4",
+  "alternativeHeadline": "स्कंध ४",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/srimad-bhagavatam"
+  },
+  "lite:totalChapters": 31,
+  "lite:totalVerses": 1445,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/1",
+      "lite:sha256": "2e37a48fdd6672694cc50a4c9cb1ad2a52b23fa90aea4e45dfbf1621500fe3e7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/2",
+      "lite:sha256": "e40ac6543f5b1979e33073faae3d80f29d58151980759c1d9949121a9c10ece4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/3",
+      "lite:sha256": "bdbd332b4b447cfbf6fc3bad52b4c8ca0dd79f7ebfa9a6256e8e2ea64eee4d88"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/4",
+      "lite:sha256": "6e5c1080f3c024f20d2bac822ae1c136a7ffc1006957595a16b3faf409527d46"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/5",
+      "lite:sha256": "a50a75c8755ca3b4e4c5c74ce87c17ec956364e90d799d3b4d4750bb91a48065"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/6",
+      "lite:sha256": "30f6f9f97603c24d2ebef7272c0194c284a9d36c5b848749602a14b93383a260"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/7",
+      "lite:sha256": "c567234bd269d3539f9f08002ebe3de4b3a54e56e8d60db098324319e7ebeb0d"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/8",
+      "lite:sha256": "2906a65a0690bbd7496ddf3f125c2ff95bd9499b954528249bf69522f6741e70"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/9",
+      "lite:sha256": "5302b581b5fd07057972275a4c49ae64ed42093c033316976f9f217f9ff838d9"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/10",
+      "lite:sha256": "3f645ba618bd982e237513e508e0920cdba88d82d5da8179deaa4ec6ce7ee129"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/11",
+      "lite:sha256": "c2ab5a2e79e0c066f5c01f70bf75b1427fb9865c2d49bb7aaec55dd4ce959813"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/12",
+      "lite:sha256": "2991c3a7bedafe5c27a291d348635c8880b8f4e6be74056d8d676aa552bcfd61"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/13",
+      "lite:sha256": "882996ea2f411fd60f394e38af4909658d589f0d9d3068a3486ab7b3a7666722"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/14",
+      "lite:sha256": "32da5f2b8916e5f02ae80ed35862ed9c52f619e914ec1e9840447a44b625c336"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/15",
+      "lite:sha256": "ced1b6e070d5e8c0af350521ef38717cde653b0f9589b7c39cb8437ecb1f498b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/16",
+      "lite:sha256": "9abe4e5a6a79d75944b82381da513240cd6bea2d6ed5452505499410e81ea778"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/17",
+      "lite:sha256": "6a48149e36c661bc54a548ff1a4ed840de4cfa2f4b943001db2e57ebfc19a932"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/18",
+      "lite:sha256": "a43d3938158aac21fcfb478ab30074fcaae2fee3c8464d64035c3f07a3cf593b"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/19",
+      "lite:sha256": "ace4fcc22ce0e56de117c20ad0cc18078c5633f193ae48726fbb51abb3db01da"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/20",
+      "lite:sha256": "f49ee6df2f9f3297612666924cd53d2fb7ac05e89d1139087cfa03ea99639f08"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/21",
+      "lite:sha256": "558910aea10811f1079a684432ca6caf25c8566828ed756bc64558a2955e8199"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/22",
+      "lite:sha256": "7585d839fcf1505537c0125fa10e81ff4baf452f32844510c25f321f8dd90294"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/23",
+      "lite:sha256": "945f82c1102d6148f27cdea3c76556480485c523931af981fb3583d12e160ea4"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/24",
+      "lite:sha256": "4feed1c3e66161b2ec79b351d7d0109baf8f563545c2105b21fd38bc2634c067"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/25",
+      "lite:sha256": "fdca8dc00fe9a5b562e537a375ddc1f4291ef2868a45196316fbcf0820edf935"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/26",
+      "lite:sha256": "6307b65b818867788f063b0fe1afd5e2a293ae81d63cea229bb1066841878ae7"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/27",
+      "lite:sha256": "16236aa08534e8571470af8a36da17048c7e61343234fa94c9485c1974a26042"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/28",
+      "lite:sha256": "f35bf17bf61da3bbe8ab3d49ae74a1ad79e0222774796f7d18f1b4dc3b5f78bc"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/29",
+      "lite:sha256": "fa5bb47d20d659f33c7dbef361b05dc1fb148dfd9bb16aa48237531b734384b6"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/30",
+      "lite:sha256": "5bd1426330651d4c12bbbf9b6407e6f7850fe00b58f4a7dc8328e1d79b8aa4a5"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/srimad-bhagavatam/skandam-4/31",
+      "lite:sha256": "178db183452ffe9e5502b9cb8ea7af6e6afe2fdbe486449d7e8948883a86c431"
+    }
+  ]
+}

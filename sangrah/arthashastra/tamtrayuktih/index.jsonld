@@ -1,0 +1,29 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/arthashastra/tamtrayuktih",
+  "url": "https://www.siva.sh/arthashastra/tamtrayuktih",
+  "lite:kind": "book",
+  "position": 15,
+  "name": "The Plan of a Treatise",
+  "alternativeHeadline": "तंत्रयुक्तिः",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "@id": "https://www.siva.sh/arthashastra"
+  },
+  "lite:totalChapters": 1,
+  "lite:chapterLabel": "अध्याय",
+  "lite:verseLabel": "श्लोक",
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "@id": "https://www.siva.sh/arthashastra/tamtrayuktih/1",
+      "lite:sha256": "76c7de2a02999f7fb1da0e1de3d002c0c1016d43ebadfa285e6a919702a6bcc5"
+    }
+  ]
+}

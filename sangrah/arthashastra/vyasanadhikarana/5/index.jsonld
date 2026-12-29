@@ -1,0 +1,532 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5",
+  "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5",
+  "lite:kind": "chapter",
+  "position": 5,
+  "name": "\tThe Group Of Troubles Of The Army, And The Group Of Troubles Of A Friend",
+  "alternativeHeadline": "अपनी सेना और मित्रों पर आने  वाला संकट",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana"
+  },
+  "lite:totalVerses": 30,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/1",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "बल व्यसनानि अमानितम्, विमानितम्, अभृतम्, व्याधितम्, नव आगतम्, दूर आयातम्, परिश्रान्तम्, परिक्षीणम्, प्रतिहतम्, हत अग्र वेगम्, अनृतु प्राप्तम्, अभूमि प्राप्तम्, आशा निर्वेदि, परिसृप्तम्, कलत्र गर्भि, अन्तः शल्यम्, कुपित मूलम्, भिन्न गर्भम्, अपसृतम्, अतिक्षिप्तम्, उपनिविष्टम्, समाप्तम्, उपरुद्धम्, परिक्षिप्तम्, छिन्न धान्य पुरुष वीवधम्, स्व विक्षिप्तम्, मित्र विक्षिप्तम्, दूष्य युक्तम्, दुष्ट पार्ष्णि ग्राहम्, शून्य मूलम्, अस्वामि संहतम्, भिन्न कूटम्, अन्धम् इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The troubles of the army are--That which is disrespected; that\nwhich is mortified; that which is not paid for; that which is\ndiseased; that which has freshly arrived; that which has made a\nlong journey; that which is tired; that which has sustained loss; that\nwhich has been repelled; that of which the front portion is\ndestroyed; that which is suffering from inclemency of weather; that\nwhich has found itself in an unsuitable ground; that which is\ndispleased from disappointment; that which has run away; that of\nwhich the men are fond of their wives; that which contains traitors;\nthat of which the prime portion is provoked; that which has\ndissensions; that which has come from a foreign state; that which\nhas served in many states; that which is specially trained to a\nparticular kind of manœuvre and encampment; that which is\ntrained to a particular movement in a particular place; that which is\nobstructed; that which is surrounded; that which has its supply of\ngrains cut off; that which has its men and stores cut off; that which\nis kept in one's own country; that which is under the protection of\nan ally; that which contains inimical persons; that which is afraid\nof an enemy in the rear; that which has lost its communication; that\nwhich has lost its commander; that which has lost its leader; and\nthat which is blind (i.e., untrained).\n"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/2",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "तेषाम् अमानित विमानित अनियतयोर् अमानितं कृत अर्थ मानं युध्येत, न विमानितम् अन्तः कोपम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of the disrespected and the mortified among these, that\nwhich is disrespected may be taken to fight after being honoured,\nbut not that which is suffering from its own mortification."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/3",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "अभृत व्याधितयोर् अभृतं तदात्व कृत वेतनं युध्येत, न व्याधितम् अकर्मण्यम् ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of unpaid and diseased armies, the unpaid may be taken to\nfight after making full payment but not the diseased, which is unfit\nfor work."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/4",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "नव आगत दूर आयातयोर् नव आगतम् अन्यत उपलब्ध देशम् अनव मिश्रं युध्येत, न दूर आयतम् आयत गत परिक्लेशम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of freshly arrived and long-travelled armies, that which has\nfreshly arrived may be taken to fight after it has taken its position\nwithout mingling with any other new army, but not that which is\ntired from its long journey."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/5",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "परिश्रान्त परिक्षीणयोः परिश्रान्तं स्नान भोजन स्वप्न लब्ध विश्रामं युध्येत, न परिक्षीणम् अन्यत्र आहवे क्षीणयुग्य पुरुषम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of tired and reduced armies, the army that is tired may be\ntaken to fight after it has refreshed itself from bathing, eating, and\nsleeping, but not the reduced army, i.e., the army, the leaders of\nwhich have been killed."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/6",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "प्रतिहत हत अग्र वेगयोः प्रतिहतम् अग्र पात भग्नं प्रवीर पुरुष संहतं युध्येत, न हत अग्र वेगम् अग्र पात हत वीरम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of armies which have either been repelled or have their front\ndestroyed, that which has been repelled may be taken to fight\ntogether with fresh men attached to it, but not the army which has\nlost many of its brave men in its frontal attack."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/7",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "अनृत्व् अभूमि प्राप्तयोर् अनृतु प्राप्तं यथ ऋतु युग्य शस्त्र आवरणं युध्येत, न अभूमि प्राप्तम् अवरुद्ध प्रसार व्यायामम् ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of armies, either suffering from inclemency of weather or\ndriven to an unsuitable ground, that which is suffering from\ninclemency of weather may be taken to fight after providing it with\nweapons and dress appropriate for the season, but not the army on\nan unfavourable ground obstructing its movements.\n"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/8",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "आशा निर्वेदि परिसृप्तयोर् आशा निर्वेदि लब्ध अभिप्रायं युध्येत, न परिसृप्तम् अपसृत मुख्यम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of disappointed and renegade armies, that which is\ndisappointed may be taken to fight after satisfying it but not the\narmy which has (once) run away.\n"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/9",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "कलत्र गर्भ्य् अन्तः शल्ययोः कलत्र गर्भि उन्मुच्य कलत्रं युध्येत, न अन्तः शल्यम् अन्तर मित्रम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of soldiers who are either fond of their wives or are under an\nenemy, those who are fond of their wives may be taken to fight\nafter separating them from their wives; but not those who are under\nan enemy, and are, therefore, like internal enemies."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/10",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "कुपित मूल भिन्न गर्भयोः कुपित मूलं प्रशमित कोपं साम आदिभिर् युध्येत, न भिन्न गर्भम् अन्योन्यस्माद् भिन्नम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of provoked and disunited armies, that, of which a part is\nprovoked, may be taken to fight after pacifying it by conciliation\nand other strategic means but not the disunited army, the members\nof which are estranged from each other."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/11",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "अपसृत अतिक्षिप्तयोर् अपसृतम् एक राज्य अतिक्रान्तं मन्त्र व्यायामाभ्यां सत्त्र मित्र अपाश्रयं युध्येत, न अतिक्षिप्तम् अनेक राज्य अतिक्रान्तं बह्व् आबाधत्वात् ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of armies which have left service either in one state or in\nmany states, that whose resignation of service in a foreign state is\nnot due to instigation or conspiracy may be taken to fight under the\nleadership of spies and friends, but not the army which has\nresigned its service in many states and is, therefore, dangerous."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/12",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "उपनिविष्ट समाप्तयोर् उपनिविष्टं पृथग् यान स्थानम् अतिसंधाय अरिं युध्येत, न समाप्तम् अरिणा एक स्थान यानम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of armies which are trained either to a particular kind of\nmanœuvre and encampment or to a particular movement in a\nparticular place, that which is taught a special kind of manœuvre\nand encampment may be taken to fight, but not the army whose\nway of making encampments and marches is only suited for a\nparticular place."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/13",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "उपरुद्ध परिक्षिप्तयोर् उपरुद्धम् अन्यतो निष्क्रम्य उपरोद्धारं प्रतियुध्येत, न परिक्षिप्तं सर्वतः प्रतिरुद्धम् ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of obstructed and surrounded armies, that which is prevented\nfrom its movements in one direction may be taken to fight against\nthe obstructor in another direction, but not the army whose\nmovements are obstructed on all sides.\n"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/14",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "छिन्न धान्य पुरुष वीवधयोः छिन्न धान्यम् अन्यतो धान्यम् आनीय जङ्गम स्थावर आहारं वा युध्येत, न छिन्न पुरुष वीवधम् अनभिसारम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of troops whose supply of grain is cut off or whose supply of\nmen and stores is cut off, that which has lost its supply of grain may\nbe taken to fight after providing it with grain brought from another\nquarter or after supplying to it moveable and immoveable\nfood-stuffs (animal and vegetable food-stuffs) but not the army to\nwhich men and provisions cannot be supplied.\n"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/15",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "स्व विक्षिप्त मित्र विक्षिप्तयोः स्व विक्षिप्तं स्व भूमौ विक्षिप्तं सैन्यम् आपदि शक्यम् आवाहयितुम्, न मित्र विक्षिप्तं विप्रकृष्ट देश कालत्वात् ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of armies kept in one's own country or under the protection\nof an ally, that which is kept in one's own country can possibly be\ndisbanded in time of danger, but not the army under the protection\nof an ally, as it is far removed in place and time."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/16",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "दूष्य युक्त दुष्ट पार्ष्णि ग्राहयोर् दूष्य युक्तम् आप्त पुरुष अधिष्ठितम् असंहतं युध्येत, न दुष्ट पार्ष्णि ग्राहं पृष्ठ अभिघात त्रस्तम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of armies either filled with traitors, or frightened by an\nenemy in the rear, that which is full of traitors may be taken to fight\napart under the leadership of a trusted commander, but not the\narmy which is afraid of an attack from the rear."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/17",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "शून्य मूल अस्वामि संहतयोः शून्य मूलं कृत पौर जानपद आरक्षं सर्व संदोहेन युध्येत, न अस्वामि संहतं राज सेना पति हीनम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of armies without communication or without leaders, that\nwhich has lost its communication with the base of operations may\nbe taken to fight after restoring the communication and placing it\nunder the protection of citizens and country people, but not the\narmy which is without a leader such as the king or any other\npersons."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/18",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "भिन्न कूट अन्धयोर् भिन्न कूटम् अन्य अधिष्ठितं युध्येत, न अन्धम् अदेशिकं इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Of troops which have lost their leader or which are not\ntrained, those that have lost their leader may be taken to fight under\nthe leadership of a different person but not the troops which are not\ntrained.\n"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/19",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "दोष शुद्धिर् बल आवापः सत्त्र स्थान अतिसंहितम् ।\nसंधिश् च उत्तर पक्षस्य बल व्यसन साधनम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Removal of vices and troubles, recruitment (of new men),\nkeeping away from places of an enemy's ambush, and harmony\namong the officers of the army, are the means of protecting the\narmy from troubles."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/20",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "रक्षेत् स्व दण्डं व्यसने शत्रुभ्यो नित्यम् उत्थितः ।\nप्रहरेद् दण्ड रन्ध्रेषु शत्रूणां नित्यम् उत्थितः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "He (the king) should ever carefully guard his army from the\ntroubles caused by an enemy, and should ever be ready to strike his\nenemy's army when the latter is under troubles. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/21",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "यतो निमित्तं व्यसनं प्रकृतीनाम् अवाप्नुयात् ।\nप्राग् एव प्रतिकुर्वीत तन् निमित्तम् अतन्द्रितः||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Whatever he may come to know as the source of trouble to\nhis people, he should quickly and carefully apply antidotes against\nthat cause."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/22",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "अभियातं स्वयं मित्रं सम्भूय अन्य वशेन वा ॥\nपरित्यक्तम् अशक्त्या वा लोभेन प्रणयेन वा ।\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A friend who, by himself, or in combination with others or\nunder the influence of another king, has marched against his own\nally, a friend who is abandoned owing to inability to retain his\nfriendship, or owing to greediness or indifference. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/23",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "विक्रीतम् अभियुञ्जाने संग्रामे वा अपवर्तिना ॥\nद्वैधी भावेन वा अमित्रं यास्यता वा अन्यम् अन्यतः ।",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A friend who is bought by another and who has withdrawn\nhimself from fighting"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/24",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "पृथग् वा सह याने वा विश्वासेन अतिसंहितम् ॥\nभय अवमान आलस्यैर् वा व्यसनान् न प्रमोक्षितम् ||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A friend who, following the policy of making peace with\none and marching against another, has contracted friendship with\none, who is going to march either singly or in combination with\nothers against an ally;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/25",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "अवरुद्धं स्व भूमिभ्यः समीपाद् वा भयाद् गतम् ॥\nआच्छेदनाद् अदानाद् वा दत्त्वा वा अप्य् अवमानितम् ||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A friend who is not relieved from his troubles owing to\nfear, contempt, or indifference; a friend who is surrounded in his\nown place or who has run away owing to fear;\n"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/26",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "अत्याहारितम् अर्थं वा स्वयं पर मुखेन वा ॥\n\nअतिभारे नियुक्तं वा भङ्क्त्वा परम् उपस्थितम् ।\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A friend who is displeased owing to his having to pay\nmuch, or owing to his not having received his due or owing to his\ndissatisfaction even after the receipt of his due;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/27",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "उपेक्षितम् अशक्त्या वा प्रार्थयित्वा विरोधितम् ॥\n\nकृच्छ्रेण साध्यते मित्रं सिद्धं च आशु विरज्यति ||",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A friend who has voluntarily paid much or who is made by\nanother to pay much (to his ally); a friend who is kept under\npressure, or who, having broken the bond of friendship, sought\nfriendship with another;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/28",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "कृत प्रयासं मान्यं वा मोहान् मित्रम् अमानितम् ।\n\nमानितं वा न सदृशं शक्तितो वा निवारितम् ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " A friend who is neglected owing to inability to retain his\nfriendship; and a friend who has become an enemy in spite of his\nally's entreaties to the contrary;--such friends are hardly acquired;\nand if acquired at all, they turn away."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/29",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "मित्र उपघात त्रस्तं वा शङ्कितं वा अरि.संहितात् ।\nदूष्यैर् वा भेदितुं मित्रं साध्यं सिद्धं च तिष्ठति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A friend who has realised the responsibilities of friendship,\nor who is honourable; or whose disappointment is due to want of\ninformation, or who, though excited, is unequal (to the task), or\nwho is made to turn back owing to fear from another;"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/30",
+      "url": "https://www.siva.sh/arthashastra/vyasanadhikarana/5/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "तस्मान् न उत्पादयेद् एनान् दोषान् मित्र उपघातकान् || उत्पन्नान् वा प्रशमयेद् गुणैर् दोष उपघातिभिः ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Or who is frightened at the destruction of another friend, or\nwho is apprehensive of danger from the combination of enemies,\nor who is made by traitors to give up his friendship,--it is possible\nto acquire such a friend; and if acquired, he keeps up his friendship."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/vyasanadhikarana/5"
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/taittiriya-upanishad/3/6",
+  "url": "https://www.siva.sh/taittiriya-upanishad/3/6",
+  "lite:kind": "section",
+  "position": 6,
+  "name": "Anuvāka 6",
+  "alternativeHeadline": "अनुवाक ६",
+  "isPartOf": {
+    "@type": "Chapter",
+    "@id": "https://www.siva.sh/taittiriya-upanishad/3"
+  },
+  "lite:totalVerses": 4,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/6/1",
+      "url": "https://www.siva.sh/taittiriya-upanishad/3/6/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "आनन्दो ब्रह्मेति व्यजानात् ॥ आनन्दाद्ध्येव खल्विमानि भूतानि जायन्ते । आनन्देन जातानि जीवन्ति । आनन्दं प्रयन्त्यभिसंविशन्तीति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "That Bliss was Brahman, he concluded. From Bliss, indeed, are these beings verily born; by Bliss, when born, do they live; into Bliss do they, when departing, enter."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/3/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/6/2",
+      "url": "https://www.siva.sh/taittiriya-upanishad/3/6/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "सैषा भार्गवी वारुणी विद्या । परमे व्योमन् प्रतिष्ठिता",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This wisdom of Bhrigu and Varuna is established in the Supreme Heaven."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/3/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/6/3",
+      "url": "https://www.siva.sh/taittiriya-upanishad/3/6/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "य एवं वेद प्रतितिष्ठति",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Whoso thus knows is firmly established."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/3/6"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/3/6/4",
+      "url": "https://www.siva.sh/taittiriya-upanishad/3/6/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "अन्नवानन्नादो भवति । महान् भवति प्रजया पशुभिर्ब्रह्मवर्चसेन । महान् कीर्त्या",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Possessor of food and eater of food he becomes. Great he becomes by progeny, by cattle, by spiritual lustre, great by fame."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/3/6"
+      }
+    }
+  ]
+}

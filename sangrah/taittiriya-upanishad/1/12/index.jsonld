@@ -1,0 +1,39 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/taittiriya-upanishad/1/12",
+  "url": "https://www.siva.sh/taittiriya-upanishad/1/12",
+  "lite:kind": "section",
+  "position": 12,
+  "name": "Anuvāka 12 · Thanks-giving",
+  "alternativeHeadline": "अनुवाक १२",
+  "isPartOf": {
+    "@type": "Chapter",
+    "@id": "https://www.siva.sh/taittiriya-upanishad/1"
+  },
+  "lite:totalVerses": 1,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/taittiriya-upanishad/1/12/1",
+      "url": "https://www.siva.sh/taittiriya-upanishad/1/12/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "शं नो मित्रः शं वरुणः । शं नो भवत्वर्यमा । शं न इन्द्रो बृहस्पतिः । शं नो विष्णुरुरुक्रमः । नमो ब्रह्मणे । नमस्ते वायो । त्वमेव प्रत्यक्षं ब्रह्मासि । त्वामेव प्रत्यक्षं ब्रह्मावादिषम् । ऋतमवादिषम् । सत्यमवादिषम् । तन्मामावीत् । तद्वक्तारमावीत् । आवीन्माम् । आवीद्वक्तारम् । ॐ शान्तिः शान्तिः शान्तिः",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Om! May Mitra be propitious to us, and Varuna propitious be; may Aryaman propitious be to us; propitious be Indra and Brihaspati to us; to us propitious may Vishnu of vast extent be. Bow to Brahman, Bow to Thee, Vayu! Thou art indeed Brahman perceptible. Thee indeed have I declared Brahman perceptible. The right have I declared; and I have declared the true. That has protected me, That has protected the teacher; aye, That has protected me, That has protected the teacher. Om! Peace! Peace! Peace!"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/taittiriya-upanishad/1/12"
+      }
+    }
+  ]
+}

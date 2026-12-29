@@ -1,0 +1,974 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Chapter",
+  "@id": "https://www.siva.sh/arthashastra/samghavrtta/1",
+  "url": "https://www.siva.sh/arthashastra/samghavrtta/1",
+  "lite:kind": "chapter",
+  "position": 1,
+  "name": "Causes Of Dissension; And Secret Punishment",
+  "alternativeHeadline": "भेद के प्रयोग और गुप-चुप मारण के उपायों का वर्णन",
+  "isPartOf": {
+    "@type": "Book",
+    "@id": "https://www.siva.sh/arthashastra/samghavrtta"
+  },
+  "lite:totalVerses": 56,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/1",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "संघ लाभो दण्ड मित्र लाभानाम् उत्तमः ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "THE acquisition of the help of corporations is better than the\nacquisition of an army, a friend, or profits. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/2",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "संघा हि संहतत्वाद् अधृष्याः परेषाम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Corporations, indeed , due to their unity, are invincible to enemies."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/3",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "तान् अनुगुणान् भुञ्जीत साम दानाभ्याम्, विगुणान् भेद दण्डाभ्याम् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By means of\nconciliation and gifts, the conqueror should secure and enjoy the\nservices of such corporations as are invincible to the enemy and are\nfavourably disposed towards himself. But those who are opposed\nto him, he should put down by sowing the seeds of dissension\namong them and by secretly punishing them. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/4",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "काम्बोज सुराष्ट्र क्षत्रिय श्रेण्य् आदयो वार्त्त शस्त्र उपजीविनः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The corporations of warriors (kshattriyasrení) of Kámbhoja,\nand Suráshtra, and other countries live by agriculture, trade and\nwielding weapons."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/5",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "लिच्छिविक वृजिक मल्लक मद्रक कुकुर कुरु पाञ्चाल आदयो राज शब्द उपजीविनः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The corporations of Lichchhivika,Vrijika, Mallaka,\nMudraka, Kukura, Kuru, Pánchála and others live by the title of a\nRája. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/6",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": " सर्वेषाम् आसन्नाः सत्त्रिणः संघानां परस्पर न्यङ्ग द्वेष वैर कलह स्थानान्य् उपलभ्य क्रम अभिनीतं भेदम् उपचारयेयुः \"असौ त्वा विजल्पति\" इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Spies, gaining access to all these corporations and finding out\njealousy, hatred and other causes of quarrel among them, should\nsow the seeds of a well-planned dissension among them, and tell\none of them: \"This man decries you.\" "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/7",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "\nएवम् उभयतो बद्ध रोषाणां विद्या शिल्प द्यूत वैहारिकेष्व् आचार्य व्यञ्जना बाल कलहान् उत्पादयेयुः ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Spies, under the guise of\nteachers (áchárya) should cause childish embroils among those of\nmutual enmity on occasions of disputations about certain points of\nscience, arts, gambling or sports."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/8",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "वेश शौण्डिकेषु वा प्रतिलोम प्रशंसाभिः संघ मुख्य मनुष्याणां तीक्ष्णाः कलहान् उत्पादयेयुः, कृत्य पक्ष उपग्रहेण वा ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Fiery spies may occasion quarrel\namong the leaders of corporations by praising inferior leaders in\ntaverns and theatres."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/9",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "कुमारकान् विशिष्टच् छिन्दिकया हीनच् छिन्दिकान् उत्साहयेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or pretending to be friends, they may excite ambition in the minds of princes by praising their high birth,\nthough they (the princes) are low-born"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/10",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "विशिष्टानां च एक पात्रं विवाहं वा हीनेभ्यो वारयेयुः ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " they may prevent the\nsuperiors from interdining and intermarriage with others."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/11",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/11",
+      "position": 11,
+      "inLanguage": "sa",
+      "text": "हीनान् वा विशिष्टैर् एक पात्रे विवाहे वा योजयेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "they may\npersuade the superiors to interdine or to intermarry with inferiors."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/12",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/12",
+      "position": 12,
+      "inLanguage": "sa",
+      "text": "अवहीनान् वा तुल्य भाव उपगमने कुलतः पौरुषतः स्थान विपर्यासतो वा ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or they may give publicity to the consideration of priority shown to\ninferior persons in social intercourse in the face of the established\ncustom of recognising the status of other persons by birth, bravery\nand social position"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/13",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/13",
+      "position": 13,
+      "inLanguage": "sa",
+      "text": "व्यवहारम् अवस्थितं वा प्रतिलोम स्थापनेन निशामयेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Or they might highlight the customary practice of showing deference to lower-status individuals, which goes against the established norm of acknowledging everyone's proper standing in society."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/14",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/14",
+      "position": 14,
+      "inLanguage": "sa",
+      "text": "विवाद पदेषु वा द्रव्य पशु मनुष्य अभिघातेन रात्रौ तीक्ष्णाः कलहान् उत्पादयेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or fiery spies may bring about quarrel among\nthem at night by destroying the things, beasts, or persons\nconcerned in some legal disputes. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/15",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/15",
+      "position": 15,
+      "inLanguage": "sa",
+      "text": "सर्वेषु च कलह स्थानेषु हीन पक्षं राजा कोश दण्डाभ्याम् उपगृह्य प्रतिपक्ष वधे योजयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " In all these disputes, the\nconqueror should help the inferior party with men and money and\nset them against the superior party. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/16",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/16",
+      "position": 16,
+      "inLanguage": "sa",
+      "text": "भिन्नान् अपवाहयेद् वा ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When they are divided, he\nshould remove them (from their country)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/17",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/17",
+      "position": 17,
+      "inLanguage": "sa",
+      "text": "भूमौ च एषां पञ्च कुलीं दश कुलीं वा कृष्यायां निवेशयेत् ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "or he may gather them\ntogether and cause them to settle in a cultivable part of their own\ncountry, under the designation of \"five households\" and \"ten\nhouseholds\"; "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/18",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/18",
+      "position": 18,
+      "inLanguage": "sa",
+      "text": "एकस्था हि शस्त्र ग्रहण समर्थाः स्युः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " for when living together, they can be trained in the art\nof wielding weapons."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/19",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/19",
+      "position": 19,
+      "inLanguage": "sa",
+      "text": "समवाये च एषाम् अत्ययं स्थापयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Specified fines should also be prescribed\nagainst any treacherous combinations among them."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/20",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/20",
+      "position": 20,
+      "inLanguage": "sa",
+      "text": "राज शब्दिभिर् अवरुद्धम् अवक्षिप्तं वा कुल्यम् अभिजातं राज पुत्रत्वे स्थापयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " He may install\nas the heir-apparent a prince born of a high family, but dethroned\nor imprisoned"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/21",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/21",
+      "position": 21,
+      "inLanguage": "sa",
+      "text": "कार्तान्तिक आदिश् च अस्य वर्गो राज लक्षण्यतां संघेषु प्रकाशयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Spies, under the guise of astrologers and others,\nshould bring to the notice of the corporations the royal\ncharacteristics of the prince"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/22",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/22",
+      "position": 22,
+      "inLanguage": "sa",
+      "text": "संघ मुख्यांश् च धर्मिष्ठान् उपजपेत् \"स्व धर्मम् अमुष्य राज्ञः पुत्रे भ्रातरि वा प्रतिपद्यध्वम्\" इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and should induce the virtuous leaders\nof the corporations to acknowledge their duty to the prince who is\nthe son of such and such a king,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/23",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/23",
+      "position": 23,
+      "inLanguage": "sa",
+      "text": "प्रतिपन्नेषु कृत्य पक्ष उपग्रह अर्थम् अर्थं दण्डं च प्रेषयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When an offense has been committed, for the purpose of conciliation, he should send wealth and punishment to the opposing side."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/24",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/24",
+      "position": 24,
+      "inLanguage": "sa",
+      "text": "विक्रम काले शौण्डिक व्यञ्जनाः पुत्र दार प्रेत अपदेशेन \"नैषेचनिकम्\" इति मदन रस युक्तान् मद्य कुम्भान् शतशः प्रयच्छेयुः ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "On occasions of any affray spies under the guise of\nvintners, should, under the plea of the birth of a son, of marriage or\nof the death of a man, distribute as toast (naishechanika) hundreds\nof vessels of liquor adulterated with the juice of madana plant. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/25",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/25",
+      "position": 25,
+      "inLanguage": "sa",
+      "text": "चैत्य दैवत द्वार रक्षा स्थानेषु च सत्त्रिणः समय कर्म निक्षेपं सहिरण्य अभिज्ञान मुद्राणि हिरण्य भाजनानि च प्ररूपयेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Near the gates of altars (chaitya), temples, and other places under\nthe watch of sentinels, spies should pretend to declare their\nagreement (with the enemy of the corporations), their mission,\ntheir rewards, and bags of money with the golden seals of the enemy. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/26",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/26",
+      "position": 26,
+      "inLanguage": "sa",
+      "text": "दृश्यमानेषु च संघेषु \"राजकीयाः\" इत्य् आवेदयेयुः ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "when the corporations appear before the spies, they may\ntell the corporations that they (the spies) have sold themselves to\nthe enemy,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/27",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/27",
+      "position": 27,
+      "inLanguage": "sa",
+      "text": "अथ अवस्कन्दं दद्यात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "and challenge the corporations for war. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/28",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/28",
+      "position": 28,
+      "inLanguage": "sa",
+      "text": "संघानां वा वाहन हिरण्ये कालिके गृहीत्वा संघ मुख्याय प्रख्यातं द्रव्यं प्रयच्छेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Or having\nseized the draught animals and golden articles belonging to the\ncorporations,"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/29",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/29",
+      "position": 29,
+      "inLanguage": "sa",
+      "text": "तद् एषां याचिते \"दत्तम् अमुष्मै मुख्याय\" इति ब्रूयात् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "   they may give the most important of those animals\nand articles to the chief of the corporations"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/30",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/30",
+      "position": 30,
+      "inLanguage": "sa",
+      "text": "एतेन स्कन्ध आवार अटवी भेदो व्याख्यातः ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "This explains the method of sowing the seeds of dissension in\ncamps and among wild tribes. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/31",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/31",
+      "position": 31,
+      "inLanguage": "sa",
+      "text": "संघ मुख्य पुत्रम् आत्म सम्भावितं वा सत्त्री ग्राहयेत् \"अमुष्य राज्ञः पुत्रस् त्वम्, शत्रु भयाद् इह न्यस्तो असि\" इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Or a spy may tell a self-confident son of the chief of\ncorporations: \"You are the son of such and such a king and are kept\nhere under the apprehension of danger from enemies.\" "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/32",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/32",
+      "position": 32,
+      "inLanguage": "sa",
+      "text": "प्रतिपन्नं राजा कोश दण्डाभ्याम् उपगृह्य संघेषु विक्रमयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When he is\ndeluded with this belief, the conqueror may help him with men and\nmoney and set him against the corporations. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/33",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/33",
+      "position": 33,
+      "inLanguage": "sa",
+      "text": "अवाप्त अर्थस् तम् अपि प्रवासयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When the object in\nview is realised, the conqueror may also banish him. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/34",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/34",
+      "position": 34,
+      "inLanguage": "sa",
+      "text": "बन्धकी पोषकाः प्लवक नट नर्तक सौभिका वा प्रणिहिताः स्त्रीभिः परम रूप यौवनाभिः संघ मुख्यान् उन्मादयेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Keepers of harlots or dancers, players, and actors may, after\ngaining access, excite love in the minds of the chiefs of\ncorporations by exhibiting women endowed with bewitching youth\nand beauty."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/35",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/35",
+      "position": 35,
+      "inLanguage": "sa",
+      "text": "जात कामानाम् अन्यतमस्य प्रत्ययं कृत्वा अन्यत्र गमनेन प्रसभ हरणेन वा कलहान् उत्पादयेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "By causing the woman to go to another person or by\npretending that another person has violently carried her off, they\nmay bring about quarrel among those who love that woman"
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/36",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/36",
+      "position": 36,
+      "inLanguage": "sa",
+      "text": "कलहे तीक्ष्णाः कर्म कुर्युः \"हतो अयम् इत्थं कामुकः\" इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " in the\nensuing affray, fiery spies may do their work and declare: \"Thus\nhas he been killed in consequence of his love.\" "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/37",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/37",
+      "position": 37,
+      "inLanguage": "sa",
+      "text": "विसंवादितं वा मर्षयमाणम् अभिसृत्य स्त्री ब्रूयात् \"असौ मां मुख्यस् त्वयि जात कामां बाधते, तस्मिन् जीवति न इह स्थास्यामि\" इति घातम् अस्य प्रयोजयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A woman who has disappointed her lover and has been\nforgiven, may approach a chief and say: \"This chief is troubling me\nwhen my mind is set upon you; when he is alive, I cannot stay\nhere,\" and thus induce the former to slay the latter. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/38",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/38",
+      "position": 38,
+      "inLanguage": "sa",
+      "text": "प्रसह्य अपहृता वा वन अन्ते क्रिडा गृहे वा अपहर्तारं रात्रौ तीक्ष्णेन घातयेत्, स्वयं वा रसेन ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A woman who has been violently carried off at night may cause the death of her violator in the vicinity of a park or in a\npleasure house, by means of fiery spies or with poison\nadministered by herself."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/39",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/39",
+      "position": 39,
+      "inLanguage": "sa",
+      "text": "ततः प्रकाशयेत् \"अमुना मे प्रियो हतः\" इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Then she may declare: \"This beloved\nperson of mine has been killed by such and such a person.\" "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/40",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/40",
+      "position": 40,
+      "inLanguage": "sa",
+      "text": "जात कामं वा सिद्ध व्यञ्जनः सांवदनिकीभिर् औषधीभिः संवास्य रसेन अतिसंधाय अपगच्छेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A spy, under the garb of an ascetic, may apply to a lover such\nmedical ointments as are declared to be capable of captivating the\nbeloved woman and as are adulterated with poison; and then he\nmay disappear. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/41",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/41",
+      "position": 41,
+      "inLanguage": "sa",
+      "text": "तस्मिन्न् अपक्रान्ते सत्त्रिणः पर प्रयोगम् अभिशंसेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Other spies may ascribe the incident to an enemy's\naction."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/42",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/42",
+      "position": 42,
+      "inLanguage": "sa",
+      "text": "आढ्य विधवा गूढ आजीवा योग स्त्रियो वा दाय निक्षेप अर्थं विवदमानाः संघ मुख्यान् उन्मादयेयुः, अदिति कौशिक स्त्रियो नर्तकी गायना वा ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Widows or women, employed as spies with secret\ninstructions, may dispute among themselves about the claim for a\ndeposit kept with the king, and attract the chiefs of the corporations\n(by their beauty when they present themselves before the king). "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/43",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/43",
+      "position": 43,
+      "inLanguage": "sa",
+      "text": "प्रतिपन्नान् गूढ वेश्मसु रात्रि समागम प्रविष्टांस् तीक्ष्णा हन्युर् बद्ध्वा हरेयुर् वा ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Harlots, or a dancing woman, or a songstress may make an\nappointment to meet a lover in some secret house."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/44",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/44",
+      "position": 44,
+      "inLanguage": "sa",
+      "text": "सत्त्री वा स्त्री लोलुपं संघ मुख्यं प्ररूपयेत् \"अमुष्मिन् ग्रामे दरिद्र कुल्लम् अपसृतम्, तस्य स्त्री राज अर्हा, गृहाण एनाम्\" इति ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A spy may tell the chief of a corporation who is fond of\nwomen: \"In this village, the family of a poor man is bereaved (of\nthe householder); his wife deserves to be the wife of a king; seize\nher.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/45",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/45",
+      "position": 45,
+      "inLanguage": "sa",
+      "text": "गृहीतायाम् अर्ध मास अनन्तरं सिद्ध व्यञ्जनो दूष्य संघ मुख्य मध्ये प्रक्रोशेत् \"असौ मे मुख्यो भार्यां स्नुषां भगिनीं दुहितरं वा अधिचरति\" इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " Half a month after she has been seized, an ascetic spy may\naccuse the chief in the midst of the corporation by saying: \"This\nman has illegally kept my chief wife, or sister-in-law, or sister, or\ndaughter.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/46",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/46",
+      "position": 46,
+      "inLanguage": "sa",
+      "text": "तं चेत् संघो निगृह्णीयात्, राजा एनम् उपगृह्य विगुणेषु विक्रमयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": " If the corporation punishes the chief, the conqueror may\ntake the side of the corporation and set it against wicked persons. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/47",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/47",
+      "position": 47,
+      "inLanguage": "sa",
+      "text": "अनिगृहीते सिद्ध व्यञ्जनं रात्रौ तीक्ष्णाः प्रवासयेयुः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Fiery spies should always cause an ascetic spy to go abroad at\nnight. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/48",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/48",
+      "position": 48,
+      "inLanguage": "sa",
+      "text": "ततस् तद् व्यञ्जनाः प्रक्रोशेयुः \"असौ ब्रह्महा ब्राह्मणी जारश् च\" इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Spies, selected suitably, should accuse (the chiefs) by\nsaying: \"This man is the slayer of a Bráhman and also the adulterer\nof a Bráhman woman.\" "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/49",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/49",
+      "position": 49,
+      "inLanguage": "sa",
+      "text": "कार्तान्तिक व्यञ्जनो वा कन्याम् अन्येन वृताम् अन्यस्य प्ररूपयेत् \"अमुष्य कन्या राज पत्नी राज प्रसविनी च भविष्यति, सर्व स्वेन प्रसह्य वा एनां लभस्व\" इति ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A spy, under the guise of an astrologer, may describe to a chief the destiny of a maiden who is at the point of being married to\nanother, and say: \"This man's daughter deserves to be the wife of a\nking and will bring forth a son, destined to be a king; purchase her\nwith all your wealth, or seize her by force.\""
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/50",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/50",
+      "position": 50,
+      "inLanguage": "sa",
+      "text": "अलभ्यमानायां पर पक्षम् उद्धर्षयेत् ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "When it is not possible\nto secure her, spies should enrage the parties."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/51",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/51",
+      "position": 51,
+      "inLanguage": "sa",
+      "text": "लब्धायां सिद्धः कलहः ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "but when she is\nsecured, quarrel will necessarily ensue. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/52",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/52",
+      "position": 52,
+      "inLanguage": "sa",
+      "text": "भिक्षुकी वा प्रिय भार्यं मुख्यं ब्रूयात् \"असौ ते मुख्यो यौवन उत्सिक्तो भार्यायां मां प्राहिणोत्, तस्य अहं भयाल् लेख्यम् आभरणं गृहीत्वा आगता अस्मि, निर्दोषा ते भार्या, गूढम् अस्मिन् प्रतिकर्तव्यम्, अहम् अपि तावत् प्रतिपत्स्यामि\" इति ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "A mendicant woman may tell a chief who is fond of his wife:\n\"This (another) chief, proud of his youth, has sent me to entice your\nwife; being afraid of him, I have taken with me his letter and\njewellery (for your wife); your wife: is free from sin; secret steps\nshould be taken against him; and I am very anxious (about your\nsuccess).\" "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/53",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/53",
+      "position": 53,
+      "inLanguage": "sa",
+      "text": "एवं आदिषु कलह स्थानेषु स्वयम् उत्पन्ने वा कलहे तीक्ष्णैर् उत्पादिते वा हीन पक्षं राजा कोश दण्डाभ्याम् उपगृह्य विगुणेषु विक्रमयेद् अपवाहयेद् वा ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus in these and other kinds of brawls which have originated\nof themselves or which have been brought about by spies, the\nconqueror should help the inferior party with men and money and\nset them against the wicked or cause them to migrate (to other parts\nof the country)."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/54",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/54",
+      "position": 54,
+      "inLanguage": "sa",
+      "text": "संघेष्व् एवम् एक राजो वर्तेत ॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Thus he should live as the only monarch of all the\ncorporations."
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/55",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/55",
+      "position": 55,
+      "inLanguage": "sa",
+      "text": "संघाश् च अप्य् एवम् एक राजाद् एतेभ्यो अतिसंघान् एभ्यो रक्षयेयुः ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "the corporations also, under the protection of such a\nsingle monarch, should guard themselves against all kinds of\ntreachery. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/arthashastra/samghavrtta/1/56",
+      "url": "https://www.siva.sh/arthashastra/samghavrtta/1/56",
+      "position": 56,
+      "inLanguage": "sa",
+      "text": "संघ मुख्यश् च संघेषु न्याय वृत्तिर् हितः प्रियः ।\nदान्तो युक्त जनस् तिष्ठेत् सर्व चित्त अनुवर्तकः ॥\n",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The chief of corporations should endear himself to all the\npeople by leading a virtuous life, by controlling his passions, and\nby pursuing that course of action which is liked by all those who\nare his followers. "
+      },
+      "isPartOf": {
+        "@type": "Chapter",
+        "@id": "https://www.siva.sh/arthashastra/samghavrtta/1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "lite": "https://www.siva.sh/ns/lite#"
+    }
+  ],
+  "@type": "Book",
+  "@id": "https://www.siva.sh/ganga-dhyanam",
+  "url": "https://www.siva.sh/ganga-dhyanam",
+  "lite:kind": "hymn",
+  "name": "Ganga Dhyanam",
+  "alternativeHeadline": "गङ्गाध्यानम् ",
+  "lite:totalVerses": 10,
+  "hasPart": [
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-dhyanam/1",
+      "url": "https://www.siva.sh/ganga-dhyanam/1",
+      "position": 1,
+      "inLanguage": "sa",
+      "text": "श्वेतचम्पकवर्णाभां गङ्गां पापप्रणाशिनीम् । कृष्णविग्रहसम्भूतां कृष्णतुल्यां परां सतीम् ॥ १॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I meditate on the Supreme Sati Bhagwati Ganga, who has the complexion like a white Champa flower, who destroys all sins, who originated from the body of Lord Krishna (Vishnu), and who is like him, the devotee of devotees."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-dhyanam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-dhyanam/2",
+      "url": "https://www.siva.sh/ganga-dhyanam/2",
+      "position": 2,
+      "inLanguage": "sa",
+      "text": "वह्निशुद्धांशुकाधानां रत्नभूषणभूषिताम् । शरत्पूर्णेन्दुशतकप्रभाजुष्टकलेवराम् ॥ २॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I meditate on her, dressed in blood as pure as fire, adorned with jewels studded with gems, with a beautiful body adorned with the rays of the full moon, with a happy face smiling softly, adorned with eternal youth, supremely peaceful, beloved of Narayana, supremely fortunate."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-dhyanam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-dhyanam/3",
+      "url": "https://www.siva.sh/ganga-dhyanam/3",
+      "position": 3,
+      "inLanguage": "sa",
+      "text": "ईषद्धास्यप्रसन्नास्यां शश्वत्सुस्थिरयौवनाम् । नारायणप्रियां शान्तां सत्सौभाग्यसमन्विताम् ॥ ३॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I meditate on the one with a happy face, with a gentle smile, adorned with eternal youth, extremely peaceful, beloved of Narayana, extremely fortunate."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-dhyanam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-dhyanam/4",
+      "url": "https://www.siva.sh/ganga-dhyanam/4",
+      "position": 4,
+      "inLanguage": "sa",
+      "text": "बिभ्रतीं कबरीभारं मालतीमाल्यसंयुताम् । सिन्दूरबिन्दुललितां सार्धं चन्दनबिन्दुभिः ॥ ४॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I meditate on the Ganga, who bears the weight of her lovely tresses, is adorned with jasmine flowers, and is decorated with a dot of sandalwood and a beautiful vermilion mark."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-dhyanam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-dhyanam/5",
+      "url": "https://www.siva.sh/ganga-dhyanam/5",
+      "position": 5,
+      "inLanguage": "sa",
+      "text": "कस्तूरीपत्रकं गण्डे नानाचित्रसमन्वितम् । पक्वबिम्बसमानैक चार्वोष्ठपुटमुत्तमम् ॥ ५॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I meditate on Ganga, who has leaves made of musk and various types of paintings on her cheeks and has lower lips like a ripe and beautiful fruit."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-dhyanam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-dhyanam/6",
+      "url": "https://www.siva.sh/ganga-dhyanam/6",
+      "position": 6,
+      "inLanguage": "sa",
+      "text": "मुक्तापङ्क्तिप्रभाजुष्टदन्तपङ्क्तिमनोहराम । सुचारुवक्त्रनयनां सकटाक्षमनोरमाम् ॥ ६॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I meditate on Ganga, who captivates the mind with her lovely teeth that shine like a string of pearls, her beautiful face and sarcastic eyes."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-dhyanam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-dhyanam/7",
+      "url": "https://www.siva.sh/ganga-dhyanam/7",
+      "position": 7,
+      "inLanguage": "sa",
+      "text": "स्थलपद्माभाप्रजुष्टपादपद्मयुगन्धराम् । रत्नाभरणसंयुक्तं कुकुमाक्तं सयावकम् ॥ ७॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Both His feet are as enchanting as the radiance of the lotus flower (rose); they are adorned with beautiful jeweled ornaments; they are decorated with the essences of kumkum and yavak."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-dhyanam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-dhyanam/8",
+      "url": "https://www.siva.sh/ganga-dhyanam/8",
+      "position": 8,
+      "inLanguage": "sa",
+      "text": "देवेन्द्रमौलिमन्दारमकरन्दकणारुणम् । सुरसिद्धमुनीन्द्रादिदत्तार्ध्यैस्सयुतं सदा ॥ ८॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "The nectar particles of the Mandar tree sitting on the head of the king of gods Indra are making the image of those beautiful feet red in colour."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-dhyanam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-dhyanam/9",
+      "url": "https://www.siva.sh/ganga-dhyanam/9",
+      "position": 9,
+      "inLanguage": "sa",
+      "text": "तपस्विमौलिनिकरभ्रमरश्रेणिसंयुतम् । मुक्तिप्रदं मुमुक्षूणां कामिनां स्वर्गभोगदम् ॥ ९॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "Those feet are always adorned with the water offered by gods, Siddhas, sages and great sages.  The rows of bees, which form the head of the ascetics, keep circling around those lotus feet. Those beautiful feet give salvation to those who are seeking salvation, and give heaven and enjoyment to those who are lustful."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-dhyanam"
+      }
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://www.siva.sh/ganga-dhyanam/10",
+      "url": "https://www.siva.sh/ganga-dhyanam/10",
+      "position": 10,
+      "inLanguage": "sa",
+      "text": "वरां वरेण्यां वरदां भक्तानुग्रहकातराम् । श्री विष्णाःपददात्री च भजे विष्णुपदी सतीम् ॥ १०॥",
+      "workTranslation": {
+        "@type": "Quotation",
+        "inLanguage": "en",
+        "text": "I worship that supremely Sati Ganga, who is most worship-worthy, who bestows boons, who is always ready to shower her blessings on her devotees, who takes refuge at the feet of Shri Vishnu and who is a part of the feet of Shri Vishnu."
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "@id": "https://www.siva.sh/ganga-dhyanam"
+      }
+    }
+  ]
+}
