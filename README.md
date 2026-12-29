@@ -45,7 +45,10 @@ Sarvagya is a Sanskrit research toolkit for exploring and analysing Sanskrit lit
 
 The reader, search engine, local server and static site builder are in `app/src`. Fonts are bundled in `app/fonts`. Bun provides the formatter, linter, type checker and test runner.
 
+Only type checking requires Bun’s type definitions. Install them locally without changing the project manifest.
+
 ```sh
+bun add --no-save --ignore-scripts "@types/bun@$(bun --version)"
 bun run format
 bun run lint
 bun run check
