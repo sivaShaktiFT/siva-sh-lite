@@ -17,7 +17,7 @@ const browserRuntime: BunPlugin = {
       path: runtime,
     }));
     build.onLoad(
-      { filter: /\/sarvagya\/typescript\/dist\/.*\.js$/ },
+      { filter: /[\\/]sarvagya[\\/]typescript[\\/]dist[\\/].*\.js$/ },
       ({ path }) => ({
         contents:
           `import { bytes as Buffer } from ${JSON.stringify(runtime)};\n` +

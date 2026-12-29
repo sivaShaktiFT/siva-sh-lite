@@ -182,6 +182,9 @@ test("search tools link to siva.sh without sharing the local query or filters", 
     expect(attributes(markup, `${link} [data-slot]`, "data-slot")).toEqual([
       "siva-wordmark",
     ]);
+    expect(attributes(markup, `${link} .brand-arrow.red svg`, "width")).toEqual(
+      ["8"],
+    );
   }
 });
 

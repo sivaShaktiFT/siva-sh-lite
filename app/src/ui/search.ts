@@ -110,7 +110,7 @@ export function searchTools(value: SearchOptions) {
           target="_blank"
           rel="noopener noreferrer"
           title="Open siva.sh search in a new tab"
-          ><span>${brand()}/search</span>${brandArrow()}</a
+          ><span>${brand()}/search</span>${brandArrow(8)}</a
         >
       </small>
     </div>

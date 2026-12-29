@@ -54,6 +54,7 @@ export function documentHtml(page?: Page, base = "", site?: string) {
 export async function browserFiles(
   client: "local/client.ts" | "static/client.ts",
   base = "",
+  standalone = false,
 ) {
   const result = await Bun.build({
     entrypoints: [
@@ -63,6 +64,7 @@ export async function browserFiles(
     target: "browser",
     format: "iife",
     minify: true,
+    define: { STANDALONE: String(standalone) },
     external: ["/_lite/*"],
   });
   assert(

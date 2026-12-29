@@ -1,9 +1,11 @@
 name: Publish siva.sh Lite to GitHub Pages
 
 on:
-  push:
-    branches: [main]
-  workflow_dispatch:
+  # The github-pages environment only accepts deployments from main.
+  # workflow_run runs on the default branch, even for a tagged build.
+  workflow_run:
+    workflows: ["Build offline executables"]
+    types: [completed]
 
 permissions:
   contents: read
@@ -13,7 +15,32 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  version:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    outputs:
+      commit: ${{ steps.check.outputs.commit }}
+    steps:
+      # Only run the verification script from main. Check out the release
+      # commit in a separate job after validating its tag and ancestry.
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify the completed build's tag and commit
+        id: check
+        env:
+          VERSION_REF: ${{ github.event.workflow_run.display_title }}
+          VERSION_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: bash .github/check-version.sh
+
   build:
+    needs: version
+    if: needs.version.outputs.commit != ''
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -21,6 +48,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          ref: ${{ needs.version.outputs.commit }}
           persist-credentials: false
       - uses: oven-sh/setup-bun@v2
         with:

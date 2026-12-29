@@ -37,7 +37,7 @@ export const searchWorkerPlugin: BunPlugin = {
   name: "sarvagya-search",
   setup(build) {
     build.onLoad(
-      { filter: /\/capabilities\/transliteration\/index\.js$/ },
+      { filter: /[\\/]capabilities[\\/]transliteration[\\/]index\.js$/ },
       () => ({
         loader: "js",
         contents: `

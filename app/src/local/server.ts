@@ -4,15 +4,8 @@ import { dictionaryChunks } from "../research/build";
 import { browserFiles, documentHtml } from "../assets";
 import type { Library } from "../data/library";
 import { delivery } from "./transport";
+import { common } from "./headers";
 
-const common = {
-  "Cache-Control": "private, no-store",
-  "Content-Security-Policy":
-    "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; img-src 'self' data:; form-action 'self'; frame-ancestors 'none'; base-uri 'none'",
-  "X-Content-Type-Options": "nosniff",
-  "Cross-Origin-Resource-Policy": "same-origin",
-  "Referrer-Policy": "no-referrer",
-};
 async function assets() {
   const files = await browserFiles("local/client.ts");
   const assets = new Map<

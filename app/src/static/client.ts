@@ -3,6 +3,8 @@ import type { SearchPage } from "../model";
 import { staticReader } from "./reader";
 import { loadData } from "./load";
 
+declare const STANDALONE: boolean;
+
 const base = document.documentElement.dataset.base ?? "";
 const directory = new URL(base + "/", location.origin);
 const pages = () => staticReader((file) => loadData(directory, file));
@@ -65,12 +67,14 @@ async function enableOffline() {
   if (registration && !controlled) await claimed;
 }
 
-// Let the first deep link go through the cache too. A blocked service worker
-// or slow installation must never hold up the online reader indefinitely.
-const ready = Promise.race([
-  enableOffline().catch(() => {}),
-  new Promise<void>((resolve) => setTimeout(resolve, 2000)),
-]);
+// Give Pages a chance to cache the first deep link. The executable already
+// has the full library and must not take over other readers on the same port.
+const ready =
+  !STANDALONE &&
+  Promise.race([
+    enableOffline().catch(() => {}),
+    new Promise<void>((resolve) => setTimeout(resolve, 2000)),
+  ]);
 
 start(async (url, signal, refresh) => {
   // A downloaded copy of the site can also be opened through its file paths.
@@ -78,11 +82,13 @@ start(async (url, signal, refresh) => {
     .replace(/\/index\.html$/, "/")
     .replace(/\.html$/, "");
   if (!/^\/(?:library\/?)?$/.test(url.pathname)) await ready;
-  if (refresh) {
+  if (refresh && !STANDALONE) {
     const sw = await navigator.serviceWorker
       ?.getRegistration(directory.href)
       .catch(() => undefined);
     if (sw && navigator.onLine) await sw.update().catch(() => {});
+  }
+  if (refresh) {
     page = pages();
     worker?.terminate();
     worker = undefined;
