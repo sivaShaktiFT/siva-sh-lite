@@ -8,6 +8,7 @@ if [[ "$VERSION_REF" =~ ^refs/tags/v?[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?(\+
    [[ "$commit" == "$VERSION_SHA" ]] &&
    git merge-base --is-ancestor "$commit" refs/remotes/origin/main; then
   echo "commit=$commit" >> "$GITHUB_OUTPUT"
+  echo "tag=${VERSION_REF#refs/tags/}" >> "$GITHUB_OUTPUT"
 else
   echo "Skipping a missing or mismatched version tag, or a commit outside main."
 fi

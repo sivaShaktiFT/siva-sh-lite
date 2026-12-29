@@ -1,5 +1,5 @@
 name: Build offline executables
-# Pages uses the run title to verify the exact tag against the completed run's SHA.
+# Pages and Releases use the run title to verify the tag against the build's SHA.
 run-name: ${{ github.ref }}
 
 on:

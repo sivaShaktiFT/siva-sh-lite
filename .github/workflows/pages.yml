@@ -1,4 +1,4 @@
-name: Publish siva.sh Lite to GitHub Pages
+name: Publish siva.sh Lite to GitHub Pages and Releases
 
 on:
   # The github-pages environment only accepts deployments from main.
@@ -18,12 +18,14 @@ jobs:
   version:
     if: >-
       github.ref == 'refs/heads/main' &&
+      github.event.workflow_run.path == '.github/workflows/compile.yml' &&
       github.event.workflow_run.event == 'push' &&
       github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.head_repository.full_name == github.repository
     runs-on: ubuntu-latest
     outputs:
       commit: ${{ steps.check.outputs.commit }}
+      tag: ${{ steps.check.outputs.tag }}
     steps:
       # Only run the verification script from main. Check out the release
       # commit in a separate job after validating its tag and ancestry.
@@ -83,3 +85,61 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v5
         id: deployment
+
+  release:
+    needs: [version, build]
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: write
+    env:
+      TAG: ${{ needs.version.outputs.tag }}
+    steps:
+      - name: Download the tested archives from the verified build
+        uses: actions/download-artifact@v8
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ github.event.workflow_run.id }}
+          pattern: siva-sh-lite-${{ env.TAG }}-*
+          path: archives
+          merge-multiple: true
+          # Keep the Windows ZIPs intact.
+          skip-decompress: true
+      - name: Publish the offline downloads
+        working-directory: archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          COMMIT: ${{ needs.version.outputs.commit }}
+        run: |
+          if gh release view "$TAG" --json url; then
+            echo "Leaving the existing release or draft for $TAG unchanged."
+            exit 0
+          fi
+
+          prefix="siva-sh-lite-$TAG"
+          assets=(
+            "$prefix-"{linux,macos}-{x64,arm64}.tar.gz
+            "$prefix-windows-"{x64,arm64}.zip
+          )
+          for file in "${assets[@]}"; do
+            [[ -s "$file" ]] || { echo "::error::Missing or empty $file"; exit 1; }
+          done
+          sha256sum "${assets[@]}" > SHA256SUMS
+
+          url="$GITHUB_SERVER_URL/$GH_REPO/releases/download/$TAG/$prefix"
+          cat > notes.md <<EOF
+          | Platform | x64 | ARM64 |
+          | --- | --- | --- |
+          | Linux | [Intel / AMD](${url}-linux-x64.tar.gz) | [ARM64](${url}-linux-arm64.tar.gz) |
+          | macOS | [Intel](${url}-macos-x64.tar.gz) | [Apple silicon](${url}-macos-arm64.tar.gz) |
+          | Windows | [Intel / AMD](${url}-windows-x64.zip) | [ARM64](${url}-windows-arm64.zip) |
+          EOF
+
+          current=$(gh api "repos/$GH_REPO/commits/refs/tags/$TAG" --jq .sha)
+          [[ "$current" == "$COMMIT" ]] || { echo "::error::Tag moved before publication"; exit 1; }
+          flags=()
+          if [[ "${TAG%%+*}" == *-* ]]; then flags+=(--prerelease); fi
+          gh release create "$TAG" --verify-tag --target "$COMMIT" \
+            --title "siva.sh Lite $TAG" --notes-file notes.md "${flags[@]}" \
+            "${assets[@]}" SHA256SUMS
